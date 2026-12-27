@@ -1,0 +1,16 @@
+b 2 ranks [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+b 3 ranks [6, 6, 6, 6, 6, 5, 6, 6, 5, 6, 6, 6, 6, 6, 5]
+k 0 difference 542
+ mask 6 first coefficients [784, 467, 150, 150, 467]
+ mask 9 first coefficients [467, 640, 640, 640, 640]
+ mask 15 first coefficients [25, 25, 467, 467, 25]
+k 1 difference 0
+ mask 9 first coefficients [557, 557, 678, 557, 678]
+ mask 15 first coefficients [974, 974, 974, 140, 974]
+k 2 difference 0
+ mask 9 first coefficients [118, 594, 118, 594, 594]
+ mask 15 first coefficients [613, 575, 613, 613, 613]
+k 3 difference 28
+ mask 9 first coefficients [1002, 1002, 1002, 1002, 28]
+ mask 15 first coefficients [654, 28, 28, 654, 654]
+Verified.

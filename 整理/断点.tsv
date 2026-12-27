@@ -1,0 +1,34 @@
+n	k	当前进展	尚缺	入口
+3	7	保向放置不可行。允许翻面时，若所有相对运动保持母图三条边的无向方向集合，也不可行。原型须无非平凡自等距。	偏转镜轴的六阶群留有 11、12、22 三型。其他朝向群仍须另查。无三阶旋转时只剩阶数为 10 的倍数且角度矩阵奇异的情形。	triangle7/交接.md triangle7/direct.md triangle7/mixed.md triangle_more/README.md
+5	6	若有解，必须缩短直径并混用两种定向。已排除若干共心、重角和镜像配对族。	尚未证明总能配成三对镜像。即使能配对，仍缺正向中项、混号轨道等分支。	pent6/README.md pent6/续研/README.md
+6	11	三块平行四边形模型和若干三角格、折带模型已排除。	一般的多边形并和任意放置仍未排除。图 H11 表示 121 份。	hexagon/README.md hexagon/prime3.zh.md
+6	13	三块平行四边形模型和若干三角格、折带模型已排除。	一般的多边形并和任意放置仍未排除。图 H13 表示 169 份。	hexagon/README.md hexagon/prime3.zh.md
+7	6	已排除一批共心角度，必须缩短直径且混用定向。	一般角度和平移。	pent6/七边形共心角度.md pent6/README.md
+8	10	错位镜像和六转四像模型已给出有符号整数解与格上匹配判据。	还缺同时满足所有格子的零一区域，且未限制一般朝向群。	octagon/README.md octagon/flow/八边形错位镜像.md octagon/flow/八边形六转四像.md
+8	14	指定放置有有符号判据。	尚未得到零一分割。	octagon/flow/八边形任意奇半数.md
+8	18	正四十边形同心环模型保留 98 组数值初筛候选。	尚无严格配平或完整分割。	octagon/resume/README.md
+8	22	单盘模型有路径与整数流。偶参数至少 72 时无严格正流。	偶参数 6 至 70 的严格正流与其他模型。	octagon/flow/八边形二十二份的单盘.md
+8	26	指定放置有有符号判据。	尚未得到零一分割。	octagon/flow/八边形任意奇半数.md
+8	30	指定放置有有符号判据。	尚未得到零一分割。	octagon/flow/八边形任意奇半数.md
+10	16	指定扇区模型内不可能。	须考虑该模型以外的放置。	even6/sector16/README.md
+11	5	已将剩余问题归约到正中心混合型。顶点分组只余四个或五个连续顶点。	两组分别留有 960 和 588 个角度域，孤立点均有 h = 132，指后三份的角度比群阶。	five/README.md five/mixed/证明.md five/mixed/未决区域.csv
+11	6	已排除部分母图角度的共心放置。	一般旋角、非共心和平移参数。	pent6/奇数边形共心角界.md pent6/README.md
+13	5	已排除母图旋转伙伴、指定三阶分组、六阶实位移及同心保向非等差分支。	保向等差角和混合分支。等差角试算可从 h = 9 的编号 3 角带接续。	five/README.md oddsmall/交接.md five/offset/证明.md
+13	6	已排除部分母图角度的共心放置。	一般旋角、非共心和平移参数。	pent6/奇数边形共心角界.md pent6/README.md
+14	6	得到直边局部构件和特定运动限制。	角部接合和更一般的动作选择。	even6/strip.md even6/README.md
+14	30	已有连通性、整数流和步长排除区间。	第 5 节的实权不等式。	even6/flow/README.md
+15	16	一个候选的面积、整数关系和全域下降路径已有论证。	仍缺严格正实流。最后一次近似求解有 1123 个负权。	hexagon/待解候选.md
+16	12	两组抽样候选通过有限球筛查。	整数关系、连通性与严格实流都未完成。	even6/README.md even6/c16b/候选.txt
+17	5	已排除母图旋转伙伴和三份绕同一点相差 120 度的指定分组。	反射伙伴的其他分支。	five/README.md oddsmall/prime.zh.md
+18	16	仅有探索性计算。	没有可核验的正解或一般反证。	odd8/README.md
+19	5	已排除母图旋转伙伴和三份绕同一点相差 120 度的指定分组。	反射伙伴的其他分支。	five/README.md oddsmall/prime.zh.md five/h3/证明.md
+19	6	已排除部分母图角度的共心放置。	一般旋角、非共心和平移参数。	pent6/奇数边形共心角界.md pent6/README.md
+22	26	两张双环图的整数关系和路径表已核实，另有六组旧参数被有限 Hall 障碍排除。	候选图第 3 节两条方程的严格正实流。	odd8/paired22/README.md odd8/双环的算术.md
+23	5	已排除母图旋转伙伴。	反射伙伴的剩余角度和位移分支。	five/旋转伙伴.md oddsmall/prime.zh.md
+24	14	双朝向三角形的整数配平有候选和四组参数。	非负实流和正权路径。	even6/README.md even6/c24e/整数关系.md
+26	30	仅有探索性计算。	没有可核验的正解或一般反证。	odd8/README.md
+28	22	63 个下降三角形的路径已核验，可重建 289337 个区域的网格。	缺权重表和支撑核验。该目录下 verify.py 仅是模板。	even6/README.md even6/c28/replay.py
+29	5	已排除母图旋转伙伴。	反射伙伴的剩余角度和位移分支。	five/旋转伙伴.md oddsmall/prime.zh.md
+30	17	已保存四个候选。	仍缺实流及连通性证明。	even6/README.md even6/c30f/候选.json
+30	26	一个候选的面积、整数关系和全域下降路径已有论证。	仍缺严格正实流。	hexagon/待解候选.md
+6	37	构造已归约到一张指定图上的条件。	仍缺严格正实流。	hexagon/ring37.zh.md

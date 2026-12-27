@@ -1,0 +1,8 @@
+n=7 v=[0,1]/8  boxes=58864  unresolved=0  proofs=66  excluded= 33734 0 0 8922 10458 5750
+n=7 v=[1,2]/8  boxes=57799  unresolved=0  proofs=73  excluded= 38371 0 0 8049 10809 570
+n=7 v=[2,3]/8  boxes=58574  unresolved=0  proofs=104  excluded= 22918 0 0 12707 22895 54
+n=7 v=[3,4]/8  boxes=70749  unresolved=0  proofs=108  excluded= 28627 0 0 6316 34676 1130
+n=7 v=[4,5]/8  boxes=70492  unresolved=0  proofs=98  excluded= 32466 0 0 3606 33578 842
+n=7 v=[5,6]/8  boxes=25365  unresolved=0  proofs=90  excluded= 14909 0 0 4716 5479 261
+n=7 v=[6,7]/8  boxes=48358  unresolved=0  proofs=60  excluded= 26335 0 0 9276 12747 0
+n=7 v=[7,8]/8  boxes=68925  unresolved=0  proofs=46  excluded= 44042 0 0 6786 18097 0

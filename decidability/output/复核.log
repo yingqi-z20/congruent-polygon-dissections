@@ -1,0 +1,42 @@
+Exact three-term determinants passed.
+Four-copy identities and arithmetic passed: ((473, 28381, 56926), {15: (8, 8)})
+Five-copy rank certificates passed: [('A10', 2, 19, 61), ('A13', 3, 20, 68), ('A20', 2, 19, 60), ('A23', 3, 20, 73), ('A3', 3, 20, 64), ('B1', 2, 19, 61), ('B2', 3, 20, 69), ('C', 2, 19, 61)]
+Large integer criterion: 12000 factor checks, arithmetic reduction 130743 cases (17840 mixed), cutoffs and two large examples
+Piecewise translation tests: {'polygons': 504, 'open_cells': 40244, 'orbit_tests': 5804, 'scaled_tests': 12960}
+Window circulation tests: {'windows': 700, 'violations': 335, 'improvements': 706, 'uncharged_detours': 267}
+mirror=0 disk=550 scaled=691 polygon=26105
+mirror=1 disk=745 scaled=1004 polygon=54219
+cutoff=720 depth=4 signed exceptions=19710 records=83314 nodes=160123892
+All five-copy vertex certificates and covers passed.
+Boolean reductions 780
+Straight wires and endpoint propagation 30
+Bend and color types 78
+Valid 3-by-6 repair patterns 78
+Exchange terms, dyadic distances (45, 4950)
+Segments, steps, nonlocal tests, local pairs (64, 970756790847, 54868, 124)
+Square interval partition: 24 intervals
+Square wiring: 8076 same-wire nonadjacent pairs
+Square background: 450 verified patches, 17479 replacement tiles
+Two-row panels verified: 254
+Ordered direct sums checked up to N=96: 1811
+Generator checks passed.
+triangle                  sat
+square-too-small          unsat
+square-one-copy           sat
+square-halves             sat
+square-thirds-angle       unsat
+hexagon-four-angle        unsat
+pentagon-three-angle      unsat
+mirror                    sat
+half-turn                 sat
+coincident                unsat
+mirror-overlap            unsat
+strips-3                  sat
+overlap-3                 unsat
+strips-4                  sat
+overlap-4                 unsat
+strips-8                  sat
+overlap-8                 unsat
+common-motion             unsat
+Solver checks passed 18
+Local endpoint checks passed: 15

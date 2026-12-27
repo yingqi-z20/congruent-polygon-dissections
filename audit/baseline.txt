@@ -1,0 +1,32 @@
+(9, 21) unknown added
+(9, 24) unknown first edition
+(9, 30) unknown added
+(10, 14) unknown first edition
+(10, 24) unknown first edition
+(12, 14) unknown first edition
+(14, 18) unknown added
+(15, 21) unknown added
+(15, 25) unknown forum mention
+(15, 27) unknown added
+(15, 40) outside first edition
+(16, 20) unknown added
+(18, 15) unknown added
+(18, 21) unknown added
+(18, 22) unknown added
+(20, 18) unknown added
+(20, 25) unknown added
+(20, 28) unknown added
+(21, 56) outside first edition
+(24, 18) unknown added
+(24, 20) unknown added
+(24, 22) unknown added
+(24, 28) unknown added
+(24, 30) unknown added
+(30, 16) unknown added
+(30, 18) unknown added
+(30, 21) unknown added
+(30, 22) unknown added
+(30, 25) unknown added
+(30, 27) unknown added
+Positive cases: 6 carried over, 24 added. None satisfy the tested families.
+840 cells verified, including the six controls. 513 open under the draft classification.

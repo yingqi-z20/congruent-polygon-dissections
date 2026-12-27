@@ -1,0 +1,50 @@
+ // Adapter for the 20-gon. The exact verifier does not use point hashes.
+ unordered_map<ull,int> points;
+ vector<C> coords;
+ polygon_endpoint::Equations* fl=nullptr;
+ static ull hashpoint(C w){
+    double scale=3890572.76371;
+    auto x=lround(w.real()*scale),y=lround(w.imag()*scale);
+    return (x+30000000)*100000000ULL+(y+30000000);
+ }
+ static ull target_id(C w,int type){
+    if(w.real()<-eps||(abs(w.real())<eps&&w.imag()<0))w=-w;
+    return hashpoint(w)*2+type;
+ }
+ int point(C w){
+    auto e=points.emplace(hashpoint(w),int(points.size()));
+    if(e.second)coords.push_back(w);
+    return e.first->second;
+ }
+ void emit(const Poly&p,const Rows&w){
+    using namespace polygon_endpoint;
+    auto orbit=[&](int id,int h,int t){
+       int e=h%2;
+       int r=((e-h)/2+10)%10;
+       int i=t>=4?20+(cs+shift+(t-4)*5)%20:cs+t*5;
+       C y=z[r]*(coords[id]+v[i]);
+       if(t>=4)y=z[e]*conj(y);
+       return Image{target_id(y,e),t>=4?-1:1};
+    };
+    array<Edge,8> terms;
+    for(int i=0;i<8;i++)terms[i]={i,w[i]};
+    for(int j=0;j<p.n;j++){
+       C x=p.z[j],y=p.z[(j+1)%p.n];
+       int l=point(x),r=point(y);
+       int h=(20+lround(arg((y-x)*C(0.,-1.))*20/pi))%20;
+       fl->segment(l,r,h,terms,orbit);
+    }
+ }
+ void emit_all(string base,string estimate){
+    polygon_endpoint::Equations eq(base,20,8);
+    eq.read_guess(base,estimate);fl=&eq;
+    for(cs=0;cs<5;cs++){
+       visit<true>({b0,a,a*M,b0*M});
+       points.clear();coords.clear();eq.next_patch();
+    }
+    for(auto [t,k]:{pair<double,int>(b,1),{a,-1},{d,1}}){
+       eq.target(target_id(C(t,0.),1),k);
+       eq.target(target_id(t*U,1),-k);
+    }
+    eq.write();fl=nullptr;
+ }

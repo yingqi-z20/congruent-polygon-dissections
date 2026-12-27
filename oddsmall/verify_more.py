@@ -5,6 +5,7 @@ import sys
 from collections import Counter
 from functools import lru_cache
 from math import gcd, prod
+from pathlib import Path
 
 from verify_m42 import Operator, normal_form, ratios, systems
 from flint import nmod_poly
@@ -140,7 +141,7 @@ def exceptional_84(job, modes):
         assert n == 5
         count = 0
         for _, equations in systems(board):
-            assert ratios(n, 4, equations) == []
+            assert ratios(n, 4, equations, require_full=True) == []
             count += 1
         assert count == 52
         Operator.term.cache_clear()
@@ -190,7 +191,7 @@ def verify_case(m, job, results):
     results["angles84"] += exceptional_84(job, modes)
 
 
-def verify(binary):
+def verify(binary, angles_file=None):
     text = subprocess.check_output([binary, str(TOP)], text=True)
     expected = 84
     results = Counter()
@@ -207,12 +208,14 @@ def verify(binary):
         assert m == expected and len(job) == 4
         verify_case(m, tuple(job), results)
         count += 1
-    assert expected == TOP+42
+    assert expected == TOP+42 and count == 3767
+    if angles_file is not None:
+        Path(angles_file).write_text(text, encoding='ascii')
     print(f"m=84..{TOP}, step=42, orbits={count}")
     print(dict(sorted(results.items())))
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("python3 verify_more.py /tmp/verify_angles")
-    verify(sys.argv[1])
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("python3 verify_more.py /tmp/verify_angles [more_angles.txt]")
+    verify(*sys.argv[1:])

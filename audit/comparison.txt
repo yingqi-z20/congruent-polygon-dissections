@@ -1,5 +1,30 @@
-Local distinct nonempty files and source windows: 318 29606
-dtq 205 files, 0 identical, 13106 windows, 0 shared
+Local distinct nonempty files and source windows: 1126 69445
+identical polygon-dissection-main/LICENSE ['heptagon5/formal/LICENSE']
+identical polygon-dissection-main/lean-toolchain ['heptagon5/formal/lean-toolchain']
+file pair: 1 OddFour/Basic.lean => heptagon5/formal/Hepta/Basic.lean
+file pair: 2 Palomar/Four/Challenge.lean => heptagon5/formal/Hepta/Basic.lean
+file pair: 2 Palomar/Three/Challenge.lean => heptagon5/formal/Hepta/Basic.lean
+file pair: 7 RegThree/Basic.lean => heptagon5/formal/Hepta/Basic.lean
+file pair: 91 RegThree/Bend.lean => heptagon5/formal/Hepta/Bend.lean
+file pair: 123 RegThree/Endpoint.lean => heptagon5/formal/Hepta/Endpoint.lean
+file pair: 53 RegThree/Exterior.lean => heptagon5/formal/Hepta/Exterior.lean
+file pair: 82 RegThree/Face.lean => heptagon5/formal/Hepta/Face.lean
+file pair: 122 RegThree/Intercept.lean => heptagon5/formal/Hepta/Intercept.lean
+file pair: 102 RegThree/Jump.lean => heptagon5/formal/Hepta/Jump.lean
+file pair: 73 RegThree/Layout.lean => heptagon5/formal/Hepta/Layout.lean
+file pair: 183 RegThree/Marks.lean => heptagon5/formal/Hepta/Marks.lean
+file pair: 4 RegThree/Mass.lean => heptagon5/formal/Hepta/Kernel.lean
+file pair: 74 RegThree/Mass.lean => heptagon5/formal/Hepta/Mass.lean
+file pair: 59 RegThree/Missing.lean => heptagon5/formal/Hepta/Missing.lean
+file pair: 32 RegThree/Moments.lean => heptagon5/formal/Hepta/Moments.lean
+file pair: 66 RegThree/Motion.lean => heptagon5/formal/Hepta/Motion.lean
+file pair: 96 RegThree/Owners.lean => heptagon5/formal/Hepta/Owners.lean
+file pair: 11 RegThree/Partner.lean => heptagon5/formal/Hepta/Views.lean
+file pair: 208 RegThree/Regular.lean => heptagon5/formal/Hepta/Regular.lean
+file pair: 64 RegThree/Support.lean => heptagon5/formal/Hepta/Support.lean
+file pair: 11 RegThree/Transfer.lean => heptagon5/formal/Hepta/Partner.lean
+file pair: 25 RegThree/Transfer.lean => heptagon5/formal/Hepta/Transfer.lean
+dtq 205 files, 2 identical, 13106 windows, 1491 shared
 4454 24 files, 0 identical, 1043 windows, 0 shared
 kermanx 172 files, 0 identical, 14799 windows, 0 shared
 kuyanov 933 files, 0 identical, 510 windows, 0 shared

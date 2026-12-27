@@ -1,0 +1,69 @@
+
+[families] triangle_more/result/coordinates/tests.py --all-cells
+通过 9 等分
+全遍历通过 857304 个小室 95256 室/份
+通过 15 等分
+通过 21 等分
+通过 27 等分
+通过 33 等分
+通过 39 等分
+通过 45 等分
+通过 51 等分
+通过 57 等分
+通过 63 等分
+
+[families] triangle_more/result/double/check.py
+宏观区域核验通过
+三角形数 2304 菱形对数 564 独立正三角形数 48
+分方向统计菱形对数 {0: 188, 1: 188, 2: 188}
+分方向统计独立正三角形的配对数 {0: 24, 1: 24, 2: 24}
+
+[families] triangle_more/result/double/tests.py
+全遍历通过 6 份 13824 个小室 2304 室/份
+全遍历通过 18 份 124416 个小室 6912 室/份
+坐标核验通过 30 份
+坐标核验通过 42 份
+坐标核验通过 66 份
+坐标核验通过 78 份
+坐标核验通过 102 份
+坐标核验通过 126 份
+坐标核验通过 42 份
+
+[families] hexagon/squares.py
+OK • all affine shell identities
+OK • 2² × 3 = 12 congruent tiles
+OK • 3² × 2 = 18 congruent tiles
+OK • 4² × 3 = 48 congruent tiles
+OK • 5² × 5 = 125 congruent tiles
+OK • 7² × 2 = 98 congruent tiles
+OK • 11² × 3 = 363 congruent tiles
+OK • H_1: 1 tiles, 6 unit triangles
+OK • H_2: 4 tiles, 24 unit triangles
+OK • H_3: 9 tiles, 54 unit triangles
+OK • H_4: 16 tiles, 96 unit triangles
+OK • H_5: 25 tiles, 150 unit triangles
+OK • H_7: 49 tiles, 294 unit triangles
+OK • H_11: 121 tiles, 726 unit triangles
+OK • H_13: 169 tiles, 1014 unit triangles
+OK • H_17: 289 tiles, 1734 unit triangles
+OK • H_19: 361 tiles, 2166 unit triangles
+OK • H_23: 529 tiles, 3174 unit triangles
+OK • H_29: 841 tiles, 5046 unit triangles
+
+[families] hexagon/fixed.py
+H_1 · 0 placements · 1 distinct remainders · possible = False
+H_2 · 48 placements · 5 distinct remainders · possible = True
+H_3 · 168 placements · 31 distinct remainders · possible = True
+H_4 · 360 placements · 219 distinct remainders · possible = False
+H_5 · 624 placements · 138 distinct remainders · possible = True
+
+[families] octagon/sector/verify.py
+OK: 6 sides, 10 copies, 270 triangles per copy, 2700 covered once
+OK: 12 sides, 20 copies, 270 triangles per copy, 5400 covered once
+OK: 18 sides, 30 copies, 270 triangles per copy, 8100 covered once
+OK: 24 sides, 40 copies, 270 triangles per copy, 10800 covered once
+OK: 30 sides, 50 copies, 270 triangles per copy, 13500 covered once
+OK: 42 sides, 70 copies, 270 triangles per copy, 18900 covered once
+OK: 72 sides, 120 copies, 270 triangles per copy, 32400 covered once
+
+PASS | families | 6 checks. Only the finite steps are tested.

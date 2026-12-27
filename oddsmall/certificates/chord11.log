@@ -1,0 +1,10 @@
+m=1 mode=0 nodes=9873 leaves=4937 dual=0 depth=16
+m=2 mode=0 nodes=461933 leaves=230947 dual=20 depth=26
+m=2 mode=1 nodes=83323 leaves=41662 dual=0 depth=18
+m=2 mode=-1 nodes=83323 leaves=41662 dual=0 depth=18
+m=3 mode=0 nodes=1392345 leaves=695923 dual=250 depth=36
+m=3 mode=1 nodes=223969 leaves=111975 dual=10 depth=26
+m=3 mode=-1 nodes=223969 leaves=111975 dual=10 depth=26
+m=4 mode=0 nodes=168185 leaves=83873 dual=220 depth=35
+m=4 mode=1 nodes=35023 leaves=17482 dual=30 depth=33
+m=4 mode=-1 nodes=35023 leaves=17482 dual=30 depth=33

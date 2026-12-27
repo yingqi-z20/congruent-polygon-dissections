@@ -16,7 +16,8 @@ using namespace std;
 using I = int64_t;
 using W = __int128_t;
 constexpr I U = I(1)<<30, H = I(1)<<20;
-constexpr int levels = 4, maxdepth = 88;
+constexpr int maxdepth = 88;
+struct Unresolved{};
 void check(bool f){ if(!f) throw logic_error("internal limit or consistency check"); }
 int mod(int j,int m){j%=m;return j<0?j+m:j;}
 
@@ -134,7 +135,7 @@ struct Proof{
     int layer;
     vector<pair<int,int>> obs;
 };
-struct Verify{
+template<int levels> struct Verify{
     int n;
     vector<I>* co=nullptr;
     unordered_map<I,vector<I>> tables;
@@ -579,8 +580,9 @@ struct Verify{
             if(!weak){
                 bool done=false;
                 for(int d=2;d<=levels&&!done;d++){
-                    if(1000*w>=(d==2?120:d==3?60:20)*H)continue;
+                    if(1000*w>=(d==2?120:d==3?60:d==4?20:6)*H)continue;
                     int limit=depth<40?12:depth<48?48:depth<56?112:int(seeds.size());if(d==4&&depth<35)limit=min(limit,4);
+                    if(d==5&&depth<48)limit=min(limit,12);
                     for(int l=0;l<limit;l++){
                        Seed z=seeds[l];
                        if(!possible(d,probe,z,true)||(depth>=60&&l<(n/2+1)*3&&!possible(d,probe,z,false))){
@@ -593,6 +595,7 @@ struct Verify{
         }
         if(depth>=maxdepth||b.rad[r]%2){
             leaves++;fail++;
+            if(levels==4)throw Unresolved{};
             fprintf(stderr,"open at (%lld,%lld,%lld,%lld), e=%lld, maximum width %lld\n",
                     (long long)b.mid[0],(long long)b.mid[1],(long long)b.mid[2],
                     (long long)b.mid[3],(long long)b.mid[4],(long long)w);
@@ -619,7 +622,13 @@ int main(int argc,char** argv){
     int j=argc>1?atoi(argv[2]):0;
     int t=argc>1?atoi(argv[3]):64;
     check((b==0||b==1)&&j>=0&&j<t&&t<=64);
-    for(int beta=b;beta<(argc>1?b+1:2);beta++)for(int k=j;k<t;k++)
-        if(!Verify(7,beta).run(k,64))return 1;
+    for(int beta=b;beta<(argc>1?b+1:2);beta++)for(int k=j;k<t;k++){
+        try{
+            if(k==27&&beta==0)throw Unresolved{};
+            if(!Verify<4>(7,beta).run(k,64))return 1;
+        }catch(Unresolved const&){
+            if(!Verify<5>(7,beta).run(k,64))return 1;
+        }
+    }
     return 0;
 }

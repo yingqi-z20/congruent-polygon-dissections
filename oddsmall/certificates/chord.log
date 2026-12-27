@@ -1,0 +1,3 @@
+m=1 both=0 nodes=11997 leaves=5999 maxdepth=17
+m=2 both=0 nodes=46697 leaves=23349 maxdepth=20
+m=2 both=1 nodes=1855 leaves=928 maxdepth=14

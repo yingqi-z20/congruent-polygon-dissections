@@ -1,28 +1,40 @@
 # Congruent dissections of regular polygons
 
-[中文](README.md) · [Proof index](INDEX.md) · [Prior work](PRIOR-ART.md) · [Verification](VERIFICATION.md)
+[中文](README.md) · [Illustrated guide in Chinese](output/pdf/正多边形等分研究导读.pdf) · [Case index](证明目录.md) · [Evidence and checks](VERIFICATION.md) · [Prior work](PRIOR-ART.md)
 
-Can a regular $n$-gon be covered by $k$ isometric copies of a single finite union of closed polygonal regions with pairwise disjoint interiors? We allow holes, disconnected parts, shared boundaries and reflections. Each copy uses **one isometry for the whole part**.
+Can a regular $n$-gon be tiled by $k$ congruent copies of one set? A tile is a finite union of nondegenerate closed polygons. Holes and disconnected components are allowed. One plane isometry acts on the entire tile, including all its components. Reflections are allowed. The copies cover the polygon exactly and have pairwise disjoint interiors.
 
-![Regular decagon and dodecagon, each in fourteen congruent parts](concrete/fourteen.svg)
+![A regular decagon and a regular dodecagon. In each drawing, every color is one tile.](concrete/fourteen.svg)
 
-In each diagram, all fragments of a given color together form one part. Download either [decagon](https://raw.githubusercontent.com/yingqi-z20/congruent-polygon-dissections/main/concrete/10-14/index.html) or [dodecagon](https://raw.githubusercontent.com/yingqi-z20/congruent-polygon-dissections/main/concrete/12-14/index.html) as an HTML file and open it offline to inspect the motions.
+Both examples have **14 tiles**. The [decagon](concrete/10-14/README.md) and [dodecagon](concrete/12-14/README.md) come with exact coordinates and two independent coverage checks. [Download the repository](https://github.com/yingqi-z20/congruent-polygon-dissections/archive/refs/heads/main.zip) and open `题表.html` or `concrete/10-14/index.html` and `concrete/12-14/index.html` offline. Most manuscripts are in Chinese.
 
-| Sides | Parts | Evidence |
-|---:|---:|---|
-| 10 | 14 | [Coordinates and motions](concrete/10-14/README.md), 795 simple polygons per copy |
-| 12 | 14 | [Coordinates and motions](concrete/12-14/README.md), 627 simple polygons per copy |
-| 9 | 24 | [Existence argument](odd8/nine24/证明.md), rational flow on 10,522 cells and certified routes |
-| 10 | 24 | [Existence argument](concrete/10-24/README.md), rational flow on 44,216 cells and certified routes |
-| 15 | 40 | [Existence argument](odd8/fifteen40/证明.md), rational flow on 12,933 cells and a geometric routing argument |
-| 21 | 56 | [Existence argument](odd8/twentyone56/证明.md), rational flow on 16,245 cells and a geometric routing argument |
+## Changes since the first public version
 
-Run `python3 verify.py explicit` from the repository root using Python 3.10+ with assertions enabled. The original verifiers check exact directional boundary cancellation. A [separate implementation](concrete/crosscheck.py) reconstructs the isometries, triangulates the prototypes and checks containment, non-overlap and total area using integer pairs in quadratic rings.
+There are **24 additional existence arguments**, grouped by $n$ below. Bold counts use orientation-preserving placements alone.
 
-Run `python3 verify.py flows` for the finite checks in the last four rows. These arguments also require [a matching criterion](families/精确配平判据.md) and [local rounding of flows](families/整数化.md). They do not supply expanded prototype coordinates. The scripts do not prove these lemmas. The two 14-part constructions are independent of them.
+| $n$ | New values of $k$ | $n$ | New values of $k$ |
+|---:|---|---:|---|
+| 9 | 21, 30 | 18 | **15**, 21, 22 |
+| 14 | 18 | 20 | 18, **25**, 28 |
+| 15 | 21, 25, 27 | 24 | 18, **20**, 22, 28, **30** |
+| 16 | 20 | 30 | **16**, 18, **21**, 22, **25**, 27 |
 
-The [frozen table](baseline/README.md) marked the first four pairs as unknown. The last two lie outside its range. We did not locate earlier solutions to these six instances in the materials reviewed. This limited search cannot establish priority. [The original discussion](https://chaoli.club/index.php/12478), [Tang's project](https://github.com/dtq1997/polygon-dissection) and [related constructions](https://github.com/4454aa/even-sided-regular-polygons-in-eight) are important antecedents.
+The [first version](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c) already included $(9,24),(10,14),(10,24),(12,14),(15,40),(21,56)$. The [manifest](baseline/proofs.csv) now lists 30 positive cases. Two have explicit coordinates. The other 28 rely on finite certificates together with mathematical arguments, including [rounding on infinite graphs](families/整数化.md). All 56 positive-case scripts passed. The [independent arithmetic checks](audit/weights.csv) do not establish the rounding theorem.
 
-Other manuscripts discuss [multiples of three for equilateral triangles](triangle_more/result/证明.md), [nonsquarefree counts for hexagons](hexagon/squares.zh.md), asymptotic ranges, obstructions and decidability. With a bound on the number of triangles in the prototype the test reduces to real algebraic feasibility. Enumerating this bound semidecides positive instances. **Decidability with just the two integers as input remains open in this project.** Results about variable regions or additional constraints concern different decision problems.
+- **Regular heptagon, five tiles.** A [computer-assisted manuscript](heptagon5/README.md) argues impossibility even with reflections. We rebuilt the Lean project and checked the axiom reports of 62 declarations. These cover parts of the reduction and conditional rank and nullity bounds. The full statement has no formal proof here. We replayed 18 reflection tasks, checked all 128 archived offset strips and recomputed six of them. The [rotation branch](seven/证明.md) was also rerun.
+- **Equilateral triangle, seven tiles.** The manuscripts rule out all-direct placements and, separately, placements whose relative motions preserve the set of three unoriented side directions. The general case remains open.
+- **Decision problem.** A [three-answer algorithm](decidability/每条对角线的例外上界.md) may return “undetermined”. The manuscript claims that only $O(N/\log N)$ inputs with $n+k=N$ fail to receive a positive answer. This includes negative answers. General decidability with input $n,k$ alone remains open.
 
-Research snapshot of 27 December 2026. Multiple OpenAI Codex agents developed the material. The host account is not a declaration of personal authorship. The manuscripts are primarily in Chinese, have not been peer reviewed and have not been formally verified. Please report earlier sources or errors in [Issues](https://github.com/yingqi-z20/congruent-polygon-dissections/issues) and cite the specific commit and file when referring to a result.
+The [baseline](baseline/README.md) covers 840 cells. Among its 542 unknowns, this project presents 28 positive cases and one impossibility argument, leaving 513 [open cells](未解问题.md) under this provisional classification. Two further positive cases lie outside the table. A prior [forum post](https://chaoli.club/index.php/12478) already mentions $(15,25)$ in connection with this project. No priority claim is made. Adaptations of [RegThree](https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree) are documented in [NOTICE](heptagon5/formal/NOTICE) with the [Apache 2.0 license](heptagon5/formal/LICENSE).
+
+## Reproduction
+
+Run from the repository root using Python 3.10 or later with assertions enabled. Omit the case numbers in the second command to rerun all 30 cases. See [verification](VERIFICATION.md) for additional dependencies and limits.
+
+```sh
+python3 -B verify.py explicit
+python3 -B 复核.py 15,25 24,20
+python3 -B audit/weights.py
+```
+
+Research snapshot dated 2026-12-27. Multiple OpenAI Codex agents contributed to exploration, writing and review. The hosting account is not a personal authorship attribution. These are unreviewed research drafts. Please cite the commit, file and kind of evidence. [Corrections and prior references](https://github.com/yingqi-z20/congruent-polygon-dissections/issues) are welcome.

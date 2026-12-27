@@ -1,0 +1,14 @@
+shift_systems=24 shift_lp=629
+mode=3 half=0 side=0 screen=26349 pieces=6721 boxes=560 bands=31122 lp=94431 split=403 cap=0 normalized=17 retry_plain=0 shift=2 unresolved=0
+mode=3 half=0 side=1 screen=26349 pieces=6721 boxes=556 bands=31090 lp=99779 split=399 cap=0 normalized=17 retry_plain=0 shift=2 unresolved=0
+mode=3 half=1 side=0 screen=195 pieces=45 boxes=20 bands=2200 lp=10704 split=22 cap=0 normalized=0 retry_plain=0 shift=0 unresolved=0
+mode=3 half=1 side=1 screen=195 pieces=45 boxes=18 bands=2136 lp=10959 split=6 cap=0 normalized=0 retry_plain=0 shift=0 unresolved=0
+mode=-3 half=0 side=0 screen=1594 pieces=226 boxes=56 bands=5954 lp=7747 split=56 cap=0 normalized=14 retry_plain=0 shift=0 unresolved=0
+mode=-3 half=0 side=1 screen=1594 pieces=226 boxes=56 bands=5954 lp=7698 split=56 cap=0 normalized=14 retry_plain=0 shift=0 unresolved=0
+mode=-3 half=1 side=0 screen=62 pieces=0 boxes=0 bands=0 lp=0 split=0 cap=0 normalized=0 retry_plain=0 shift=0 unresolved=0
+mode=-3 half=1 side=1 screen=62 pieces=0 boxes=0 bands=0 lp=0 split=0 cap=0 normalized=0 retry_plain=0 shift=0 unresolved=0
+mode=4 half=0 side=0 screen=11111 pieces=870 boxes=408 bands=31627 lp=237927 split=492 cap=24 normalized=95 retry_plain=0 shift=0 unresolved=0
+mode=4 half=0 side=1 screen=11111 pieces=870 boxes=392 bands=31553 lp=220441 split=483 cap=16 normalized=95 retry_plain=0 shift=0 unresolved=0
+mode=4 half=1 side=0 screen=100 pieces=21 boxes=40 bands=4988 lp=42269 split=15 cap=1 normalized=0 retry_plain=0 shift=0 unresolved=0
+mode=4 half=1 side=1 screen=100 pieces=21 boxes=40 bands=4988 lp=41035 split=15 cap=1 normalized=0 retry_plain=0 shift=0 unresolved=0
+all twelve modes certified

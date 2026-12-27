@@ -1,0 +1,16 @@
+s 2 (0+0*phi)/1 <= lambda < (5+1*phi)/29 rows 635 additions 911
+s 2 (5+1*phi)/29 <= lambda < (-3+2*phi)/1 rows 375 additions 838
+s 2 (-3+2*phi)/1 <= lambda < (1+0*phi)/4 rows 256 additions 381
+s 2 (1+0*phi)/4 <= lambda < (-2+3*phi)/11 rows 299 additions 723
+s 2 (-2+3*phi)/11 <= lambda < (3-1*phi)/5 rows 228 additions 501
+s 2 (3-1*phi)/5 <= lambda < (4+1*phi)/19 rows 265 additions 668
+s 2 (4+1*phi)/19 <= lambda < (-1+1*phi)/2 rows 253 additions 457
+s 2 (-1+1*phi)/2 <= lambda < (-1+3*phi)/11 rows 157 additions 193
+s 2 (-1+3*phi)/11 <= lambda < (2-1*phi)/1 rows 48 additions 64
+s 2 (2-1*phi)/1 <= lambda < (-1+2*phi)/5 rows 9 additions 21
+s 2 (-1+2*phi)/5 <= lambda < (1+0*phi)/2 rows 23 additions 33
+s 2 (1+0*phi)/2 <= lambda < (-1+1*phi)/1 rows 26 additions 32
+s 2 (-1+1*phi)/1 <= lambda < (0+1*phi)/2 rows 30 additions 25
+s 2 (0+1*phi)/2 <= lambda < (1+0*phi)/1 rows 8 additions 11
+s 2 (1+0*phi)/1 <= lambda < (0+1*phi)/1 rows 1 additions 0
+Verified 15 intervals and 4858 RUP additions.

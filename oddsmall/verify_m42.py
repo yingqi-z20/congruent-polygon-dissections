@@ -11,6 +11,7 @@ from collections import Counter
 from functools import lru_cache
 from itertools import combinations, combinations_with_replacement, product
 from math import comb, factorial, gcd
+from pathlib import Path
 
 for setting in ("OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "MKL_NUM_THREADS"):
     os.environ[setting] = "1"
@@ -313,6 +314,7 @@ def normal_form(job, order=42, known_modes=None):
     pivot = max(combinations(range(6), len(equations)),
                 key=lambda j: abs(float(matrix(j).det())))
     free = [i for i in range(6) if i not in pivot]
+    assert abs(matrix(pivot).det()) > 0
     transform = matrix(pivot).solve(-matrix(free))
     z = list(p)
     for i, k in enumerate(free):
@@ -402,7 +404,8 @@ def macaulay(n, degree, forms):
     index = {s: i for i, s in enumerate(monomials(n, degree))}
     matrix = []
     for f in forms:
-        terms = [(k, z.real) for k, z in f.terms.items() if z != 0]
+        # 区间包含 0 时必须保留。仅删除严格退化为 {0} 的系数。
+        terms = [(k, z.real) for k, z in f.terms.items() if not z.is_zero()]
         if not terms:
             continue
         d = len(terms[0][0])
@@ -457,7 +460,7 @@ def roots(polynomial):
     return [arb((l+r)/2, (r-l)/2) for l, r in result]
 
 
-def ratios(n, degree, forms):
+def ratios(n, degree, forms, *, require_full=False):
     """消去总尺度。返回 None 表示本次数未能完成消元。"""
     index, matrix = macaulay(n, degree, forms)
     approx_matrix = approx(matrix)
@@ -467,11 +470,13 @@ def ratios(n, degree, forms):
         return None
     free = [k for k in range(len(index)) if k not in pivots]
     size = len(free)
+    if require_full:
+        assert size == 0
     if size > 16:
         return None
     a = arb_mat([[matrix[i][j] for j in pivots] for i in rows])
+    assert abs(a.det()) > 0
     if not size:
-        assert abs(a.det()) > 0
         return []
     b = arb_mat([[-matrix[i][j] for j in free] for i in rows])
     t = a.solve(b)
@@ -522,7 +527,7 @@ def check_mixed(k):
                 # 本文证明 x=0 时所有四次式恒为零。除去共同因子 x。
                 cubic = {}
                 for indices, value in gap.terms.items():
-                    if value == 0:
+                    if value.is_zero():
                         continue
                     if 0 not in indices:
                         assert 0 in value.real
@@ -530,7 +535,7 @@ def check_mixed(k):
                         assert len(indices) == 4 and indices[0] == 0
                         cubic[indices[1:]] = value
                 equations.append(Poly(cubic))
-            assert ratios(3, 4, equations) == []
+            assert ratios(3, 4, equations, require_full=True) == []
             checked += 1
     assert checked == 14
 
@@ -578,7 +583,7 @@ def solve_job(job):
     return f"modes{len(operator.s)}", total, sorted(records)
 
 
-def verify(executable):
+def verify(executable, bounds_file=None):
     symmetry_check()
     cases = list(jobs())
     assert len(cases) == 84
@@ -597,11 +602,14 @@ def verify(executable):
     for job, records in groups:
         data.append(" ".join(map(str, job+(len(records),))))
         data.extend(" ".join(map(str, row)) for row in records)
-    subprocess.run([executable], input="\n".join(data)+"\n", text=True, check=True)
+    text = "\n".join(data)+"\n"
+    subprocess.run([executable], input=text, text=True, check=True)
+    if bounds_file is not None:
+        Path(bounds_file).write_text(text, encoding="ascii")
     print("checked", len(cases), dict(stats))
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("python3 verify_m42.py /tmp/verify_lines")
-    verify(sys.argv[1])
+    if len(sys.argv) not in (2, 3):
+        raise SystemExit("python3 verify_m42.py /tmp/verify_lines [m42_lines.txt]")
+    verify(*sys.argv[1:])

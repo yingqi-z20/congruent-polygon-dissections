@@ -1,0 +1,8 @@
+m=1 d=4 blocks 1534 trials 2661 lc 6742 dfs 468194 open 0 depth 36 cpu 1.96
+m=2 d=2 blocks 1108 trials 4192 lc 21084 dfs 3072148 open 0 depth 34 cpu 16.90
+m=2 d=3 blocks 545 trials 572 lc 1776 dfs 129472 open 0 depth 34 cpu 1.13
+m=2 d=4 blocks 491 trials 0 lc 0 dfs 0 open 0 depth 34 cpu 0.18
+m=3 d=1 blocks 90 trials 67 lc 48 dfs 3968 open 0 depth 21 cpu 0.10
+m=3 d=2 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.06
+m=3 d=3 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.05
+m=3 d=4 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.03

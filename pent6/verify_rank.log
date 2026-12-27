@@ -1,0 +1,16 @@
+Second-order obstruction verified
+Residues (p,q) modulo 18 [(0, 16), (12, 9)]
+Residues (p,q) modulo 18 [(0, 16)]
+Cusp orders verified
+Cubic resultant and unitary ratios verified
+mu = 1 * r^0, ranks (5, 23, 24)
+mu = -1 * r^0, ranks (5, 23, 24)
+mu = -1 * r^1, ranks (5, 23, 24)
+mu = -1 * r^2, ranks (5, 23, 24)
+mu = -1 * r^3, ranks (5, 23, 24)
+mu = -1 * r^4, ranks (5, 23, 24)
+k = 1 rank 4, 2E = -r
+k = 3 rank 4, 2E = -3*r**3 - 3*r
+k = 4 rank 4, 2E = -2*r**3 - 2*r**2 - 2
+Final obstruction mod 7 [2, 5, 3, 6, 4] [1, 3, 4, 2, 6] 2
+All checks passed

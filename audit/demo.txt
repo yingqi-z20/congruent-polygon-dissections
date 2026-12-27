@@ -1,0 +1,18 @@
+{
+  "answer": "有解",
+  "rule": "双旋转区间定理（研究稿）",
+  "divisor": 8,
+  "H": 102,
+  "factor_a": 2,
+  "n_bits": 14348,
+  "k_bits": 14346,
+  "verified_integer_conditions": true
+}
+{
+  "answer": "有解",
+  "rule": "隐含因子判据（研究稿）",
+  "tested_quotients": 1,
+  "n_bits": 131552,
+  "k_bits": 131553,
+  "verified_integer_conditions": true
+}

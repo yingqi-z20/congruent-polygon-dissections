@@ -1,0 +1,86 @@
+struct Orbit{
+    Z D[2],Q[2],D2[2],Q2[2];
+    int k[2];bool neg;
+    Orbit(Point d,Point q){
+        D[0]=project(d);D[1]=D[0].bar();
+        Q[0]=project(q);Q[1]=Q[0].bar();
+        for(int f:{0,1}){D2[f]=D[f].plus(D[f]);Q2[f]=Q[f].plus(Q[f]);}
+        assert(chart==1||chart==2);k[0]=(chart==1?3:1);k[1]=5-k[0];neg=chart==1;
+    }
+    struct Link{
+        Z other; // J x or Jq y
+        Z left,right; // +/- images or preimages
+    };
+    Link link(const Z& x,int i)const{
+        int f=i&1;
+        if(i<2){
+           Z w=x.minus(D[f]).rot(k[f],neg);
+           return {D2[f].minus(x),Q[f].plus(w),Q[f].minus(w)};
+        }else{
+           Z w=x.minus(Q[f]).rot(k[1-f],neg);
+           return {Q2[f].minus(x),D[f].plus(w),D[f].minus(w)};
+        }
+    }
+    int mask(const Z& x)const{
+        int ans=0;
+        for(int f:{0,1}){
+           if(classify(D2[f].minus(x))>=0){
+               Z w=x.minus(D[f]).rot(k[f],neg);
+               if(classify(Q[f].plus(w))>=0||classify(Q[f].minus(w))>=0)ans|=1<<f;
+           }
+           Z u=x.minus(Q[f]).rot(k[1-f],neg);
+           if(classify(D[f].plus(u))>=0&&classify(D[f].minus(u))>=0)ans|=4<<f;
+        }
+        return ans;
+    }
+    bool failed(const Z& x,int ban,int &fuel){
+        if(fuel<=0||classify(x)!=1)return false;
+        int m=mask(x)&~(1<<ban);
+        if(!m)return true;
+        if((m&(m-1)))return false;
+        return active(x,__builtin_ctz(m),fuel);
+    }
+    bool dead(const Z& x,int i,int &fuel){
+        // x is occupied via arc i. All other incident arcs cannot use x.
+        if(--fuel<=0)return false;
+        for(int j=0;j<4;j++)if(j!=i){
+          Link e=link(x,j);
+          int f=j%2;
+          if(j<2){
+             if(classify(e.other)<0)continue;
+             if(failed(e.other,f,fuel)||failed(e.left,2+f,fuel)||failed(e.right,2+f,fuel))return true;
+          }else{
+             int a=classify(e.left),b=classify(e.right);
+             if(a<0||b<0)continue;
+             if(classify(e.other)<0){
+               if(failed(e.left,f,fuel)||failed(e.right,f,fuel))return true;
+             }else if((a>0&&!(mask(e.left)&~(1<<f)))||(b>0&&!(mask(e.right)&~(1<<f)))){
+               if(dead(e.left,f,fuel)||dead(e.right,f,fuel)||dead(e.other,j,fuel))return true;
+             }
+          }
+          if(fuel<=0)return false;
+        }
+        return false;
+    }
+    bool active(const Z& x,int i,int&fuel){
+        // Check all orientations of the requested role.
+        Link e=link(x,i);int f=i&1;
+        if(i>=2){
+           if(classify(e.left)<0||classify(e.right)<0)return true;
+           return dead(e.left,f,fuel)||dead(e.right,f,fuel)||failed(e.other,i,fuel)||dead(x,i,fuel);
+        }
+        if(classify(e.other)<0)return true;
+        if(dead(e.other,i,fuel)||dead(x,i,fuel))return true;
+        if(classify(e.left)>=0&&!dead(e.left,2+f,fuel)&&!failed(e.right,2+f,fuel))return false;
+        return classify(e.right)<0||dead(e.right,2+f,fuel)||failed(e.left,2+f,fuel);
+    }
+    bool bad(const Z& x,int cap=3,int fuel=12){
+       int m=mask(x);
+       if(__builtin_popcount(m)>cap)return false;
+       for(int t=m;t;t&=t-1){
+          int steps=fuel;
+          if(!active(x,__builtin_ctz(t),steps))return false;
+       }
+       return true;
+    }
+};

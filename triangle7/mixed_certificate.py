@@ -195,6 +195,8 @@ class Chart:
     # All lengths are multiplied by H.  Absolute scale is fixed by N=1.
     def outer(self):
         g=z3.SolverFor("QF_LRA")
+        g.set("arith.solver",2)  # exact rational simplex
+        g.push()                 # retain the incremental arithmetic engine
         a=[z3.Real(f"z{i}") for i in range(DIM)]
         cache={}
         def f(r):
@@ -382,10 +384,11 @@ def main():
             for line in stream:
                 data=json.loads(line)
                 p=cases.pop(data[0])
+                before=perf_counter()
                 x,f,c=check(data,p)
                 stats.update(cases=1,tests=x,equalities=f,cuts=c)
-                if stats["cases"]%100==0:
-                    print(dict(stats),flush=True)
+                if stats["cases"]%100==0 or perf_counter()-before>30:
+                    print(data[0],dict(stats),round(perf_counter()-t,1),"s",flush=True)
     assert not cases
     print(dict(stats),"OK",round(perf_counter()-t,2),"s")
 

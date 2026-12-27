@@ -1,0 +1,3 @@
+s 1 (0+0*phi)/1 <= lambda < (1+0*phi)/1 rows 9 additions 14
+s 1 (1+0*phi)/1 <= lambda < (0+1*phi)/1 rows 15 additions 1
+Verified 2 intervals and 15 RUP additions.

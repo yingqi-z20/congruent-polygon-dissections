@@ -1,0 +1,7 @@
+beta=0 angle=0/64  boxes=8688  unresolved=0  proofs=4  excluded= 948 4528 345 92 0  dual=2775
+beta=0 angle=16/64  boxes=11291  unresolved=0  proofs=6  excluded= 1009 5318 750 1185 0  dual=3029
+beta=0 angle=32/64  boxes=876324  unresolved=0  proofs=368  excluded= 1597 154966 14527 210338 477131  dual=17765
+beta=1 angle=0/64  boxes=186929  unresolved=0  proofs=115  excluded= 1385 57925 18929 64882 21441  dual=22367
+beta=1 angle=16/64  boxes=376421  unresolved=0  proofs=97  excluded= 1375 117589 8834 222177 945  dual=25501
+beta=1 angle=32/64  boxes=5144376  unresolved=0  proofs=1845  excluded= 1953 440405 215160 836289 3612680  dual=37889
+Six strips agree with the archive.

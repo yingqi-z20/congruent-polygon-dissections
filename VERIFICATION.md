@@ -1,22 +1,33 @@
-# 复核说明
+# 复核说明与可重放记录
 
-[首页](README.md) · [结论及其依赖](RESULTS.md) · [题表版本](baseline/README.md) · [原创性核查](PRIOR-ART.md)
+[首页](README.md) · [逐题证明](证明目录.md) · [结果导读](RESULTS.md) · [原创性对照](PRIOR-ART.md) · [校验清单](SHA256SUMS)
 
-## 从哪里开始
+2026-12-27 复核。逐题结果以当天整理的研究资料为底本。七边形部分同步至 19:25（UTC+8）的 118 页合订稿和该稿采用的 `Hepta.RankTheorem` 工程。尚未纳入该工程入口的在研模块留待后续复查。下表区分本次从输入重新计算、独立实现的检查、只核对归档的部分和仍需数学审阅的步骤。所有手稿均未经同行评审。正文保留的早期计算记录只代表相应研究阶段。
 
-下载快照并解压后，可在仓库根目录运行 `shasum -a 256 -c SHA256SUMS` 或 `sha256sum -c SHA256SUMS`，逐文件检验[校验和](SHA256SUMS)。请保留文件的原始字节和换行。
+| 对象 | 本版实际做过的检查 | 不能从检查直接推出什么 |
+|---|---|---|
+| [30 个正面案例](baseline/proofs.csv) | [56 个脚本](audit/positive.txt)全部重算通过。另做[两套坐标交叉检查](audit/explicit.txt)和[28 份权表独立读数](audit/weights.csv) | 后 28 项没有最终整份坐标，需审分片、等变性、路径和整数化 |
+| [正七边形 5 份](heptagon5/README.md) | [旋转分支](audit/rotation.txt)与[共同和反射分支中的 18 项](audit/reflection.txt)重算。第 19 项核对 128 带既有日志，重算 6 带。[Lean](audit/lean-check.txt)核对 62 条声明 | 全部计算与正文的衔接、分类的穷尽性和舍入控制仍需审查。没有完整形式化否定定理 |
+| [正三角形 7 份](triangle7/交接.md) | [主脚本](audit/tri-direct.txt)、[补充步骤](audit/tri-extra.txt)与混合定向局部证书，详见下文 | 两个排除稿都有限定条件，未排除任意反射与转角 |
+| [正十一边形 5 份](five/README.md) | [核对日志与参数域表](audit/five.txt)，八组已排除，两组仍未决 | 没有重建这一专题的全部区间树。960 与 588 是参数域个数 |
+| [可判定性](decidability/README.md) | [运行整数、覆盖、布线和求解器检查](audit/decision.txt)，另跑[两个大数例子](audit/demo.txt) | 算术条件到几何结论的充分性及密度估计仍依赖证明 |
 
-只想检验两个十四等分时，下载本仓库，在根目录运行 `python3 verify.py explicit`。需要 Python 3.10 及以上版本，保留断言。五组默认检查均只用标准库，不联网。脚本失败会停止并返回非零状态。
+## 正面结果如何重放
 
-| 命令 | 调用数 | 检查范围 |
-|---|---:|---|
-| `python3 verify.py explicit` | 3 | 两套完整坐标，原始检查加独立的几何检查 |
-| `python3 verify.py flows` | 6 | 四份权重证书、两份路径证书 |
-| `python3 verify.py families` | 6 | 三角形、六边形和扇区构造的恒等式与样例 |
-| `python3 verify.py decision` | 4 | 有界公式生成、行列式、有限布线和方形背景 |
-| `python3 verify.py restrictions` | 16 | 直径、角点、方向、截距和扇区等限制中的有限计算 |
+在仓库根目录运行。正例使用 Python 3.10 以上标准库，本次用 Python 3.14.7。保留断言，勿用 `-O` 或设置 `PYTHONOPTIMIZE`。完整命令包含费时的重算，可先按题号选择。
 
-运行 `python3 verify.py` 会依次执行上表 35 项。发布整理时用 CPython 3.14.7 运行了[最初的 34 项](audit/verification.txt)，加入二十一边形后重跑了[全部 6 项流与路径检查](audit/flows.txt)。两份日志中的前五项流检查重复，按脚本去重后覆盖上表全部项目。日志只去掉行末空白。附录里还有专用程序，默认命令没有逐一运行。
+```sh
+python3 -B baseline/check.py baseline/initial.csv
+python3 -B 复核.py --list
+python3 -B verify.py explicit
+python3 -B audit/check_examples.py
+python3 -B 复核.py 9,21 24,20 30,22
+python3 -B 复核.py
+python3 -B audit/weights.py > weights-current.csv
+cmp weights-current.csv audit/weights.csv
+```
+
+`--list` 只核目录、脚本和基线。无题号的 `复核.py` 运行两个坐标程序、28 个权重程序和 26 个路径程序。发布时按题号并行调用，按清单顺序合并输出，去掉耗时后与原研究组运行结果相同。`verify.py flows` 读取同一清单，仅运行后 54 项。`verify.py` 不带参数会另做若干专题检查，不涵盖下文全部独立入口。
 
 ## 十四等分的两种检验
 
@@ -33,38 +44,89 @@
 
 还在临时副本中分别删除首行、额外追加首行。两组数据、两类修改和两种检查组成的八次测试均被拒绝。运行 `python3 audit/check_examples.py` 可重做这些测试并检查离线图的数据。HTML 和 SVG 只作展示。
 
-## 四份存在性论证的有限部分
+## 28 个存在性证明的有限证据
 
-| 边数、份数 | 源胞腔数 | 正系数数目 | 最小至最大正分子 | 分母 | 路径 |
-|---|---:|---:|---:|---:|---|
-| [9、24](odd8/nine24/证明.md) | 10,522 | 121,703 | 288 至 23,544 | 24,576 | [30 个下降区域](odd8/nine24/routes.py) |
-| [10、24](concrete/10-24/README.md) | 44,216 | 754,421 | 86 至 733,174 | 786,432 | [100 个三角形](concrete/10-24/routes.py)，最长 6 条边 |
-| [15、40](odd8/fifteen40/证明.md) | 12,933 | 248,724 | 1,045 至 20,377 | 49,152 | [几何证明](odd8/奇数三倍边数的路径.md) |
-| [21、56](odd8/twentyone56/证明.md) | 16,245 | 377,619 | 36,142 至 1,207,103 | 3,145,728 | [几何证明](odd8/奇数三倍边数的路径.md) |
+[独立读表程序](audit/weights.py)不导入研究者的几何程序。它依各表编码核对分母、行数、存储宽度、分子范围与总和，能直接按层解码时再检查层和。$(9,21),(9,30)$ 的行内省去了边号，独立程序只能检查三层的总和。方向复原、合法支撑、目标覆盖和路径仍由各题程序检查。
 
-每个程序重新切分源区，验证合法边、正权与各层的行和，再检查整个目标区的加权覆盖。九、十五、二十一边形的日志各列出四个非零端点，正好是外边界和内孔的预期记录。十边形程序已经减去目标记录，因而输出零。发布前还使用 `python3 odd8/twentyone56/verify.py --slow` 在每个胞腔的顶点均值处另查一次边的合法性，全部通过。
+28 表共 **5,343,603 行**，其中有 **31,397,706 个严格介于 0 和 1 的权重**，另有 237 个单位权。未发现负权或大于 1 的权。各表稀疏度、层数与零值编码不同。`stored_zero` 仅计显式存储的零，可能是非法方向的空位，也可能是合法零权。完整统计见 [CSV](audit/weights.csv)。
 
-**尚需独立审阅的环节**包括折回路径在一般点上的一致有界性、[精确配平](families/精确配平判据.md)、[整格坐标](families/整格坐标.md)和[整数化引理 E](families/整数化.md)。验证分数权重不等于选出零一匹配，后者还需保证原型由有限个多边形组成。四份稿件都没有给出可由读者逐行绘制的最终全量坐标。
+| 题号 | 单位权表项 | 在何处转入严格余量的情形 |
+|---|---:|---|
+| [(16,20)](even6/c16/proof/证明.md) | 58 | 正支撑中先处理[一致有界的有限分量](even6/c16/路径论证.md) |
+| [(24,18)](even6/c24b/proof/证明.md) | 3 | 第 3 节处理剩余点的有限分量和正权路径，第 4 节再做匹配 |
+| [(30,22)](hexagon/thirty22/证明.md) | 176 | 第 3 节先匹配单位权边和孤立偶环，第 5 节的带符号需求按余图处理 |
 
-## 其他复算与限制
+这里数的是表项。一格可以代表整块区域。因两端权重和为 1，单位权边的两端没有其他正权边，去掉零权后它自成分量。反过来，单位权为零也不保证所有合法边都有正权，仍须看各文如何限制支撑，例如 [(30,18)](even6/c30b/proof/证明.md)。
 
-- 正三角形的压缩坐标测试了 9、15、21、27、33、39、45、51、57、63 份。其中 9 份遍历全部 857,304 个小室。偶数倍分支检查 48 阶拼图的 2,304 个单元，全遍历 6、18 份，其余为坐标测试。无限多个参数仍依靠通式证明。
-- 正六边形核对环带仿射恒等式和多组尺寸。五格棋盘复算了边数 6、12、18、24、30、42、72。受限拼块模型的否定结果仅在相应模型下有效。
-- 判定性部分检查到 $N\le96$ 的 1,811 个有序直和分解、局部布线、450 个背景补丁及 17,479 个替换拼块。默认日志明示跳过外部求解器。另用 Z3 5.5.0 执行 `python3 decidability/verify.py --z3 /path/to/z3`，18 个预期可满足或不可满足的测试均通过。它们不能判定所有 $n,k$。
-- [五边形的局部证书](pent6/verify_m6.py)检查了 100,905 个叶子。旧的[直径枚举](pent6/verify_diameter.py)仍留下 15 份，后来的[直径分类](pent6/直径.md)用面积整性继续排除。区分旧程序的必要条件和后续证明很重要。
-- 另编译运行了 [verify_direct6.cpp](pent6/verify_direct6.cpp)，在其规定的角度和截距条件下，分别检查 230,764 和 7,384,448 个候选。也复算了[保向终端](triangle_more/result/terminal.py)与下列三角形七等分的有限步骤。这些结果没有解决一般七等分。
-- [六边形素数模型](hexagon/prime3.py)复查给定证书的每组不等式，未另行重做候选名单的完整枚举。其他依赖专用软件的搜索、无限图引理和未列出的附录计算也没有全部重跑。整套材料未经同行评审和形式化验证。
+### 对共用证明的检查
 
-额外三角形步骤需要 C++17。最后一行还需要 Python 包 `python-sat` 和 `z3-solver`。发布时以下检查均通过，其中混合朝向程序检查 20 例、659 个测试。为避免覆盖原文件，编译产物写入临时目录。
+沿[配平判据](families/精确配平判据.md)、[整格引理 D](families/整格坐标.md)、[整数化引理 E](families/整数化.md)核查了下列衔接。这些是对论证的检查，尚未独立重建每个案例的等变选路和全部无限图证明。
 
-```sh
-sh triangle7/verify.sh
-cd triangle7
-work=$(mktemp -d)
-c++ -O3 -std=c++17 finite_certificate.cpp -o "$work/finite"
-python3 finite_certificate.py > "$work/input"
-"$work/finite" < "$work/input"
-python3 mixed_certificate.py --twist
+1. **有限窗口的可行性。** 窗口外固定整数流后，剩余散度为整数。总越界量小于 1 才能用割两侧的整性推出所有割条件。把可行整数流与近似实流的差按符号拆为正圈流，修正每一条越界边时只用实际所需的圈权。各边向可行端点单调移动，所用总权不超过初始总越界量，故核心仍有余量。
+2. **从割到能量。** 核心两侧规模为 $a,b$ 时，标准坐标路给出 $ab/O(L^{d+1})$ 条收紧割边。必须使用环流守恒，才可把绝对过割量的一半作为出割量。按文中的窗口分层，这一步给出距离界 $O(L\log L+WL^{d-1})$。代入 $\theta=\delta/(20d)$，第 4 节两项的幂指数为 $-\delta/4+2d\theta=-3\delta/20$ 与 $d\theta-\delta/4=-\delta/5$，均为负。
+3. **有限性。** 每批后指数变为 $\delta/(40d)$，只能对与尺度 $L$ 无关的有限批数作这种迭代。引理 D 将有限挠元留在纤维内，给出大盒覆盖。还要核对商图的自由作用、窗口选择的分片性质及从一般点提升到闭多边形并的步骤。只给一个可测匹配不足以完成本题。
+4. **具体例子。** 对 $(30,22)$，代入文中 $A=3d/2,B=4d,K=11d/2$ 得 $11(A^2-B^2+K^2)=6K^2$，故两侧面积比恰为 $6:5$，与 12 像和 10 像一致。孤立偶环上的源编号每两步加 8，在模 30 中周期为 15。这个核对也说明为何在实际余图上使用路径比在全部合法方向上找到路径更强。
+
+### 立方区间的一处更正
+
+首版[立方常数稿](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/3aafb5bdf28d62e597892eff96509c83c35f427c/octagon/flow/立方常数.md)的二阶导数式漏写外因子 $t$。本版按[修订稿](octagon/flow/立方常数.md)复核。由 $G=\arccos(A_0+t\cos\phi)$ 得 $\sin G\,G'=t\sin\phi$，再微分、乘以 $\sin^2G$ 并代入 $\cos G$ 即有
+
+```math
+\sin^3G\,G''=t\big((1-A_0^2-t^2)\cos\phi-A_0t(1+\cos^2\phi)\big).
 ```
 
-[在先工作的比对与局限](PRIOR-ART.md)另列。数值、代码和材料的可复现性不能决定一条数学结论的优先权。
+该处 $t$ 是固定正数，不影响所用符号和一致界。一般的立方范围与[显式大边数区间](decidability/大边数的无条件区间.md)有不同下限，均未用于小题表填格。
+
+## 七边形的三种核查
+
+- **Lean。** 在单独的工程副本中复用依赖缓存，编译本项目源文件。Lean 4.37.1，Mathlib 版本见 [lakefile.toml](heptagon5/formal/lakefile.toml)。79 个 `Hepta/` 模块通过构建。[Audit.lean](heptagon5/formal/Audit.lean) 的 62 条声明都只报告 `propext`、`Classical.choice`、`Quot.sound`。已包括 [RankTheorem](heptagon5/formal/Hepta/RankTheorem.lean) 的条件核维数界。命题范围见[专题说明](heptagon5/README.md)。
+- **旋转伙伴。** [重算](audit/rotation.txt)覆盖 84 组角度、1,032 个方程组。78 个非零方向中，36 个会给出反射伙伴，在假设无反射伙伴时排除。若不作此假设，可用[定理 14](oddsmall/m42.zh.md)，它不依赖定理 R。其余 42 个方向做尺度检验，报告零失败。还须审阅从任意放置到离散列表的推导。
+- **共同归约和反射伙伴。** [重算 18 项](audit/reflection.txt)时给 C++ 程序启用未定义行为检测。21 份日志及中间表与项目存档逐字节相同。[全部日志检查](audit/archived.txt)另核对了定理 19 的两个定向、128 个角带、298,344,016 个末端盒，存档报告零未决。本次用[独立调度脚本](audit/offset_sample.py)对两个定向各重算编号 0、16、32 的整带，[6,604,029 个末端盒的六行汇总](audit/offset.txt)逐行相同。其余 122 带仅查既有记录。抽查使用同一数学验证器，不排除共有的代码错误。
+
+以下为完整重放路径。准备 Lean、锁定的 Mathlib、[Python 依赖](oddsmall/requirements.txt)和支持有符号 128 位整数的 C++17 编译器。此处的 `new-logs` 应使用新目录，重建所有角带耗时很长。
+
+```sh
+(cd heptagon5/formal && lake build && lake env lean Audit.lean)
+python3 -B seven/verify.py
+python3 -B oddsmall/replay.py --check-logs oddsmall/certificates
+python3 -B oddsmall/replay.py --quick --ubsan --save new-logs
+python3 -B recheck_offset.py -j 2 --save new-logs
+python3 -B oddsmall/replay.py --check-logs new-logs
+```
+
+`--quick` 只跳过 `offset`。只想复查本次六带样本时用 `python3 -B audit/offset_sample.py`。`--check-logs` 只检查格式与计数。不同环境的分支顺序或盒数可能变化，仍须逐个确认排除条件和零未决。
+
+## 三角形与其他分支
+
+**正三角形七等分。** [完整命令](triangle7/交接.md)需要 C++17、python-flint、NumPy、python-sat 和 z3-solver。本次执行 [verify.sh](triangle7/verify.sh)、`actual_certificate.py`、`projected_certificate.py`、`reflect3/rank.py`，以及相邻工程中的 `terminal.py`、`finite7`、`limit7` 和 `angular`。重建的 `finite7/types.txt` 与存档一致。日志分别见[主脚本](audit/tri-direct.txt)和[其余步骤](audit/tri-extra.txt)。
+
+对 [mixed.md](triangle7/mixed.md) 先做[全量目录检查与固定抽样](audit/tri-sample.txt)，随后用[并行调度](audit/triangle_all.py)调用原核验器逐一重放全部 2,366 型。每类都按编码与枚举结果配对，逐条检查 SAT 冲突，再由 Z3 验证剩余线性条件不可行。共 175,207 个测试点、10,435 项条件等式、153,648 条局部冲突，[全部通过](audit/tri-all.txt)。其余 343 型另需几何论证。此分支假设所有相对运动保留母图三条边的无向方向集合。对任意转角的另一个结论要求全部放置保向。两者合起来仍不覆盖任意反射放置。
+
+```sh
+python3 -B audit/triangle_sample.py
+python3 -B audit/triangle_all.py -j 2
+python3 -B five/audit.py
+python3 -B verify.py families
+python3 -B verify.py restrictions
+```
+
+其余复算包括[构造族 6 项](audit/families.txt)、[受限模型 16 项](audit/restrictions.txt)，以及[四项探索程序](audit/candidates.txt)。探索程序依次为 `hexagon/candidate_routes.py`、`odd8/paired22/routes.py`、`odd8/work2m/orbit_exact.py` 和 `even6/c28/proof/routes.py`。它们只能检查部分路径或障碍，不据此判定原题。[首版汇总](audit/verification.txt)与[首版四项权重记录](audit/flows.txt)仅留作历史对照。
+
+## 判定程序与大数例子
+
+```sh
+python3 -B decidability/verify.py --cxx c++ --z3 z3
+python3 -B decidability/generic.py --demo
+python3 -B decidability/generic.py --rate-demo
+```
+
+[验证入口](decidability/verify.py)附加 `--cxx` 与 `--z3` 后才会检查相应覆盖树和实闭域测试。这里实际运行了 130,743 组算术归约、700 个窗口样例、160,123,892 个五份顶点覆盖搜索节点、18 个求解器测试和 15 个端点测试等。五份顶点计算针对相应的必要条件，不能单靠它排除一般五等分。程序中缩小常数的测试只核对算术分支，不把小常数代入几何定理。
+
+[隐含因子判据](decidability/每条对角线的例外上界.md)的关键是一侧检验。若 $p\mid n$ 且 $p>k/4$ 是素数，取 $r=n/p$，则 $rk<4n$，所以必须检查到该商。程序只在能确认每个候选商为合数时采用这个充分条件，未能确认的商不会变成否定答案。由 $kL\ge n+k$ 得候选 $r<4L$。沿固定 $N=n+k$ 计数时，素数候选落在 $(N/(r+4),N/r]$。文中对 $r\ge5$ 得到的上界含 $(1+\log r)/r^2$，其和收敛。这些是对整数判据和计数步骤的核查，完整几何充分性仍依赖[区间定理](decidability/大边数的无条件区间.md)等正文。
+
+## 数据、阅读器和版本
+
+- [题表复核](baseline/README.md)从固定 SVG 重新解析的 840 行与 `initial.csv` 逐字节相同。`python3 -B 整理/index.py` 会重建目录、题表和待解清单。`node 整理/check.cjs` 检查数据逻辑。`python3 -B 整理/check_pdf.py` 用 pypdf 核对[八页导读](output/pdf/正多边形等分研究导读.pdf)的 8 枚书签、75 个内部链接及 3 个外部链接。
+- 本版用离线浏览器在 1280 和 390 像素宽度检查 843 条记录的入口数量、选题、键盘换题、论坛标注和两张交互图的显示、选择与对齐。直接在 GitHub 打开 HTML 会看到源代码，请下载解压后使用。
+- [七边形合订稿](output/pdf/正七边形的全等五分.pdf)的相对路径按原专题目录书写。公开版用 `heptagon5/formal` 代替 `formal`，`oddsmall/certificates` 代替该专题的 `logs`，具体以本页命令为准。保留证明、核验器、必要材料和部分研究断点，不打包开发环境及可再生的大型搜索缓存。
+- 在导出目录内运行 `shasum -a 256 -c SHA256SUMS` 校验清单列出的文件。清单自身由 Git 提交标识。版本比对另见[在先工作](PRIOR-ART.md)。

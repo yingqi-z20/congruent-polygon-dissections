@@ -4,6 +4,7 @@ Usage: python3 audit/compare.py <archive-directory>
 The names of the four files are listed in SOURCES. Nothing is downloaded or
 extracted. A negative match is not a mathematical priority determination.
 """
+from collections import Counter
 import hashlib
 from pathlib import Path
 import re
@@ -19,7 +20,7 @@ SOURCES = {
 ROOT = Path(__file__).resolve().parents[1]
 TEXT = {'.md', '.py', '.cpp', '.cc', '.c', '.h', '.hpp', '.lean', '.tex', '.html', '.js', '.sh'}
 DOCUMENTS = {'concrete', 'odd8', 'decidability', 'triangle_more', 'triangle7',
-             'even6', 'oddsmall', 'octagon', 'hexagon', 'pent6', 'families'}
+             'even6', 'oddsmall', 'octagon', 'hexagon', 'pent6', 'families', 'post', 'seven', 'five', 'heptagon5'}
 
 
 def runs(data):
@@ -35,7 +36,7 @@ def main(directory):
     files, blocks = {}, {}
     for folder in sorted(DOCUMENTS):
         for file in sorted((ROOT/folder).rglob('*')):
-            if not file.is_file() or '__pycache__' in file.parts:
+            if not file.is_file() or set(file.parts) & {'.lake', '.git', '__pycache__', '.venv'}:
                 continue
             name = file.relative_to(ROOT).as_posix()
             data = file.read_bytes()
@@ -46,6 +47,7 @@ def main(directory):
                     blocks.setdefault(block, set()).add(name)
     print("Local distinct nonempty files and source windows:", len(files), len(blocks))
     for repo, revision in SOURCES.items():
+        shared = Counter()
         count = same = windows = matches = 0
         with tarfile.open(directory/(repo+'.tar.gz'), 'r:gz') as tar:
             if tar.pax_headers.get('comment') != revision:
@@ -65,7 +67,10 @@ def main(directory):
                     windows += 1
                     if block in blocks:
                         matches += 1
-                        print('shared window', item.name, sorted(blocks[block]))
+                        for name in blocks[block]:
+                            shared[(item.name.split('/', 1)[-1], name)] += 1
+        for (origin, path), n in sorted(shared.items()):
+            print('file pair:', n, origin, '=>', path)
         print(repo, count, 'files,', same, 'identical,', windows, 'windows,', matches, 'shared')
 
 

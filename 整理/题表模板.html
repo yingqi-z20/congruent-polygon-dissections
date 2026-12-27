@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正多边形等分 · 逐题索引</title>
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#152d3a;--faint:#506671;--rule:#d3dddf;--accent:#086557;--soft:#edf6f3;--idle:#f6f8f9;--old:#dfe9ec;--no:#fce6dc;--red:#a83c26;--violet:#60438e;--light:#efe7fc;--focus:#a15809;--number:#163949;--positive:#087162;--minus:#b6472d;--contrast:#fff;--dot:#768993}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#111b20;--ink:#edf6f8;--faint:#b4c8d2;--rule:#37494e;--accent:#76d2bf;--soft:#192e30;--idle:#18262d;--old:#334850;--no:#452619;--red:#ffb294;--violet:#dbbdff;--light:#3f3156;--focus:#ffb742;--number:#9dc9df;--positive:#6dd3bc;--minus:#ff9b7f;--contrast:#101b23;--dot:#80939e}
+}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1310px;margin:auto;padding:24px clamp(14px,3.2vw,48px) 25px}
+header,nav,.row,.meta,.legend,footer{display:flex;align-items:center;flex-wrap:wrap;gap:7px 18px}header,footer{justify-content:space-between}header{border-bottom:1px solid var(--rule);padding-bottom:17px;margin-bottom:20px}h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,28px);font-weight:650;letter-spacing:.035em}h2{font-size:24px;line-height:1.4;margin:3px 0 8px}h3{font-size:13px;font-weight:600;color:var(--faint);margin:19px 0 4px}a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:.7px;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}nav,.meta,footer,.hint{font-size:13px;color:var(--faint)}.layout{display:grid;grid-template-columns:minmax(540px,2.22fr) minmax(294px,1fr);gap:clamp(18px,3vw,44px);align-items:start}.map{min-width:0}.wrap{overflow:auto;max-height:80vh}.grid{width:100%;table-layout:fixed;border-spacing:2px;line-height:1.15}.grid td,.grid th{padding:0;text-align:center}.grid th{font-size:12px;font-weight:500;color:var(--faint);background:var(--paper)}.grid thead th{height:23px;position:sticky;top:0;z-index:2}.grid th:first-child{position:sticky;left:0;width:27px;z-index:1}.grid thead th:first-child{z-index:3}.grid th.mark{font-weight:750;background:var(--soft);color:var(--accent)}
+button{color:inherit;border:1px solid var(--rule);background:var(--paper);border-radius:4px;min-height:34px;font:inherit;font-size:14px;padding:4px 11px;cursor:pointer}button:hover{background:var(--soft)}.cell,.swatch{font-weight:650;font-size:15px;display:grid;place-items:center;border:none;text-align:center;line-height:1;border-radius:2px}.cell{padding:0;min-height:17px;width:100%;height:clamp(17px,1.72vw,24px)}.swatch{width:20px;height:20px;display:inline-grid;vertical-align:-3px;margin-right:6px}.cell:hover,.cell:focus-visible{outline:1.7px solid var(--ink);outline-offset:0;position:relative}.grid .cell[aria-pressed=true],.extras button[aria-pressed=true]{outline:2.5px solid var(--focus);outline-offset:1px;position:relative}.coord{background:var(--number);color:var(--contrast);font-size:12px}.proof{background:var(--positive);color:var(--contrast)}.impossible{background:var(--minus);color:var(--contrast)}.partial{background:var(--light);color:var(--violet)}.unknown{background:var(--idle);color:var(--dot)}.yes{background:var(--old);color:var(--faint)}.no{background:var(--no);color:var(--red)}.legend{font-size:13px;color:var(--faint);margin-top:12px;gap:8px 15px}.legend span{white-space:nowrap}.legend b{font-style:normal}
+aside{min-width:0;border-top:3px solid var(--accent);padding-top:12px;overflow-wrap:anywhere}.status{color:var(--accent);font-size:14px;font-weight:650}.meta{gap:0 10px;margin-bottom:12px}.details{border-bottom:1px solid var(--rule);padding-bottom:15px}.files{display:flex;flex-direction:column;gap:6px;font-size:14px}.files a{width:fit-content}code{background:var(--soft);display:block;font:13px/1.6 Menlo,Consolas,monospace;white-space:pre-wrap;padding:9px 11px;user-select:all}.extras{gap:8px}.step{justify-content:space-between;gap:8px;margin-top:18px}.step span{font-size:13px;color:var(--faint)}.hint{margin-top:9px}.lead{margin-bottom:10px}footer{border-top:1px solid var(--rule);margin-top:22px;padding-top:15px}.sub{color:var(--faint);font-size:13px;margin-top:5px}button:disabled{opacity:.6;cursor:default} [hidden]{display:none!important}
+@media(max-width:950px){.layout{grid-template-columns:1fr;gap:22px}aside{grid-row:1;display:grid;grid-template-columns:1.35fr 1fr;gap:0 18px}.details{border:0;padding-bottom:0}.side h3:first-child{margin-top:0}.grid{min-width:650px}.cell{min-height:20px}.wrap{max-height:none}}
+@media(max-width:590px){aside{display:block}.side h3:first-child{margin-top:12px}.files{gap:4px}.step{justify-content:flex-start}.lead{font-size:14px}header{gap:12px}.meta{margin-bottom:4px}h3{margin:10px 0 1px}.hint{margin:7px 0}.grid{min-width:770px}}
+@media(pointer:coarse){.grid{min-width:1360px}.cell{min-height:43px}button{min-height:44px}.wrap{max-height:66vh}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><h1>正多边形等分 · 逐题索引</h1><div class="sub">允许不连通、孔洞和反射，每份作为整体移动。研究手稿，尚待独立审阅。</div></div>
+<nav><a href="output/pdf/正多边形等分研究导读.pdf">图文导读</a><a href="证明目录.md">证明目录</a><a href="未解问题.md">未解问题</a><a href="待解.csv" download>待解 CSV</a></nav>
+</header>
+<div class="layout">
+<section class="map">
+<p class="lead"><strong>纵向查边数 n，横向查份数 k。</strong> 选中格子查看材料，也可用方向键换题。</p>
+<div class="wrap"><table class="grid" aria-label="起始表内 840 题"><thead id="axis"></thead><tbody id="body"></tbody></table></div>
+<div class="legend" id="legend"></div>
+</section>
+<aside>
+<section class="details" aria-live="polite">
+<div class="status" id="state"></div><h2 id="title"></h2><div class="meta" id="meta"></div>
+<p id="note"></p><div id="lack"><h3 id="lack-title"></h3><p id="gap"></p></div>
+<div class="row step"><button id="prev" type="button" aria-label="上一道有专项记录的表内未解题">← 上一题</button><span id="nstep"></span><button type="button" id="next" aria-label="下一道有专项记录的表内未解题">下一题 →</button></div>
+<p class="hint">上、下一题只遍历表内有专项记录的 32 道未解题。</p>
+</section>
+<div class="side">
+<div id="sources"><h3>相关材料</h3><div id="files" class="files"></div></div>
+<div id="instruction"><h3>在根目录复算</h3><code id="cmd"></code></div>
+<h3>表外题目</h3><div class="row extras" id="extras"></div>
+<p class="hint">首版六例已按题号合并。本表中的证明稿均待审阅。</p>
+</div>
+</aside>
+</div>
+<footer><span>起始表中 542 格未定。本项目给出 28 项正面论证和 1 项反证稿，暂余 513 格。</span><nav><a href="baseline/README.md">起始表说明</a><a href="题表.csv" download>完整 CSV</a><a href="README.md">项目导读</a></nav></footer>
+<noscript>请使用同目录下的未解问题.md 和证明目录.md 查阅全部条目。</noscript>
+</main>
+<script>
+"use strict";
+const rows = __ROWS__;
+const byId=id=>document.getElementById(id), key=r=>r[0]+"-"+r[1];
+const all=new Map(rows.map(r=>[key(r),r])), focused=rows.filter(r=>r[2]==="未定"&&r[3]==="未解有记录");
+const types={coord:["C","精确坐标"],proof:["+","存在性稿"],impossible:["−","反证稿"],partial:["○","未解有记录"],unknown:["·","其余未解"],yes:["","原有构造"],no:["×","原有反证"]};
+const classify=r=>r[3]==="沿用起始表"?(r[2]==="已有反证"?"no":"yes"):({"精确坐标":"coord","存在性证明稿":"proof","不可能性证明稿":"impossible","未解有记录":"partial","未解":"unknown"})[r[3]];
+const cell=new Map(), counts={};
+function add(tag,parent,s=""){const el=document.createElement(tag);el.textContent=s;parent.append(el);return el}
+const nameOf=r=>"正 "+r[0]+" 边形 · "+r[1]+" 等分";
+const statusOf=r=>r[3]==="沿用起始表"?r[2]:r[3];
+function pick(r){if(r)location.hash=key(r)}
+function make(r,parent,extra=false){
+  const t=classify(r),el=add("button",parent,extra?"("+r[0]+", "+r[1]+")":types[t][0]);
+  el.type="button";el.setAttribute("aria-label",nameOf(r)+"，"+statusOf(r));el.setAttribute("aria-pressed","false");
+  if(!extra){counts[t]=(counts[t]||0)+1;el.className="cell "+t;
+    el.addEventListener("keydown",e=>{
+      const delta={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowRight:[0,1],ArrowLeft:[0,-1]}[e.key];
+      if(!delta||e.altKey||e.metaKey||e.ctrlKey)return;
+      e.preventDefault();const dest=(r[0]+delta[0])+"-"+(r[1]+delta[1]);
+      if(cell.has(dest)&&all.get(dest)[2]!=="表外"){cell.get(dest).focus();pick(all.get(dest))}
+    });
+  }
+  el.onclick=()=>pick(r);cell.set(key(r),el);
+}
+const head=add("tr",byId("axis"));
+add("th",head,"n/k");
+for(let k=1;k<=30;k++){const el=add("th",head,k);el.scope="col";el.id="k"+k}
+for(let n=3;n<=30;n++){
+  const tr=add("tr",byId("body")), label=add("th",tr,n);
+  label.id="n"+n;label.scope="row";
+  for(let k=1;k<=30;k++)make(all.get(n+"-"+k),add("td",tr));
+}
+for(const r of rows.filter(x=>x[2]==="表外"))make(r,byId("extras"),true);
+for(const [t,[s,z]] of Object.entries(types)){
+ const label=add("span",byId("legend"));add("b",label,s).className="swatch "+t;label.append(z+" "+counts[t]);
+}
+const cmp=(a,b)=>a[0]-b[0]||a[1]-b[1];
+function display(){
+ const r=all.get(location.hash.slice(1))||all.get("5-6");
+ const [n,k,old,st,pub,note,gap,first,other,cmd]=r;
+ for(const el of document.querySelectorAll("[aria-pressed=true]"))el.setAttribute("aria-pressed","false");
+ for(const el of document.querySelectorAll("th.mark"))el.classList.remove("mark");
+ if(old!=="表外")for(const x of ["n"+n,"k"+k])byId(x).classList.add("mark");
+ const selected=cell.get(key(r));selected.setAttribute("aria-pressed","true");
+ const wrap=document.querySelector(".wrap");
+ if(old!=="表外"&&wrap.scrollWidth>wrap.clientWidth){
+  const p=selected.getBoundingClientRect(),w=wrap.getBoundingClientRect();
+  if(p.left<w.left+32||p.right>w.right-4)wrap.scrollLeft+=p.left-w.left-wrap.clientWidth/2;
+  if(p.top<w.top+32||p.bottom>w.bottom-4)wrap.scrollTop+=p.top-w.top-wrap.clientHeight/2;
+ }
+ byId("title").textContent=nameOf(r);byId("state").textContent=statusOf(r);
+ byId("meta").textContent=(old==="表外"?"表外题":"起始表 · "+old)+(pub?"　"+(pub==="首版六例"?"首版收录":"论坛已提及"):"");
+ byId("note").textContent=note||(old==="未定"?"暂无此题的专项论证。":"沿用起始题表的结论。本轮未逐项复算原有结果。");
+ byId("lack").hidden=!gap;byId("lack-title").textContent=st.startsWith("未解")?"还缺什么":"复核范围";byId("gap").textContent=gap;
+ const files=byId("files");files.replaceChildren();byId("sources").hidden=!first;
+ for(const path of [first,...other.split(" | ")].filter(Boolean)){const a=add("a",files,path);a.href=path}
+ byId("instruction").hidden=!cmd;byId("cmd").textContent=cmd;
+ const index=focused.indexOf(r);byId("nstep").textContent=index<0?"专项未解":(index+1)+" / "+focused.length;
+ byId("prev").onclick=()=>pick(focused.slice().reverse().find(q=>cmp(q,r)<0)||focused.at(-1));
+ byId("next").onclick=()=>pick(focused.find(q=>cmp(q,r)>0)||focused[0]);
+ document.title=nameOf(r)+" · "+statusOf(r);
+}
+window.addEventListener("hashchange",display);display();
+</script>
+</body>
+</html>

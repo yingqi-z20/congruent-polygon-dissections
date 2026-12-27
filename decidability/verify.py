@@ -9,11 +9,22 @@ import argparse
 from collections.abc import Iterable
 from fractions import Fraction
 from functools import cache
+from pathlib import Path
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 from bounded import generate, number
 from check_three import check as check_three
+from check_four import check as check_four
+from check_five import check as check_five
+from check_generic import check as check_generic
+from check_scissors import check as check_scissors
+from check_window import check as check_window
+from check_wiring import check as check_wiring
+from check_square import check as check_square
+from check_layers import check as check_layers
+from check_cross import check as check_cross
 
 Pair = tuple[tuple[int, ...], tuple[int, ...]]
 
@@ -143,10 +154,30 @@ def run_solver_tests(solver: str):
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--z3", help="path to a Z3 executable")
+    cli.add_argument("--cxx", help="C++17 compiler with __int128 for the five-copy cover")
     cli.add_argument("--max-grid", type=int, default=96)
     args = cli.parse_args()
     check_three()
     print("Exact three-term determinants passed.")
+    print("Four-copy identities and arithmetic passed:", check_four())
+    print("Five-copy rank certificates passed:", check_five())
+    print("Large integer criterion:", check_generic())
+    print("Piecewise translation tests:", check_scissors())
+    print("Window circulation tests:", check_window())
+    if args.cxx:
+        folder = Path(__file__).resolve().parent
+        with TemporaryDirectory(prefix="polygon-cover-") as job:
+            exe = Path(job) / "check_vertices"
+            subprocess.run([args.cxx, "-std=c++17", "-O3", "-Wall", "-Wextra",
+                            str(folder / "check_vertices.cpp"), "-o", str(exe)],
+                           check=True)
+            subprocess.run([str(exe), str(folder / "vertex_cells.txt")], check=True)
+    else:
+        print("Skipped the five-copy cover. Pass --cxx to verify it.", file=sys.stderr)
+    for label, value in check_wiring().items():
+        print(label, value)
+    check_square()
+    print("Two-row panels verified:", check_layers())
     total = 0
     for n in range(1, args.max_grid+1):
         left = direct(n)
@@ -175,6 +206,7 @@ def main():
     print("Generator checks passed.")
     if args.z3:
         run_solver_tests(args.z3)
+        print("Local endpoint checks passed:", check_cross(args.z3))
     else:
         print("Skipped solver calls. Pass --z3 to include them.", file=sys.stderr)
 

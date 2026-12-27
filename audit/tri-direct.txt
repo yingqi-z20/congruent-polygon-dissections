@@ -1,0 +1,73 @@
+Checking cyclic
+D(1)=343, expanded terms=2425, divisible=1, uniform=3248, nonzero gradient kernel=1976, surviving projective points=0
+D(1)=343, expanded terms=2917, divisible=1, uniform=5334, nonzero gradient kernel=2895, surviving projective points=0
+D(1)=3087, expanded terms=6569, divisible=1, uniform=840, nonzero gradient kernel=96, surviving projective points=0
+Checking singular
+case 0 filtered 406901 to 3724
+case 1 filtered 406901 to 2649
+Profile 1 representatives 364
+Exact branching started on 33 visited 432 lines {'B': 1, 'C': 1}
+All identically singular direct cases excluded.
+Checking pole
+Profile 0 | D 1157 | D0+ - D0- 20057 | transverse 18713 | first moments 663
+Profile 1 | D 1096 | D0+ - D0- 16640 | transverse 15716 | first moments 756
+One pair, first branching 7599 373 6
+One pair, derivative branching 136 6 6
+All first-level pole cases excluded.
+Checking power
+p=0 q=7 before moments: 22197 joins, lower 1221/67, final 0/0 (1.29369 s)
+p=0 q=7 lower: 67 partitions, 64 not closed, 64 residual data, 0 wide (1.30032 s)
+p=0 q=49 before moments: 70550 joins, lower 1588/1020, final 1660/1127 (4.4177 s)
+p=0 q=49 lower: 214 partitions, 43 not closed, 51 residual data, 0 wide (4.66046 s)
+p=0 q=49 final: 569 partitions, 3 not closed, 12 residual data, 0 wide (6.20061 s)
+p=0 q=343 before moments: 119965 joins, lower 2775/2105, final 2546/1911 (11.5314 s)
+p=0 q=343 lower: 231 partitions, 8 not closed, 24 residual data, 0 wide (11.966 s)
+p=0 q=343 final: 139 partitions, 3 not closed, 18 residual data, 0 wide (12.8599 s)
+p=0 q=2401 before moments: 80662 joins, lower 1860/1860, final 1808/1808 (16.3303 s)
+p=0 q=2401 lower: 23 partitions, 0 not closed, 0 residual data, 0 wide (16.6032 s)
+p=0 q=2401 final: 24 partitions, 3 not closed, 24 residual data, 0 wide (17.2304 s)
+p=1 q=7 before moments: 18726 joins, lower 1348/185, final 0/0 (18.3678 s)
+p=1 q=7 lower: 185 partitions, 169 not closed, 169 residual data, 3 wide (18.4033 s)
+p=1 q=49 before moments: 106874 joins, lower 4375/3656, final 4422/3806 (23.1243 s)
+p=1 q=49 lower: 1249 partitions, 125 not closed, 142 residual data, 5 wide (24.0235 s)
+p=1 q=49 final: 2300 partitions, 6 not closed, 24 residual data, 3 wide (26.4313 s)
+p=1 q=343 before moments: 190675 joins, lower 7392/6538, final 6621/5918 (34.5697 s)
+p=1 q=343 lower: 1203 partitions, 17 not closed, 57 residual data, 4 wide (35.8906 s)
+p=1 q=343 final: 936 partitions, 6 not closed, 38 residual data, 3 wide (38.612 s)
+p=1 q=2401 before moments: 118096 joins, lower 3897/3897, final 3640/3640 (43.3124 s)
+p=1 q=2401 lower: 52 partitions, 0 not closed, 0 residual data, 0 wide (43.8629 s)
+p=1 q=2401 final: 57 partitions, 9 not closed, 52 residual data, 4 wide (45.2077 s)
+1 2401 columns 4
+1 2401 one 7
+Higher powers excluded.
+Checking dihedral
+002379B verified at 26.3756 s
+  representatives 627720935, moment filter 164365, h=1 54560, h>1 16, lifts tested 1327568135, full determinant 4, templates 8
+All nonsingular cases excluded.
+Checking d3
+type 0 corners 25 total 12207025 lin 488275 remain 11507 time 0.140458
+type 1 corners 44 total 21484364 lin 859364 remain 13439 time 0.448294
+Recursions 18759798, new spaces 1591151, terminal 364, maximal 300, 56.1652s
+Linear spaces 300 polytopes 91 faces 410
+Sign patterns 1737 test points 13593 learned clauses 1598
+All D3 profiles excluded.
+Checking quarter
+bin 125/64 closed 1 16 240 1840 8432 16352 10560 368 0 0 0
+bin 126/64 closed 1 16 240 1872 8432 16288 10560 352 0 0 0
+bin 127/64 closed 1 16 240 1872 8432 16288 10208 144 0 0 0
+Checking finite
+Small cycles (d, tested, smooth inverse denominator, lifts): [(4, 6, 1, 486), (6, 26, 11, 2052), (8, 46, 1, 486), (10, 103, 1, 0), (12, 228, 4, 0), (14, 273, 7, 972), (16, 365, 1, 486)]
+Support 4 bound 781 remaining cycles [212, 226, 362, 382, 386, 452, 562, 622, 628, 674, 678, 706, 724, 734, 764, 772]
+Support 5 bound 600 remaining cycles [94, 146, 188, 212, 226, 282, 292, 314, 362, 376, 382, 386, 424, 438, 446, 452, 548, 562, 584, 596]
+s=0 generated 867958, after width 867958, products 867958, time 7.37382 s
+s=3 generated 69684, after width 69684, products 69684, time 7.37384 s
+s=4 generated 1374626, after width 8304, products 66336, time 7.37386 s
+s=5 generated 116450957, after width 34988, products 239532, time 7.37388 s
+Checked 14 quotient cycles, 188 three-point, 16 four-point and 20 five-point cycles.
+Checking low
+fine 1 1121664 246364 32754 32754 2585
+fine 2 330880 123610 22286 22286 1068
+fine 3 136704 100641 10705 10705 105
+fine 4 13440 12272 60 60 0
+Closed both cases
+All checks in verify.sh passed.

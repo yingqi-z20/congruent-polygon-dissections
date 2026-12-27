@@ -1,0 +1,22 @@
+hexagon/candidate_routes.py
+正十五边形十六份候选
+圈号 0 2、4、6 步下降的格心数 [461, 0, 67]
+圈号 2 2、4、6 步下降的格心数 [4845, 0, 0]
+正三十边形二十六份候选
+圈号 0 2、4、6 步下降的格心数 [620, 311, 39]
+圈号 2 2、4、6 步下降的格心数 [4038, 0, 0]
+odd8/paired22/routes.py
+path certificate k=4 leaves=164
+path certificate k=5 leaves=269
+odd8/work2m/orbit_exact.py
+double [5, 6, 8, 9]
+k=3 [0, 1, 5, 6] 89 > 88
+k=4 [2, 5, 6, 9, 10] 132 > 110
+k=5 [0, 10] 45 > 44
+single [3, 4, 5, 6, 8]
+k=3 [0, 5, 6] 89 > 66
+k=4 [0, 3, 8] 67 > 66
+k=5 [0, 10] 45 > 44
+even6/c28/proof/routes.py
+total triangles 63
+central paths and descent OK

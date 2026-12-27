@@ -1,0 +1,11 @@
+m=30 masks=1 checked=230764
+  rank 26 count 1
+  rank 28 count 1
+  rank 29 count 775
+  rank 30 count 229987
+  compatible with rank and intercept constraints = 0
+m=60 masks=32 checked=7384448
+  rank 58 count 1484
+  rank 59 count 20503
+  rank 60 count 7362461
+  compatible with rank and intercept constraints = 0

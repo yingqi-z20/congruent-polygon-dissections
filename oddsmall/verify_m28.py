@@ -5,7 +5,13 @@
 
 from itertools import combinations, combinations_with_replacement
 from math import gcd, isqrt
-from flint import nmod_mat
+from pathlib import Path
+import sys
+from flint import ctx, nmod_mat
+
+if not __debug__:
+    raise RuntimeError("请启用 Python 断言")
+ctx.threads = 1
 
 P = 1_000_000_009
 assert all(P % j for j in range(2, isqrt(P) + 1))
@@ -88,7 +94,7 @@ def coefficients(j):
     return result
 
 
-def check():
+def check(rows_file=None):
     start = [j for j in range(28) if gcd(j, 28) == gcd(j + 2, 28) == 1]
     assert len(start) == 10
     index = {s: j for j, s in enumerate(monomials(7))}
@@ -103,6 +109,7 @@ def check():
                 row[index[tuple(sorted(m + pair))]] = value
             rows[j].append(row)
     checked = 0
+    summary = []
     for group in combinations(start, 6):
         matrix_rows = [v for j in group for v in rows[j]]
         assert len(matrix_rows) == 1512
@@ -110,8 +117,14 @@ def check():
         if rank != len(index):
             raise ArithmeticError((group, rank))
         checked += 1
+        summary.append(' '.join(map(str, (*group, rank))))
+    assert checked == 210
+    if rows_file is not None:
+        Path(rows_file).write_text('\n'.join(summary)+'\n', encoding='ascii')
     print(f"p={P} root={root}  groups={checked}  rank={len(index)} in every group")
 
 
 if __name__ == "__main__":
-    check()
+    if len(sys.argv) > 2:
+        raise SystemExit('python3 verify_m28.py [m28_ranks.txt]')
+    check(*sys.argv[1:])

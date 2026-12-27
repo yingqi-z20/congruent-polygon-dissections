@@ -1,0 +1,37 @@
+orbit
+  OK  8 cases, 459126 leaves, unresolved=0
+cluster
+  OK  3 cases, 6657 leaves, unresolved=0
+m28
+  OK  1 rows
+six
+  OK  16 cases, 440848 leaves, unresolved=0
+m42
+  OK  checked 84 {'direct': 15, 'systems': 858, 'lines': 145, 'modes16': 6, 'modes14': 30, 'modes12': 18, 'mixed': 15}
+nine
+  OK  48 cases, 678032 leaves, unresolved=0
+more
+  OK  2 rows
+constants
+  OK  1 rows
+identities
+  OK  1 rows
+span
+  OK  12 rows
+ap
+  OK  224 cases, 824421 leaves, unresolved=0
+gap
+  OK  11 rows
+smallmix
+  OK  8 rows
+chord
+  OK  3 rows
+negative
+  OK  9 rows
+half
+  OK  2 rows
+positive
+  OK  9 rows
+sectors
+  OK  5 rows
+所选项目已通过。

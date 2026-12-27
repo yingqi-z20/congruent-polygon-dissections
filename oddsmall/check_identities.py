@@ -1,4 +1,4 @@
-"""可选复核。用 SymPy 有理函数算术检查 more.zh.md 第四、五节的恒等式。"""
+"""可选复核。用 SymPy 有理函数算术检查 more.zh.md 第四、五节和 positive.zh.md 第五节的恒等式。"""
 
 from math import factorial
 from sympy import Matrix, Poly, cancel, diag, symbols
@@ -63,7 +63,25 @@ def check_mixed():
     assert cancel(final-(r**6+2*r**5+12*r**4-14*r**3+12*r**2+2*r+1)) == 0
 
 
+def check_six_sectors():
+    U, V, Z, g = symbols("U V Z g")
+    A, a, B, b = symbols("A a B b")
+    involution = {U: 1/U, V: 1/V, A: a, B: b, a: A, b: B}
+    C = Z+g*U/V
+    first = V*C-A-b/U-a/V
+    second = U*A+V*B-g/V-C.xreplace(involution)/U+b
+    E = Matrix([first, second, first.xreplace(involution), second.xreplace(involution)])
+    D = U**4+U**2*V**2+V**4
+    det = E.jacobian([A, B, a, b]).det()
+    assert cancel((det*U**2*V**2/D)**2-1) == 0
+    f = g*(1/(U*V)-U)+Z*(U**2+V**2-U**4*V)/D
+    h = g/U**2+Z*(U**4+V**4-U**2*V**5)/(U*V*D)
+    solution = {A: f, B: h, a: f.xreplace(involution), b: h.xreplace(involution)}
+    assert all(cancel(e.xreplace(solution)) == 0 for e in E)
+
+
 if __name__ == "__main__":
     check_kernel()
     check_mixed()
+    check_six_sectors()
     print("identities verified")

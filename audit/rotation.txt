@@ -1,0 +1,134 @@
+singular orders 0 [3, 6, 21, 42] N <= 28
+singular orders 1 [6, 28, 42] N <= 26
+singular orders 2 [6, 42] N <= 14
+angle counts {(21, 0): 4, (28, 1): 4, (42, 0): 20, (42, 1): 16, (42, 2): 12}
+angles 0 (0, 6, 7, 14) (0,) directions 1
+angles 1 (0, 6, 7, 14) (3,) directions 1
+angles 2 (0, 6, 7, 35) (0,) directions 1
+angles 3 (0, 6, 7, 35) (3,) directions 1
+angles 4 (0, 6, 13, 20) (0,) directions 1
+angles 5 (0, 6, 13, 20) (3,) directions 1
+angles 6 (0, 6, 13, 41) (0,) directions 1
+angles 7 (0, 6, 13, 41) (3,) directions 1
+angles 8 (0, 6, 14, 27) (5,) directions 1
+angles 9 (0, 6, 20, 21) (5,) directions 1
+angles 10 (0, 6, 21, 34) (1,) directions 1
+angles 11 (0, 6, 27, 28) (1,) directions 1
+angles 12 (0, 6, 28, 35) (0,) directions 1
+angles 13 (0, 6, 28, 35) (3,) directions 1
+angles 14 (0, 6, 34, 41) (0,) directions 1
+angles 15 (0, 6, 34, 41) (3,) directions 1
+angles 16 (0, 18, 11, 25) (0,) directions 1
+angles 17 (0, 18, 11, 25) (3,) directions 1
+angles 18 (0, 18, 28, 35) (0,) directions 1
+angles 19 (0, 18, 28, 35) (3,) directions 1
+angles 20 (0, 18, 28, 39) (1,) directions 1
+angles 21 (0, 18, 4, 11) (0,) directions 1
+angles 22 (0, 18, 4, 11) (3,) directions 1
+angles 23 (0, 18, 4, 21) (1,) directions 1
+angles 24 (0, 18, 21, 32) (5,) directions 1
+angles 25 (0, 18, 14, 39) (5,) directions 1
+angles 26 (0, 18, 7, 35) (0,) directions 1
+angles 27 (0, 18, 7, 35) (3,) directions 1
+angles 28 (0, 18, 7, 14) (0,) directions 1
+angles 29 (0, 18, 7, 14) (3,) directions 1
+angles 30 (0, 18, 25, 32) (0,) directions 1
+angles 31 (0, 18, 25, 32) (3,) directions 1
+angles 32 (0, 12, 5, 40) (0,) directions 1
+angles 33 (0, 12, 5, 40) (3,) directions 1
+angles 34 (0, 12, 5, 19) (0,) directions 1
+angles 35 (0, 12, 5, 19) (3,) directions 1
+angles 36 (0, 12, 28, 35) (0,) directions 1
+angles 37 (0, 12, 28, 35) (3,) directions 1
+angles 38 (0, 12, 28, 33) (1,) directions 1
+angles 39 (0, 12, 21, 40) (1,) directions 1
+angles 40 (0, 12, 21, 26) (5,) directions 1
+angles 41 (0, 12, 14, 33) (5,) directions 1
+angles 42 (0, 12, 7, 35) (0,) directions 1
+angles 43 (0, 12, 7, 35) (3,) directions 1
+angles 44 (0, 12, 7, 14) (0,) directions 1
+angles 45 (0, 12, 7, 14) (3,) directions 1
+angles 46 (0, 12, 19, 26) (0,) directions 1
+angles 47 (0, 12, 19, 26) (3,) directions 1
+angles 48 (0, 6, 14) (0, 41) directions 1
+angles 49 (0, 6, 17) (0, 9) directions 0
+angles 50 (0, 6, 17) (0, 33) directions 0
+angles 51 (0, 6, 20) (0, 29) directions 1
+angles 52 (0, 6, 21) (1, 29) directions 2
+angles 53 (0, 6, 27) (1, 29) directions 2
+angles 54 (0, 6, 28) (0, 13) directions 1
+angles 55 (0, 6, 31) (0, 9) directions 0
+angles 56 (0, 6, 31) (0, 33) directions 0
+angles 57 (0, 6, 34) (0, 1) directions 1
+angles 58 (0, 18, 28) (0, 25) directions 1
+angles 59 (0, 18, 37) (0, 27) directions 0
+angles 60 (0, 18, 37) (0, 15) directions 0
+angles 61 (0, 18, 4) (0, 31) directions 1
+angles 62 (0, 18, 21) (1, 29) directions 2
+angles 63 (0, 18, 39) (1, 29) directions 2
+angles 64 (0, 18, 14) (0, 11) directions 1
+angles 65 (0, 18, 23) (0, 27) directions 0
+angles 66 (0, 18, 23) (0, 15) directions 0
+angles 67 (0, 18, 32) (0, 17) directions 1
+angles 68 (0, 12, 28) (0, 19) directions 1
+angles 69 (0, 12, 13) (0, 39) directions 0
+angles 70 (0, 12, 13) (0, 3) directions 0
+angles 71 (0, 12, 40) (0, 37) directions 1
+angles 72 (0, 12, 21) (1, 29) directions 2
+angles 73 (0, 12, 33) (1, 29) directions 2
+angles 74 (0, 12, 14) (0, 5) directions 1
+angles 75 (0, 12, 41) (0, 39) directions 0
+angles 76 (0, 12, 41) (0, 3) directions 0
+angles 77 (0, 12, 26) (0, 23) directions 1
+angles 78 (0, 6) (0, 13, 41) directions 1
+angles 79 (0, 6) (0, 1, 29) directions 1
+angles 80 (0, 18) (0, 11, 25) directions 1
+angles 81 (0, 18) (0, 17, 31) directions 1
+angles 82 (0, 12) (0, 5, 19) directions 1
+angles 83 (0, 12) (0, 23, 37) directions 1
+{('groups', 14): 72, ('degree', 4): 846, ('nullity', 2): 474, ('systems', 14): 936, 'mirror': 36, ('nullity', 1): 462, ('degree', 5): 138, ('degree', 6): 48, ('groups', 12): 12, ('nullity', 0): 96, ('systems', 12): 96}
+1 1 calls=259257 leaves=15 : 13 2 
+3 1 calls=396627 leaves=25 : 19 4 
+5 1 calls=277072 leaves=16 : 16 0 
+7 1 calls=307706 leaves=21 : 17 2 
+8 1 calls=294562 leaves=21 : 21 0 
+9 1 calls=214457 leaves=14 : 14 0 
+10 1 calls=162099 leaves=16 : 14 2 
+11 1 calls=306184 leaves=19 : 19 0 
+13 1 calls=245104 leaves=17 : 17 0 
+15 1 calls=223553 leaves=15 : 12 3 
+17 1 calls=352565 leaves=23 : 19 2 
+19 1 calls=217602 leaves=14 : 14 0 
+20 1 calls=328039 leaves=19 : 19 0 
+22 1 calls=295317 leaves=19 : 19 0 
+23 1 calls=322386 leaves=21 : 21 0 
+24 1 calls=288861 leaves=21 : 21 0 
+25 1 calls=266382 leaves=20 : 19 1 
+27 1 calls=367630 leaves=21 : 21 0 
+29 1 calls=329879 leaves=18 : 18 0 
+31 1 calls=274259 leaves=16 : 16 0 
+33 1 calls=251359 leaves=15 : 15 0 
+35 1 calls=351710 leaves=19 : 18 1 
+37 1 calls=280783 leaves=20 : 20 0 
+38 1 calls=338836 leaves=22 : 22 0 
+39 1 calls=179535 leaves=15 : 14 1 
+40 1 calls=243290 leaves=19 : 19 0 
+41 1 calls=242620 leaves=19 : 17 2 
+43 1 calls=391629 leaves=24 : 20 2 
+45 1 calls=261441 leaves=16 : 13 3 
+47 1 calls=329762 leaves=18 : 18 0 
+52 1 calls=192377 leaves=19 : 12 7 
+52 1 calls=190697 leaves=18 : 15 3 
+53 1 calls=271836 leaves=20 : 19 1 
+53 1 calls=353974 leaves=26 : 17 9 
+62 1 calls=1750979 leaves=90 : 21 69 
+62 1 calls=275917 leaves=21 : 20 1 
+63 1 calls=261131 leaves=20 : 19 1 
+63 1 calls=1742183 leaves=92 : 22 70 
+72 1 calls=629341 leaves=36 : 8 28 
+72 1 calls=261199 leaves=20 : 19 1 
+73 1 calls=268068 leaves=20 : 19 1 
+73 1 calls=628217 leaves=36 : 7 29 
+lines=42 failures=0
+
+Rotation partner R checked.

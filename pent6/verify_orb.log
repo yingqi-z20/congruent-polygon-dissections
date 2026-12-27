@@ -1,0 +1,47 @@
+Verified m=10 a=1 b=2 nodes=872 leaves=690 max=6
+Verified m=10 a=1 b=3 nodes=388 leaves=327 max=5
+Verified m=10 a=1 b=4 nodes=220 leaves=201 max=5
+Verified m=10 a=1 b=5 nodes=196 leaves=183 max=5
+Verified m=10 a=2 b=5 nodes=216 leaves=198 max=5
+Verified m=10 a=3 b=6 nodes=200 leaves=186 max=5
+Fourier m=15 a=1 b=2
+Verified m=15 a=1 b=3 nodes=920 leaves=754 max=6
+Verified m=15 a=1 b=4 nodes=612 leaves=523 max=6
+Fourier m=15 a=1 b=5
+Verified m=15 a=1 b=6 nodes=344 leaves=322 max=5
+Verified m=15 a=1 b=7 nodes=316 leaves=301 max=5
+Fourier m=15 a=1 b=8
+Fourier m=15 a=2 b=4
+Verified m=15 a=2 b=5 nodes=492 leaves=433 max=6
+Verified m=15 a=2 b=6 nodes=376 leaves=346 max=6
+Fourier m=15 a=2 b=7
+Verified m=15 a=2 b=8 nodes=312 leaves=298 max=5
+Verified m=15 a=3 b=7 nodes=340 leaves=319 max=5
+Verified m=15 a=3 b=8 nodes=316 leaves=301 max=5
+Fourier m=15 a=4 b=8
+Verified m=15 a=4 b=9 nodes=312 leaves=298 max=5
+Verified m=20 a=1 b=2 nodes=4380 leaves=3406 max=9
+Verified m=20 a=1 b=3 nodes=1628 leaves=1342 max=6
+Verified m=20 a=1 b=4 nodes=1084 leaves=934 max=6
+Verified m=20 a=1 b=5 nodes=860 leaves=766 max=6
+Verified m=20 a=1 b=6 nodes=664 leaves=619 max=5
+Verified m=20 a=1 b=7 nodes=584 leaves=559 max=5
+Verified m=20 a=1 b=8 nodes=544 leaves=529 max=5
+Verified m=20 a=1 b=9 nodes=532 leaves=520 max=5
+Verified m=20 a=1 b=10 nodes=528 leaves=517 max=5
+Verified m=20 a=2 b=5 nodes=932 leaves=820 max=6
+Verified m=20 a=2 b=7 nodes=632 leaves=595 max=5
+Verified m=20 a=2 b=9 nodes=524 leaves=514 max=5
+Verified m=20 a=2 b=11 nodes=532 leaves=520 max=5
+Verified m=20 a=3 b=6 nodes=820 leaves=736 max=7
+Verified m=20 a=3 b=7 nodes=720 leaves=661 max=7
+Verified m=20 a=3 b=8 nodes=624 leaves=589 max=7
+Verified m=20 a=3 b=9 nodes=536 leaves=523 max=5
+Verified m=20 a=3 b=10 nodes=540 leaves=526 max=5
+Verified m=20 a=3 b=11 nodes=544 leaves=529 max=5
+Verified m=20 a=4 b=9 nodes=564 leaves=544 max=5
+Verified m=20 a=4 b=11 nodes=556 leaves=538 max=6
+Verified m=20 a=5 b=11 nodes=540 leaves=526 max=5
+Verified m=20 a=5 b=12 nodes=544 leaves=529 max=5
+Verified m=20 a=6 b=13 nodes=484 leaves=484 max=1
+Cases 40 + 6, nodes 26328, leaves 23506, max 9.

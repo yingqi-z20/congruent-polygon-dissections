@@ -1,0 +1,10 @@
+# Keep exact bytes across checkouts for the SHA-256 manifest.
+* -text
+*.gz binary
+*.pdf binary
+# Exported spreadsheets follow the CRLF convention.
+*.csv whitespace=cr-at-eol
+# These archived stdout files preserve the programs' trailing spaces.
+five/offset/logs/*.txt whitespace=-blank-at-eol
+audit/rotation.txt whitespace=-blank-at-eol
+audit/restrictions.txt whitespace=-blank-at-eol

@@ -1,0 +1,27 @@
+
+[explicit] concrete/10-14/check.py
+OK. 10 sides, 14 congruent copies, 795 simple polygons, 2629 vertices per copy.
+Twice the area of one copy divided by sin(pi/5) is (280, -140) in the basis (1,f).
+All directional endpoint counts cancelled.
+
+[explicit] concrete/12-14/check.py
+OK. 12 sides, 14 congruent copies, 627 simple polygons, 2274 vertices per copy.
+Twice the area of one copy is 6048 + (-3024) sqrt(3).
+All directional endpoint counts cancelled.
+
+[explicit] concrete/crosscheck.py
+10/14 | 14546 triangles, 8815 distinct vertices, 29732 box pairs | containment, separation and area OK
+12/14 | 14280 triangles, 9145 distinct vertices, 32974 box pairs | containment, separation and area OK
+
+PASS | explicit | 3 checks. Only the finite steps are tested.
+Generated 46568 characters.
+Generated 44268 characters.
+10 missing endpoints rejected: inconsistent areas
+10 missing triangles rejected: incorrect total area
+10 duplicate endpoints rejected: inconsistent areas
+10 duplicate triangles rejected: triangles overlap
+12 missing endpoints rejected: area mismatch
+12 missing triangles rejected: incorrect total area
+12 duplicate endpoints rejected: area mismatch
+12 duplicate triangles rejected: triangles overlap
+Both viewers and the SVG reproduced. All eight negative checks passed.

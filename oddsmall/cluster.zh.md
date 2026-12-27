@@ -33,7 +33,7 @@ n=7 v=[7,8]/8  boxes=68925  unresolved=0  proofs=46  excluded= 44042 0 0 6786 18
  c+t+uQ,\qquad c+\bar t+\bar u\,\overline Q,
  \qquad t=x+i y.
 ```
-替换 $Q$ 为 $\omega^j Q$ 可以将 $u$ 乘以任意三次单位根。用 $\overline Q$ 替换 $Q$ 并互换反射组的两份，可把 $u,t$ 同时改为共轭。因此只需令 $u=\exp(i\theta)$，$\theta=\pi v/3$，$0\le v\le1$。
+替换 $Q$ 为 $\omega^j Q$ 可以将 $u$ 乘以任意三次单位根。将原型和整个分割同时共轭，三份旋转只需重排下标，$u,t$ 同时改为共轭。因此只需令 $u=\exp(i\theta)$，$\theta=\pi v/3$，$0\le v\le1$。
 
 三份旋转之并的重心为 $c$，因此 $|c|\le1$。任取 $z\in Q$，三个 $|c+\omega^jz|^2$ 的平均是 $c^2+|z|^2\le1$，故 $|z|\le1$。再由 $|c+t+uz|\le1$ 知 $|c+t|\le2$，故 $|x|\le3,|y|\le2$。初始参数盒取
 ```math
