@@ -1,0 +1,10 @@
+Candidate pairs with k not dividing 10: [(2, 1), (3, 1), (4, 2), (5, 1), (5, 2), (10, 1), (10, 2), (10, 5)]
+a,b = 2 1 families = 25 depth distribution = {0: 20, 1: 5} max search nodes = 1
+a,b = 3 1 families = 64 depth distribution = {0: 56, 1: 6, 2: 1, 3: 1} max search nodes = 3
+a,b = 4 2 families = 500 depth distribution = {0: 466, 1: 30, 2: 4} max search nodes = 103
+a,b = 5 1 families = 132 depth distribution = {0: 82, 1: 30, 3: 12, 4: 8} max search nodes = 9
+a,b = 5 2 families = 582 depth distribution = {0: 374, 1: 176, 2: 30, 3: 2} max search nodes = 9
+a,b = 10 1 families = 1 depth distribution = {1: 1} max search nodes = 13
+a,b = 10 2 families = 5 depth distribution = {1: 2, 3: 2, 4: 1} max search nodes = 129
+Verified 1309 families.
+Allowed by the exclusion: k in {1,2,5,10,15}.

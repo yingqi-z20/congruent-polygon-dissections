@@ -1,0 +1,30 @@
+
+[flows] odd8/nine24/verify.py
+严格实流已核验 10522 个源胞腔 121703 个正系数
+剩余端点 {(1, (0, 0, 0, 0, -18, 0)): -24576, (1, (0, 0, 0, 0, 0, -18)): 24576, (1, (0, 0, 0, 0, 0, 36)): -24576, (1, (0, 0, 0, 0, 36, 0)): 24576}
+
+[flows] odd8/nine24/routes.py
+中心换层和小位移已核验
+全部 30 个下降区域已核验
+
+[flows] concrete/10-24/verify.py
+Grid 0 has 339 levels per normal.
+Grid 1 has 181 levels per normal.
+Source cells 44216
+Positive coefficients 754421 bounds 86 733174 denominator 786432
+Nonzero boundary records 0
+Strict rational flow verified.
+
+[flows] concrete/10-24/routes.py
+Local motions verified.
+Inward paths verified on 100 triangles, maximum 6 edges.
+
+[flows] odd8/fifteen40/verify.py
+严格实流已核验 12933 个源胞腔 248724 个正系数
+剩余端点 {(1, (120, 120, 120, 120, 120, 120, 120, 120)): 49152, (1, (0, 0, 0, 0, 0, 120, 0, 0)): -49152, (1, (-60, -60, -60, -60, -60, -60, -60, -60)): -49152, (1, (0, 0, 0, 0, 0, -60, 0, 0)): 49152}
+
+[flows] odd8/twentyone56/verify.py
+严格实流已核验 16245 个源胞腔 377619 个正系数
+剩余端点 {(1, (0, 0, 0, 0, 0, 0, 0, -84, 0, 0, 0, 0)): -3145728, (1, (-84, -84, -84, -84, -84, -84, -84, -84, -84, -84, -84, -84)): 3145728, (1, (168, 168, 168, 168, 168, 168, 168, 168, 168, 168, 168, 168)): -3145728, (1, (0, 0, 0, 0, 0, 0, 0, 168, 0, 0, 0, 0)): 3145728}
+
+PASS | flows | 6 checks. Only the finite steps are tested.

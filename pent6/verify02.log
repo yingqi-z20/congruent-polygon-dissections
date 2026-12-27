@@ -1,0 +1,11 @@
+angles (0, 2) j 0 ray {'max_sites': 22, 'leaves': 977, 'depth': 28}
+angles (0, 2) j 0 cone {'max_sites': 9, 'leaves': 5866, 'depth': 43}
+angles (0, 2) j 1 ray {'max_sites': 22, 'leaves': 2126, 'depth': 31}
+angles (0, 2) j 1 cone {'max_sites': 22, 'leaves': 14867, 'depth': 50}
+angles (0, 2) j 2 ray {'max_sites': 22, 'leaves': 4196, 'depth': 41}
+angles (0, 2) j 2 cone {'max_sites': 11, 'leaves': 25818, 'depth': 53}
+angles (0, 2) j 3 ray {'max_sites': 22, 'leaves': 1783, 'depth': 34}
+angles (0, 2) j 3 cone {'max_sites': 14, 'leaves': 10803, 'depth': 50}
+angles (0, 2) j 4 ray {'max_sites': 34, 'leaves': 5044, 'depth': 36}
+angles (0, 2) j 4 cone {'max_sites': 22, 'leaves': 29425, 'depth': 54}
+Verified 100905 leaves.

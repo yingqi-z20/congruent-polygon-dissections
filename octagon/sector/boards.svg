@@ -1,0 +1,608 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="596" viewBox="0 0 1150 596" font-family="Helvetica Neue,Arial,sans-serif">
+<title>Verification boards with five-cell pieces for regular 6a-gons</title>
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="44" y="37" font-size="24" font-weight="600" fill="#173449">D<tspan dy="5" font-size="16">15</tspan></text>
+<text x="105" y="37" font-size="17" fill="#425e6d">24 × 5 = 120</text>
+<text x="61" y="586" text-anchor="middle" font-size="12" fill="#465c69">0</text>
+<text x="29" y="551" text-anchor="middle" font-size="12" fill="#465c69">0</text>
+<text x="95" y="586" text-anchor="middle" font-size="12" fill="#465c69">1</text>
+<text x="29" y="517" text-anchor="middle" font-size="12" fill="#465c69">1</text>
+<text x="129" y="586" text-anchor="middle" font-size="12" fill="#465c69">2</text>
+<text x="29" y="483" text-anchor="middle" font-size="12" fill="#465c69">2</text>
+<text x="163" y="586" text-anchor="middle" font-size="12" fill="#465c69">3</text>
+<text x="29" y="449" text-anchor="middle" font-size="12" fill="#465c69">3</text>
+<text x="197" y="586" text-anchor="middle" font-size="12" fill="#465c69">4</text>
+<text x="29" y="415" text-anchor="middle" font-size="12" fill="#465c69">4</text>
+<text x="231" y="586" text-anchor="middle" font-size="12" fill="#465c69">5</text>
+<text x="29" y="381" text-anchor="middle" font-size="12" fill="#465c69">5</text>
+<text x="265" y="586" text-anchor="middle" font-size="12" fill="#465c69">6</text>
+<text x="29" y="347" text-anchor="middle" font-size="12" fill="#465c69">6</text>
+<text x="299" y="586" text-anchor="middle" font-size="12" fill="#465c69">7</text>
+<text x="29" y="313" text-anchor="middle" font-size="12" fill="#465c69">7</text>
+<text x="333" y="586" text-anchor="middle" font-size="12" fill="#465c69">8</text>
+<text x="29" y="279" text-anchor="middle" font-size="12" fill="#465c69">8</text>
+<text x="367" y="586" text-anchor="middle" font-size="12" fill="#465c69">9</text>
+<text x="29" y="245" text-anchor="middle" font-size="12" fill="#465c69">9</text>
+<text x="401" y="586" text-anchor="middle" font-size="12" fill="#465c69">10</text>
+<text x="29" y="211" text-anchor="middle" font-size="12" fill="#465c69">10</text>
+<text x="435" y="586" text-anchor="middle" font-size="12" fill="#465c69">11</text>
+<text x="29" y="177" text-anchor="middle" font-size="12" fill="#465c69">11</text>
+<text x="469" y="586" text-anchor="middle" font-size="12" fill="#465c69">12</text>
+<text x="29" y="143" text-anchor="middle" font-size="12" fill="#465c69">12</text>
+<text x="503" y="586" text-anchor="middle" font-size="12" fill="#465c69">13</text>
+<text x="29" y="109" text-anchor="middle" font-size="12" fill="#465c69">13</text>
+<text x="537" y="586" text-anchor="middle" font-size="12" fill="#465c69">14</text>
+<text x="29" y="75" text-anchor="middle" font-size="12" fill="#465c69">14</text>
+<rect x="44" y="496" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="61" cy="513" r="11" fill="#153448"/>
+<text x="61" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="547" r="11" fill="#153448"/>
+<text x="95" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="496" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="44" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="44" y="462" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="44" y="360" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="61" cy="377" r="11" fill="#153448"/>
+<text x="61" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="394" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="411" r="11" fill="#153448"/>
+<text x="95" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="360" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="44" y="394" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="44" y="326" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="44" y="258" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="61" cy="275" r="11" fill="#153448"/>
+<text x="61" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="224" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="241" r="11" fill="#153448"/>
+<text x="95" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="258" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="44" y="224" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="44" y="292" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="44" y="156" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="61" cy="173" r="11" fill="#153448"/>
+<text x="61" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="190" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="207" r="11" fill="#153448"/>
+<text x="95" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="156" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="112" y="190" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="44" y="190" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="44" y="88" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="61" cy="105" r="11" fill="#153448"/>
+<text x="61" y="109" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="122" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="139" r="11" fill="#153448"/>
+<text x="95" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="88" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="109" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="44" y="122" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="44" y="54" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="75" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="112" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="129" cy="479" r="11" fill="#153448"/>
+<text x="129" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="445" r="11" fill="#153448"/>
+<text x="95" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="44" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="61" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="112" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="112" y="292" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="129" cy="309" r="11" fill="#153448"/>
+<text x="129" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="78" y="326" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="95" cy="343" r="11" fill="#153448"/>
+<text x="95" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="78" y="292" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="95" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="112" y="326" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="112" y="258" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="112" y="156" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="129" cy="173" r="11" fill="#153448"/>
+<text x="129" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="146" y="190" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="163" cy="207" r="11" fill="#153448"/>
+<text x="163" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="146" y="156" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="180" y="190" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="112" y="122" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="146" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="163" cy="513" r="11" fill="#153448"/>
+<text x="163" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="112" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="129" cy="547" r="11" fill="#153448"/>
+<text x="129" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="112" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="146" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="146" y="462" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="146" y="394" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="163" cy="411" r="11" fill="#153448"/>
+<text x="163" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="112" y="360" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="129" cy="377" r="11" fill="#153448"/>
+<text x="129" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="112" y="394" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="146" y="360" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="146" y="428" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="146" y="326" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="163" cy="343" r="11" fill="#153448"/>
+<text x="163" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="180" y="360" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="197" cy="377" r="11" fill="#153448"/>
+<text x="197" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="180" y="326" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="214" y="360" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="231" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="146" y="292" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="180" y="496" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="197" cy="513" r="11" fill="#153448"/>
+<text x="197" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="214" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="231" cy="547" r="11" fill="#153448"/>
+<text x="231" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="214" y="496" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="231" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="248" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="265" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="180" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="180" y="428" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="197" cy="445" r="11" fill="#153448"/>
+<text x="197" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="214" y="462" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="231" cy="479" r="11" fill="#153448"/>
+<text x="231" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="214" y="428" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="231" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="180" y="462" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="180" y="394" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="180" y="258" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="197" cy="275" r="11" fill="#153448"/>
+<text x="197" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="146" y="224" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="163" cy="241" r="11" fill="#153448"/>
+<text x="163" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="146" y="258" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="163" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="112" y="224" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="129" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="180" y="292" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="214" y="326" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="231" cy="343" r="11" fill="#153448"/>
+<text x="231" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="248" y="360" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="265" cy="377" r="11" fill="#153448"/>
+<text x="265" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="248" y="326" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="265" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="282" y="360" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="299" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="214" y="292" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="231" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="248" y="496" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="265" cy="513" r="11" fill="#153448"/>
+<text x="265" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="282" y="462" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="299" cy="479" r="11" fill="#153448"/>
+<text x="299" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="282" y="496" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="299" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="316" y="462" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="333" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="248" y="462" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="265" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="248" y="258" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="265" cy="275" r="11" fill="#153448"/>
+<text x="265" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="214" y="224" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="231" cy="241" r="11" fill="#153448"/>
+<text x="231" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="214" y="258" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="231" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="180" y="224" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="197" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="248" y="292" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="265" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="282" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="299" cy="445" r="11" fill="#153448"/>
+<text x="299" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="248" y="394" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="265" cy="411" r="11" fill="#153448"/>
+<text x="265" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="248" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="265" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="214" y="394" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="231" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="282" y="394" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="299" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="282" y="326" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="299" cy="343" r="11" fill="#153448"/>
+<text x="299" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="316" y="360" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="333" cy="377" r="11" fill="#153448"/>
+<text x="333" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="316" y="326" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="333" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="350" y="360" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="367" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="282" y="292" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="299" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="316" y="428" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="333" cy="445" r="11" fill="#153448"/>
+<text x="333" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="350" y="394" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="367" cy="411" r="11" fill="#153448"/>
+<text x="367" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="350" y="428" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="367" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="384" y="394" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="401" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="316" y="394" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="333" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="350" y="496" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="367" cy="513" r="11" fill="#153448"/>
+<text x="367" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="316" y="530" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="333" cy="547" r="11" fill="#153448"/>
+<text x="333" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="316" y="496" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="333" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="282" y="530" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="299" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="350" y="530" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="367" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="384" y="496" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="401" cy="513" r="11" fill="#153448"/>
+<text x="401" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="418" y="530" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="435" cy="547" r="11" fill="#153448"/>
+<text x="435" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="418" y="496" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="435" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="452" y="530" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="469" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="384" y="530" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="401" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="418" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="435" cy="445" r="11" fill="#153448"/>
+<text x="435" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="384" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="401" cy="479" r="11" fill="#153448"/>
+<text x="401" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="384" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="401" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="350" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="367" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="418" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="435" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="452" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="469" cy="513" r="11" fill="#153448"/>
+<text x="469" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="486" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="503" cy="547" r="11" fill="#153448"/>
+<text x="503" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="486" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="503" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="520" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="537" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="452" y="462" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="469" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<path d="M44 530l0 -34 M112 530l0 34 M112 564l-34 0 M78 496l34 0 M112 496l0 34 M78 564l-34 0 M44 564l0 -34 M44 462l34 0 M78 462l0 34 M44 496l0 -34 M44 394l0 -34 M112 394l0 34 M112 428l-34 0 M78 360l34 0 M112 360l0 34 M78 428l-34 0 M44 428l0 -34 M44 326l34 0 M78 326l0 34 M44 360l0 -34 M44 292l0 -34 M78 224l34 0 M112 224l0 34 M112 258l0 34 M112 292l-34 0 M44 224l34 0 M44 258l0 -34 M78 292l0 34 M78 326l-34 0 M44 326l0 -34 M44 156l34 0 M44 190l0 -34 M112 224l-34 0 M78 156l34 0 M112 156l0 34 M112 190l34 0 M146 190l0 34 M146 224l-34 0 M78 224l-34 0 M44 224l0 -34 M44 122l0 -34 M112 122l0 34 M112 156l-34 0 M78 88l34 0 M112 88l0 34 M78 156l-34 0 M44 156l0 -34 M44 54l34 0 M78 54l0 34 M44 88l0 -34 M146 462l0 34 M146 496l-34 0 M78 428l34 0 M112 496l-34 0 M78 496l0 -34 M44 428l34 0 M78 462l-34 0 M44 462l0 -34 M112 428l34 0 M146 428l0 34 M146 292l0 34 M112 360l-34 0 M78 360l0 -34 M78 292l34 0 M78 326l0 -34 M146 326l0 34 M146 360l-34 0 M112 258l34 0 M146 258l0 34 M112 292l0 -34 M146 190l-34 0 M112 190l0 -34 M180 224l-34 0 M146 224l0 -34 M146 156l34 0 M180 156l0 34 M180 190l34 0 M214 190l0 34 M214 224l-34 0 M112 122l34 0 M146 122l0 34 M112 156l0 -34 M180 496l0 34 M146 564l-34 0 M112 564l0 -34 M112 496l34 0 M112 530l0 -34 M180 530l0 34 M180 564l-34 0 M146 462l34 0 M180 462l0 34 M146 496l0 -34 M180 394l0 34 M112 360l34 0 M112 394l0 -34 M146 428l-34 0 M112 428l0 -34 M146 360l34 0 M180 360l0 34 M180 428l0 34 M180 462l-34 0 M146 462l0 -34 M180 360l-34 0 M146 360l0 -34 M214 394l-34 0 M180 394l0 -34 M180 326l34 0 M214 326l0 34 M214 360l34 0 M248 360l0 34 M248 394l-34 0 M146 292l34 0 M180 292l0 34 M146 326l0 -34 M180 496l34 0 M180 530l0 -34 M248 564l-34 0 M214 496l34 0 M248 496l0 34 M248 530l34 0 M282 530l0 34 M282 564l-34 0 M214 564l-34 0 M180 564l0 -34 M180 462l0 -34 M248 462l0 34 M248 496l-34 0 M214 428l34 0 M248 428l0 34 M214 496l-34 0 M180 496l0 -34 M180 394l34 0 M214 394l0 34 M180 428l0 -34 M180 258l34 0 M214 258l0 34 M146 224l34 0 M180 224l0 34 M180 292l-34 0 M146 292l0 -34 M112 224l34 0 M146 258l-34 0 M112 258l0 -34 M214 292l0 34 M214 326l-34 0 M180 326l0 -34 M248 360l-34 0 M214 360l0 -34 M282 394l-34 0 M248 394l0 -34 M248 326l34 0 M282 326l0 34 M282 360l34 0 M316 360l0 34 M316 394l-34 0 M214 292l34 0 M248 292l0 34 M214 326l0 -34 M282 530l-34 0 M248 530l0 -34 M282 462l34 0 M316 496l0 34 M316 530l-34 0 M316 462l34 0 M350 462l0 34 M350 496l-34 0 M248 462l34 0 M248 496l0 -34 M248 258l34 0 M282 258l0 34 M214 224l34 0 M248 224l0 34 M248 292l-34 0 M214 292l0 -34 M180 224l34 0 M214 258l-34 0 M180 258l0 -34 M282 292l0 34 M282 326l-34 0 M248 326l0 -34 M316 428l0 34 M316 462l-34 0 M248 394l34 0 M282 462l-34 0 M248 462l0 -34 M214 394l34 0 M248 428l-34 0 M214 428l0 -34 M282 394l34 0 M316 394l0 34 M316 360l-34 0 M282 360l0 -34 M350 394l-34 0 M316 394l0 -34 M316 326l34 0 M350 326l0 34 M350 360l34 0 M384 360l0 34 M384 394l-34 0 M282 292l34 0 M316 292l0 34 M282 326l0 -34 M350 462l-34 0 M316 462l0 -34 M350 394l34 0 M384 428l0 34 M384 462l-34 0 M384 394l34 0 M418 394l0 34 M418 428l-34 0 M316 394l34 0 M316 428l0 -34 M350 496l34 0 M384 496l0 34 M350 564l-34 0 M316 496l34 0 M316 530l0 -34 M282 530l34 0 M316 564l-34 0 M282 564l0 -34 M384 530l0 34 M384 564l-34 0 M384 496l34 0 M384 530l0 -34 M452 564l-34 0 M418 496l34 0 M452 496l0 34 M452 530l34 0 M486 530l0 34 M486 564l-34 0 M418 564l-34 0 M384 564l0 -34 M418 428l34 0 M452 428l0 34 M418 496l-34 0 M384 428l34 0 M384 462l0 -34 M350 462l34 0 M384 496l-34 0 M350 496l0 -34 M452 462l0 34 M452 496l-34 0 M486 530l-34 0 M452 530l0 -34 M520 564l-34 0 M486 564l0 -34 M486 496l34 0 M520 496l0 34 M520 530l34 0 M554 530l0 34 M554 564l-34 0 M452 462l34 0 M486 462l0 34 M452 496l0 -34" fill="none" stroke="#233f4c" stroke-width="1.75"/>
+<text x="614" y="37" font-size="24" font-weight="600" fill="#173449">D<tspan dy="5" font-size="16">14</tspan></text>
+<text x="675" y="37" font-size="17" fill="#425e6d">21 × 5 = 105</text>
+<text x="631" y="586" text-anchor="middle" font-size="12" fill="#465c69">0</text>
+<text x="599" y="551" text-anchor="middle" font-size="12" fill="#465c69">0</text>
+<text x="665" y="586" text-anchor="middle" font-size="12" fill="#465c69">1</text>
+<text x="599" y="517" text-anchor="middle" font-size="12" fill="#465c69">1</text>
+<text x="699" y="586" text-anchor="middle" font-size="12" fill="#465c69">2</text>
+<text x="599" y="483" text-anchor="middle" font-size="12" fill="#465c69">2</text>
+<text x="733" y="586" text-anchor="middle" font-size="12" fill="#465c69">3</text>
+<text x="599" y="449" text-anchor="middle" font-size="12" fill="#465c69">3</text>
+<text x="767" y="586" text-anchor="middle" font-size="12" fill="#465c69">4</text>
+<text x="599" y="415" text-anchor="middle" font-size="12" fill="#465c69">4</text>
+<text x="801" y="586" text-anchor="middle" font-size="12" fill="#465c69">5</text>
+<text x="599" y="381" text-anchor="middle" font-size="12" fill="#465c69">5</text>
+<text x="835" y="586" text-anchor="middle" font-size="12" fill="#465c69">6</text>
+<text x="599" y="347" text-anchor="middle" font-size="12" fill="#465c69">6</text>
+<text x="869" y="586" text-anchor="middle" font-size="12" fill="#465c69">7</text>
+<text x="599" y="313" text-anchor="middle" font-size="12" fill="#465c69">7</text>
+<text x="903" y="586" text-anchor="middle" font-size="12" fill="#465c69">8</text>
+<text x="599" y="279" text-anchor="middle" font-size="12" fill="#465c69">8</text>
+<text x="937" y="586" text-anchor="middle" font-size="12" fill="#465c69">9</text>
+<text x="599" y="245" text-anchor="middle" font-size="12" fill="#465c69">9</text>
+<text x="971" y="586" text-anchor="middle" font-size="12" fill="#465c69">10</text>
+<text x="599" y="211" text-anchor="middle" font-size="12" fill="#465c69">10</text>
+<text x="1005" y="586" text-anchor="middle" font-size="12" fill="#465c69">11</text>
+<text x="599" y="177" text-anchor="middle" font-size="12" fill="#465c69">11</text>
+<text x="1039" y="586" text-anchor="middle" font-size="12" fill="#465c69">12</text>
+<text x="599" y="143" text-anchor="middle" font-size="12" fill="#465c69">12</text>
+<text x="1073" y="586" text-anchor="middle" font-size="12" fill="#465c69">13</text>
+<text x="599" y="109" text-anchor="middle" font-size="12" fill="#465c69">13</text>
+<rect x="614" y="462" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="631" cy="479" r="11" fill="#153448"/>
+<text x="631" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="648" y="428" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="665" cy="445" r="11" fill="#153448"/>
+<text x="665" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="648" y="462" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="614" y="428" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="614" y="496" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="614" y="360" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="631" cy="377" r="11" fill="#153448"/>
+<text x="631" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="648" y="394" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="665" cy="411" r="11" fill="#153448"/>
+<text x="665" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="648" y="360" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="614" y="394" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="614" y="326" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="614" y="224" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="631" cy="241" r="11" fill="#153448"/>
+<text x="631" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="648" y="190" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="665" cy="207" r="11" fill="#153448"/>
+<text x="665" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="648" y="224" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="614" y="190" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="614" y="258" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="614" y="122" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="631" cy="139" r="11" fill="#153448"/>
+<text x="631" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="648" y="156" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="665" cy="173" r="11" fill="#153448"/>
+<text x="665" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="648" y="122" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="143" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="614" y="156" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="614" y="88" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="109" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="682" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="699" cy="513" r="11" fill="#153448"/>
+<text x="699" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="648" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="665" cy="547" r="11" fill="#153448"/>
+<text x="665" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="648" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="614" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="682" y="462" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="682" y="326" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="699" cy="343" r="11" fill="#153448"/>
+<text x="699" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="648" y="292" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="665" cy="309" r="11" fill="#153448"/>
+<text x="665" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="648" y="326" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="614" y="292" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="631" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="682" y="360" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="682" y="190" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="699" cy="207" r="11" fill="#153448"/>
+<text x="699" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="716" y="224" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="733" cy="241" r="11" fill="#153448"/>
+<text x="733" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="716" y="190" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="733" y="211" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="682" y="224" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="682" y="156" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="177" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="716" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="733" cy="445" r="11" fill="#153448"/>
+<text x="733" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="682" y="394" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="699" cy="411" r="11" fill="#153448"/>
+<text x="699" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="682" y="428" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="716" y="394" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="733" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="716" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="733" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="716" y="292" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="733" cy="309" r="11" fill="#153448"/>
+<text x="733" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="682" y="258" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="699" cy="275" r="11" fill="#153448"/>
+<text x="699" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="682" y="292" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="648" y="258" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="665" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="716" y="258" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="733" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="750" y="496" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="767" cy="513" r="11" fill="#153448"/>
+<text x="767" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="716" y="530" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<circle cx="733" cy="547" r="11" fill="#153448"/>
+<text x="733" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="716" y="496" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="733" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="682" y="530" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="699" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="750" y="462" width="34" height="34" fill="#bbd98e" stroke="#fff" stroke-width="0.7"/>
+<text x="767" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="750" y="326" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="767" cy="343" r="11" fill="#153448"/>
+<text x="767" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="716" y="360" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="733" cy="377" r="11" fill="#153448"/>
+<text x="733" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="716" y="326" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="733" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="750" y="360" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="767" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="750" y="292" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="767" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="750" y="258" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="767" cy="275" r="11" fill="#153448"/>
+<text x="767" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="784" y="292" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="801" cy="309" r="11" fill="#153448"/>
+<text x="801" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="784" y="258" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="801" y="279" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="818" y="292" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="835" y="313" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="750" y="224" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="767" y="245" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="784" y="428" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="801" cy="445" r="11" fill="#153448"/>
+<text x="801" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="750" y="394" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="767" cy="411" r="11" fill="#153448"/>
+<text x="767" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="750" y="428" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="767" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="784" y="394" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="801" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="784" y="462" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="801" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="818" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="835" cy="513" r="11" fill="#153448"/>
+<text x="835" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="784" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="801" cy="547" r="11" fill="#153448"/>
+<text x="801" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="784" y="496" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="801" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="750" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="767" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="818" y="530" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="835" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="818" y="360" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="835" cy="377" r="11" fill="#153448"/>
+<text x="835" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="784" y="326" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<circle cx="801" cy="343" r="11" fill="#153448"/>
+<text x="801" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="784" y="360" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="801" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="818" y="326" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="835" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="818" y="394" width="34" height="34" fill="#ceb0df" stroke="#fff" stroke-width="0.7"/>
+<text x="835" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="852" y="428" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="869" cy="445" r="11" fill="#153448"/>
+<text x="869" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="818" y="462" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="835" cy="479" r="11" fill="#153448"/>
+<text x="835" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="818" y="428" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="835" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="852" y="462" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="869" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="852" y="394" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="869" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="852" y="360" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="869" cy="377" r="11" fill="#153448"/>
+<text x="869" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="886" y="394" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="903" cy="411" r="11" fill="#153448"/>
+<text x="903" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="886" y="360" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="903" y="381" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="920" y="394" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="937" y="415" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="852" y="326" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="869" y="347" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="886" y="496" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="903" cy="513" r="11" fill="#153448"/>
+<text x="903" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="852" y="530" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<circle cx="869" cy="547" r="11" fill="#153448"/>
+<text x="869" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="852" y="496" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="869" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="886" y="530" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="903" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="886" y="462" width="34" height="34" fill="#87cfba" stroke="#fff" stroke-width="0.7"/>
+<text x="903" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="920" y="496" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="937" cy="513" r="11" fill="#153448"/>
+<text x="937" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="954" y="530" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<circle cx="971" cy="547" r="11" fill="#153448"/>
+<text x="971" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="954" y="496" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="971" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="988" y="530" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="1005" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="920" y="530" width="34" height="34" fill="#f4bd73" stroke="#fff" stroke-width="0.7"/>
+<text x="937" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="954" y="462" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="971" cy="479" r="11" fill="#153448"/>
+<text x="971" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="920" y="428" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<circle cx="937" cy="445" r="11" fill="#153448"/>
+<text x="937" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="920" y="462" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="937" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="886" y="428" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="903" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="954" y="428" width="34" height="34" fill="#a6bbeb" stroke="#fff" stroke-width="0.7"/>
+<text x="971" y="449" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<rect x="988" y="496" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="1005" cy="513" r="11" fill="#153448"/>
+<text x="1005" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">p</text>
+<rect x="1022" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<circle cx="1039" cy="547" r="11" fill="#153448"/>
+<text x="1039" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">q</text>
+<rect x="1022" y="496" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="1039" y="517" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">W</text>
+<rect x="1056" y="530" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="1073" y="551" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">X</text>
+<rect x="988" y="462" width="34" height="34" fill="#e99e98" stroke="#fff" stroke-width="0.7"/>
+<text x="1005" y="483" text-anchor="middle" font-size="14" font-weight="600" fill="#173449">Y</text>
+<path d="M614 496l0 -34 M648 428l34 0 M682 428l0 34 M682 462l0 34 M682 496l-34 0 M614 428l34 0 M614 462l0 -34 M648 496l0 34 M648 530l-34 0 M614 530l0 -34 M614 394l0 -34 M682 394l0 34 M682 428l-34 0 M648 360l34 0 M682 360l0 34 M648 428l-34 0 M614 428l0 -34 M614 326l34 0 M648 326l0 34 M614 360l0 -34 M614 258l0 -34 M648 190l34 0 M682 190l0 34 M682 224l0 34 M682 258l-34 0 M614 190l34 0 M614 224l0 -34 M648 258l0 34 M648 292l-34 0 M614 292l0 -34 M614 156l0 -34 M682 156l0 34 M682 190l-34 0 M648 122l34 0 M682 122l0 34 M648 190l-34 0 M614 190l0 -34 M614 88l34 0 M648 88l0 34 M614 122l0 -34 M716 496l0 34 M716 530l-34 0 M682 530l0 34 M682 564l-34 0 M648 496l34 0 M648 530l0 -34 M614 530l34 0 M648 564l-34 0 M614 564l0 -34 M682 462l34 0 M716 462l0 34 M682 496l0 -34 M682 326l34 0 M716 326l0 34 M648 292l34 0 M682 292l0 34 M682 360l-34 0 M648 360l0 -34 M614 292l34 0 M648 326l-34 0 M614 326l0 -34 M716 360l0 34 M716 394l-34 0 M682 394l0 -34 M682 224l0 -34 M750 224l0 34 M750 258l-34 0 M716 190l34 0 M750 190l0 34 M716 258l-34 0 M682 258l0 -34 M682 156l34 0 M716 156l0 34 M682 190l0 -34 M750 428l0 34 M682 394l34 0 M682 428l0 -34 M716 462l-34 0 M682 462l0 -34 M716 394l34 0 M750 394l0 34 M750 462l0 34 M750 496l-34 0 M716 496l0 -34 M750 292l0 34 M750 326l-34 0 M682 258l34 0 M716 326l-34 0 M682 326l0 -34 M648 258l34 0 M682 292l-34 0 M648 292l0 -34 M716 258l34 0 M750 258l0 34 M784 496l0 34 M784 530l-34 0 M750 530l0 34 M750 564l-34 0 M716 496l34 0 M716 530l0 -34 M682 530l34 0 M716 564l-34 0 M682 564l0 -34 M750 462l34 0 M784 462l0 34 M750 496l0 -34 M784 326l0 34 M750 394l-34 0 M716 394l0 -34 M716 326l34 0 M716 360l0 -34 M784 360l0 34 M784 394l-34 0 M750 292l34 0 M784 292l0 34 M750 326l0 -34 M784 292l-34 0 M750 292l0 -34 M818 326l-34 0 M784 326l0 -34 M784 258l34 0 M818 258l0 34 M818 292l34 0 M852 292l0 34 M852 326l-34 0 M750 224l34 0 M784 224l0 34 M750 258l0 -34 M818 428l0 34 M750 394l34 0 M750 428l0 -34 M784 462l-34 0 M750 462l0 -34 M784 394l34 0 M818 394l0 34 M818 462l0 34 M818 496l-34 0 M784 496l0 -34 M818 496l34 0 M852 496l0 34 M818 564l-34 0 M784 496l34 0 M784 530l0 -34 M750 530l34 0 M784 564l-34 0 M750 564l0 -34 M852 530l0 34 M852 564l-34 0 M852 360l0 34 M784 326l34 0 M784 360l0 -34 M818 394l-34 0 M784 394l0 -34 M818 326l34 0 M852 326l0 34 M852 394l0 34 M852 428l-34 0 M818 428l0 -34 M886 428l0 34 M852 496l-34 0 M818 496l0 -34 M818 428l34 0 M818 462l0 -34 M886 462l0 34 M886 496l-34 0 M852 394l34 0 M886 394l0 34 M852 428l0 -34 M886 394l-34 0 M852 394l0 -34 M920 428l-34 0 M886 428l0 -34 M886 360l34 0 M920 360l0 34 M920 394l34 0 M954 394l0 34 M954 428l-34 0 M852 326l34 0 M886 326l0 34 M852 360l0 -34 M920 496l0 34 M886 564l-34 0 M852 564l0 -34 M852 496l34 0 M852 530l0 -34 M920 530l0 34 M920 564l-34 0 M886 462l34 0 M920 462l0 34 M886 496l0 -34 M920 496l34 0 M920 530l0 -34 M988 564l-34 0 M954 496l34 0 M988 496l0 34 M988 530l34 0 M1022 530l0 34 M1022 564l-34 0 M954 564l-34 0 M920 564l0 -34 M988 462l0 34 M988 496l-34 0 M920 428l34 0 M954 496l-34 0 M920 496l0 -34 M886 428l34 0 M920 462l-34 0 M886 462l0 -34 M954 428l34 0 M988 428l0 34 M1022 530l-34 0 M988 530l0 -34 M1056 564l-34 0 M1022 564l0 -34 M1022 496l34 0 M1056 496l0 34 M1056 530l34 0 M1090 530l0 34 M1090 564l-34 0 M988 462l34 0 M1022 462l0 34 M988 496l0 -34" fill="none" stroke="#233f4c" stroke-width="1.75"/>
+</svg>

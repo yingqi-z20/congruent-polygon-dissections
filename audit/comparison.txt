@@ -1,0 +1,5 @@
+Local distinct nonempty files and source windows: 318 29606
+dtq 205 files, 0 identical, 13106 windows, 0 shared
+4454 24 files, 0 identical, 1043 windows, 0 shared
+kermanx 172 files, 0 identical, 14799 windows, 0 shared
+kuyanov 933 files, 0 identical, 510 windows, 0 shared
