@@ -13,7 +13,9 @@
 #include <functional>
 using namespace std;
 inline void ck(bool t){if(!t)throw logic_error("inconsistent");}
-using I=int64_t;
+// The textual replay format uses %lld on both Darwin and Linux.
+using I=long long;
+static_assert(sizeof(I)==8);
 struct Local{
    using Pos=pair<int,int>;
    map<Pos,int> id;

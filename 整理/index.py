@@ -12,7 +12,7 @@ from 复核 import index
 # 2026-12-27 项目首版列出的六个实例，README.md Git blob
 # a19fa8f4bf60c629d72e9888b6987e3edadfb61f。论坛另提到 (15,25)。
 snapshot = {(10,14),(12,14),(9,24),(10,24),(15,40),(21,56)}
-seven = (7,5)
+seven, eleven, thirteen = (7,5), (11,5), (13,5)
 original = {"yes":"已有构造","special":"已有特别构造","no":"已有反证","unknown":"未定","extra":"表外"}
 columns = ("边数 n","份数 k","起始表","项目状态","首版及论坛记录","已得结果","待核对或未解决处","入口","补充文件","复算命令")
 
@@ -34,7 +34,8 @@ def catalogue():
     assert snapshot<=proofs.keys()
     partial = notes()
     assert not (proofs.keys()&partial.keys())
-    assert base[seven]=="unknown" and seven not in proofs and seven not in partial
+    for key in (seven,eleven,thirteen):
+        assert base[key]=="unknown" and key not in proofs and key not in partial
     for pair in sorted(set(base) | set(proofs) | set(partial)):
         n,k = pair
         old = base.get(pair,"extra")
@@ -59,11 +60,23 @@ def catalogue():
                 src.extend(place+"/"+name for name in item["checks"].split())
             command = f"python3 -B 复核.py {n},{k}"
         elif pair==seven:
+            status = "Lean 已证明不可分"
+            note = "Lean 已证明 Hepta.not_five，允许整份翻面、不连通和孔洞。"
+            gap = "单题工程核验了全部 22 个角带。适用范围和复核方法见新版 PDF 第 3、18 至 20 页。"
+            src = ["output/pdf/正七边形全等五分不可行的形式化证明.pdf","heptagon5/README.md","heptagon5/formal/Hepta/DualAll.lean","heptagon5/formal/GoalCheck.lean","heptagon5/核验记录.md","output/pdf/正七边形全等五分的证明详解.pdf"]
+            command = "cd heptagon5/formal && export LEAN_NUM_THREADS=1 && lake exe cache get && lake build Hepta && lake env lean GoalCheck.lean && lake env lean Audit.lean"
+        elif pair==eleven:
             status = "不可能性证明稿"
-            note = "反例必须有对称伙伴。手稿分别排除旋转与反射两支。"
-            gap = "待独立审阅共同归约、秩界、两分支衔接及计算。"
-            src = ["oddsmall/分支总表.md","seven/证明.md","oddsmall/README.md"]
-            command = "python3 -B seven/verify.py && python3 -B oddsmall/replay.py"
+            note = "手稿分别排除旋转伙伴和反射伙伴的各类放置。正中心末两组共 1,548 条角域记录，零未决。"
+            gap = "待独立审阅共同归约、引用的角度分类、轨道递推及整数区间检验。"
+            src = ["output/pdf/正十一边形的全等五分.pdf","five/十一边形.md","复核记录/十一边形/README.md","five/review/严谨复核.md","five/positive/证明.md","five/positive/logs/trace.tsv","five/replay11.py"]
+            command = "python3 -B five/replay11.py --jobs 2 --out /tmp/undecagon-full"
+        elif pair==thirteen:
+            status = "不可能性证明稿"
+            note = "手稿主张正十三边形不能全等五分。允许反射、不连通及孔洞。等差角的 1,120 个角带和混合非等差角的 188 个顶点集合均无未决。"
+            gap = "计算机辅助证明稿，仍需独立审阅共同归约、方向判据、整数步引理与连续参数检验。"
+            src = ["output/pdf/正十三边形的全等五分.pdf","five/十三边形.md","复核记录/十三边形/README.md","five/thirteen/复核说明.md","five/thirteen/等差角.md","five/thirteen/混合型.md","five/thirteen/整数步.md","five/thirteen/计算说明.md","five/replay13.py"]
+            command = "python3 -B five/replay13.py --jobs 8 --out /tmp/p13-full"
         elif old in ("yes","special","no"):
             assert pair not in partial
             status = "沿用起始表"
@@ -87,6 +100,13 @@ def catalogue():
                 note = "已有非平方份数的对称伙伴必要条件。"
                 src = ["triangle_more/result/partners.md"]
             gap = "本次没有该格的一般解答。"
+        if n==12 and k in (15,21,27):
+            note = "外部已有可分性证明稿。详见 baseline/README.md 的欧拉函数条件。"
+            gap = "本项目未独立复核该外部证明，保留在本地待解清单。"
+            src = ["baseline/README.md"]
+        if old in ("yes","special") and ((n%4==2 and 2*k==3*n) or (n%6==0 and 3*k==5*n)):
+            note = "沿用起始表的已知结果。另附整份放置、坐标导出和离线交互图。"
+            src += ["concrete/sector_examples/README.md","concrete/sector_examples/index.html"]
         assert all((root/x).exists() for x in src), (pair,src)
         row = [n,k,original[old],status,pub,note,gap,src[0] if src else ""," | ".join(src[1:]),command]
         yield row
@@ -102,8 +122,8 @@ def save_csv(name,data):
 def proof_table(data):
     main = ['# 具体题目的证明目录', '',
             '每份为有限个非退化闭多边形的并，允许不连通、孔洞和反射。标注“保向”时只需旋转和平移。标注“可反射”时，没有断言反射必需。', '',
-            '证据分为完整坐标、带精确有限证书的存在性证明稿、不可能性证明稿。所有统计只相对于[起始题表](baseline/README.md)，论证尚待独立审阅。', '',
-            '“已列”指[项目首版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c)收录的六个实例。“提及”指[论坛](https://chaoli.club/index.php/12478)介绍本项目时还点名了该题。空格表示未按这两种情形标记。']
+            '证据分为完整坐标、带精确有限证书的存在性证明稿、Lean 形式化反证和计算机辅助反证稿。所有统计只相对于[起始题表](baseline/README.md)，论证尚待独立审阅。', '',
+            '“已列”指[项目首版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c)收录的六例。“提及”指[论坛](https://chaoli.club/index.php/12478)介绍本项目时还点名了该题。空格表示未按这两种情形标记。']
     for extra in (False,True):
         main.extend(['','## 表外的存在性证明稿' if extra else '## 表内的构造与存在性证明稿','','| 边数 | 份数 | 证据 | 运动 | 首版及论坛记录 | 文件 |','|---:|---:|---|---|---|---|'])
         for n,k,old,status,pub,note,gap,path,others,cmd in data:
@@ -116,9 +136,12 @@ def proof_table(data):
             for f in others.split(" | "):
                 links.append(f"[{names[Path(f).name]}]({f})")
             main.append(f"| {n} | {k} | {status} | {motion} | {tag} | {' · '.join(links)} |")
-    main.extend(['','## 表内的不可能性证明稿','',
-         '正七边形五等分的[分支总表](oddsmall/分支总表.md)列出共同归约、[旋转分支](seven/证明.md)和[反射分支](oddsmall/README.md)的依赖。请特别审阅端点矩阵秩下界、有限阶到大阶的衔接、局部约束和区间误差。', '',
-         '## 复算及适用范围','',
+    main.extend(['','## 表内的五等分反证','',
+         '正七边形五等分已有无条件的 Lean 证明，见[图文版](output/pdf/正七边形全等五分不可行的形式化证明.pdf)、[总定理](heptagon5/formal/Hepta/DualAll.lean)与[核验说明](heptagon5/核验记录.md)。早期[分支总表](oddsmall/分支总表.md)列出旧稿中[旋转分支](seven/证明.md)和[反射分支](oddsmall/README.md)的依赖。', '',
+         '正十一边形五等分见[合编本](output/pdf/正十一边形的全等五分.pdf)、[定理 40](five/十一边形.md)和[复核记录](复核记录/十一边形/README.md)。[正中心末两组](five/positive/证明.md)给出最后的投影界、轨道递推与边界点检验，附[逐行核验表](five/positive/logs/trace.tsv)和[全链复算程序](five/replay11.py)。', '',
+         '正十三边形五等分见[合编本](output/pdf/正十三边形的全等五分.pdf)、[定理 41](five/十三边形.md)、[复核说明](five/thirteen/复核说明.md)和[重算记录](复核记录/十三边形/README.md)。本次补全[等差角的方向检验](five/thirteen/等差角.md)和[混合非等差型](five/thirteen/混合型.md)的全部分组，附[全链复算程序](five/replay13.py)。', '',
+         '另附[12 个扇区实例](concrete/sector_examples/README.md)，可导出全部坐标。它们与上表 30 项分列。','',
+         '## 复算及适用范围' ,'',
          '在项目根目录运行 <code>python3 -B 复核.py 9,21 10,14</code> 重算两例。去掉实例参数会运行全部 30 组正面证书。不要关闭 Python 断言。每个权重证书仍要结合主文和[共同引理](families/README.md)阅读。','',
          '返回[项目导读](README.md)，或查看[未解问题](未解问题.md)。',''])
     (root/"证明目录.md").write_text("\n".join(main),encoding="utf-8")
@@ -126,9 +149,11 @@ def proof_table(data):
 
 def open_table(data):
     main = ["# 未解问题与续研入口","",
-        "按 **边数 n、份数 k** 找题。表内先看下方有专项材料的 32 题，再看全量清单。表外另有正六边形 37 份的条件构造。仅凭候选失败、特定模型排除或搜索提前终止，都无法判定原题无解。","",
-        "按本轮证明稿暂时归类，起始表未定的 542 格中，28 格有正面论证，1 格有不可能性证明稿，余 513 格。若希望把仍需审查的反证一起列入讨论，另看[正七边形五等分](oddsmall/分支总表.md)。","",
-        "[表内 513 格 CSV](待解.csv) · [全表和表外记录](题表.csv) · [具体证明目录](证明目录.md) · [项目导读](README.md)","",
+        "按 **边数 n、份数 k** 找题。表内先看下方有专项材料的 30 题，再看全量清单。表外另有正六边形 37 份的条件构造。仅凭候选失败、特定模型排除或搜索提前终止，都无法判定原题无解。","",
+        "按本轮证明稿暂时归类，起始表未定的 542 格中，28 格有正面论证，1 格有 Lean 反证，2 格有计算机辅助反证稿，余 511 格。[正七边形五等分](output/pdf/正七边形全等五分不可行的形式化证明.pdf)已由 Lean 核验，[正十一边形五等分](five/十一边形.md)和[正十三边形五等分](five/十三边形.md)有计算机辅助证明稿，尚待独立审阅。","",
+        "[表内 511 格 CSV](待解.csv) · [全表和表外记录](题表.csv) · [具体证明目录](证明目录.md) · [项目导读](README.md)","",
+        "**外部更新。** 此处统计本项目的工作进度。正十二边形 15、21、27 等分已有[外部证明稿](baseline/README.md)，暂未在本项目核验。","",
+        "**[yingqi-z20 的猜想](CONJECTURE.md)**　对每个素数 $p>5$，正 $p$ 边形都不能全等五分。一般情形仍开放。表内尚余 $p=17,19,23,29$ 四个素数边数，均只有部分分支的排除。","",
         "## 有专项材料的题目","",
         "主文和补充材料都用项目相对路径。零一分割指每个位置或每条边只能选或不选。有符号解、近似解与正实流各自的作用见[一般引理导读](families/README.md)。","",
         "| (n,k) | 进展 | 尚缺 | 入口 |","|---|---|---|---|"]
@@ -159,8 +184,10 @@ def open_table(data):
 if __name__=="__main__":
     data = list(catalogue())
     open_rows = [r for r in data if r[3].startswith("未解") and r[2]=="未定"]
-    assert len(open_rows)==513 and len(data)==843
-    assert sum(1 for r in open_rows if r[3]=='未解有记录')==32
+    assert len(open_rows)==511 and len(data)==843
+    assert sum(1 for r in open_rows if r[3]=='未解有记录')==30
+    assert {(r[0],r[1]) for r in data if r[3]=='不可能性证明稿'}=={eleven,thirteen}
+    assert [(r[0],r[1]) for r in data if r[3]=='Lean 已证明不可分']==[seven]
     save_csv("题表.csv",data)
     save_csv("待解.csv",open_rows)
     proof_table(data)

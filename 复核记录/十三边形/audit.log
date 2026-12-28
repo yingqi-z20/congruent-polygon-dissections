@@ -1,0 +1,56 @@
+level 0 records 0 calls 30
+checked 0 remaining 17225 elapsed 6.61
+level 1 records 17225 calls 1164
+progress 1 400 / 1164 40
+progress 1 800 / 1164 64
+checked 1 remaining 2788 elapsed 133.01
+level 2 records 7070 calls 1784
+progress 2 400 / 1784 194
+progress 2 800 / 1784 277
+progress 2 1200 / 1784 309
+progress 2 1600 / 1784 321
+checked 2 remaining 2371 elapsed 323.15
+level 3 records 2371 calls 1192
+progress 3 400 / 1192 370
+progress 3 800 / 1192 436
+checked 3 remaining 1424 elapsed 497.72
+level 4 records 1424 calls 715
+progress 4 400 / 715 551
+checked 4 remaining 683 elapsed 590.46
+level 5 records 683 calls 683
+progress 5 400 / 683 687
+checked 5 remaining 44 elapsed 2451.58
+level 6 records 44 calls 44
+checked 6 remaining 35 elapsed 2473.35
+level 7 records 35 calls 5
+checked 7 remaining 0 elapsed 2474.29
+Paired.graphs 15085
+Paired.queries 235791529
+Paired.failed 156895821
+Paired.X 94759436
+Paired.strip 0
+Paired.folded 13593808
+Paired.spatial 156402045
+Paired.preliminary 493776
+Paired.conflict 0
+Paired.joint 0
+Paired.restarts 734124
+Paired.nodes 3322897192
+Paired.peak 28877001
+AngleAudit.clips 157197
+AngleAudit.retained 222378
+AngleAudit.crossings 275607
+AngleAudit.lines 55423
+AngleAudit.points 3024
+AngleAudit.drops 49149
+AngleAudit.dropLine 46249
+AngleAudit.dropPoint 2900
+AngleAudit.values 280665899
+AngleAudit.quotients 17277
+AngleAudit.conflicts 0
+Farkas.empty 160942
+Farkas.ranges 18523373284
+Farkas.strictLow 7517687904
+Farkas.retry 456159193
+Farkas.tried 39662207253
+verified groups 30 chains 188 stages 8 open 0

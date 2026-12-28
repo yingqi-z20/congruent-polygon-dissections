@@ -1,0 +1,4 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+2026-12-28T10:45:52+00:00 begin Hepta.DualAll
+2026-12-28T10:45:55+00:00 end Hepta.DualAll seconds 2.74 exit 0
+2026-12-28T10:45:55+00:00 successful 1

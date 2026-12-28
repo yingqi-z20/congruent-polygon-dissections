@@ -1,0 +1,16 @@
+n=7 v=[0,1]/16  boxes=7902  unresolved=0  proofs=39  excluded= 5145 0 541 2216 0
+n=7 v=[1,2]/16  boxes=18426  unresolved=0  proofs=53  excluded= 11614 0 2131 4518 163
+n=7 v=[2,3]/16  boxes=25260  unresolved=0  proofs=42  excluded= 14729 0 3990 4357 2184
+n=7 v=[3,4]/16  boxes=26639  unresolved=0  proofs=66  excluded= 18954 0 3432 4253 0
+n=7 v=[4,5]/16  boxes=13840  unresolved=0  proofs=44  excluded= 11277 0 1412 1151 0
+n=7 v=[5,6]/16  boxes=13077  unresolved=0  proofs=28  excluded= 12082 0 910 85 0
+n=7 v=[6,7]/16  boxes=13302  unresolved=0  proofs=23  excluded= 11203 0 1785 314 0
+n=7 v=[7,8]/16  boxes=13791  unresolved=0  proofs=27  excluded= 11624 0 1634 406 127
+n=7 v=[8,9]/16  boxes=25977  unresolved=0  proofs=71  excluded= 18840 0 5750 1280 107
+n=7 v=[9,10]/16  boxes=27547  unresolved=0  proofs=52  excluded= 23405 0 2972 1170 0
+n=7 v=[10,11]/16  boxes=14580  unresolved=0  proofs=29  excluded= 13203 0 1158 219 0
+n=7 v=[11,12]/16  boxes=15420  unresolved=0  proofs=37  excluded= 12282 0 3070 68 0
+n=7 v=[12,13]/16  boxes=52008  unresolved=0  proofs=78  excluded= 44680 0 4104 2717 507
+n=7 v=[13,14]/16  boxes=74947  unresolved=0  proofs=116  excluded= 58807 0 11139 4314 687
+n=7 v=[14,15]/16  boxes=53879  unresolved=0  proofs=136  excluded= 31803 0 5960 14239 1877
+n=7 v=[15,16]/16  boxes=44253  unresolved=0  proofs=112  excluded= 27978 0 2646 9905 3724

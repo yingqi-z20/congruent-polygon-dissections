@@ -1,0 +1,7 @@
+'Hepta.Offset.Dual.ReviewInputs.endpoint_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewInputs.original_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewInputs.changed_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewInputs.original_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewInputs.changed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewInputs.test_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewInputs.original_closes' depends on axioms: [propext, Classical.choice, Quot.sound]

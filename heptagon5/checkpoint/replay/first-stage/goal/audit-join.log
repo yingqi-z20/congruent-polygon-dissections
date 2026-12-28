@@ -1,0 +1,55 @@
+Mon Dec 28 11:13:27 UTC 2026
+f26f78a4c446aa24f575f51354cf52e2cc30f0cdc4676dc21cd5216ca975d357  ../goal/JoinAudit.lean
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Recovered Hepta.not_five after unfolding Hepta.Offset.Dual.all_closed and substituting 23 arguments
+Implication depends on 18933 declarations without the argument theorems
+Axioms #[propext, Classical.choice, Quot.sound]
+Fresh kernel replay of the abstracted implication succeeded
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.not_five_of_dual from Hepta.OffGoal with Hepta including 275900 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S0.done from Hepta.Dual00Join with Hepta including 46726 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S1.done from Hepta.Dual01Join with Hepta including 46949 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S2.done from Hepta.Dual02Join with Hepta including 51111 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S3.done from Hepta.Dual03Join with Hepta including 54040 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S4.done from Hepta.Dual04Join with Hepta including 52853 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S5.done from Hepta.Dual05Join with Hepta including 46216 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S6.done from Hepta.Dual06Join with Hepta including 45623 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S7.done from Hepta.Dual07Join with Hepta including 45923 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S8.done from Hepta.Dual08Join with Hepta including 46427 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S9.done from Hepta.Dual09Join with Hepta including 55978 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S10.done from Hepta.Dual10Join with Hepta including 50142 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S11.done from Hepta.Dual11Join with Hepta including 49137 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S12.done from Hepta.Dual12Join with Hepta including 53594 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S13.done from Hepta.Dual13Join with Hepta including 47637 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S14.done from Hepta.Dual14Join with Hepta including 46152 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S15.done from Hepta.Dual15Join with Hepta including 55699 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S16.done from Hepta.Dual16Join with Hepta including 53364 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S17.done from Hepta.Dual17Join with Hepta including 53309 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S18.done from Hepta.Dual18Join with Hepta including 59154 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S19.done from Hepta.Dual19Join with Hepta including 57006 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S20.done from Hepta.Dual20Join with Hepta including 47252 declarations
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Matched Hepta.Offset.Dual.S21.done from Hepta.Dual21Join with Hepta including 51384 declarations
+Mon Dec 28 11:19:34 UTC 2026

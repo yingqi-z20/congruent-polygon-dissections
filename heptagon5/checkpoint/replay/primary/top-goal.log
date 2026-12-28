@@ -1,0 +1,5 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Hepta.not_five : ¬Hepta.Five 7
+theorem Hepta.not_five : ¬Hepta.Five 7 :=
+Hepta.not_five_of_dual Hepta.Offset.Dual.all_closed
+'Hepta.not_five' depends on axioms: [propext, Classical.choice, Quot.sound]

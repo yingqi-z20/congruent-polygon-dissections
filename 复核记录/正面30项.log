@@ -1,0 +1,197 @@
+(9, 21) 有限证书 基线未定 concrete/9-21
+OK 348028 chambers, 4686896 positive entries, 20811 to 201258538 over 201326592 , all target endpoint differences vanish.
+OK 78 descent triangles, two layer transfers and a generating step.
+(9, 24) 有限证书 基线未定 odd8/nine24
+严格实流已核验 10522 个源胞腔 121703 个正系数
+剩余端点 {(1, (0, 0, 0, 0, -18, 0)): -24576, (1, (0, 0, 0, 0, 0, -18)): 24576, (1, (0, 0, 0, 0, 0, 36)): -24576, (1, (0, 0, 0, 0, 36, 0)): 24576}
+中心换层和小位移已核验
+全部 30 个下降区域已核验
+(9, 30) 有限证书 基线未定 concrete/9-30
+OK 74602 chambers, 1358916 positive entries, 303 to 497479 over 786432 , all target endpoint differences vanish.
+OK 20 descent triangles, layer switch and unit step.
+(10, 14) 原型坐标 基线未定 concrete/10-14
+OK. 10 sides, 14 congruent copies, 795 simple polygons, 2629 vertices per copy.
+Twice the area of one copy divided by sin(pi/5) is (280, -140) in the basis (1,f).
+All directional endpoint counts cancelled.
+(10, 24) 有限证书 基线未定 concrete/10-24
+Grid 0 has 339 levels per normal.
+Grid 1 has 181 levels per normal.
+Source cells 44216
+Positive coefficients 754421 bounds 86 733174 denominator 786432
+Nonzero boundary records 0
+Strict rational flow verified.
+Local motions verified.
+Inward paths verified on 100 triangles, maximum 6 edges.
+(12, 14) 原型坐标 基线未定 concrete/12-14
+OK. 12 sides, 14 congruent copies, 627 simple polygons, 2274 vertices per copy.
+Twice the area of one copy is 6048 + (-3024) sqrt(3).
+All directional endpoint counts cancelled.
+(14, 18) 有限证书 基线未定 odd8/fourteen18
+源层 0 室数 32009 累计正项 104885
+源层 1 室数 32085 累计正项 195628
+源层 2 室数 32362 累计正项 288877
+源层 3 室数 32423 累计正项 394825
+源层 4 室数 32390 累计正项 482943
+源层 5 室数 31312 累计正项 586453
+源层 6 室数 32584 累计正项 687924
+目标端点核验通过，正项分子范围 20723160614 6572100198337 分母 6597069766656
+中心换层与短步已核验
+源层下降已核验，按路径长度计数 [(0, 14), (2, 86), (4, 71), (6, 50), (10, 1), (16, 1)]
+(15, 21) 有限证书 基线未定 hexagon/fifteen21
+源室 204100 正权数 943239 分母 103079215104
+合法零权数 168 正分子范围 12515037 93517027547 全部源约束及目标带符号端点记录核验通过。
+例外中心、环边及普通源点的出口全部核验通过。
+16 步平移和 22 步换层均已验证。
+圈号 0 2、4、6 步下降的格心数 [781, 405, 62]
+圈号 2 2、4、6 步下降的格心数 [8976, 0, 0]
+圈号 4 2、4、6 步下降的格心数 [10657, 0, 0]
+(15, 25) 有限证书 基线未定 hexagon/fifteen25
+源室 41699 合法权数 808050 分母 3221225472
+分子范围 20216783 1813357426 全部源约束及目标带符号端点记录核验通过。
+12 步平移和 14 步换层均已验证。
+圈号 0 检验格心数 534
+圈号 1 检验格心数 1609
+圈号 2 检验格心数 2713
+圈号 3 检验格心数 3862
+圈号 4 检验格心数 5052
+(15, 27) 有限证书 基线未定 hexagon/fifteen27
+源室 59128 正权数 337788 分母 3221225472
+正分子范围 1930609 2863073660 全部源约束及目标带符号端点记录核验通过。
+8 步平移和 4 步换层均已验证。
+圈号 0 2、4 步下降的格心数 [335, 21]
+圈号 2 2、4 步下降的格心数 [1126, 0]
+(15, 40) 有限证书 超出基线 odd8/fifteen40
+严格实流已核验 12933 个源胞腔 248724 个正系数
+剩余端点 {(1, (120, 120, 120, 120, 120, 120, 120, 120)): 49152, (1, (0, 0, 0, 0, 0, 120, 0, 0)): -49152, (1, (-60, -60, -60, -60, -60, -60, -60, -60)): -49152, (1, (0, 0, 0, 0, 0, -60, 0, 0)): 49152}
+(16, 20) 有限证书 基线未定 even6/c16/proof
+zero and unit counts [1127, 58]
+cells 247403 interior weights 818896 numerators 211090630 26387682763369 denominator 26388279066624
+source, target, and support endpoint records OK
+total triangles 663 residual triangles 134
+residual labels 4288 largest search 1248
+central moves, descent and residual components OK
+(18, 15) 有限证书 基线未定 odd8/eighteen15
+严格实流已核验 205040 个源胞腔 2331346 个正系数
+正分子范围 43055646429 6495412735656 共同分母 6597069766656
+目标边界剩余端点（零层、两种标准平行类） 16 个
+中心换层与短步已核验
+源层下降已核验，按路径长度计数 [(0, 3), (2, 44), (6, 10), (8, 5), (10, 13)]
+(18, 21) 有限证书 基线未定 odd8/eighteen21
+严格实流已核验 44632 个源胞腔 672164 个正系数
+目标边界剩余端点（合并相差半转的两项） 18 个
+中心换层与短步已核验
+目标层下降已核验，按路径长度计数 [(0, 3), (2, 10), (4, 9), (6, 2), (8, 9), (12, 9)]
+(18, 22) 有限证书 基线未定 odd8/eighteen22
+源层 0 室数 73699 累计正项 213168
+源层 1 室数 74663 累计正项 433792
+源层 2 室数 74458 累计正项 704771
+源层 3 室数 73737 累计正项 997794
+源层 4 室数 74289 累计正项 1227343
+源层 5 室数 74196 累计正项 1446256
+源层 6 室数 74801 累计正项 1691367
+源层 7 室数 74255 累计正项 1987499
+源层 8 室数 73986 累计正项 2268239
+目标端点核验通过，正项分子范围 17690295713 6573181278855 分母 6597069766656
+中心换层与短步已核验
+源层下降已核验，按路径长度计数 [(0, 18), (2, 108), (4, 58), (6, 5)]
+(20, 18) 有限证书 基线未定 even6/c20b/proof
+cells 281435 positive weights 1245225 numerators 197901600 24162815241332 denominator 24739011624960
+source, target, and support endpoint records OK
+total triangles 93
+central paths and descent OK
+(20, 25) 有限证书 基线未定 odd8/twenty25
+源层 0 室数 125666 累计正项 581761
+源层 1 室数 127721 累计正项 1050747
+源层 2 室数 124198 累计正项 1475819
+源层 3 室数 129687 累计正项 2017573
+目标端点核验通过，正项分子范围 3824189958 5773088568107 分母 6597069766656
+短步已核验，系数为 (10, 6, -4, -1, -5, -1, 0, 1)
+目标层下降已核验，按路径长度计数 [(0, 10), (2, 29), (4, 3), (6, 3), (8, 24)]
+(20, 28) 有限证书 基线未定 odd8/twenty28
+源层 0 室数 56697 累计正项 325266
+源层 1 室数 56475 累计正项 640996
+源层 2 室数 55882 累计正项 953428
+源层 3 室数 56513 累计正项 1273412
+源层 4 室数 56865 累计正项 1594404
+目标端点核验通过，正项分子范围 49441197154 8527719646921 分母 13194139533312
+短步已核验，系数为 (-2, 3, -1, 0, -2, 1, 0, 0)
+目标层下降已核验，按路径长度计数 [(0, 2), (2, 22), (4, 12)]
+(21, 56) 有限证书 超出基线 odd8/twentyone56
+严格实流已核验 16245 个源胞腔 377619 个正系数
+剩余端点 {(1, (0, 0, 0, 0, 0, 0, 0, -84, 0, 0, 0, 0)): -3145728, (1, (-84, -84, -84, -84, -84, -84, -84, -84, -84, -84, -84, -84)): 3145728, (1, (168, 168, 168, 168, 168, 168, 168, 168, 168, 168, 168, 168)): -3145728, (1, (0, 0, 0, 0, 0, 0, 0, 168, 0, 0, 0, 0)): 3145728}
+(24, 18) 有限证书 基线未定 even6/c24b/proof
+cells 206466 interior weights 797057 numerators 200255480 1098976243356 denominator 1099511627776
+unused, unit, and forced zero entries [9146, 3, 5]
+source, target, and support endpoint records OK
+total triangles 474 residual triangles 118
+residual labels 2832 largest search 2304
+central paths, descent, and finite residual components OK
+(24, 20) 有限证书 基线未定 even6/c24/proof
+cells 84923 positive entries 369679 numerators 3435975 62753407164 denominator 68719476736
+source, support and target endpoint records OK
+nearest directions, descent, layer swap, and lattice step OK
+(24, 22) 有限证书 基线未定 even6/c24d/proof
+cells 353010 positive weights 1631077 numerators 72029093 8443299723605 denominator 9070970929152
+source, target, and support endpoint records OK
+total triangles 84
+central paths and descent OK
+(24, 28) 有限证书 基线未定 concrete/24-28
+processed layer 0 168963 977804
+processed layer 2 337028 1950888
+checked 337028 1950888 103666864 590402144660
+OK source, support, positivity and target at all three layers.
+two switches and a unit step: (2, -2, -1, 1, -2, 2, 2, -2)
+OK 24 descent triangles.
+(24, 30) 有限证书 基线未定 hexagon/twentyfour30
+源室 62554 合法权数 306679 分母 3221225472
+分子范围 2625968 2367105422 全部源约束及目标带符号端点记录核验通过。
+12 步平移已验证。
+圈号 0 检验格心数 2064
+圈号 1 检验格心数 2667
+圈号 2 检验格心数 8216
+(30, 16) 有限证书 基线未定 hexagon/thirty16
+源室 161331 正权数 645838 分母 103079215104 合法零权数 28
+正分子范围 5256162 96353058460 全部源约束及目标带符号端点记录核验通过。
+16 步平移和 6 步换层均已验证。
+圈号 0 2、4、6 步下降的格心数 [172, 45, 8]
+圈号 2 2、4、6 步下降的格心数 [1898, 0, 0]
+(30, 18) 有限证书 基线未定 even6/c30b/proof
+cells 130129 interior weights 503219 numerators 51579966 13193231587373 denominator 13194139533312
+unused and unit entries [465, 0]
+source, target, and support endpoint records OK
+total triangles 165 residual triangles 48
+residual labels 2880 largest search 480
+central paths, descent, and finite residual components OK
+(30, 21) 有限证书 基线未定 hexagon/thirty21
+源室 179026 正权数 786828 分母 103079215104 合法零权数 216
+正分子范围 5120064 78238185814 全部源约束及目标带符号端点记录核验通过。
+例外中心、候选环边及普通目标点的出口全部验证通过。
+16 步平移和 6 步换层均已验证。
+圈号 0 2、4 步下降的格心数 [273, 22]
+圈号 2 2、4 步下降的格心数 [1654, 0]
+(30, 22) 有限证书 基线未定 hexagon/thirty22
+源室 330612
+已检查 50000 室，暂存端点 203195
+已检查 100000 室，暂存端点 266025
+已检查 150000 室，暂存端点 260959
+已检查 200000 室，暂存端点 230897
+已检查 250000 室，暂存端点 169841
+已检查 300000 室，暂存端点 76688
+正权数 1789184 分母 1030792151040000 合法零权数 5468 分类 [4231, 552, 684, 1] 满权数 176
+正分子范围 8974543901 1030792151040000 端点数 12
+全部源约束、例外范围及目标带符号端点记录核验通过。
+例外位置和每个候选偶环的邻接关系已核验。
+16 步平移和 4 步换层均已验证。
+圈号 0 2、4、6 步下降的格心数 [165, 55, 4]
+圈号 2 2、4、6 步下降的格心数 [1371, 0, 0]
+(30, 25) 有限证书 基线未定 even6/c30/proof
+cells 86309 positive entries 477854 numerators 59990281 47624458108 denominator 68719476736
+source, support and target endpoint records OK
+nearest directions, descent, layer swap, and lattice step OK
+(30, 27) 有限证书 基线未定 hexagon/thirty27
+源室 139279 正权数 866452 分母 103079215104 合法零权数 10
+正分子范围 3313022 76541153329 全部源约束及目标带符号端点记录核验通过。
+12 步平移和 4 步换层均已验证。
+圈号 0 2、4 步下降的格心数 [62, 21]
+圈号 2 2、4 步下降的格心数 [1347, 0]
+有限检查通过，表内 28 项，表外 2 项。用时 2788.1 秒。

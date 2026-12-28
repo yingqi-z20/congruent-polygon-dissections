@@ -1,0 +1,4 @@
+# Algebra only, tested on CPython 3.12.16.
+python-flint==0.9.0
+sympy==1.14.0
+mpmath==1.3.0

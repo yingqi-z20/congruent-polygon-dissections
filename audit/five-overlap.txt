@@ -1,0 +1,58 @@
+dtq cca097a75c1275f8a2d561c9a6cfe4070d8b05ca 205 nonempty files 13106 windows
+4454 58164fb0e1e9445e7ec496ec8349800b1ea84c4a 24 nonempty files 1043 windows
+kermanx b5f1b1c66081ce1ae2e5576de67c051e032a8951 172 nonempty files 14799 windows
+kuyanov af5fbe3f1d1d77409af27975aac7d7d352e063c1 933 nonempty files 510 windows
+dtqnow 90d3b09226c2cd14642e6bd63b04531fb8e2acf4 1388 nonempty files 74781 windows
+identical dtq/LICENSE heptagon5/formal/LICENSE
+identical dtqnow/LICENSE heptagon5/formal/LICENSE
+identical dtq/lean-toolchain heptagon5/formal/lean-toolchain
+identical dtqnow/lean-toolchain heptagon5/formal/lean-toolchain
+identical dtq/lean-toolchain five/positive/formal/lean-toolchain
+identical dtqnow/lean-toolchain five/positive/formal/lean-toolchain
+Local 5065 nonempty files 3669149 windows
+match 1 heptagon5/formal/Hepta/Basic.lean dtq/OddFour/Basic.lean
+match 2 heptagon5/formal/Hepta/Basic.lean dtq/Palomar/Four/Challenge.lean
+match 2 heptagon5/formal/Hepta/Basic.lean dtq/Palomar/Three/Challenge.lean
+match 7 heptagon5/formal/Hepta/Basic.lean dtq/RegThree/Basic.lean
+match 1 heptagon5/formal/Hepta/Basic.lean dtqnow/OddFour/Basic.lean
+match 2 heptagon5/formal/Hepta/Basic.lean dtqnow/Palomar/Four/Challenge.lean
+match 2 heptagon5/formal/Hepta/Basic.lean dtqnow/Palomar/Three/Challenge.lean
+match 7 heptagon5/formal/Hepta/Basic.lean dtqnow/RegThree/Basic.lean
+match 91 heptagon5/formal/Hepta/Bend.lean dtq/RegThree/Bend.lean
+match 91 heptagon5/formal/Hepta/Bend.lean dtqnow/RegThree/Bend.lean
+match 123 heptagon5/formal/Hepta/Endpoint.lean dtq/RegThree/Endpoint.lean
+match 123 heptagon5/formal/Hepta/Endpoint.lean dtqnow/RegThree/Endpoint.lean
+match 53 heptagon5/formal/Hepta/Exterior.lean dtq/RegThree/Exterior.lean
+match 53 heptagon5/formal/Hepta/Exterior.lean dtqnow/RegThree/Exterior.lean
+match 82 heptagon5/formal/Hepta/Face.lean dtq/RegThree/Face.lean
+match 82 heptagon5/formal/Hepta/Face.lean dtqnow/RegThree/Face.lean
+match 122 heptagon5/formal/Hepta/Intercept.lean dtq/RegThree/Intercept.lean
+match 122 heptagon5/formal/Hepta/Intercept.lean dtqnow/RegThree/Intercept.lean
+match 102 heptagon5/formal/Hepta/Jump.lean dtq/RegThree/Jump.lean
+match 102 heptagon5/formal/Hepta/Jump.lean dtqnow/RegThree/Jump.lean
+match 4 heptagon5/formal/Hepta/Kernel.lean dtq/RegThree/Mass.lean
+match 4 heptagon5/formal/Hepta/Kernel.lean dtqnow/RegThree/Mass.lean
+match 73 heptagon5/formal/Hepta/Layout.lean dtq/RegThree/Layout.lean
+match 73 heptagon5/formal/Hepta/Layout.lean dtqnow/RegThree/Layout.lean
+match 183 heptagon5/formal/Hepta/Marks.lean dtq/RegThree/Marks.lean
+match 183 heptagon5/formal/Hepta/Marks.lean dtqnow/RegThree/Marks.lean
+match 74 heptagon5/formal/Hepta/Mass.lean dtq/RegThree/Mass.lean
+match 74 heptagon5/formal/Hepta/Mass.lean dtqnow/RegThree/Mass.lean
+match 59 heptagon5/formal/Hepta/Missing.lean dtq/RegThree/Missing.lean
+match 59 heptagon5/formal/Hepta/Missing.lean dtqnow/RegThree/Missing.lean
+match 32 heptagon5/formal/Hepta/Moments.lean dtq/RegThree/Moments.lean
+match 32 heptagon5/formal/Hepta/Moments.lean dtqnow/RegThree/Moments.lean
+match 66 heptagon5/formal/Hepta/Motion.lean dtq/RegThree/Motion.lean
+match 66 heptagon5/formal/Hepta/Motion.lean dtqnow/RegThree/Motion.lean
+match 96 heptagon5/formal/Hepta/Owners.lean dtq/RegThree/Owners.lean
+match 96 heptagon5/formal/Hepta/Owners.lean dtqnow/RegThree/Owners.lean
+match 11 heptagon5/formal/Hepta/Partner.lean dtq/RegThree/Transfer.lean
+match 11 heptagon5/formal/Hepta/Partner.lean dtqnow/RegThree/Transfer.lean
+match 208 heptagon5/formal/Hepta/Regular.lean dtq/RegThree/Regular.lean
+match 208 heptagon5/formal/Hepta/Regular.lean dtqnow/RegThree/Regular.lean
+match 64 heptagon5/formal/Hepta/Support.lean dtq/RegThree/Support.lean
+match 64 heptagon5/formal/Hepta/Support.lean dtqnow/RegThree/Support.lean
+match 25 heptagon5/formal/Hepta/Transfer.lean dtq/RegThree/Transfer.lean
+match 25 heptagon5/formal/Hepta/Transfer.lean dtqnow/RegThree/Transfer.lean
+match 11 heptagon5/formal/Hepta/Views.lean dtq/RegThree/Partner.lean
+match 11 heptagon5/formal/Hepta/Views.lean dtqnow/RegThree/Partner.lean

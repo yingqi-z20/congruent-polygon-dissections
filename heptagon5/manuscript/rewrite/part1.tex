@@ -1,0 +1,271 @@
+\setpart{第一部分\psep 问题与全貌}
+
+\chapter{定理说了什么}
+
+\begin{goalbox}
+把“全等五分”的含义说准确：什么样的分法在定理的范围之内，什么样的不在。
+\end{goalbox}
+
+\section{陈述}
+\depth{\full}
+
+把平面看成复数平面 $\C$。令 $\zeta=e^{2\pi i/7}$，并令
+\[
+ P=\conv\{1,\zeta,\zeta^2,\dots,\zeta^6\}.
+\]
+$P$ 是内接于单位圆的正七边形，全书称它为\term{母图}。
+
+陈述定理需要三个概念。
+
+\begin{itemize}
+\item \term{原型}是平面上的一个集合 $Q$，它是有限个闭凸多边形的并集。这有限个凸多边形至少有一个，而且每一个都有非空的内部，也就是不退化成线段或点。
+\item \term{放置}是平面到自身的等距变换 $f$。平面的等距变换只有两种形式：
+\[
+ f(z)=t+uz\quad\text{（保向）},\qquad\text{或}\qquad f(z)=t+u\bar z\quad\text{（反向）},\qquad |u|=1 .
+\]
+前一种是旋转加平移，后一种多一次翻面。$u$ 称为 $f$ 的\term{线性系数}，$t$ 称为\term{平移量}。
+\item 原型 $Q$ 和五个放置 $f_0,\dots,f_4$ 构成 $P$ 的一个\term{五等分}，是指
+\begin{equation}\label{eq:five}
+ \bigcup_{i=0}^{4} f_i(Q)=P,\qquad
+ \intr f_i(Q)\cap\intr f_j(Q)=\varnothing\quad(i\ne j).
+\end{equation}
+第一个条件说五个像合起来恰好是母图，第二个条件说任何两个像的内部不相交。$f_i(Q)$ 称为第 $i$ \term{份}。
+\end{itemize}
+
+\begin{thm}[主定理]\label{thm:main}
+正七边形 $P$ 没有五等分。也就是说，不存在原型 $Q$ 和五个放置 $f_0,\dots,f_4$ 满足 \eqref{eq:five}。
+
+{\centering\goal\par}
+\end{thm}
+
+\section{允许什么，要求什么，不管什么}
+\depth{\full}
+
+定理里的“一份”比日常说的“一块”宽得多。下表把三类情形分开。
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}>{\sffamily\bfseries}lX@{}}
+\toprule
+允许 & 一份可以断成几块，可以有孔，可以不凸。\\
+ & 每一份可以翻面，五份各自决定翻不翻。\\
+ & 不同的份可以共用边界线段或边界点。\\
+ & 原型的边数、块数、切割方向、顶点坐标都没有限制，坐标可以是任意实数。\\
+\midrule
+要求 & 每一份是有限个凸多边形的并集。\\
+ & 一份如果由几块组成，这几块必须作为一个整体，用同一个等距变换移动。\\
+ & 五份由同一个原型得到，即两两全等。\\
+\midrule
+不管 & 只要求五份面积相等、不要求全等的分法。那是另一个问题，见第~\ref{sec:area}~节。\\
+ & 带曲线边界的份，或者由无限多块组成的份。\\
+ & 把 $P$ 当作点集，分成五个任意集合。\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+如果在“允许”之外再加限制，比如要求每份连通、每份是凸的、或者五份都不许翻面，能用的分法只会更少，所以定理照样成立。
+
+\begin{fig}
+\begin{tikzpicture}[scale=.92]
+  % 原型
+  \begin{scope}
+    \fill[pale] (0,0) rectangle (3.0,2.6);
+    \fill[white] (.7,.6) rectangle (2.3,2.0);
+    \draw[teal,line width=.9pt] (0,0) rectangle (3.0,2.6);
+    \draw[teal,line width=.9pt] (.7,.6) rectangle (2.3,2.0);
+    \draw[edge,line width=.5pt] (0,0)--(.7,.6) (3,0)--(2.3,.6) (3,2.6)--(2.3,2.0) (0,2.6)--(.7,2.0);
+    \draw[rust,line width=.9pt,fill=cream] (3.7,.4)--(5.5,.4)--(4.2,2.3)--cycle;
+    \fill[rust] (4.2,2.3) circle (.06);
+    \node[lab] at (2.6,-.4) {原型 $Q$};
+  \end{scope}
+  \draw[edge,dashed,line width=.6pt] (6.5,-.5)--(6.5,3.0);
+  \node[lab,text=grey] at (6.5,3.25) {翻面};
+  % 镜像
+  \begin{scope}[xshift=13cm,xscale=-1]
+    \fill[pale] (0,0) rectangle (3.0,2.6);
+    \fill[white] (.7,.6) rectangle (2.3,2.0);
+    \draw[teal,line width=.9pt] (0,0) rectangle (3.0,2.6);
+    \draw[teal,line width=.9pt] (.7,.6) rectangle (2.3,2.0);
+    \draw[edge,line width=.5pt] (0,0)--(.7,.6) (3,0)--(2.3,.6) (3,2.6)--(2.3,2.0) (0,2.6)--(.7,2.0);
+    \draw[rust,line width=.9pt,fill=cream] (3.7,.4)--(5.5,.4)--(4.2,2.3)--cycle;
+    \fill[rust] (4.2,2.3) circle (.06);
+    \node[lab] at (2.6,-.4) {它的一个像 $f(Q)$};
+  \end{scope}
+\end{tikzpicture}
+\figcap{一个合法的原型：带孔的方框加一个分离的三角形。方框由四个梯形拼成，所以整体是五个凸多边形的并集。放置时，方框和三角形必须一起移动。此图只说明原型可以有多复杂，它并不是某个分割的一部分。}
+\end{fig}
+
+\section{两个等价的说法}
+\depth{\full}
+
+\subsection{不提原型，只说五个区域}
+
+也可以这样提问：能否找到五个区域，它们两两全等，内部两两不相交，并集是母图？这与上面的说法等价。
+
+从五个区域出发，任选其中一个当原型，其余四个都是它的等距像，就得到 \eqref{eq:five}。反过来，从 \eqref{eq:five} 出发，五个像是否真的是五个\emph{不同}的区域？是的：每个像都有非空的内部，假如两个像是同一个集合，它们的内部就相交了，这违反第二个条件。Lean 工程里另有一个文件证明了这两种说法的双向等价。
+
+\subsection{任意大小、任意位置的正七边形}
+
+定理是对单位圆内接、有一个顶点在 $1$ 的正七边形陈述的。任何其他正七边形 $P'$ 都是 $P$ 的相似像，即 $P'=d(P)$，$d$ 是某个相似变换。如果 $P'$ 有五等分，用 $d^{-1}$ 把整个分割搬回来，同时把原型按同一比例缩放，就得到 $P$ 的五等分。所以定理对所有正七边形成立。这个推论在 Lean 中也已证明。
+
+\section{对照：只要求面积相等}\label{sec:area}
+\depth{\full}
+
+为了看清“全等”二字的分量，看一下去掉它之后的情形。取一条竖直直线从左向右扫过 $P$，直线左侧的面积从 $0$ 连续地增加到 $P$ 的面积。于是可以找到四条竖直线，把 $P$ 切成面积相等的五条。这五条的形状各不相同，谈不上全等。
+
+\begin{fig}
+\begin{tikzpicture}[scale=2.05]
+  \draw[hept] \heptpath{(0,0)}{1};
+  \begin{scope}
+    \clip \heptpath{(0,0)}{1};
+    \foreach \x in {-0.4539,-0.1508,0.1451,0.4654}{\draw[rust,line width=.9pt] (\x,-1.1)--(\x,1.1);}
+  \end{scope}
+  \node[lab,text=rust] at (0,-1.22) {面积相等的五条，但形状不同};
+\end{tikzpicture}
+\figcap{只要求面积相等时，四条平行线就够了。主定理说的是：要求五份全等时，无论怎样切都办不到。}
+\end{fig}
+
+\begin{takeaway}
+主定理排除的是：\key{同一个}由有限个凸多边形组成的原型，经五个等距变换（可翻面）铺满正七边形。原型可以断开、有孔、不凸。等面积分割、曲边分割、任意点集的分割不在范围内。
+\end{takeaway}
+
+\leanref{原始定义在 \mono{formal/Hepta/Basic.lean}，其中 \mono{Polygonal} 是原型，\mono{Dissects} 是条件 \eqref{eq:five}，\mono{Five 7} 是“存在五等分”。总定理在 \mono{formal/Hepta/DualAll.lean}。不提原型的等价说法见 \mono{checkpoint/replay/Regions.lean}，相似变换的推论见 \mono{checkpoint/Similar.lean}。}
+
+
+\chapter{证明的全貌}
+
+\begin{goalbox}
+用一张流程图、一张表和三个想法，交代整个证明怎样进行。后面每一章只负责流程图上的一格。
+\end{goalbox}
+
+\section{六步反证}
+\depth{\full}
+
+证明用反证法。假设五等分存在，然后一步一步推出它必须具有越来越特殊的形状，直到无处可去。图~\ref{fig:flow} 是全过程。左边一列是“假想的五等分必须满足什么”，右边一列是“这一步排除了什么”。
+
+\begin{fig}
+\begin{tikzpicture}[node distance=7.5mm]
+  \node[flow,text width=8.3cm] (s0) {\textbf{假设}\quad 存在原型 $Q$ 和五个放置，铺满母图 $P$};
+  \node[flow,text width=8.3cm,below=of s0] (s1) {有两份是\textbf{对称伙伴}：把一份搬到另一份的那个运动，正好是 $P$ 自己的一个对称（旋转或反射）};
+  \node[flow,text width=8.3cm,below=of s1] (s2) {各份之间的相对转角都是有限阶的。它们的最小公周期 $m$ 满足 $7\mid m$，并且 $m=28$ 或 $21\mid m$};
+  \node[flow,text width=8.3cm,below=of s2] (s3) {伙伴只能是\textbf{反射}。可以取这两份为 $Q$ 和它的镜像 $\cj Q$，并且 $21\mid m$，$m\ge 63$};
+  \node[flow,text width=8.3cm,below=of s3] (s4) {其余三份之间的\textbf{相对阶} $h$ 只能等于 $6$};
+  \node[flow,text width=8.3cm,below=of s4] (s5) {五份只能是 $Q,\ SQ,\ RgQ,\ R^2gQ,\ S^\beta JgQ$。其中四个实参数有界，一个方向参数落在 22 个角带之一};
+  \node[flow,text width=8.3cm,below=of s5,fill=pale,draw=teal] (s6) {\textbf{矛盾}\quad 五等分不存在};
+  \foreach \a/\b/\t in {s0/s1/第 3 章,s1/s2/第 4、5 章,s2/s3/第 6、7 章,s3/s4/第 8 至 10 章,s4/s5/第 11 至 13 章,s5/s6/第 14 至 16 章}{
+    \draw[->,ink,line width=.7pt] (\a) -- node[lab,left=2pt,text=teal]{\t} (\b);}
+  \node[cut,text width=4.7cm,anchor=west] at ($(s1.south east)!.5!(s2.north east)+(.75,0)$) (c1) {排除：五份全都不翻面；\\原型自己有镜像对称};
+  \node[cut,text width=4.7cm,anchor=west] at ($(s2.south east)!.5!(s3.north east)+(.75,0)$) (c2) {排除：$m=28$；42 是公周期；\\伙伴是旋转};
+  \node[cut,text width=4.7cm,anchor=west] at ($(s3.south east)!.5!(s4.north east)+(.75,0)$) (c3) {排除：$h=3$；$h>6$};
+  \node[cut,text width=4.7cm,anchor=west] at ($(s4.south east)!.5!(s5.north east)+(.75,0)$) (c4) {排除：两端平移不相等；\\实位移 $e=0$};
+  \node[cut,text width=4.7cm,anchor=west] at ($(s5.south east)!.5!(s6.north east)+(.75,0)$) (c5) {22 棵证明树，共\\1\,639\,534 片叶子，逐片矛盾};
+  \foreach \c/\a/\b in {c1/s1/s2,c2/s2/s3,c3/s3/s4,c4/s4/s5,c5/s5/s6}{
+    \draw[rust,line width=.5pt] ($(\a.south)!.5!(\b.north)$) -- (\c.west);}
+\end{tikzpicture}
+\figcap{证明的六步。记号 $S,R,J,g,\beta$ 在第 11 章定义。}\label{fig:flow}
+\end{fig}
+
+用文字再说一遍。
+
+\begin{enumerate}
+\item \key{找到伙伴（第 3 章）。}五份当中必有两份，从一份到另一份的相对运动恰好是正七边形自身的一个非平凡对称：要么是绕中心转 $2\pi k/7$，要么是关于某条对称轴的反射。这是纯几何的论证。
+\item \key{翻译成代数（第 4、5 章）。}“五份拼成母图”意味着内部接缝的贡献两两抵消，只剩母图自己的边界。把这件事写成线性方程，称为\emph{端点方程}。由它推出：各份之间的相对转角不可能是无理的，它们有一个最小公周期 $m$；$m$ 是 $7$ 的倍数；进一步 $m=28$ 或者 $m$ 是 $21$ 的倍数。
+\item \key{排除两个有限情形（第 6、7 章）。}$m=28$ 不可能。“42 是一个公周期”，即 $m=21$ 或 $m=42$，也不可能。另一方面，如果伙伴是旋转，就能证明 42 是公周期。所以伙伴只能是反射，并且 $m\ge63$。
+\item \key{分析反射伙伴之外的三份（第 8 至 10 章）。}把伙伴取作 $Q$ 和 $\cj Q$。另外三份彼此之间的转角生成一个有限循环群，它的阶记作 $h$，叫相对阶。可以证明 $3\mid h$，然后证明 $h=3$ 和 $h>6$ 都不可能。于是 $h=6$。
+\item \key{写出唯一剩下的模型（第 11 至 13 章）。}$h=6$ 时五份的位置关系可以完全写出来，只剩四个实数参数和一个方向参数没有确定。四个实参数被限制在一个有界的盒子里，方向参数被分到 22 个小角带里。
+\item \key{用整数不等式收尾（第 14 至 16 章）。}在每个角带里，把参数范围反复切细，在每一小片上用一个整数不等式证明矛盾。这些切分排成 22 棵树，一共 1\,639\,534 片叶子，每一片都由 Lean 内核检查。
+\end{enumerate}
+
+\section{每一步用什么方法}
+\depth{\full}
+
+\begin{center}
+\fontsize{9.6}{14.6}\selectfont
+\begin{tabularx}{\linewidth}{@{}c>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.5cm}@{}}
+\toprule
+\key{章} & \key{得到的结论} & \key{主要方法} & \key{有限计算的规模}\\
+\midrule
+3 & 存在对称伙伴 & 顶点标记计数；最短截距 & 无\\
+4 & 端点方程；不可能全保向 & 接缝抵消；形式单项式 & 无\\
+5 & $m$ 有限；$7\mid m$；$m=28$ 或 $21\mid m$ & 分次；高度定理；代数整数 & 无\\
+6 & $m\ne28$ & 模 7 投影；有限域特化；四步传递 & $7^6=117\,649$ 组输入\\
+7 & 42 不是公周期；伙伴是反射 & 幂级数解；角型目录 & $148\,176$ 组输入；最后两型 82 个区间\\
+8 & $3\mid h$；奇异频率很少 & 七次幂；相邻频率 & 无\\
+9 & $h>6$ 时三份共心，中心在实轴上 & 六维矩阵束；加权恒等式 & $m=84$ 的代数证书\\
+10 & $h\ne3$，$h\le6$ & 趋近赋值；角区与有限表 & $145\,302+827$ 片叶子\\
+11 & 六阶实位移模型 & 多项式的根数；一个多项式恒等式 & $e=0$ 时 $35\,179$ 个末端盒\\
+12、13 & 四个实参数有界；22 个角带 & 行和恒等式；平移不变性 & 无\\
+14–16 & 22 个角带全部矛盾 & 整数加权不等式；证明树 & $1\,639\,534$ 片叶子\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+表中所有的有限计算都在 Lean 内核里重新执行，不依赖外部程序的输出。第 18 章专门讨论这一点。
+
+\section{贯穿全书的三个想法}\label{sec:ideas}
+\depth{\full}
+
+\subsection{核维数的上下夹逼}
+
+端点方程给出一个矩阵 $T$。证明里反复出现同一种推理：
+
+\begin{itemize}
+\item 一方面，只要五等分真的存在，$T$ 的核就不能太小。核的维数有一个下界，它来自正七边形七个顶点之间的算术独立性（第 5 章）。
+\item 另一方面，在某个具体情形下，矩阵的结构迫使核不能太大。核的维数有一个上界。
+\item 当下界大于上界时，这个情形就被排除。
+\end{itemize}
+
+第 5、6、7、8、9、11 章都在用这个套路，区别只在于上界是怎样得到的。
+
+\subsection{特化只会让核变大}
+
+$T$ 的矩阵元是形如 $X^v$ 的形式单项式的整系数组合（第 4 章）。把每个 $X^v$ 换成一个具体的数，比如全换成 $1$，或者换成某个有限域里的元素，称为\emph{特化}。
+
+特化之后，原来等于零的子式仍然等于零，所以秩不会升高，核的维数不会降低。于是核维数的\emph{下界}在特化之后依然有效，而\emph{上界}可以在特化之后那个简单得多的矩阵上去算。两者针对同一个矩阵，矛盾才成立。
+
+\subsection{把连续参数交给整数}
+
+到第 13 章为止，剩下的不再是有限多个情形，而是连续变化的参数。处理的办法是：把参数范围切成有限多个小片；在每个小片上，用一个系数为整数的不等式证明“某个点必须在七边形里面，同时又必须在外面”这一类矛盾。不等式是否成立只需要比较几个整数的大小，Lean 内核可以直接计算。
+
+\section{符号表}\label{sec:notation}
+\depth{\full}
+
+下表列出全书通用的符号。只在一章里出现的符号在那一章定义。
+
+\begin{center}
+\fontsize{9.8}{14.8}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}X@{}}
+\toprule
+\key{符号} & \key{含义}\\
+\midrule
+$P$，$\zeta$ & 母图（正七边形）；$\zeta=e^{2\pi i/7}$\\
+$Q$ & 原型\\
+$f_i$，$u_i$，$t_i$ & 第 $i$ 个放置，它的线性系数（$|u_i|=1$）和平移量\\
+$S$ & 复共轭 $z\mapsto\bar z$，即关于实轴的反射\\
+$X^v$ & 标记平面上的点 $v$ 的形式单项式，$X^vX^w=X^{v+w}$（第 4 章）\\
+$T$，$T_0$ & 端点矩阵；把所有 $X^v$ 换成 $1$ 之后的角度矩阵（第 4 章）\\
+$m$ & 同向放置之间相对转角的最小公周期（第 5 章）\\
+$\varphi$，$b$ & 欧拉函数；$b=\varphi(m)/6$\\
+$j$ & 频率，取值于 $\Z/m$（第 5 章）\\
+$h$，$q$ & 反射伙伴之外三份的相对阶；$q=m/h$（第 8 章）\\
+$\omega$，$\eta$，$\rho$ & 本原 3 次、6 次、42 次单位根\\
+$c$，$e$ & 六阶模型的实轴中心和实位移（第 11 章）\\
+$g$，$\tau$，$p=x+\delta y$ & 辅助放置 $g(z)=c+p+\tau z$；$\delta=\pm i\sqrt3$（第 11、13 章）\\
+$R$，$J$ & 绕 $c$ 转三分之一周；绕 $c+e/2$ 转半周（第 11 章）\\
+$\chi$，$D$，$H$ & 辅助像 $gQ$ 的占用函数；$D(z)=\chi(z)-\chi(Sz)$；行和（第 12 章）\\
+$k$，$w$，$s$ & 角带编号 $0\le k\le21$；角带内的参数；归一化参数 $0\le s\le1$（第 13、14 章）\\
+$L_0,L_1,L_2$ & 一片叶子上的三个整数下界（第 14 章）\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{aside}{三组容易混淆的东西}
+\key{$m$ 和 $h$。}$m$ 是五份合起来看的最小公周期，可以任意大。$h$ 只看反射伙伴之外的三份彼此之间的关系。证明最后得到 $h=6$，这\emph{不}等于 $m=6$。事实上此时仍有 $21\mid m$，$m\ge63$。
+
+\key{“42 是公周期”和“$m=42$”。}前者指 $m$ 整除 42。结合 $21\mid m$，它包含 $m=21$ 和 $m=42$ 两种情形。
+
+\key{角型和角带。}第 7 章的“角型”是公周期 42 时五个线性系数的一种组合方式，有一张编了号的有限目录，最后剩下第 19、22 号。第 13 章的“角带”是方向参数 $\tau$ 所在的一小段圆弧，编号 0 到 21。两套编号没有关系。
+\end{aside}
+
+\begin{takeaway}
+全书是一次反证。假想的五等分依次被迫满足：有对称伙伴；转角有限阶且 $m=28$ 或 $21\mid m$；伙伴是反射且 $m\ge63$；相对阶 $h=6$；落入一个带五个参数的具体模型；最后被 22 个角带上的整数不等式排除。
+\end{takeaway}

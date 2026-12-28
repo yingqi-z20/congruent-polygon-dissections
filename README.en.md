@@ -1,40 +1,33 @@
 # Congruent dissections of regular polygons
 
-[中文](README.md) · [Illustrated guide in Chinese](output/pdf/正多边形等分研究导读.pdf) · [Case index](证明目录.md) · [Evidence and checks](VERIFICATION.md) · [Prior work](PRIOR-ART.md)
+[中文](README.md) · [Illustrated guide](output/pdf/正多边形等分研究导读.pdf) · [Case index](证明目录.md) · [Checks](VERIFICATION.md) · [Prior work](PRIOR-ART.md)
 
-Can a regular $n$-gon be tiled by $k$ congruent copies of one set? A tile is a finite union of nondegenerate closed polygons. Holes and disconnected components are allowed. One plane isometry acts on the entire tile, including all its components. Reflections are allowed. The copies cover the polygon exactly and have pairwise disjoint interiors.
+Can a regular $n$-gon be tiled by $k$ congruent copies of one set? A tile is a finite union of nondegenerate closed polygons. It may be disconnected and have holes. A single plane isometry moves the entire tile. Reflections are allowed. The copies have pairwise disjoint interiors and cover the polygon exactly.
 
-![A regular decagon and a regular dodecagon. In each drawing, every color is one tile.](concrete/fourteen.svg)
+## Five congruent parts · 29 December 2026
 
-Both examples have **14 tiles**. The [decagon](concrete/10-14/README.md) and [dodecagon](concrete/12-14/README.md) come with exact coordinates and two independent coverage checks. [Download the repository](https://github.com/yingqi-z20/congruent-polygon-dissections/archive/refs/heads/main.zip) and open `题表.html` or `concrete/10-14/index.html` and `concrete/12-14/index.html` offline. Most manuscripts are in Chinese.
+| Polygon | Evidence | Files |
+|---|---|---|
+| Regular heptagon | **Impossible, proved in Lean 4.** The [previous snapshot](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469) included a manuscript and a partial formalization. The proof now ends in `Hepta.not_five : ¬ Hepta.Five 7`. | [Expanded statement](heptagon5/formal/GoalCheck.lean) · [Final proof](heptagon5/formal/Hepta/DualAll.lean) · [Axiom report](heptagon5/checkpoint/final-goal.log) · [Illustrated proof](output/pdf/正七边形全等五分不可行的形式化证明.pdf) |
+| Regular undecagon | **Computer-assisted impossibility manuscript.** The final two positive-centre groups account for 960 and 588 parameter records. Each now has an exclusion record. | [Theorem 40](five/十一边形.md) · [PDF](output/pdf/正十一边形的全等五分.pdf) · [Trace](five/positive/logs/trace.tsv) |
+| Regular tridecagon | **Computer-assisted impossibility manuscript.** The argument covers 1,120 angular bands for progressions and 188 vertex sets for the remaining mixed case. | [Theorem 41](five/十三边形.md) · [PDF](output/pdf/正十三边形的全等五分.pdf) · [Eight stages](复核记录/十三边形/mixed/summary.txt) |
 
-## Changes since the first public version
+The heptagon proof uses only `propext`, `Classical.choice` and `Quot.sound`. Its 22 terminal sectors are part of the kernel proof. Additional fresh-environment replay is documented separately. The [undecagon orbit lemmas](five/positive/formal/README.md) cover a discrete step. Both new manuscripts require review of the mathematical reductions, coverage and numerical bounds. Neither has a full formal proof here.
 
-There are **24 additional existence arguments**, grouped by $n$ below. Bold counts use orientation-preserving placements alone.
+For this release we inspected the arguments and compared archived sources, outputs and per-case records. We relied on the previous runs without rerunning Lean or the solvers. Run `python3 -B audit/records.py` with Python 3.10 or later for the record checks. Rebuild instructions are in the [heptagon](heptagon5/README.md), [undecagon](复核记录/十一边形/README.md) and [tridecagon](复核记录/十三边形/README.md) directories. Most prose is in Chinese.
 
-| $n$ | New values of $k$ | $n$ | New values of $k$ |
-|---:|---|---:|---|
-| 9 | 21, 30 | 18 | **15**, 21, 22 |
-| 14 | 18 | 20 | 18, **25**, 28 |
-| 15 | 21, 25, 27 | 24 | 18, **20**, 22, 28, **30** |
-| 16 | 20 | 30 | **16**, 18, **21**, 22, **25**, 27 |
+## Prime-sided polygons
 
-The [first version](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c) already included $(9,24),(10,14),(10,24),(12,14),(15,40),(21,56)$. The [manifest](baseline/proofs.csv) now lists 30 positive cases. Two have explicit coordinates. The other 28 rely on finite certificates together with mathematical arguments, including [rounding on infinite graphs](families/整数化.md). All 56 positive-case scripts passed. The [independent arithmetic checks](audit/weights.csv) do not establish the rounding theorem.
+**[Conjecture by yingqi-z20](CONJECTURE.md).** For every prime $p>5$, a regular $p$-gon cannot be dissected into five congruent parts, even allowing reflections, holes and disconnected parts. The general case remains open. The conjecture page explains the connection with an earlier question about odd numbers of sides.
 
-- **Regular heptagon, five tiles.** A [computer-assisted manuscript](heptagon5/README.md) argues impossibility even with reflections. We rebuilt the Lean project and checked the axiom reports of 62 declarations. These cover parts of the reduction and conditional rank and nullity bounds. The full statement has no formal proof here. We replayed 18 reflection tasks, checked all 128 archived offset strips and recomputed six of them. The [rotation branch](seven/证明.md) was also rerun.
-- **Equilateral triangle, seven tiles.** The manuscripts rule out all-direct placements and, separately, placements whose relative motions preserve the set of three unoriented side directions. The general case remains open.
-- **Decision problem.** A [three-answer algorithm](decidability/每条对角线的例外上界.md) may return “undetermined”. The manuscript claims that only $O(N/\log N)$ inputs with $n+k=N$ fail to receive a positive answer. This includes negative answers. General decidability with input $n,k$ alone remains open.
+[Download the supplementary archives](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29) for the undecagon and tridecagon subdivision trees and an alternative compact heptagon certificate. All Lean sources for the main heptagon proof are in the repository.
 
-The [baseline](baseline/README.md) covers 840 cells. Among its 542 unknowns, this project presents 28 positive cases and one impossibility argument, leaving 513 [open cells](未解问题.md) under this provisional classification. Two further positive cases lie outside the table. A prior [forum post](https://chaoli.club/index.php/12478) already mentions $(15,25)$ in connection with this project. No priority claim is made. Adaptations of [RegThree](https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree) are documented in [NOTICE](heptagon5/formal/NOTICE) with the [Apache 2.0 license](heptagon5/formal/LICENSE).
+## Constructions and case counts
 
-## Reproduction
+![A regular decagon and a regular dodecagon. Every color in a drawing is one tile.](concrete/fourteen.svg)
 
-Run from the repository root using Python 3.10 or later with assertions enabled. Omit the case numbers in the second command to rerun all 30 cases. See [verification](VERIFICATION.md) for additional dependencies and limits.
+Both examples have **14 tiles**. The [decagon](concrete/10-14/README.md) and [dodecagon](concrete/12-14/README.md) come with exact coordinates and two coverage checks. [Download the project](https://github.com/yingqi-z20/congruent-polygon-dissections/archive/refs/heads/main.zip) and open `题表.html` for the table, or `concrete/sector_examples/index.html` for [12 new illustrations](concrete/sector_examples/README.md) with exportable coordinates. The illustrations instantiate two previously described families.
 
-```sh
-python3 -B verify.py explicit
-python3 -B 复核.py 15,25 24,20
-python3 -B audit/weights.py
-```
+Of 542 unknown cells in the [frozen baseline](baseline/README.md), this project has 28 positive cases, one formal impossibility theorem, two impossibility manuscripts and 511 cases still on its own work list. External drafts for $(12,15),(12,21),(12,27)$ are flagged separately. The [30 positive cases](baseline/proofs.csv) include two outside the table. The 28 existence arguments rely on mathematics beyond the finite checks, including [rounding on infinite graphs](families/整数化.md). The [equilateral triangle with seven parts](triangle7/交接.md) and [decidability for general inputs](decidability/README.md) remain open.
 
-Research snapshot dated 2026-12-27. Multiple OpenAI Codex agents contributed to exploration, writing and review. The hosting account is not a personal authorship attribution. These are unreviewed research drafts. Please cite the commit, file and kind of evidence. [Corrections and prior references](https://github.com/yingqi-z20/congruent-polygon-dissections/issues) are welcome.
+Adaptations of [RegThree](https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree) retain their [attribution](heptagon5/formal/NOTICE) and [Apache 2.0 license](heptagon5/formal/LICENSE). Multiple OpenAI Codex agents contributed to exploration, drafting and review. The hosting account does not designate a personal author. This research has not undergone peer review. No priority claim is made. Please cite the commit, file and evidence type. [Corrections and earlier sources](https://github.com/yingqi-z20/congruent-polygon-dissections/issues) are welcome.

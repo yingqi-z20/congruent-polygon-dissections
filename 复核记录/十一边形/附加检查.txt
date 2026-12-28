@@ -1,0 +1,28 @@
+agrees ../五等分.log
+agrees 舍入界.txt
+agrees 旋转区间.txt
+agrees near.txt
+near intentional faults rejected 11
+agrees 统一邻域.txt
+uniform intentional faults rejected 11
+agrees 负中心逐面.txt
+negative intentional faults rejected 11
+GCC, address-check and Clang records agree after fixing h3 trial order
+agrees 树形计数.txt
+短弧判空 empty 10005159 ranges 0 proofs 10005159
+正中心判空 empty 5183 ranges 8333833733 proofs 16667672649
+负中心角域 intersections 438986 lines 38951 points 38081 drops 41093 dropLine 12908 dropPoint 11161 ranges 16239782 quotients 26 conflicts 467203
+正中心角域 intersections 29517 lines 10625 points 786 drops 8998 dropLine 8243 dropPoint 755 ranges 35000081 quotients 5338 conflicts 0
+agrees 续算核对.txt
+agrees 平面复算.txt
+agrees 平面逐点比对.txt
+agrees 角度分类.txt
+agrees 逐块秩.txt
+agrees 逐块秩副本.txt
+agrees 顶点子集.txt
+agrees 三阶逐盒.txt
+h3 intentional faults rejected 13
+ap_tree intentional faults rejected 13
+offset_tree intentional faults rejected 13
+agrees 离散比对.txt
+review checks passed full Python with C++

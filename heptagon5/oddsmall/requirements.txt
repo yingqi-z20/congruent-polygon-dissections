@@ -1,0 +1,6 @@
+# Python 3.12.16, Apple clang 21.0.0. 其余程序只用标准库和 C++17 的 __int128。
+python-flint==0.9.0
+numpy==2.5.5
+scipy==1.18.1
+sympy==1.14.0
+mpmath==1.3.0

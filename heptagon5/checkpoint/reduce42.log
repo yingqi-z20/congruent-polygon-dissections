@@ -1,0 +1,14 @@
+case=00 d=5 common=6 bounds=6666666 after_edge=2 final=1
+case=02 d=5 common=2 bounds=2222222 after_edge=2 final=1
+case=04 d=5 common=1 bounds=1111111 after_edge=1 final=1
+case=05 d=5 common=2 bounds=2222222 after_edge=2 final=1
+case=07 d=5 common=4 bounds=4444444 after_edge=2 final=1
+case=08 d=5 common=1 bounds=1111112 after_edge=1 final=2
+case=09 d=4 common=2 bounds=2222222 after_edge=2 final=1
+case=10 d=4 common=1 bounds=1111111 after_edge=1 final=1
+case=12 d=4 common=2 bounds=2222222 after_edge=2 final=1
+case=13 d=4 common=2 bounds=2222222 after_edge=2 final=1
+case=14 d=4 common=1 bounds=1111111 after_edge=1 final=1
+case=16 d=4 common=2 bounds=2222222 after_edge=2 final=1
+case=18 d=4 common=1 bounds=1111111 after_edge=1 final=1
+case=21 d=5 common=1 bounds=1111111 after_edge=1 final=1

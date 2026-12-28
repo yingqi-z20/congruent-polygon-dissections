@@ -1,0 +1,6 @@
+covered 212 patterns 18576 intervals 235527686 nodes
+negative shift 24 modes 12 unresolved 0
+chord 10
+h3 bands 16 leaves 1730902
+offset bands 128 leaves 59462544
+ap all 768 48643091 303415

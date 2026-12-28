@@ -1,0 +1,9 @@
+zero tuple (excluded by the projection lemma): hits 6, nullity 12
+trace_two_frequencies nullity nonzero_tuples
+0 0 91998
+1 1 22920
+1 2 48
+2 2 2604
+3 3 66
+3 4 12
+Direct and propagated nullities agree for all 117649 inputs.

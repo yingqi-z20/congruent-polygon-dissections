@@ -1,0 +1,4 @@
+tilt cells 292 peak 88
+Paired 1 292 292 0 0 0 0 292 0 0 0 17628 96
+Farkas empty 0 ranges 0 strictLow 0 retry 0 tried 0
+AngleAudit 0 0 0 0 0 0 0 0 0 0 0

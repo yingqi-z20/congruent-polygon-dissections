@@ -1,16 +1,58 @@
-# 复核说明与可重放记录
+# 发布复核与重放指南
 
 [首页](README.md) · [逐题证明](证明目录.md) · [结果导读](RESULTS.md) · [原创性对照](PRIOR-ART.md) · [校验清单](SHA256SUMS)
 
-2026-12-27 复核。逐题结果以当天整理的研究资料为底本。七边形部分同步至 19:25（UTC+8）的 118 页合订稿和该稿采用的 `Hepta.RankTheorem` 工程。尚未纳入该工程入口的在研模块留待后续复查。下表区分本次从输入重新计算、独立实现的检查、只核对归档的部分和仍需数学审阅的步骤。所有手稿均未经同行评审。正文保留的早期计算记录只代表相应研究阶段。
+## 2026 年 12 月 29 日的核查范围
 
-| 对象 | 本版实际做过的检查 | 不能从检查直接推出什么 |
-|---|---|---|
-| [30 个正面案例](baseline/proofs.csv) | [56 个脚本](audit/positive.txt)全部重算通过。另做[两套坐标交叉检查](audit/explicit.txt)和[28 份权表独立读数](audit/weights.csv) | 后 28 项没有最终整份坐标，需审分片、等变性、路径和整数化 |
-| [正七边形 5 份](heptagon5/README.md) | [旋转分支](audit/rotation.txt)与[共同和反射分支中的 18 项](audit/reflection.txt)重算。第 19 项核对 128 带既有日志，重算 6 带。[Lean](audit/lean-check.txt)核对 62 条声明 | 全部计算与正文的衔接、分类的穷尽性和舍入控制仍需审查。没有完整形式化否定定理 |
-| [正三角形 7 份](triangle7/交接.md) | [主脚本](audit/tri-direct.txt)、[补充步骤](audit/tri-extra.txt)与混合定向局部证书，详见下文 | 两个排除稿都有限定条件，未排除任意反射与转角 |
-| [正十一边形 5 份](five/README.md) | [核对日志与参数域表](audit/five.txt)，八组已排除，两组仍未决 | 没有重建这一专题的全部区间树。960 与 588 是参数域个数 |
-| [可判定性](decidability/README.md) | [运行整数、覆盖、布线和求解器检查](audit/decision.txt)，另跑[两个大数例子](audit/demo.txt) | 算术条件到几何结论的充分性及密度估计仍依赖证明 |
+本次以[上版提交](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469)为比较起点。采用研究过程中保存的程序运行结果。本轮检查题意、关键推理、程序如何处理边界与预算、各份记录能否对应到同一输入，未重跑 Lean、几何枚举或求解器。下列命令只读取仓库内的文件。数值相符能发现抄录、漏传和对应错误，不能证明一条几何必要条件成立。
+
+~~~sh
+python3 -B audit/records.py
+shasum -a 256 -c SHA256SUMS
+~~~
+
+[档案对读程序](audit/records.py)使用 Python 3.10 以上标准库并保留断言。[本次输出](audit/five-records.txt)与[各专题原有的复算记录](复核记录/README.md)分开保存。后者中的“本次”指各研究组定稿时所做的工作。所有研究稿均未经同行评审。
+
+### 大文件与归档边界
+
+[本次发布附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29)包括十一、十三边形各自的独立阅读与复算包、十一边形的 176 个分割树文件、十三边形的 1,249 个分割树文件和七边形的另一套压缩证书。`SUPPLEMENTS.sha256` 与所有附件放在同一目录即可用 `shasum -a 256 -c SUPPLEMENTS.sha256` 检查。主仓库的 `SHA256SUMS` 只覆盖仓库内除清单本身外的文件。核对 ZIP 中的分割树时，假定附件下载在与仓库并列的 `supplement` 目录，从仓库根目录运行以下命令。
+
+~~~sh
+python3 -I -S -B five/review/trees.py --verify ../supplement/undecagon-trees.zip
+python3 -I -S -B five/thirteen/review/tree_archive.py --verify --archive ../supplement/tridecagon-trees.zip
+~~~
+
+本版逐文件比对了十一边形的 176 个原始流与 Mac 清单、十三边形的 1,249 个原始流与三组清单。上述命令只核对记录、字节与摘要。几何重算请看两篇的[十一边形说明](复核记录/十一边形/README.md)和[十三边形说明](复核记录/十三边形/README.md)。分卷包按本版的导航和公式格式重新打包。原日志中个别临时编译目录已缩写，保留诊断与数值。七边形的 `heptagon-lean-tight.zip` 是可选的压缩方案，另有自身的文件清单。请在独立副本中使用。核验本仓库的总定理无需该附件。
+
+### 七边形的命题和证明依赖
+
+1. **对象。** [Basic.lean](heptagon5/formal/Hepta/Basic.lean) 以单位圆七点的实凸包为母图，用至少一个非退化有限凸包的并表示原型。每个有限凸包都是闭凸多边形，反过来一般的多边形并可用共同细分或三角剖分写成这种形式。`Fin 5` 索引五个平面等距同构，每个都作用于整个原型。覆盖要求集合相等，互斥只对内部作要求。[展开式](heptagon5/formal/GoalCheck.lean)逐项写出了这些条件。[独立陈述比较](heptagon5/checkpoint/replay/first-stage/goal/clean-statement.log)给出定义相等，改成八边形或四份后均不相等。另见[相似变换](heptagon5/checkpoint/Similar.lean)和[不编号的五区域表述](heptagon5/checkpoint/replay/Regions.lean)。
+2. **收尾。** [DualAll](heptagon5/formal/Hepta/DualAll.lean) 对下标 0 至 21 分情况，用每个角带的 `done` 证明 `Offset.Dual.all_closed`，将它代入 [`not_five_of_dual`](heptagon5/formal/Hepta/OffGoal.lean) 得到总定理。这里需要的是整个初始区间和空的符号假设。[证明体计数](heptagon5/checkpoint/replay/leaf-apple.log)与[生成清单](heptagon5/checkpoint/dual/counts.csv)逐带逐列相符，共 1,639,534 个末端情形。[依赖追踪](heptagon5/checkpoint/final-verify.log)列出 22 个根，未用旧的 `Offset.Verified` 或 C++ 的 298,344,016 盒扫描。
+3. **版本。** [清单](heptagon5/checkpoint/sources.sha256)所列 4,511 项已逐文件核对。其中文件夹 `formal/Hepta/` 有 4,502 个子模块，另有库入口、目标、审计、旧验证器与五个构建或许可文件。[首次输出](heptagon5/checkpoint/replay/primary/top-goal.log)、[本机输出](heptagon5/checkpoint/final-goal.log)和[分阶段重建输出](heptagon5/checkpoint/replay/first-stage/goal/clean-goal.log)一致。665 条[声明查询](heptagon5/logs/lean-audit.log)中，总定理只列 `propext`、`Classical.choice`、`Quot.sound`。[两次 Linux 构建的 22,515 项产物摘要](heptagon5/checkpoint/replay/first-stage/goal/full-compare.log)相同。本机曾复用 Linux 的角带产物。
+
+**普通构建和附加重放要分开读。** 总定理已经有完整 Lean 证明。归档中附加的空环境重放记录覆盖 [6 号](heptagon5/checkpoint/replay/first-stage/fresh6.log)及 [0、1、5、7、8、13、14、20 号](heptagon5/checkpoint/replay/first-stage/replay/)共 9 个角带。`DualAll` 的[普通重放](heptagon5/checkpoint/replay/first-stage/replay/Hepta.DualAll.log)在导入环境执行。[抽象拼接检查](heptagon5/checkpoint/replay/first-stage/goal/clean-join.log)临时把 23 个实参替换成有类型的参数。上述附加记录未覆盖所有分支的空环境重放。完整构建、辅助审计及运行成本见[工程说明](heptagon5/README.md)。
+
+### 十一边形怎样关闭上版的两个分组
+
+- **先核对归约的前提。** 对 $p=11,13$ 都有 $\gcd(p,210)=1$，且 $2\varphi(p)-p$ 分别为 9 和 11。先用[旋转伙伴排除](five/旋转伙伴.md)再作[反射分类](oddsmall/prime.zh.md)。三阶分组那一项有四份保向、一份反向的前提。六阶分支只取实位移表示，代入 $v=-u,\ b=a/v$ 得 $a+uB=v(b-B)$，不依赖附带的大群阶下界。共同中心一项的商阶 $q>2p$ 排除 $u^{2ph}=1$，只排除了相应的共振，不能据此忽略其他等号。
+- **修正的顶点条件。** $p_5,p_6$ 相邻，不能用直径障碍排除两者同时属于 $X$。修订稿先要求至少含一个。[原有集合记录](复核记录/十一边形/顶点子集.txt)的 47 个候选中有 13 个同时包含二者。最后两组才用 $5-m\le |I|\le d+1$ 和 $d=4-m$ 得到每对恰取一个，且整段连续。投影估计已同时计入源和目标位移系数，[校订说明](five/review/严谨复核.md)给出余量。集合同取的情形和误差估计是阅读旧稿时最需要订正之处。
+- **从输入到排除。** 逐条将[五顶点输入](five/mixed/logs/04.txt)的 588 行和[四顶点输入](five/mixed/logs/13.txt)的 960 行按原换行符做 SHA-256，与[逐行表](five/positive/logs/trace.tsv)的分组、行号、摘要、未决数对读。方向区间分别为 1,097 和 1,733 个。旧文件名[未决区域.csv](five/mixed/未决区域.csv)描述中间态，含单点和开线段。超预算分别发生 9,209 和 7,714 次，属于暂缓判断。四顶点组另有 12 条续算记录。两组最终都为零。[末段推导](five/positive/证明.md)还依赖 11 个整数角邻域的证书。
+- **信任范围。** [Orbit.lean](five/positive/formal/README.md)从二值序列、周期和禁区等假设证明递推。把几何输入送入这些假设、角域穷尽性和区间误差仍需结合[定理 40](five/十一边形.md)、[代数复核](five/review/代数复核.md)、[计算复核](five/review/计算复核.md)及[两平台记录](复核记录/十一边形/README.md)审阅。
+
+### 十三边形怎样处理连续参数
+
+- **顶点趋近。** [等差角](five/thirteen/等差角.md)在顶点沿开内角内的点列取极限。被选中的列给出闭包含，未被选中不能推出极限点在闭集外。两支撑弧的中心差严格介于零和一步时，公共部分含两个不平行法向，故支撑点相同。再交两个等宽内角才得到方向限制。中心差为零或一步的处理另用不共振或保留端点。这里不能把一次趋近当作占满整个内角。
+- **覆盖计数。** $h=9,12,\ldots,36$，每阶取 $\varphi(h)/2$ 个本原步长，$6\mid h$ 时有两种定向。合计 70 组，每组 16 带。对照[原日志](five/thirteen/logs/ap.txt)和[分割树逐带表](复核记录/十三边形/trees/ap/bands.tsv)，1,120 个键无缺项、无重复，末端数逐带相等，共 259,760,564。两带额外使用方向判据，共排除 49,781 个末端盒。加上三阶 2,252,087 和六阶 149,531,449，合计 411,544,100。旋转伙伴的 1,458 个区间、混合型的多面体均另计。
+- **整数步。** [有向环引理](five/thirteen/整数步.md)中每个占用点有出边，有限图内有简单环。步数 $m,n$ 满足 $m-n\equiv0\pmod6$。在 $2\rho+\max(|\alpha|,|\beta|)\le1$ 与严格的余数界下，每一步的余数差不能额外跳一个整数，沿环相加即 $m\alpha=n\beta$。当最近整数 $A=0$，由 $a\le1/4,\ a+b\ge2/3$ 及距整数至多 $1/4$ 推出 $B\ge1$。$B\le12$ 还用到[混合型第 2 节](five/thirteen/混合型.md)的 $b<12$ 或 $b<11$。本版在正文补明这项前提。
+- **八轮衔接。** 对[188 个顶点集合](复核记录/十三边形/mixed/forms.txt)按分组核对每轮输入、输出和文件摘要。第 1 轮结束的 2,788 条记录按对应集合展开成第 2 轮的 7,070 条输入，轮号从零开始。其余各轮逐组接续，最后为空。624,854 次位移测试超预算时保留可能性，未把它们作为矛盾。[macOS 汇总](复核记录/十三边形/darwin.txt)与 [Linux 八轮汇总](复核记录/十三边形/mixed/summary.txt)逐字节相同，[读回分割树的核验记录](复核记录/十三边形/trees/darwin.log)也报告通过。两边共用部分实现。这些结果不能单独证明一条几何剪枝有效。仍须审阅[定理 41](five/十三边形.md)、[连续参数的计算说明](five/thirteen/计算说明.md)、[交叉核验说明](five/thirteen/复核说明.md)和[原始记录](复核记录/十三边形/README.md)。
+
+### 扇区实例
+
+[12 例](concrete/sector_examples/README.md)均来自已发表在本仓库的通用公式。页面内嵌的数据按每题核对了 $n,k$、原型块数和整体放置数。源码先将平移、共轭和转动作用于整份，再检查每个扇区内的包含和有向边界抵消。沿每条支撑直线比较起止事件可兼容长短边拼接。覆盖重数之差跨过一般边段时不跳变，远处为零，再用闭包覆盖边界。完整整数几何检验见[原核验器](concrete/sector_examples/build.py)。
+
+## 2026 年 12 月 27 日的历史复核
+
+以下正例、三角形和判定专题的运行记录沿用[上版](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/VERIFICATION.md)。其中的“本次”“本版”指当次复核。旧七边形工程只查询了 62 条声明，[当时记录](audit/lean-check.txt)和[早期 118 页合订稿](output/pdf/正七边形的全等五分.pdf)留作对照。
 
 ## 正面结果如何重放
 
@@ -77,25 +119,6 @@ cmp weights-current.csv audit/weights.csv
 
 该处 $t$ 是固定正数，不影响所用符号和一致界。一般的立方范围与[显式大边数区间](decidability/大边数的无条件区间.md)有不同下限，均未用于小题表填格。
 
-## 七边形的三种核查
-
-- **Lean。** 在单独的工程副本中复用依赖缓存，编译本项目源文件。Lean 4.37.1，Mathlib 版本见 [lakefile.toml](heptagon5/formal/lakefile.toml)。79 个 `Hepta/` 模块通过构建。[Audit.lean](heptagon5/formal/Audit.lean) 的 62 条声明都只报告 `propext`、`Classical.choice`、`Quot.sound`。已包括 [RankTheorem](heptagon5/formal/Hepta/RankTheorem.lean) 的条件核维数界。命题范围见[专题说明](heptagon5/README.md)。
-- **旋转伙伴。** [重算](audit/rotation.txt)覆盖 84 组角度、1,032 个方程组。78 个非零方向中，36 个会给出反射伙伴，在假设无反射伙伴时排除。若不作此假设，可用[定理 14](oddsmall/m42.zh.md)，它不依赖定理 R。其余 42 个方向做尺度检验，报告零失败。还须审阅从任意放置到离散列表的推导。
-- **共同归约和反射伙伴。** [重算 18 项](audit/reflection.txt)时给 C++ 程序启用未定义行为检测。21 份日志及中间表与项目存档逐字节相同。[全部日志检查](audit/archived.txt)另核对了定理 19 的两个定向、128 个角带、298,344,016 个末端盒，存档报告零未决。本次用[独立调度脚本](audit/offset_sample.py)对两个定向各重算编号 0、16、32 的整带，[6,604,029 个末端盒的六行汇总](audit/offset.txt)逐行相同。其余 122 带仅查既有记录。抽查使用同一数学验证器，不排除共有的代码错误。
-
-以下为完整重放路径。准备 Lean、锁定的 Mathlib、[Python 依赖](oddsmall/requirements.txt)和支持有符号 128 位整数的 C++17 编译器。此处的 `new-logs` 应使用新目录，重建所有角带耗时很长。
-
-```sh
-(cd heptagon5/formal && lake build && lake env lean Audit.lean)
-python3 -B seven/verify.py
-python3 -B oddsmall/replay.py --check-logs oddsmall/certificates
-python3 -B oddsmall/replay.py --quick --ubsan --save new-logs
-python3 -B recheck_offset.py -j 2 --save new-logs
-python3 -B oddsmall/replay.py --check-logs new-logs
-```
-
-`--quick` 只跳过 `offset`。只想复查本次六带样本时用 `python3 -B audit/offset_sample.py`。`--check-logs` 只检查格式与计数。不同环境的分支顺序或盒数可能变化，仍须逐个确认排除条件和零未决。
-
 ## 三角形与其他分支
 
 **正三角形七等分。** [完整命令](triangle7/交接.md)需要 C++17、python-flint、NumPy、python-sat 和 z3-solver。本次执行 [verify.sh](triangle7/verify.sh)、`actual_certificate.py`、`projected_certificate.py`、`reflect3/rank.py`，以及相邻工程中的 `terminal.py`、`finite7`、`limit7` 和 `angular`。重建的 `finite7/types.txt` 与存档一致。日志分别见[主脚本](audit/tri-direct.txt)和[其余步骤](audit/tri-extra.txt)。
@@ -123,10 +146,3 @@ python3 -B decidability/generic.py --rate-demo
 [验证入口](decidability/verify.py)附加 `--cxx` 与 `--z3` 后才会检查相应覆盖树和实闭域测试。这里实际运行了 130,743 组算术归约、700 个窗口样例、160,123,892 个五份顶点覆盖搜索节点、18 个求解器测试和 15 个端点测试等。五份顶点计算针对相应的必要条件，不能单靠它排除一般五等分。程序中缩小常数的测试只核对算术分支，不把小常数代入几何定理。
 
 [隐含因子判据](decidability/每条对角线的例外上界.md)的关键是一侧检验。若 $p\mid n$ 且 $p>k/4$ 是素数，取 $r=n/p$，则 $rk<4n$，所以必须检查到该商。程序只在能确认每个候选商为合数时采用这个充分条件，未能确认的商不会变成否定答案。由 $kL\ge n+k$ 得候选 $r<4L$。沿固定 $N=n+k$ 计数时，素数候选落在 $(N/(r+4),N/r]$。文中对 $r\ge5$ 得到的上界含 $(1+\log r)/r^2$，其和收敛。这些是对整数判据和计数步骤的核查，完整几何充分性仍依赖[区间定理](decidability/大边数的无条件区间.md)等正文。
-
-## 数据、阅读器和版本
-
-- [题表复核](baseline/README.md)从固定 SVG 重新解析的 840 行与 `initial.csv` 逐字节相同。`python3 -B 整理/index.py` 会重建目录、题表和待解清单。`node 整理/check.cjs` 检查数据逻辑。`python3 -B 整理/check_pdf.py` 用 pypdf 核对[八页导读](output/pdf/正多边形等分研究导读.pdf)的 8 枚书签、75 个内部链接及 3 个外部链接。
-- 本版用离线浏览器在 1280 和 390 像素宽度检查 843 条记录的入口数量、选题、键盘换题、论坛标注和两张交互图的显示、选择与对齐。直接在 GitHub 打开 HTML 会看到源代码，请下载解压后使用。
-- [七边形合订稿](output/pdf/正七边形的全等五分.pdf)的相对路径按原专题目录书写。公开版用 `heptagon5/formal` 代替 `formal`，`oddsmall/certificates` 代替该专题的 `logs`，具体以本页命令为准。保留证明、核验器、必要材料和部分研究断点，不打包开发环境及可再生的大型搜索缓存。
-- 在导出目录内运行 `shasum -a 256 -c SHA256SUMS` 校验清单列出的文件。清单自身由 Git 提交标识。版本比对另见[在先工作](PRIOR-ART.md)。

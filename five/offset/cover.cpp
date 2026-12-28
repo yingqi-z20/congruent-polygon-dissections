@@ -121,7 +121,8 @@ struct Solver{
     }
  bool recentFits(const Box& b){
     for(int j=0;j<int(recent.size());j++)if(recent[j].covers(b)){
-       if(j)swap(recent[j],recent[0]);return true;
+       if(j)swap(recent[j],recent[0]);
+       return true;
     }
     return false;
  }

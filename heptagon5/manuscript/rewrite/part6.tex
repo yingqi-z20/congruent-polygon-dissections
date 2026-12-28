@@ -1,0 +1,426 @@
+\setpart{第六部分\psep 核验与复现}
+
+\chapter{总定理是怎样拼起来的}
+
+\begin{goalbox}
+前面十六章各自证明了一段。本章说明这些段落在 Lean 里怎样合成一个定理，以及怎样确认合成的过程没有漏掉情形、没有偷换题目。
+\end{goalbox}
+
+\section{证明体只有一行}
+\depth{\machine}
+
+在 Lean 里打印总定理，得到
+
+\begin{cmdx}
+theorem Hepta.not_five : \(\neg\)Hepta.Five 7 :=
+  Hepta.not_five_of_dual Hepta.Offset.Dual.all_closed
+\end{cmdx}
+
+这是一次函数应用，两个部分各管一半。
+
+\begin{center}
+\begin{tabular}{@{}p{.31\linewidth}p{.39\linewidth}p{.2\linewidth}@{}}
+\toprule
+\key{名称} & \key{内容} & \key{本书章节}\\
+\midrule
+\mono{not_five_of_dual} & \key{归约。}如果 $22$ 条角带断言都成立，那么五等分不存在 & 第 3 至 13 章\\
+\mono{Offset.Dual.all_closed} & \key{证书。}$22$ 条角带断言都成立 & 第 14 至 16 章\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+两者之间的接口是一个命题：
+
+\begin{cmdx}
+def Offset.Dual.All := \(\forall\) s : \(\mathbb{N}\), s \(\le\) 21 \(\to\) Closed s .first []
+\end{cmdx}
+
+\noindent 读作：对每个角带编号 $s\le21$，在整个初始区间上、不带任何附加假设，不存在真实的模型。
+
+\section{归约部分的骨架}
+\depth{\machine}
+
+归约部分把“任意一个假想的五等分”一步步推到“某个角带里的一个模型”。它的每一步对应前面的一章：
+
+\begin{center}
+\fontsize{9.8}{14}\selectfont
+\begin{tabular}{@{}p{.33\linewidth}p{.39\linewidth}p{.2\linewidth}@{}}
+\toprule
+\key{要确认的事} & \key{Lean 模块} & \key{本书}\\
+\midrule
+公周期 $m$ 存在，$m=28$ 或 $21\mid m$ & \mono{FiniteAngles}、\mono{RankTheorem}、\mono{NoThird} & 第 5 章\\
+$m=28$ 不可能 & \mono{Exclude28} & 第 6 章\\
+公周期 $42$ 不可能；伙伴是反射，$m\ge63$ & \mono{Exclude42}、\mono{RotationOrder} & 第 7 章\\
+相对阶 $h$ 的定义 & \mono{MirrorFrame} & 第 8 章\\
+$h=3$ 和 $h>6$ 都不可能 & \mono{NoLarge84}、\mono{NoHub} & 第 9、10 章\\
+$h=6$ 时 $A=B$，且 $e\ne0$ & \mono{HexAligned}、\mono{NoAligned}、\mono{HexOffset} & 第 11 章\\
+行和恒等式与参数盒 & \mono{OffBalance}、\mono{OffLimits} & 第 12、13 章\\
+方向落在 $22$ 个角带之一 & \mono{OffGoal} & 第 13 章\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+这张表容易引起一个误会，值得再说一次：归约到 $h=6$，并没有把公周期 $m$ 限制成某个数。$m$ 可以是 $63,84,105,\dots$ 中的任何一个，第 9 至 13 章的论证对所有这些 $m$ 同时有效。
+
+\section{怎样确认某一步真的被用到了}
+\depth{\machine}
+
+一个大项目里总会有些定理写了却没有用上。要确认上表的每一步都在总定理的证明里，办法是从总定理出发，沿着“证明里引用了谁”一路追下去。
+
+\begin{itemize}
+\item \key{引用路径。}对预先列出的 $665$ 个关键声明，程序逐个寻找一条从总定理到它的引用链。$633$ 个找到了（标记 \mono{On}），$32$ 个没有（标记 \mono{Off}）。例如 $28$ 阶一支的路径是
+\begin{center}
+\fontsize{9}{13}\selectfont\ttfamily
+not\_five $\to$ Five.only\_hex $\to$ Mirror.frame $\to$ Five.reflected\_large\\
+$\to$ Layout.twenty\_one $\to$ Layout.not\_28 $\to$ Q28.Residue.impossible
+\end{center}
+标记为 \mono{Off} 的包括旧验证路线的几个定理，它们确实没有进入最终证明。\mono{Off} 只表示“没有被用到”，不表示它是错的。
+
+\item \key{完整追踪。}从总定理的类型和证明体出发，递归收集所有被引用的声明，共 $449\,519$ 个。其中 $386\,363$ 个由本项目提供，分布在 $4\,473$ 个模块里；其余来自 Lean 核心库和 Mathlib。追踪过程中没有遇到额外的公理，也没有遇到标记为 \mono{unsafe} 或 \mono{partial} 的声明。
+\end{itemize}
+
+\section{拼接本身也要检查}
+\depth{\machine}
+
+$22$ 个角带和归约部分可以分开重放（见下一章）。分开检查之后，还要确认“把它们合起来”这一步没有问题。做法是：
+
+\begin{enumerate}
+\item 取出总定理展开后的证明体。
+\item 把归约定理和 $22$ 个角带根定理，一共 $23$ 个，换成 $23$ 个带类型的变量。得到的是一个蕴含式：“如果这 $23$ 个命题成立，那么五等分不存在”。
+\item 在空的内核环境里重放这个蕴含式。它需要 $18\,933$ 个声明，其中不包含那 $23$ 个定理，也不包含总定理本身。
+\item 再把 $23$ 个原定理代回去，确认恢复出的就是原来的证明体。
+\end{enumerate}
+
+此外，对每个分支，还比较了“单独导入这个分支”和“导入整个项目”时它的全部依赖声明是否逐个相同。这样可以确认分开重放的定理和合并时用到的是同一个版本。
+
+\section{题目有没有写对}\label{sec:statement}
+\depth{\machine}
+
+形式化证明最容易出问题的地方不在证明，而在题目：Lean 证明的命题，是不是我们想问的那个？这里做了三项核对。
+
+\subsection{展开定义}
+
+\mono{GoalCheck.lean} 把目标里的所有项目自定义名称（\mono{Five}、\mono{Dissects}、\mono{Polygonal}、\mono{polygon}……）全部展开，只留下 Mathlib 的标准概念：欧氏平面、等距同构、凸包、内部、闭集。展开后的命题仍由 \mono{Hepta.not_five} 直接证明。读者可以只读这一个文件来判断题目。
+
+\subsection{另写一遍再比较}
+
+\mono{AuditStatement.lean} 不引用本项目的任何文件，独立地把题目重写了一遍，并且带上两个参数：$n$ 边形、$k$ 等分。然后让内核判断“总定理的实际类型”与“独立陈述在 $n=7,k=5$ 时的命题”是否\emph{定义相等}。结果是相等，用反身性直接通过。这次比较在空环境里重放了 $18\,554$ 个声明，其中不含总定理本身。
+
+作为反测，把参数改成 $(8,5)$ 或 $(7,4)$，内核判定不再相等。这说明比较不是无条件通过的。
+
+\subsection{去掉“编号”和“共用原型”}
+
+原始定义要求给出一个原型 $Q$ 和五个编了号的等距变换。有人可能担心这种写法暗中排除了某些合法的分割。\mono{Regions.lean} 证明了它与下面这种更朴素的表述\key{双向等价}：
+
+\begin{quote}
+存在一个恰有五个元素的集合，它的元素是平面区域（每个都是有限个凸多边形的并）；其中任意两个可以用等距变换互相变到；它们的并是母图；内部两两不交。
+\end{quote}
+
+等价的证明只用到原始定义和 Mathlib，不引用最终结论，对任意的母图都成立。
+
+\subsection{任意位置和大小的七边形}
+
+\mono{Similar.lean} 证明了一个推论：把母图换成正七边形在任意相似变换（平移、旋转、反射、缩放）下的像，结论不变。
+
+\begin{takeaway}
+总定理是“归约”作用在“$22$ 条角带断言”上的一次函数应用。引用路径和完整追踪确认了每个关键步骤都在证明里；拼接审计确认了合成这一步；题目经过展开、独立重写和等价改写三重核对。
+\end{takeaway}
+
+\leanref{总定理在 \mono{DualAll}；\mono{formal/GoalCheck.lean}；\mono{formal/Audit.lean}（$665$ 项）；\mono{checkpoint/TraceProof.lean}；\mono{checkpoint/replay/} 下的 \mono{Paths.lean}、\mono{JoinAudit.lean}、\mono{AuditStatement.lean}、\mono{CompareStatement.lean}、\mono{Regions.lean}；\mono{checkpoint/Similar.lean}。}
+
+
+\chapter{该信任什么，不必信任什么}
+
+\begin{goalbox}
+把“证明成立”所依赖的东西和“只是辅助手段”的东西分开。读完这一章，读者应当清楚：如果要怀疑这个结论，应该去怀疑哪里。
+\end{goalbox}
+
+\section{三条公理}
+\depth{\machine}
+
+Lean 可以报告一个定理依赖哪些公理。对总定理，结果是
+
+\begin{cmd}
+'Hepta.not_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+\end{cmd}
+
+\begin{center}
+\begin{tabular}{@{}lp{.68\linewidth}@{}}
+\toprule
+\key{公理} & \key{含义}\\
+\midrule
+\mono{propext} & 命题外延性：互相等价的两个命题相等\\
+\mono{Classical.choice} & 经典选择：非空的类型里可以取出一个元素。排中律由它推出\\
+\mono{Quot.sound} & 商类型的相容性：等价的元素在商里相等\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+这三条是 Lean 和 Mathlib 的标准逻辑基础，几乎所有用 Mathlib 写的数学都依赖它们。本项目没有添加任何自己的公理，没有 \mono{sorry}（未完成的证明占位符），也没有使用 \mono{native_decide}（一种把计算交给编译后的机器码、不经内核检查的策略）。
+
+为了防止“项目里悄悄改了公理的定义”，还从 Lean 工具链自带的路径单独导入核心库，把这三条公理以及总证明依赖的、同时出现在核心库里的 $8\,410$ 个声明逐个比较，全部相同。
+
+\section{四类工具，四种地位}
+\depth{\machine}
+
+\begin{center}
+\fontsize{9.8}{14}\selectfont
+\begin{tabular}{@{}p{.19\linewidth}p{.37\linewidth}p{.36\linewidth}@{}}
+\toprule
+\key{工具} & \key{在这里做了什么} & \key{需要信任它吗}\\
+\midrule
+Lean 内核 & 检查所有引理、所有证书、所有分类的完备性和总定理。大规模计算用 \mono{decide +kernel}，仍由内核执行 & \key{需要。}这是整个证明的基础\\
+\addlinespace
+分支重放 & 用 \mono{leanchecker --fresh} 把选定的分支从空环境重新检查一遍 & 用的是同一个内核，属于重复检查，不是独立的第二种实现\\
+\addlinespace
+旧的原生程序 & 早期版本用编译后的 Lean 程序检查了 $3\,693\,809$ 个末端盒 & \key{不需要。}它没有被当作总定理的前提\\
+\addlinespace
+C++ 与 Python & 搜索证明树、提出权重、生成 Lean 源码、做统计。早期 C++ 扫描涉及 $298\,344\,016$ 个盒子 & \key{不需要。}它们只提出候选，候选由内核重新检查\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+最后一行是整个证明的设计原则，值得单独说一遍。
+
+\begin{plainbox}
+\key{搜索与验证分离。}寻找证书可以用任何手段：浮点线性规划、启发式搜索、甚至猜测。验证证书只用内核的精确整数运算。搜索程序有错，最坏的后果是证书通不过检查；不可能因此证出一个假命题。
+\end{plainbox}
+
+\section{读者仍然需要判断的三件事}
+\depth{\full}
+
+机器检查并不能消除所有的信任。下面三件事是这个证明成立的真正前提。
+
+\begin{enumerate}
+\item \key{Lean 内核是正确的。}内核是一个较小的程序，被大量项目使用和审查。但这里的所有重放用的都是同一个内核实现，没有用独立编写的第二个检查器。如果内核有缺陷，重复检查发现不了。
+\item \key{题目写对了。}第~\ref{sec:statement}~节的三项核对降低了这个风险，但“形式命题与自然语言问题相符”最终要靠人来判断。展开后的命题只有十几行，值得亲自读一遍。
+\item \key{软硬件正常工作。}编译器、操作系统和处理器按预期运行。两台不同架构的机器得到相同的结果，可以部分地排除偶发错误。
+\end{enumerate}
+
+\section{两次构建说明了什么}
+\depth{\machine}
+
+项目在两种平台上构建过：Apple Silicon 和 x86-64 Linux，都使用 Lean 4.37.1，Mathlib 固定在提交 \mono{58f6e1ab}。
+
+\begin{itemize}
+\item 在 Linux 上，从一个没有项目构建目录的新位置重新编译了一次。两次 Linux 构建的 $4\,503$ 个模块、每个模块五类产物、共 $22\,515$ 个文件的哈希全部一致。
+\item 第二次构建时，$2\,284$ 个角带模块的源码由保存下来的 $22$ 棵树重新生成，与原版逐字节相同。
+\item 两个平台上的目标、公理报告、依赖追踪和推论检查都相符。
+\end{itemize}
+
+也要说明它\emph{没有}说明的：
+
+\begin{itemize}
+\item 两次 Linux 构建在同一台主机上，用同一套工具链和同一份外部库缓存。
+\item 本机（Apple Silicon）复用了 Linux 编译出来的角带模块产物，没有独立重新编译这 $2\,284$ 个模块。
+\end{itemize}
+
+所以准确的说法是：项目本身从空目录重建过一次并得到相同结果；这不等于“两套完全独立的环境各自从零验证”。
+
+\section{空环境重放的状态}
+\depth{\machine}
+
+“空环境重放”是比普通构建更严格的检查：不使用任何已编译的中间产物所声称的结论，把一个模块连同它依赖的所有声明，从一个空的内核环境开始逐个重新检查。
+
+计划的做法是分成 $23$ 份：归约部分一份，$22$ 个角带各一份，最后再检查拼接。
+
+\begin{plainbox}
+\key{当前状态。}\replaystatus
+\end{plainbox}
+
+这项重放是附加检查。主定理的构建已经通过，构建过程中每个声明都经过了内核。
+
+\section{一项外部交叉检查}
+\depth{\machine}
+
+第 6 章排除 $m=28$ 时，Lean 证明的是“核维数至多 $6$”。项目里另有一个独立的 C++ 程序，用直接高斯消元把同样的 $117\,649$ 组输入重新算了一遍，与四步传递的结果逐组比较，全部一致。
+
+这个程序还给出了更细的信息：全零输入的核维数是 $12$，其余输入最大是 $4$。全零输入对应“所有平移都投影为零”，这种情形在证明里由一条单独的引理排除，而上面的数字说明这条引理是必不可少的。
+
+主证明不依赖这个 C++ 程序。它使用的只是内核验证过的上界 $6$。
+
+\begin{takeaway}
+证明成立依赖三样东西：Lean 内核、题目的形式化与原问题相符、软硬件正常运行。外部的搜索程序、旧的原生验证器、统计脚本都不是前提。重复检查用的是同一个内核，能发现构建和导入的问题，不能发现内核自身的缺陷。
+\end{takeaway}
+
+\leanref{公理比较在 \mono{checkpoint/replay/AxiomAudit.lean}；两次构建的比较见 \mono{checkpoint/replay/README.md} 的“怎样解释两次构建和重放”；$28$ 阶外部复算是 \mono{checkpoint/replay/rank28.cpp}，输出在 \mono{rank28.log}。}
+
+
+\chapter{自己动手复现}
+
+\begin{goalbox}
+给出从“只看记录”到“从头重建”的三档检查方法和具体命令，并说明每一档能说明什么。
+\end{goalbox}
+
+下面的命令都从包含 \mono{formal/} 和 \mono{checkpoint/} 的目录（即 \mono{heptagon5/}）开始。
+
+\section{第一档：只读档案}
+\depth{\machine}
+
+只需要 Python 3.10 或更高版本，不需要安装 Lean。
+
+\begin{cmdx}
+python3 -B checkpoint/verify_proof.py --sources-only
+python3 -B checkpoint/check_scope.py
+python3 -B checkpoint/replay/check_record.py\archiveflag
+\end{cmdx}
+
+\begin{itemize}
+\item 第一条把 $4\,511$ 个源文件和配置文件与清单里的哈希逐个比较。
+\item 第二条扫描源码、导入关系和角带文件，检查有没有 \mono{sorry} 之类的东西。
+\item 第三条把导入图、声明记录、统计数字和构建日志互相核对。\archivenote
+\end{itemize}
+
+这一档\key{不重新检查任何数学}。它只能说明：档案内部是自洽的，记录下来的数字彼此对得上。
+
+\section{第二档：重新运行 Lean}
+\depth{\machine}
+
+需要 Lean 4.37.1（由 \mono{formal/lean-toolchain} 指定，工具 \mono{elan} 会自动安装）。第一次运行需要联网下载 Mathlib。
+
+\begin{cmd}
+cd formal
+export LEAN_NUM_THREADS=1
+lake exe cache get
+lake build Hepta
+\end{cmd}
+
+\noindent \mono{lake exe cache get} 下载预编译的 Mathlib，可以省去几个小时。\mono{lake build Hepta} 编译整个项目，内核在这个过程中检查每一个声明。项目有 $4\,502$ 个子模块，其中 $2\,284$ 个是角带证书，这一步需要很长时间和较大的内存。
+
+构建完成后，检查目标和公理：
+
+\begin{cmd}
+lake env lean GoalCheck.lean
+lake env lean Audit.lean
+\end{cmd}
+
+\noindent 第一条的输出应当包含下面三行，与第 17、18 章引用的完全一致：
+
+\begin{cmdx}
+Hepta.not_five : \(\neg\)Hepta.Five 7
+Hepta.not_five_of_dual Hepta.Offset.Dual.all_closed
+'Hepta.not_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+\end{cmdx}
+
+其余的核对各有一条命令：
+
+\begin{cmd}
+lake env lean ../checkpoint/Similar.lean
+lake env lean ../checkpoint/replay/Regions.lean
+lake env lean --run ../checkpoint/TraceProof.lean --modules
+lake env python3 -B ../checkpoint/replay/statement.py
+lake env lean --run ../checkpoint/replay/Paths.lean
+lake env lean --run ../checkpoint/replay/JoinAudit.lean
+lake env lean --run ../checkpoint/replay/AxiomAudit.lean --graph
+lake env lean --run ../checkpoint/replay/LeafAudit.lean
+\end{cmd}
+
+\begin{center}
+\fontsize{9.8}{14}\selectfont
+\begin{tabular}{@{}lp{.6\linewidth}@{}}
+\toprule
+\key{文件} & \key{检查的内容}\\
+\midrule
+\mono{Similar.lean} & 任意位置和大小的正七边形的推论\\
+\mono{Regions.lean} & 与“无编号、无共用原型”表述的等价性\\
+\mono{TraceProof.lean} & 完整的依赖追踪，$449\,519$ 个声明\\
+\mono{statement.py} & 与独立重写的题目比较\\
+\mono{Paths.lean} & $665$ 个关键声明的引用路径\\
+\mono{JoinAudit.lean} & 拼接蕴含式的空环境重放\\
+\mono{AxiomAudit.lean} & 公理和核心库声明的比较\\
+\mono{LeafAudit.lean} & 从证明体数出 $22$ 棵树的结点数\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+如果想一次做完，有一个脚本把上面的步骤连同源文件哈希检查串起来。报告目录必须是一个还不存在的路径。
+
+\begin{cmd}
+export LEAN_NUM_THREADS=1
+python3 -B checkpoint/replay/review.py ./review-run
+\end{cmd}
+
+\section{只想试一片叶子}
+\depth{\machine}
+
+不想编译整个项目，也可以只验证第 16 章的那片叶子。精简版只需要构建到证书解码器为止：
+
+\begin{cmd}
+cd formal
+export LEAN_NUM_THREADS=1
+lake build Hepta.OffInput
+lake env lean ../checkpoint/dual/Mini.lean
+\end{cmd}
+
+\noindent 想用实际的角带模块来算，就多构建一个模块：
+
+\begin{cmd}
+lake build Hepta.Dual06Part0018
+lake env lean ../checkpoint/replay/ActualLeaf.lean
+lake env lean ../checkpoint/replay/LeafRows.lean
+\end{cmd}
+
+这两个文件都可以随手修改：换一个权重，看检查怎样失败。这是理解整数证书最快的办法。
+
+\section{第三档：从空内核环境重放}
+\depth{\machine}
+
+先试一个角带：
+
+\begin{cmd}
+cd formal
+export LEAN_NUM_THREADS=1
+lake env lean --run ../checkpoint/replay/JoinAudit.lean 6
+lake env leanchecker -v --fresh Hepta.Dual06Join
+\end{cmd}
+
+\noindent 按档案里已有的记录，在当时所用的机器上，单个角带的空环境重放需要一个半到两个半小时。全部 $23$ 份的命令是
+
+\begin{cmd}
+export LEAN_NUM_THREADS=1
+python3 -B checkpoint/replay/review.py ./review-replay --no-build --fresh-branches --jobs 1
+\end{cmd}
+
+\noindent 内存和处理器充裕时可以增大 \mono{--jobs}。每一份重放都要重新检查公共的依赖，所以总耗时远大于普通构建。
+
+\section{可选：$28$ 阶的外部复算}
+\depth{\machine}
+
+这一项只需要 C++ 编译器，与 Lean 无关。
+
+\begin{cmd}
+out=$(mktemp -d)
+c++ -std=c++17 -O2 -Wall -Wextra -Werror checkpoint/replay/rank28.cpp -o "$out/rank28"
+"$out/rank28" > "$out/results.log"
+cmp "$out/results.log" checkpoint/replay/rank28.log
+\end{cmd}
+
+\noindent 最后一条命令没有输出，就表示重新计算的结果与档案里的记录完全相同。
+
+\section{各档检查能说明什么}
+\depth{\full}
+
+\begin{center}
+\fontsize{9.8}{14}\selectfont
+\begin{tabular}{@{}p{.2\linewidth}p{.36\linewidth}p{.36\linewidth}@{}}
+\toprule
+\key{做了什么} & \key{能说明} & \key{不能说明}\\
+\midrule
+只读档案 & 档案自洽，数字彼此对得上 & 数学是否正确\\
+\addlinespace
+\mono{lake build Hepta} & 内核接受了每一个声明，总定理成立（在信任内核的前提下） & 题目是否就是想问的问题\\
+\addlinespace
+\mono{GoalCheck}、\mono{Regions}、题目比较 & 形式命题展开后是什么，以及它与另外两种写法一致 & 自然语言问题的理解是否正确，这要读者自己判断\\
+\addlinespace
+空环境重放 & 结论不依赖构建缓存或导入过程里的偶然状态 & 内核自身是否有缺陷\\
+\addlinespace
+统计与计数 & 文档里的数字与源码一致 & 任何数学结论。计数只是核对手段\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{takeaway}
+验证数学结论的核心命令只有两条：\mono{lake build Hepta} 和 \mono{lake env lean GoalCheck.lean}。其余的检查分别针对题目、依赖、拼接和档案的一致性，各自回答一个不同的问题。
+\end{takeaway}
+
+\leanref{命令和信任范围的完整说明在 \mono{checkpoint/replay/README.md}；复核报告在 \mono{核验记录.md}；分支笔记的索引在 \mono{checkpoint/阅读索引.md}。}

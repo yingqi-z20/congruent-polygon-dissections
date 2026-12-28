@@ -2,6 +2,44 @@
 
 [首页](README.md) · [结果导读](RESULTS.md) · [题表比对](baseline/README.md) · [复核说明](VERIFICATION.md)
 
+## 2026 年 12 月 29 日更新
+
+检索的命题要求把**同一个有限闭多边形并作为整体**作五个等距像，允许孔洞、不连通与反射，覆盖母图且各像内部两两不交。检索同时区分同题结论、适用范围、方法、程序与首次公开时间。**在本次检索范围内，未找到正十一、十三边形同模型五等分的独立在先完整反证，也未找到先于本次发布的独立同题七边形 Lean 总证明。** 这项判断有检索边界，不能确定全球优先权。十一、十三边形两稿的数学有效性也仍需独立审阅。
+
+### 公开记录与证据类型
+
+| 对象 | 可查的先行工作 | 这次公开的增量 |
+|---|---|---|
+| 正七边形五等分 | [本项目上版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469)已给出不可能性稿和部分形式化。[超理论坛第 16 楼](https://chaoli.club/index.php/12478/0)引用本项目。[dtq1997 的分项记录](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/site/data/impossibility.json)将原稿归于本项目，报告曾分段复核并复跑有限排除，当时只见部分 Lean 证明 | 本次提供[无条件的总定理](heptagon5/formal/Hepta/DualAll.lean)、[展开题意](heptagon5/formal/GoalCheck.lean)及构建记录。上版的结论、他人对旧稿的核查和这次的全形式化分别记录。未把外部转述当作又一份证明 |
+| 正十一边形五等分 | [上版参数表](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/five/mixed/未决区域.csv)留下 960 和 588 条记录。下文的两版外部题表均未判定此格 | [末两组](five/positive/证明.md)的投影、整数轨道递推、边界来源与归一化证书补完[定理 40](five/十一边形.md)的最后一步。修正接触条件并重估投影误差，见[校订说明](five/review/严谨复核.md) |
+| 正十三边形五等分 | [上版](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/five/README.md)已有共用分类和部分排除。下文的两版外部题表均未判定此格 | [定理 41](five/十三边形.md)加入两个特殊角带的[方向判据](five/thirteen/等差角.md)，以及混合型的[顶点集合](five/thirteen/混合型.md)、[有向环](five/thirteen/整数步.md)和[连续参数检验](five/thirteen/计算说明.md) |
+| 扇区分割 | [本项目两连通块公式](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/even6/sector/oddhalf.md)及[五格棋盘](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/sector/README.md)都已公开 | [12 个完整展开](concrete/sector_examples/README.md)新增逐份查看与坐标导出。按既有族的实例列出，不主张新解 |
+
+[起始表](https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/table/table.zh-CN.svg)三格均未定。[更新的表](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/table/table.zh-CN.svg)把七边形标为本项目的待核反证稿，十一、十三边形仍未定。此表已收录本仓库的多项结果。比较时按来源追溯，避免把回链重复计算为在先成果。[外部欧拉函数稿](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/proofs/totient.md)也明确指回上版的六个正例，另给出本项目待解表中三个十二边形题号的充分条件，见[题表对照](baseline/README.md)。
+
+**两个扇区族的关系。** [论坛第 8、9 楼](https://chaoli.club/index.php/12478/0)及 [dtq1997 的图例来源](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/gallery/SOURCES.md)记录了正 $2d$ 边形的 $3d$ 份构造。Analysis 的图以三角形和六边形组成一份。本项目奇数 $d$ 方案合并一对镜像，用的是对称四边形和六边形，承接 [triple-sides](https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md)。正 $6a$ 边形的 $10a$ 份构造借鉴 [4454aa 的三格棋盘](https://github.com/4454aa/even-sided-regular-polygons-in-eight/blob/58164fb0e1e9445e7ec496ec8349800b1ea84c4a/proof/sector3.md)。[dtq1997 的另一套形式化](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/RegularDissection/README.md)注明本项目的旧稿，并说明两边所用三角阵列的边长和路径不同。
+
+### 素数边五分猜想
+
+本次按 [yingqi-z20 的猜想](CONJECTURE.md)记录所有素数 $p>5$ 的否定判断。[dtq1997 的在先提问](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/site/data/open_problems.json#L122-L128)覆盖所有大于三且不被五整除的奇数边数。该问题若得到否定回答，便蕴含这里的素数情形。另以“素数边”“五份”“全等”“猜想”、`prime sides`、`five congruent parts`、`conjecture` 及俄语对应词检索，未定位到同模型的一般证明或反例。此处署名表示向本项目提出这一猜想的人，不判定提法的首创时间。该猜想不计作定理。
+
+### 代码与文字的有限比对
+
+本轮用[新增比对脚本](audit/five_overlap.py)检查 `heptagon5/`、`five/`、`oddsmall/` 和 `concrete/sector_examples/` 的公开文件。固定对照集为下文四份历史压缩包，加上 [dtqnow.tar.gz](https://codeload.github.com/dtq1997/polygon-dissection/tar.gz/90d3b09226c2cd14642e6bd63b04531fb8e2acf4)。仍用全文摘要及连续六个非空行去空白后至少 150 字节的窗口。按文件对报告匹配次数，窗口可以重叠。可将五份压缩包置于同一目录，用 `python3 -B audit/five_overlap.py 归档目录` 复核[本次匹配明细](audit/five-overlap.txt)。
+
+- 完全相同的文件为 Apache 许可证和工具链版本文件。文字窗口只在原先已发布的 20 个 `Hepta` 模块命中，分别与 dtq1997 两版各匹配 1,491 次。两版有相同来源，不能加总成独立证据。新增的五等分正文、核验程序和扇区页面未在此项筛查中发现匹配。阈值以下的相同代码、同构变换及数学思想不在此方法的判断能力内。
+- [原工程许可](heptagon5/formal/LICENSE)、[改编声明](heptagon5/formal/NOTICE)及文件头均保留。`Partner` 的标记点提取改编自 `RegThree/Transfer`，`Face`、`Regular`、`Support` 保留基础几何。外部三等分工作的定义、端点法和相关源码归其原出处。原始清单覆盖 `NOTICE`，这些补充归属单独列在本页。
+
+### 本轮检索边界
+
+检索 GitHub 项目与代码、[论坛](https://chaoli.club/index.php/12478/0)、[题表网站](https://dtq1997.github.io/polygon-dissection/)、arXiv、公开论文和中英俄文网页。检索词包括正七、十一、十三边形的全等五分与五等分，`regular heptagon / undecagon / hendecagon / tridecagon`、`11-gon / 13-gon` 与 `five congruent parts`、`disconnected`、`Lean` 的组合，以及 `семиугольник`、`одиннадцатиугольник`、`тринадцатиугольник` 与 `пять равных частей` 等组合。仅要求等面积、拓扑圆盘、单个三角形或允许不同分量分别搬动的结果均须另作区分。例如 [Basit 和 Lángi](https://arxiv.org/abs/2109.14264)研究二、三块拓扑圆盘形拼块，[Kuyanov 的六边形构造](https://elementy.ru/nauchno-populyarnaya_biblioteka/437628/Delim_pravilnyy_shestiugolnik_na_ravnye_chasti)用的是另一母图。检索没有穷尽私人通信、未索引附件、社交平台及付费数据库，亦未逐条调查所有辅助引理的历史。
+
+---
+
+## 2026 年 12 月 27 日对照记录
+
+以下保留[前版检索](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/PRIOR-ART.md)的范围、术语和数值。“本版新增”在这部分指 12 月 27 日第二次发布相对首版的增量。要复现当时的源文件数量和比对明细，请使用该提交的文件。
+
 核查日期为 2026-12-27。**“新增”指相对[本仓库首版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c)新增的材料。** 在下述对照范围内没有找到覆盖 24 个新增正例的独立在先证明。$(15,25)$ 已有公开提及，单独标出。七边形五等分、三角形七等分的两种限制与三值算法未定位到同范围的先行证明。文稿均待审，不能由此认证优先权。
 
 核查分三层。先问此前是否已经证明这个 $(n,k)$ 可行，再问相同运动或相同原型是否公开过，最后检查方法与文字代码的来源。三者可能给出不同答案。已有方法能产生此前未列出的实例，新的坐标也可能只给出已知命题的另一种证明。

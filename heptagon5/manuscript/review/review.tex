@@ -1,0 +1,543 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=22.1pt,headsep=8mm,footskip=10mm]{geometry}
+\usepackage[UTF8,fontset=none,scheme=plain]{ctex}
+\usepackage{amsmath,amssymb,mathtools,fontspec,booktabs,array,tabularx,graphicx,xcolor,fancyhdr,enumitem}
+\setmainfont{LibertinusSerif-Regular.otf}[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf]
+\setmonofont{lmmonolt10-regular.otf}[Scale=0.97]
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\setCJKmonofont{FandolHei-Regular.otf}
+\usepackage[unicode=true,bookmarksnumbered=false,pdfpagelabels=true]{hyperref}
+\usepackage{bookmark}
+\definecolor{ink}{HTML}{182F44}
+\definecolor{teal}{HTML}{146C73}
+\definecolor{rust}{HTML}{AC472A}
+\definecolor{grey}{HTML}{516579}
+\definecolor{edge}{HTML}{A3BCC3}
+\definecolor{pale}{HTML}{EBF4F2}
+\definecolor{paper}{HTML}{F4F7F8}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={正七边形全等五分不可行的形式化证明},pdfsubject={允许反射与不连通拼块的几何归约、整数证书及 Lean 4 复核},pdflang=zh-CN,pdfdisplaydoctitle=true,pdfstartview=FitH}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\partnamehere}{阅读指引}
+\fancyhead[L]{\sffamily\small\color{grey}正七边形全等五分\enspace{\color{edge}/}\enspace 形式化证明与复核}
+\fancyhead[R]{\sffamily\small\color{teal}\partnamehere}
+\fancyfoot[L]{\sffamily\small\hyperlink{toc}{返回目录}\enspace{\color{edge}/}\enspace{\color{grey}Lean 4.37.1}}
+\fancyfoot[R]{\sffamily\small{\color{grey}\thepage\enspace/\enspace20}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{edge}\leaders\hrule height .45pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parskip}{4.5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+\setlist{leftmargin=1.8em,itemsep=3pt,topsep=2pt,parsep=1pt}
+\renewcommand{\arraystretch}{1.18}
+\renewcommand{\labelenumi}{\textcolor{teal}{\sffamily\bfseries\arabic{enumi}.}}
+\raggedbottom
+\newcommand{\maintext}{\fontsize{11.7}{18.7}\selectfont\color{ink}}
+\newcommand{\mono}[1]{{\ttfamily\detokenize{#1}}}
+\newcommand{\code}[1]{{\color{teal}\mono{#1}}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{ink}#1}}
+\newcommand{\refp}[2]{\hyperlink{#1}{#2}}
+\newcommand{\ptag}[2]{\hypertarget{#1}{}\bookmark[dest=#1,level=0]{#2}}
+\newcommand{\chapterp}[4]{\clearpage\renewcommand{\partnamehere}{#2}\ptag{#1}{#3}%
+{\sffamily\bfseries\fontsize{21}{27}\selectfont\color{ink}#3\par}
+\vspace{4pt}{\sffamily\fontsize{11.4}{17.2}\selectfont\color{teal}#4\par}\vspace{6pt}}
+\newcommand{\sub}[1]{\par\addvspace{10pt}{\sffamily\bfseries\fontsize{13.2}{17.5}\selectfont\color{ink}#1\par}\nopagebreak}
+\newcommand{\subn}[2]{\sub{{\color{rust}#1}\enspace #2}}
+\newcommand{\note}[1]{\par\addvspace{5pt}{\color{grey}\fontsize{10}{14.8}\selectfont #1\par}}
+\newcommand{\ibox}[2]{\par\addvspace{7pt}\begingroup\setlength{\fboxsep}{10pt}%
+\noindent\colorbox{#1}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\maintext#2\end{minipage}}\par\endgroup\addvspace{5pt}}
+\newcommand{\trail}[1]{\par\vfill\noindent{\color{edge}\rule{\linewidth}{.5pt}}\par\nobreak
+{\sffamily\raggedright\fontsize{9.4}{13.5}\selectfont\color{grey}{\bfseries\color{teal}查证}\enspace #1\par}}
+\newcommand{\fig}[3]{\par\addvspace{5pt}\noindent\makebox[\linewidth][c]{\includegraphics[width=#1\linewidth]{#2.pdf}}\par
+{\fontsize{9.8}{14.5}\selectfont\sffamily\color{grey}#3\par}\addvspace{4pt}}
+\newcommand{\source}[1]{\mono{#1.lean}}
+\newcommand{\srow}[3]{\par\noindent\hyperlink{#1}{\makebox[23pt][l]{\sffamily\bfseries #2}\key{#3}\hfill {\small\color{teal}$\rightarrow$}}\par}
+\newcommand{\spanp}[4]{\par\noindent\hyperlink{#1}{\makebox[36pt][l]{\sffamily\bfseries #2}\makebox[9.45em][l]{\key{#3}}{\color{grey}#4}}\par}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\dd}{\mathrm d}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\nulli}{null}
+\DeclareMathOperator{\Tr}{tr}
+\DeclareMathOperator{\intr}{int}
+\newcommand{\goal}{\mono{Hepta.not_five}\, \texttt{:} \(\neg\)\,\mono{Hepta.Five 7}}
+\newcommand{\leanline}[1]{\strut\mono{#1}\par}
+\newcommand{\digits}[1]{\texttt{#1}}
+\input{state}
+\input{tabl}
+\begin{document}
+\maintext\thispagestyle{empty}
+\ptag{cover}{正七边形全等五分不可行的形式化证明}
+{\sffamily\bfseries\color{teal}平面几何\quad{\color{edge}/}\quad 全等分割\hfill\textnormal{\sffamily 2026 年 12 月 28 日}\par}
+\vspace{3pt}
+{\color{teal}\rule{\linewidth}{1.25pt}\par}
+\vspace{24pt}
+{\sffamily\fontsize{32}{40}\selectfont\bfseries 正七边形不能全等五分\par}
+\vspace{4pt}
+{\sffamily\fontsize{15.3}{22}\selectfont\color{grey}允许反射与不连通拼块的 Lean 4 形式化证明及复核\par}
+\vspace{26pt}
+\noindent\includegraphics[width=\linewidth]{cover.pdf}\par
+{\centering\fontsize{10.2}{15}\selectfont\color{grey}七个顶点与共轭对称。外圈标出四十二次单位根的方向。\par}
+\vfill
+\noindent{\color{edge}\rule{\linewidth}{.55pt}}\par
+{\sffamily\bfseries\color{teal}主定理}\qquad{\fontsize{13.5}{18}\selectfont\goal}\par
+\vspace{3pt}
+不存在一种由有限个有非空内部的闭凸多边形组成的原型，使它的五个全等像恰好覆盖正七边形，且任意两份的内部不交。每一份都可以翻面，边界可以重合。\par
+\vspace{12pt}
+{\sffamily\small\hyperlink{toc}{阅读目录\enspace$\rightarrow$}\hfill\color{grey}几何归约\enspace / \enspace 整数证书\enspace / \enspace 内核核验\par}
+
+\chapterp{toc}{阅读指引}{怎样读这份证明}{证明从假设存在五份出发。先限制它们的相对运动，再把最后的连续参数逐一排除。}
+\begingroup
+\fontsize{12}{19.5}\selectfont
+\setlength{\parskip}{3.4pt}
+\subn{I}{原题与有限阶归约}
+\spanp{statement}{03}{命题的精确范围}{同一原型、无编号区域与相似变换}
+\spanp{symmetry}{04}{从接缝到方程}{为什么五个等距变换之间存在对称伙伴}
+\spanp{rank}{05}{核维数的两面}{最小公周期只剩 $28$ 或 $21$ 的倍数}
+\spanp{order28}{06}{排除二十八阶}{同一矩阵的核维数至少为八，至多为六}
+\spanp{order42}{07}{排除公周期四十二}{旋转伙伴也随之消失}
+\subn{II}{反射伙伴与无上界的群阶}
+\spanp{triangle}{08}{相消的三个方向}{总阶 $m$ 与相对阶 $h$ 有何不同}
+\spanp{pencil}{09}{六维矩阵族}{从奇异频率到三份共心}
+\spanp{high}{10}{三阶与高阶}{边界、等差角与混合定向}
+\spanp{hex}{11}{相对六阶}{如何只剩一个非零实位移模型}
+\subn{III}{连续参数与整数证书}
+\spanp{balance}{12}{旋转行和}{非零平移为什么迫使行和为零}
+\spanp{angles}{13}{覆盖所有角度}{二十二个角带和四个实坐标}
+\spanp{dual}{14}{构造下界}{随角度改变权重，消去实参数}
+\spanp{tree}{15}{两种分支与叶子}{如何从局部矛盾拼回完整区间}
+\spanp{leaf}{16}{复算一片真实叶子}{原权重和改动后的正反检验}
+\spanp{counts}{17}{逐角带计数}{从已编译证明体读取的全部叶子}
+\subn{IV}{核验与复现}
+\spanp{join}{18}{从结论反查依赖}{二十三个实参与证明拼接}
+\spanp{trust}{19}{信任范围}{内核、原生程序与外部计算各自负责什么}
+\spanp{run}{20}{亲自检查}{版本、运行命令和附加重放的范围}
+\endgroup
+\trail{各页所列模块默认在 \mono{formal/Hepta/} 下，文件扩展名为 \mono{.lean}。正文给出推导和查证路径，逐项形式化证明保存在随附的 Lean 源码中。目录及页脚可点击。}
+
+
+\chapterp{statement}{I\quad 原题与有限阶归约}{究竟排除了哪些分法}{这里的全等允许翻面。一份可以有孔、可以断开，每次放置都要把这一整份一起移动。}
+把平面认作 $\C$，令 $\zeta=\exp(2\pi i/7)$，母图为
+\[
+ P=\operatorname{conv}\{1,\zeta,\zeta^2,\ldots,\zeta^6\}.
+\]
+原型 $X$ 是非空有限族闭凸多边形的并，每个多边形都有非空内部。可以任取有限多个顶点的凸包来描述每一个多边形，不预设边数或坐标数域。
+\ibox{pale}{\key{定理}\quad 不存在这样的 $X$ 以及五个平面等距同构 $f_0,\ldots,f_4$，使得
+\[
+ \bigcup_{i=0}^4 f_i(X)=P,\qquad
+ \intr f_i(X)\cap\intr f_j(X)=\varnothing\quad(i\ne j).
+\]
+\centering\goal\par}
+\fig{.91}{pieces}{图 1\quad 一个允许的原型及其镜像。方框和三角形须使用同一个等距变换。此图只说明原型的范围。}
+\sub{换一种说法，问题会变吗}
+也可直接给出一个恰有五个元素的区域集合，要求各区域两两全等、内部互不相交且并为母图。选出其中一份便得到共同原型。反过来，原型的内部非空，每个像的内部也非空。如果两个像相同，它们的内部必相交。因此五个像确实给出五个不同的区域。两种表述在 Lean 中已证明双向等价。
+
+任意正七边形都是 $P$ 的相似像。用逆相似把母图送回 $P$，再相应地缩放原型，新的五个放置仍是等距同构。由此去掉单位外接圆的限制。边界可以重合。若仅要求面积相同，或允许超出有限多边形并的任意集合，问题的量词就变了。
+\trail{\mono{Basic}、\mono{formal/GoalCheck.lean}、\mono{checkpoint/Similar.lean} 与 \mono{checkpoint/replay/Regions.lean}。独立重写陈述后的类型核对见\refp{join}{第 18 页}。}
+
+\chapterp{symmetry}{I\quad 原题与有限阶归约}{为什么能从一条接缝得到方程}{假设存在分割。五份的轮廓可以很复杂，但内部接缝对总边界的贡献彼此抵消。}
+\subn{1}{找到一对由母图对称联系的放置}
+平面等距同构只有两种形式，$z\mapsto t+uz$ 或 $z\mapsto t+u\bar z$，其中 $|u|=1$。把母图顶点拉回到原型上作标记。顶点附近的角贡献及最短截距论证找出两个编号 $i\ne j$，使给定的相对运动 $f_j f_i^{-1}$ 本身就是母图的非恒等对称。它必为
+\[
+ z\longmapsto \zeta^kz\quad (k\not\equiv0\bmod7),\qquad
+ \text{或}\qquad z\longmapsto \zeta^k\bar z .
+\]
+于是可以选第 $i$ 份作新原型，用 $f_k f_i^{-1}$ 放置。这样不会改变任意两份之间的实际相对运动。后文称这两份为“对称伙伴”。
+\fig{.89}{seam}{图 2\quad 沿共同线段，两个区域的边界方向相反。两份相加后，这条线段的有符号端点贡献为零。}
+\subn{2}{同时记住方向与位置}
+用形式单项式 $X^v$ 标记点 $v$，乘法规定为 $X^vX^w=X^{v+w}$。在选定方向上，线段从 $a$ 到 $b$ 的端点差写成 $X^b-X^a$。中间加点不改变总和，反向则变号。平移 $t$ 只把整个差乘以 $X^t$。
+
+对每个旋转或反射视角重复记账。每一行都收到五项贡献，列下标由线性部分置换，系数由平移给出，右端为母图端点数据。记矩阵为 $T$。把所有单项式都代成 $1$ 得到只记方向的矩阵 $T_0$。原型的轮廓已转入未知列向量，因而可以在不知道切线位置时研究矩阵的秩。
+
+另一路方向论证排除了五个放置全部保向的可能。若原型有反向自对称，就能把所有反向放置改成保向而不改变它们的像，也导致矛盾。
+\ibox{paper}{\key{为什么需要“实际”对称}\quad 仅知道某个对称把一份的集合送到另一份，还可能相差原型的一种自对称。用 $f_j f_i^{-1}$ 在整个平面上的等式，才能同时确定两份之间的线性系数和平移。}
+\trail{\mono{Layout}、\mono{Intercept}、\mono{Transfer}、\mono{Partner}、\mono{Equation}、\mono{Direct}。此处的单项式 $X^v$ 与原型集合 $X$ 按上下文区分。}
+
+\chapterp{rank}{I\quad 原题与有限阶归约}{把端点方程读成核维数下界}{最小公周期 $m$ 从假想分割推导出来。整个论证无需预先给旋转阶数设置上限。}
+\sub{有限性从何而来}
+取同属一种定向的两个放置，考察其线性系数之比。若有比值为无限阶，可用单位圆群到 $(\mathbb Q,+)$ 的群同态给它一个非零次数，所有有限阶元的次数都是零。对端点方程引入这个分次，比较奇字符下的一阶矩与最高、最低次数。
+
+对旋转伙伴，五项消失和中有两项重合，与非平凡分次的限制冲突。对反射伙伴，先化为恒等与共轭，余下三项会被迫同时满足和为零、立方和为零。但三个单位数之和为零时构成正三角形，其立方相同，和不可能为零。由此得到共同的有限周期。取最小正周期 $m$，进一步有 $7\mid m$。
+\sub{七个顶点给出的独立关系}
+记 $b=\varphi(m)/6$，其中 $\varphi$ 是欧拉函数。分圆域次数给出 $b$ 组旋转后的七边形，每组从一个基点 $o$ 取另外六个顶点与它的差，合计 $6b$ 个向量在 $\mathbb Q$ 上线性独立。对同一组，沿边求和后有
+\[
+ (X^x-X^o)e_a+(X^{-x}-X^{-o})e'_a\ \in\operatorname{im}T ,
+\]
+其中 $e_a,e'_a$ 记录两组视角。对 $x,y$ 交叉消元，在高度估计涉及的素理想中得到 $(X^x-X^o)(X^y-X^o)(X^y-X^x)$。因此每组七个顶点的单项式在商环里至多取两个值。每组再补一个差即可张成原来的六个差，故已有的独立关系至少有 $5b$ 个。
+
+把这些关系给出的高度下界代入 Krull 高度定理的秩估计。分式域上每组至多损失一维，模五时坐标和泛函消去每列的五项，保留更强的界。特化不会提高秩，于是
+\ibox{pale}{\centering $\dim\ker T_{\mathrm{Frac}}\ge4b,\qquad
+  \dim\ker (T_0)_{\F_5}\ge5b,\qquad
+  \dim\ker (T_0)_{\C}\ge4b.$\par}
+对旋转下标作复 Fourier 分解后，每个频率只剩一个二阶块。将奇异块可能贡献的维数与上面的下界比较，得到关键二选一
+\[
+ \boxed{\,m=28\quad\text{或}\quad21\mid m\,}.
+\]
+\note{此处的特化方向很重要。原来为零的子式代入后仍为零，因而特化矩阵的秩只能减小或不变，核维数只能增大或不变。下一页正是对同一特化矩阵再求一个上界。}
+\trail{\mono{FiniteAngles}、\mono{RankTheorem} 的 \mono{Diagram.kernel_bounds} 与 \mono{NoThird}。模五下界本身不要求 $5\nmid m$，不能无条件沿用复数域的 Fourier 基。}
+
+
+\chapterp{order28}{I\quad 原题与有限阶归约}{二十八阶的矛盾出在同一个核}{把所有位移投到有限域，再把五十六行的系统分成七个频率，各自只需传递四步。}
+\subn{1}{六个坐标不能同时为零}
+假设 $m=28$。经重排和改换原点，五个线性部分可写成 $1,r,r^3,S,dS$，其中 $r$ 是本原七次根，$d^2=-1$，$S$ 是线性反射。若平移全为零，五份把同一个输入点送到同一点，与已证的公共像排除引理冲突。
+
+令 $\Lambda$ 为位移及其在 $r,d,S$ 作用下各像的整数张成。它是非零的有限生成无挠群。在模七对偶上 $(r-1)^7=0$，故有非零不变泛函。取其关于 $S$ 的偶部。若偶部为零，原泛函对 $S$ 为奇，与 $d$ 复合后由 $Sd=-dS$ 得到非零偶泛函。这样取得 $F:\Lambda\to\F_7$。用 $(F(v),-F(dv))$ 作坐标，$d$ 为四分之一转，$S$ 为横轴反射。五个位移的坐标变为
+\[
+ (0,0),\quad(a,b),\quad(c,e),\quad(f,0),\quad(g,g).
+\]
+若六个参数全零，$F$ 就在整个生成集上为零。代入 $X^v\mapsto7^{x+2y}\in\F_{29}$，其中 $(x,y)$ 为 $v$ 的坐标，底数 $7$ 的阶正好是七。因特化不能增加秩，所得矩阵的核维数至少为 $4\varphi(28)/6=8$。
+\subn{2}{四步传递给出上界}
+用 $d^jr^tS^s$ 编号视角。沿 $t$ 作 Fourier 分解，固定一个频率后，两层未知量满足
+\[
+ A_jx_j+B_jy_j+C_jy_{j+1}=0,\qquad
+ B_{j+1}x_{j+1}+U_{j+1}y_{j+1}+C_jx_j=0 .
+\]
+$A,U$ 是三项保向权重之和，$B,C$ 是非零的反向权重。令 $v_j=(x_j,y_j)^{\mathsf T}$，解出下一步得
+\[
+ C_j B_{j+1}v_{j+1}=
+ \begin{pmatrix}
+ U_{j+1}A_j-C_j^2 & U_{j+1}B_j\\
+ -B_{j+1}A_j & -B_{j+1}B_j
+ \end{pmatrix}v_j .
+\]
+四步的缩放因子之积与行列式之积都是一。非零周期解给出特征值一，故四步积的迹必须是二。内核检查 $7^6=117\,649$ 组输入，除全零外至多三个频率满足此条件。每个频率由两个初值决定，所以同一核的维数至多 $2\cdot3=6$，矛盾。
+\ibox{pale}{\key{上界只用必要条件}\quad 迹为二的频率即使只贡献一维，也可以按二来计。未通过迹检验的频率没有非零周期解。Fourier 变换可逆，故保留通过检验的频率的初值，已足以单射地记录整个核。}
+\trail{\mono{SixCoordinates}、\mono{Transfer28}、\mono{Checked28}、\mono{Interpret28}、\mono{Walk28}、\mono{Waves28} 与 \mono{Exclude28}。独立的外部消元检验见\refp{trust}{第 19 页}。}
+
+\chapterp{order42}{I\quad 原题与有限阶归约}{排除四十二作为公周期}{“四十二是公周期”即 $m\mid42$。结合 $21\mid m$，它同时包括最小周期二十一和四十二。}
+\sub{为什么还能保留八维}
+暂设 $42$ 是公周期。在 $42$ 个旋转下标上写端点方程。作形式代换 $X^v\mapsto\exp(\lambda(v)s)$，其中 $\lambda$ 可加，$s$ 为形式变量。所得幂级数矩阵记为 $B$。子式特化不会提高秩，故其分式域上的核维数至少是 $4\varphi(42)/6=8$。
+
+令 $U$ 为所有幂级数解的常数项组成的空间。选出 $\dim U$ 个足以确定常数项的坐标。若分式域上的某个解在这些坐标上为零，清除分母后常数项全为零。把整个解除以 $s$ 仍是解，反复进行，每一阶系数都为零。所以这些坐标也确定分式域上的解，$\dim U\ge8$。推理只使用形式级数，不涉及收敛性。
+\sub{频率分组如何缩小角型}
+零阶决定哪些频率块可能奇异。一阶、二阶及更高阶约束再把邻近块联系起来。每一组只需若干标量就能确定允许的零阶量。若合计不足八个，便与上面的下界矛盾。对剩余角型，把代数条件与顶点附近的几何限制合用。
+
+最后两型的代表频率如下。下标模 $42$，共轭组可由下标取负得到。
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}crrrr@{}}
+\toprule
+\key{角型编号}&\key{中心对}&\key{左对}&\key{右对}&\key{三频组}\\
+\midrule
+19 & $41,1$ & $5,7$ & $17,19$ & $11,13,14$\\
+22 & $20,22$ & $2,4$ & $14,16$ & $32,34,35$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+以中心对、左右对和三频组的约束为例。若中心最多贡献一维，一侧及其镜像合计至多两维，另一侧零维，三频组及其镜像合计至多四维，则总上限 $1+2+0+4=7$，不够八维。因此至少一组要有额外退化。用这些必要条件分类，两型各有十一种代数分支。模 $43$ 的计算仅用于证明秩下界，需要在特征零成立的等式用精确分圆数运算另验。最后的几何覆盖包括 $36$ 组方向与本原根、$82$ 个区间。两型都被排除。
+\ibox{pale}{\key{旋转伙伴也被排除}\quad 独立引理表明，只要有旋转伙伴，就可以取 $42$ 为公周期。结合\refp{symmetry}{对称伙伴二分}，任何余下的放置必有反射伙伴，且 $21\mid m,\ m\ge63$。}
+\trail{\mono{SeriesRank}、\mono{LiftKernel}、\mono{WingAlg19}、\mono{WingAlg22}、\mono{VerifiedWings}、\mono{RotationOrder}、\mono{Exclude42}。详见 \mono{checkpoint/42阶收尾.md}。}
+
+
+\chapterp{triangle}{II\quad 反射伙伴与任意群阶}{三个方向必在某个频率相消}{先把反射伙伴固定下来。此后要研究的是其余三份的相对转角，不能把它的阶与 $m$ 混同。}
+将反射轴化为实轴，记 $S(z)=\bar z$，前两份化为 $X,SX$。把另三份中反向的放置左乘 $S$，统一写成 $z\mapsto t_i+u_i z$，$|u_i|=1$。用 $\epsilon_i=1,-1$ 记录原先保向或反向。这一步只为比较系数，实际占用时仍要还原原来的定向。
+\[
+ h=\lcm\bigl(\ord(u_0/u_1),\ord(u_0/u_2)\bigr),\qquad
+ q=\ord(u_0^h),\qquad m=hq .
+\]
+其中 $h$ 正好是三个 $u_i$ 的幂第一次全部相同所需的正指数。之后还要把这个共同值升到 $q$ 次幂，才同时回到一。
+\sub{假如从来没有相消}
+令 $C_j=\sum_{i=0}^2 \epsilon_i u_i^j$。在每个奇异频率上，把方向等式中的单位根升到七次幂。分圆数的共轭与迹估计表明，提升后若不再奇异，该频率只能具有 $28$ 或 $42$ 阶。两种例外不能并存，共至多十二个。
+
+若所有 $C_j$ 都非零，边界的一阶、二阶矩迫使奇数奇异频率全属例外。若某个奇异频率 $j$ 成功提升，则 $7j$ 为偶数，$7j\pm1$ 都是奇数奇异频率。它们具有同一阶 $n\in\{28,42\}$，且下标互素，由此 $m\mid n$，与 $m\ge63$ 矛盾。故至多有十二个奇异频率，各自至多贡献一维，却需要 $2\varphi(m)/3\ge16$ 维。
+\fig{.84}{triangle}{图 3\quad 因此存在 $C_j=0$。三个带符号的单位向量 $a,b,c$ 首尾相接，形成正三角形。}
+三项立方相同，去掉符号后有 $h\mid6j$ 而 $h\nmid2j$，故 $3\mid h$。令 $d=3$（三份同向）或 $d=6$（混合定向）。相消频率恰为 $j\equiv\pm h/d\pmod h$。进一步的频率分类把其余奇异块限制在至多一个额外轨道，总核维数至多 $2q+12$。
+\trail{\mono{MirrorFrame}、\mono{ForceTriangle}、\mono{TriangleGrid}、\mono{NoFlat}、\mono{SimpleSpectrum}、\mono{ThinSpectrum}。本页 $q$ 表示群阶的商。}
+
+\chapterp{pencil}{II\quad 反射伙伴与任意群阶}{六维矩阵族如何处理任意大的阶}{设 $h>6$。不需要枚举所有 $m$，只要证明一个仿射矩阵族处处奇异，就能得到共同中心。}
+\subn{1}{若有一个可逆点，奇异点至多六个}
+同一相消类的频率写成 $j=s+k$，$h\mid k$。三个 $u_i^k$ 取同一个值，记其逆为 $z$。相消频率彼此至少相隔三步。在额外轨道上先用至多十二个坐标消去零阶量。保留 $j$ 处的零阶量与 $j\pm1$ 处的一阶量，每处有正反两层，共六个未知量。把两行二阶方程作差消去最高阶量，得到
+\[
+ H(z)v=0,\qquad H(z)=H_0+zH_1 .
+\]
+如果 $H(a)$ 可逆，取任一奇异点 $z$ 和非零核向量 $v$，便有
+\[
+ H(a)^{-1}H_1v=-\frac{1}{z-a}\,v .
+\]
+不同的 $z$ 给出不同特征值，故最多六个。若两类分别有可逆点，合计再用十二个坐标就能消去所有零阶量。当 $\varphi(m)>36$ 时，$24<2\varphi(m)/3$，矛盾。若 $\varphi(m)\le36$，只需考虑 $63,84,126$。其中 $63,126$ 没有额外轨道，十二个坐标仍不够。$m=84$ 且 $h>6$ 时，另由有限代数证书排除。
+\subn{2}{在处处奇异的一类上取 $z=0$}
+经归一化，存在非零权重 $c_i$，令 $X_i=t_i+u_i y$，$Y_i=\bar t_i+\bar u_i x$。原点的方程给出
+\[
+ \sum_i c_i=\sum_i c_iX_i=\sum_i c_iY_i=\sum_i c_iX_iY_i=0.
+\]
+把四式作线性组合，三个下标中有两个自动消失。
+\[
+ 0=\sum_i c_i(X_i-X_2)(Y_i-Y_1)=c_0(X_0-X_2)(Y_0-Y_1).
+\]
+若 $X_0=X_2$，则 $X_1=X_2$。另一种情形同理得到所有 $Y_i$ 相同。两者都给出 $t_i=C+u_i A$。再用整数群环上的核向量消去冗余列，保证能取 $C=\bar C$。因此三份都把同一个输入点 $-A$ 送到实轴上的 $C$。无需假设 $-A$ 属于原型。
+\note{删列在整数群环上进行。用核向量减去待删坐标的任意取值，保证余下的列仍可表示原有右端。仅有分式域上的相关性不足以保证这个性质。}
+\trail{\mono{MomentPencil}、\mono{PencilDimension}、\mono{LargePencil}、\mono{BeamOrigin}、\mono{CenterWeights}、\mono{DeleteColumns}、\mono{NoLarge84}。}
+
+\chapterp{high}{II\quad 反射伙伴与任意群阶}{三阶与高阶分支如何穷尽}{既然 $3\mid h$，只需分别考虑 $h=3$、$h=6$ 和 $h>6$。本页先排除第一种和最后一种。}
+\sub{边界上的占用怎样定义}
+一条接缝可以同时属于两个闭区域。直接把闭集的指示函数相加，边界上的和未必为一。证明为母图中的一个种子选取趋近赋值 \code{Germ}，在母图内部趋向它，用超滤子为沿途需要的内外事件作一致选择，并避开零测度的接缝。
+
+这样可以在极限点研究“从哪一侧靠近”。若两条路径合成同一个等距变换，赋值必定一致。如果只在种子处给出相同的点，附近点仍可能落在接缝两边，不能合并这两个判断。
+\subn{1}{相对三阶}
+三份可化为绕实轴上一点旋转的模型。把同一趋近赋值在轨道上逐点传递，利用五份覆盖和内部不交限制局部占用。配合连续角区间的检验，\code{Arc.proved3} 排除这类模型。
+\subn{2}{高阶中的等差角}
+若三个方向按角度成等差，解析限制使 $h$ 只剩 $9,12,15,18$。四组共 $264$ 个角区、$145\,302$ 个矛盾叶。三个放置同向时必为等差，所以余下只有混合定向。
+\subn{3}{高阶中的混合定向}
+支撑线、弦长与周期差分先迫使实轴中心严格为正。把一周记为一，角参数 $x,y$ 必落在三条直线之一
+\[
+ x+y=\tfrac12,\qquad x=5y-4,\qquad y=\tfrac56.
+\]
+当需要排除相距 $2/7$ 周的两个独占方向时，可行方向被限制在两个开区间里。各区间都短于 $2/7$，中间间隔正好是 $2/7$。同区间内距离不够，跨越间隔又严格超过 $2/7$。由此可选出所需的连续顶点。五张有限表对它们的占用作穷尽检验，共 $827$ 个矛盾叶。
+\ibox{pale}{\key{结论}\qquad \mono{Mirror.Frame.only_six}\quad 给出 $h=6$。\quad 此时仍有 $m=6q$。}
+\note{四组等差情形按 $h=9,12,15,18$ 的顺序，分别有 $34\,165$、$26\,245$、$46\,889$、$38\,003$ 个叶子。五张顶点表的叶子数依次为 $139,13,84,46,545$。这些统计与第 17 页的六阶树分开核对。}
+\trail{\mono{Germ}、\mono{NoThree}、\mono{ProgressAll}、\mono{BowFinish}、\mono{TipCast}、\mono{TipSlots}、\mono{TipClose} 与 \mono{NoHub}。}
+
+\chapterp{hex}{II\quad 反射伙伴与任意群阶}{相对六阶只剩非零实位移}{在这个分支上，两个外侧方向是互为共轭的本原六次根。先证明它们的平移量相同。}
+选取合适的原型坐标，把另外三份的平移参数记成实数 $A,B,C$。前两项对应外侧方向。若 $A\ne B$，利用这两个参数的非零差作归一化。以下 $u$ 表示规范化后的单位系数，满足 $u\ne\pm1$。
+\sub{八个不同的根，至多五次的多项式}
+相邻的相消频率按 $j,j+2$ 配对，$j\equiv5\pmod6$。边界矩与核维数下界保证至少八组活跃频率，它们的相位 $z$ 两两不同。消去一阶未知量，将二阶约束中得到的多项式整理为
+\[
+ E_1z+E_2z^2+E_3z^3+u^2 E_2z^4+u^4 E_1z^5=0.
+\]
+系数由同一组已归一化的参数决定。每个活跃相位都是它的根。非零多项式的根数不超过次数，故 $E_1=E_2=E_3=0$。再用内核验证的多项式恒等式
+\[
+ G_1E_1+G_2E_2+G_3E_3
+     =29\,617\,961\,472\,u^3(u-1)(u+1)^4 .
+\]
+左端为零，右端非零，矛盾。这样得到 $A=B$。搜索多项式 $G_i$ 时可以用外部线性代数程序，真正用到的是全部系数展开后成立的恒等式。
+\sub{把五个像写在同一坐标中}
+若 $C=A$，已有的零位移角区证明 \code{Arc.proved6} 排除该情形。以后写
+\[
+ c=A,\quad e=C-A\ne0,\quad g(w)=c+p+vw,\qquad |v|=1 .
+\]
+令 $\omega$ 为本原三次根，$R(z)=c+\omega(z-c)$ 为绕 $c$ 的三分之一周旋转，$J(z)=2c+e-z$ 为绕 $c+e/2$ 的半转，$S$ 仍为共轭。五份的实际形状为
+\ibox{pale}{\centering $\displaystyle X,\qquad SX,\qquad RgX,\qquad R^2gX,\qquad S^\beta JgX,\qquad
+  \beta\in\{0,1\}.$\par}
+其中 $gX$ 是便于推导的辅助像。它不需要是实际分割的一份。\par
+当 $e=0$ 时，$J$ 的中心与 $R$ 的中心重合。若直接套用下一页的平移论证，得到的平移向量就会是零。这正是要先处理零位移的理由。以下使用 $e\ne0$，但始终允许 $|e|$ 任意小。
+\trail{\mono{HexModel}、\mono{HexPair}、\mono{HexTwo}、\mono{HexRoots}、\mono{HexGcd}、\mono{HexAligned}、\mono{NoAligned}、\mono{HexOffset}。}
+
+
+\chapterp{balance}{III\quad 连续参数与整数证书}{一个非零平移迫使旋转行和为零}{在假想分割里，比较点与镜像点的覆盖方程。前两份成对抵消，余下三份满足强约束。}
+\sub{从五份覆盖到三点行和}
+固定一个趋近赋值。以下各点总是连同相应的趋近方向一起变换。以 $q(z)$ 表示对辅助像 $gX$ 的占用值，$Q(z)=q(z)-q(Sz)$。写出 $z$ 和 $Sz$ 处的覆盖方程并相减。由于 $X$ 和 $SX$ 的总贡献相同，得到
+\[
+ \underbrace{Q(z)+Q(Rz)+Q(R^2z)}_{H(z)}
+        = Q(z)-(-1)^\beta Q(Jz).
+\]
+左边在旋转 $R$ 下不变。右边给出 $H(Jz)=-(-1)^\beta H(z)$。两次使用 $J$，符号影响消失，所以 $H(R^2JRJz)=H(z)$。在以 $c$ 为原点的坐标中，$R$ 乘以 $\omega$，$J$ 把 $z$ 送到 $e-z$，直接算出
+\[
+ (R^2JRJ)(z)=z+(\omega^2-1)e .
+\]
+此平移非零。若有一个 $H(z)\ne0$，沿该平移不断前进，便会得到任意远的非零值。但所有像有界，远处的占用都为零。故 $H$ 恒为零，两排的占用和相同。再由两份内部不交可知每排至多占一处。
+\sub{把局部限制传到整个轨道}
+令 $d_i=\omega^{-i}e$，$v_i(z)$ 为相对坐标 $z$ 的第 $i$ 个旋转位置上正反占用之差。行和恒等式与对半转后视角的同一恒等式给出
+\[
+ \sum_{i=0}^2 v_i(z)=0,\qquad \sum_{i=0}^2 v_i(z+d_i)=0 .
+\]
+设 $a=d_2-d_1,\ b=d_0-d_2$，$f(z)=v_0(z-d_1),\ k(z)=v_1(z-d_2)$。于是 $f(z)-f(z+b)=k(z)-k(z+a)$。置 $U(z)=\sum_{n\ge0} f(z+na)$。有界支撑保证每个和只有有限个非零项。沿两个方向分别作差，得到
+\[
+ U(z)-U(z+a)=f(z),\qquad U(z)-U(z+b)=k(z).
+\]
+由此可将每个 $v_i$ 写成 $U$ 的两个平移值之差。沿格点向两端寻找 $U$ 的变值位置，再用母图的凸性填入中间的线段，就得到下一页使用的整组支撑限制。
+\trail{\mono{OffGerm}、\mono{OffBalance}、\mono{OffPotential}、\mono{OffCharge}、\mono{OffStrip}、\mono{OffOrbit}、\mono{OffShift}、\mono{OffCenter}。此处 $q(z)$ 是二值占用函数。}
+
+\chapterp{angles}{III\quad 连续参数与整数证书}{二十二个角带怎样覆盖整个圆}{角带的编号是离散的。每个角带内仍保留一个连续实参数，所有端点都在证明范围内。}
+\sub{先把四个实参数限制在有界区域内}
+若 $gX$ 中的点全都关于 $S$ 配对，$g^{-1}Sg$ 便是原型的反向自对称，已在\refp{symmetry}{第 4 页}排除。取不配对的位置，记 $K=\{z:\forall j=0,1,2,\ c+\omega^jz\in P\}$。由上一页的支撑限制，存在 $y_0$ 使 $\pm y_0-e\in K$。取中点得 $-e\in K$，故 $|c-e|\le1$ 且 $c^2+ce+e^2\le1$，于是 $|c+e|\le 2/\sqrt3<29/25$。
+
+选本原四十二次根 $\rho$ 使 $\rho^{14}=\omega$。记 $\delta=\rho^7-\rho^{35}$，则 $\delta=\pm i\sqrt3$。写 $p=x+\delta y$。不配对点及其半转像的实部约束给出 $|x-e/2|\le1$。再由 $|p|\le2$，可合并为
+\ibox{pale}{\centering $\displaystyle |c-e|\le1,\qquad |c+e|\le\frac{29}{25},\qquad
+ |x-e/2|\le1,\qquad |y|\le\frac{29}{25}.$\par}
+\fig{.92}{arc}{图 4\quad 左图以第 6 与第 36 个方向示意共轭配对，保留编号 0 至 21。右图的虚线是相邻中心之间的角平分线。相邻方向的角距为 $2\pi/42$。}
+\sub{再用最近方向定位}
+对 $g$ 的单位系数 $v$ 取最近的根，角距至多 $\pi/42$。必要时使用共轭的模型并改变参数符号。所得方向可以统一表示为
+\[
+ v=\rho^s\frac{1+\delta w}{1-\delta w},\qquad
+ 0\le s\le21,\quad s\in\Z,\qquad |w|\le\frac{90\,112}{4\,096\,000}.
+\]
+这个分式的模恒为一。它用半角正切表示相对方向。最近方向引理证明所给闭区间足够覆盖整段圆弧，方向恰好等距时取任一边即可。
+\trail{\mono{OffAsym}、\mono{OffSize}、\mono{OffLimits}、\mono{ArcRatio}、\mono{ArcUnit}、\mono{ArcCost}、\mono{ArcApprox} 与 \mono{OffGoal}。}
+
+\chapterp{dual}{III\quad 连续参数与整数证书}{用三个整数排除整段连续参数}{一条几何脚本列出若干严格观测。若它们同时成立，五份的局部占用就会发生矛盾。}
+\subn{1}{用弦给出区间下界}
+每个观测写成 $f_i>0$。例如检验一个点严格位于七边形内，要对七条边逐一检验。证实出界只需找到一条违反的边。在当前角带的子区间上，把参数线性归一化到 $0\le t\le1$。从端点估计中向下扣除取整误差与整个弧段的插值误差，得到
+\[
+ f_i(t)\ \ge\ (1-t)A_i+tB_i ,
+\]
+其中 $A_i,B_i$ 是关于 $c,x,y,e$ 的整数系数仿射式。这里的误差界适用于弧的内部，故无需假设函数在两端之间单调。
+\subn{2}{用非负权重消去四个实坐标}
+假设当前路径已知若干 $f_i\le0$。取非负整数 $u_i,v_i$，乘以随 $t$ 变化的权重 $w_i=(1-t)u_i+tv_i$。展开加权下界，按 $(1-t)^2,(1-t)t,t^2$ 排列，三项系数为
+\[
+ \sum_i u_iA_i,\qquad \sum_i(u_iB_i+v_iA_i),\qquad \sum_i v_iB_i .
+\]
+对其中任一仿射式 $D=a+C c+X x+Y y+E e$，改用坐标 $c-e,c+e,x-e/2,y$。由\refp{angles}{前页的四个界}，逐项取最坏值，得到整数下界
+\[
+ 100D\ge100a-25|2C-2E-X|-29|2C+2E+X|-100|X|-116|Y|.
+\]
+\subn{3}{用严格正性推出矛盾}
+把三个下界记为 $L,M,R$。如果通过以下检验
+\ibox{pale}{\centering $\displaystyle L>0,\qquad R>0,\qquad M\ge0\ \ \text{或}\ \ M^2<4LR,$\par}
+则 $100\sum_i w_i f_i\ge (1-t)^2L+(1-t)tM+t^2R>0$。当 $M\ge0$ 时直接可见。否则将右侧二次式乘以 $4L$，得到
+\[
+ \bigl(2L(1-t)+Mt\bigr)^2+(4LR-M^2)t^2>0.
+\]
+$t=0$ 时第一项严格正，其余情形第二项严格正。这与非正项的非负加权和矛盾。若需证明某条新观测严格为正，临时加入它非正的假设，重复这一检验即可。
+\trail{\mono{OffChord} 的 \mono{Row.floor} 与 \mono{OffQuad} 的 \mono{Quad.test}。中间系数 $M$ 已经包括两项交叉乘积，二次式中无需另乘二。}
+
+
+\chapterp{tree}{III\quad 连续参数与整数证书}{从一片叶子回到整个区间}{每一次分支都要交回两份证明。只有在根结论不再带局部符号假设时，才排除了整个角带。}
+\sub{一个结点究竟断言什么}
+第 $s$ 个角带中，设 $I$ 是参数 $w$ 的闭区间，$\Gamma$ 是沿路径积累的符号条件。用 $\mathcal C(s,I,\Gamma)$ 表示不存在同时满足实际模型、$w\in I$ 以及 $\Gamma$ 的参数。Lean 中相应的命题是 \code{Closed s u g}。起点要求 $I$ 是整个初始闭区间，$\Gamma$ 是空表。
+\sub{两种内部结点}
+\begin{enumerate}
+\item \key{按区间二分。} 取分界点 $m'$，检查 $[a,m']$ 与 $[m',b]$ 两个闭区间。分界点在两边，父区间的每一个点至少被覆盖一次。
+\item \key{按符号分类。} 对合法观测 $f$ 分出 $f\le0$ 和 $f>0$ 两支。等号属于第一支，路径中已知严格为正的观测可以复用。
+\end{enumerate}
+\ibox{paper}{\centering
+$\displaystyle\frac{\mathcal C(s,[a,m'],\Gamma)\qquad\mathcal C(s,[m',b],\Gamma)}
+                  {\mathcal C(s,[a,b],\Gamma)}$\par
+\vspace{12pt}
+$\displaystyle\frac{\mathcal C(s,I,\Gamma\cup\{f\le0\})\qquad
+                       \mathcal C(s,I,\Gamma\cup\{f>0\})}
+                  {\mathcal C(s,I,\Gamma)}$\par}
+\sub{两种叶子}
+\key{直接矛盾叶}\enspace 用\refp{dual}{三个整数的判据}证明路径上的弱不等式不能同时成立。严格为正的观测也可以反号，放宽成非正后参与加权。
+
+\key{脚本叶}\enspace 对一份已证不可能同时成立的观测清单，逐项复用严格符号或用加权反证补足严格正性。必须证明清单中的每一项，才能推出矛盾。
+\sub{跨文件如何拼合}
+\code{Dual.Tree.sound} 将通过检查的树变成 $\mathcal C$ 的证明。不同模块之间用 \code{Closed.bisect} 或 \code{Closed.fork} 拼接，两个子结论的区间、角带编号和符号条件都由类型约束。\par 最后交回 \mbox{\code{Closed s .first []}}，即整个初始区间都已排除，所有局部假设均已消去。
+\trail{\mono{OffAtom}、\mono{OffClause}、\mono{OffSplit}、\mono{OffInput}。两种叶子分别对应 \mono{Tree.endRay} 与 \mono{Tree.endClause}。}
+
+\chapterp{leaf}{III\quad 连续参数与整数证书}{复算第六号角带的一片叶子}{这个例子直接取自实际证明。计算保留全部整数位，改动一项权重后，检查会拒绝它。}
+\subn{1}{读出局部假设}
+取 \code{Dual06Part0018} 中的一条路径。下标从零起，按 Lean 保存的次序有五个符号。记 $f_{a,j}$ 为脚本 $a$ 的第 $j$ 项观测。
+\[
+ \underbrace{f_{841,4}\le0}_{0},\quad
+ \underbrace{f_{841,1}>0}_{1},\quad
+ \underbrace{f_{841,3}>0}_{2},\quad
+ \underbrace{f_{1355,6}\le0}_{3},\quad
+ \underbrace{f_{1355,5}>0}_{4}.
+\]
+第 $2$ 项反号后按非正使用。这条路径的直接矛盾只需用到 $0,2,3$ 三个位置。
+\subn{2}{从一个自然数解出三对权重}
+\noindent{\centering\fontsize{10.9}{14}\selectfont\ttfamily\leafcode\par}
+最低四位给出项数。移去这四位，依次取出三个 $72$ 位块，每块从低位到高位依次是 $8$ 位索引、$32$ 位左端权重和 $32$ 位右端权重。
+\begin{center}
+\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}crr@{}}
+\toprule
+\key{符号表索引} & \key{左端权重} $u_i$ & \key{右端权重} $v_i$\\
+\midrule
+\weightrows
+\bottomrule
+\end{tabular*}
+\end{center}
+\subn{3}{保留或删去第三项}
+代入\refp{dual}{第 14 页的整数下界}，再把索引 $3$ 的两个权重同时改成零，所得结果如下。
+\begin{center}
+\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+ & \key{原证书} & \key{第三项权重置零}\\
+\midrule
+\scorerows
+\bottomrule
+\end{tabular*}
+\end{center}
+三项原值均为正，检验通过。改动后三项全负，检验返回假。两次计算都由 \mbox{\code{decide +kernel}} 检查。一次失败只能说明这组新权重未能证出矛盾。
+\ibox{pale}{\key{注意假设}\quad 这片叶子得到的是 \mono{Closed 6 .first signs}，仍有五条符号条件。必须回到树根才能推出 \mono{Closed 6 .first []}。}
+\trail{\mono{checkpoint/replay/ActualLeaf.lean} 直接引用上述模块。\mono{checkpoint/dual/Mini.lean} 是仅需构建 \mono{Hepta.OffInput} 的小例子。}
+
+\chapterp{counts}{III\quad 连续参数与整数证书}{从证明体重数二十二棵树}{每个角带都是一棵完整二叉树。每一行都满足“叶子数比内部分支数多一”。}
+$B$ 为区间二分数，$F$ 为符号分类数，$R$ 为直接矛盾叶数，$C$ 为脚本叶数。最右列的长度按各行叶子数线性缩放，深色表示直接矛盾叶，浅色表示脚本叶。
+\par\vspace{6pt}
+\begingroup
+\fontsize{10.8}{13.4}\selectfont
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{1.23}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrl@{}}
+\toprule
+\key{角带} & $B$ & $F$ & $R$ & $C$ & \key{叶子总数} & \key{两类叶子}\\
+\midrule
+\numrows
+\bottomrule
+\end{tabular*}
+\endgroup
+\sub{用总数交叉检查}
+\[
+ 1\,421\,925+217\,609=1\,024\,539+614\,973+22=1\,639\,534 .
+\]
+这些树分布在 $2\,284$ 个角带模块中，含 $57\,687$ 次 \code{Dual.Tree.sound} 应用，用到 $3\,873\,207$ 个非负权重组合、$19\,622\,069$ 项。第 $15$ 号角带的叶子最多，第 $7$ 号最少。计数与候选树的原始统计逐列核对，数值正确性仍由每个具体证明保证。
+\trail{\mono{checkpoint/replay/LeafAudit.lean} 读取已编译的私有证明项。本表从 \mono{leaf-apple.log} 自动生成，并与 \mono{checkpoint/dual/counts.csv} 核对。}
+
+
+\chapterp{join}{IV\quad 核验与复现}{从总定理反查证明依赖}{总证明只有一次函数应用。需要核对目标类型、前提的消去与实际引用的版本。}
+\ibox{pale}{\raggedright\goal\par
+\smallskip\mono{Hepta.not_five_of_dual Hepta.Offset.Dual.all_closed}}
+\subn{1}{目标确实是七边形、五个全等像}
+\code{GoalCheck.lean} 展开欧氏平面、顶点、凸包、覆盖与不交定义，直接用总定理填入展开后的目标。另有只导入 Mathlib 的参数化陈述，显式量化不同编号的两份。提取两种类型的依赖并从空环境重放，共 $18\,554$ 个声明，不需要总定理本身。内核用反身性确认二者定义相等。将边数改为八或份数改为四，两次对照都不再定义相等。
+\subn{2}{唯一前提确实被消去}
+第一个定理把存在分割归约到\refp{hex}{六阶模型}，再由角带覆盖排除。它需要的 \code{Offset.Dual.All} 精确表达为
+\[
+ \forall\,s\in\mathbb N,\quad s\le21\ \Longrightarrow\
+             \text{\mono{Closed s .first []}} .
+\]
+第二个定理逐一调用编号 $0$ 至 $21$ 的根定理，因此不再剩下任何角带的待证条件。
+
+附加复核从真实证明体中展开 \code{Offset.Dual.all_closed}，把归约定理和二十二个角带根抽出为有类型的函数参数。由此得到的蕴含式不含这二十三个定理，也不含总定理。内核从空环境重放其所需的 $18\,933$ 个声明，再把原定理代回，恢复原先的展开项。另将各实参在单支导入与整库导入下的声明逐一比较，涉及的常量依赖全部一致。
+\subn{3}{引用比导入更有辨别力}
+从实际类型和证明项递归追踪，得到 $449\,519$ 个声明，其中 $386\,363$ 个来自项目的 $4\,473$ 个模块，包括全部 $2\,284$ 个角带模块。审计名单中的 $665$ 项各自接受公理检查，其中 $633$ 项确实可从总定理追溯，另 $32$ 项属于名单内的其他声明。旧条件 \mono{Offset.Verified} 在工程里仍有定义，但总证明没有引用它。
+\note{在复核目录的 \mono{paths-apple.log} 中，\mono{On} 行列出一条从总定理追到该声明的实际路径，\mono{Off} 行给出虽在审计表内、本次证明没有使用的声明。}
+按书中简称查找声明，可打开详解所附的声明索引。它给出 $306$ 条章节位置、定义行号和引用路径。跨章去重后，$284$ 个公开名称有 $281$ 个可达，另三项作对照。此名单与上方公理检查名单有交集。
+\trail{\mono{checkpoint/TraceProof.lean} 与 \mono{checkpoint/replay/} 下的 \mono{CompareStatement.lean}、\mono{JoinAudit.lean}、\mono{Paths.lean}。查阅总定理可从 \mono{DualAll.lean} 末尾开始。}
+
+\chapterp{trust}{IV\quad 核验与复现}{哪些结果需要信任}{每个候选证书都可以来自外部搜索。进入主证明的是受类型约束、由 Lean 内核检查的证明项。}
+\subn{1}{Lean 内核验证}
+通用几何引理、连续误差界、整数检查器的可靠性、具体证书以及最后的拼接均已形式化。大量具体判定用 \code{decide +kernel} 完成。总定理不含 \mono{sorry}，也未使用 \mono{native_decide} 或自设数学公理。查询所得公理恰为
+\ibox{pale}{\centering\mono{propext}\qquad\mono{Classical.choice}\qquad\mono{Quot.sound}\par}
+三者分别是命题外延、经典选择与商类型的相容性。复核将这三项以及依赖中与内建 \mono{Init} 重合的共 $8\,410$ 项逐一比对，均相符。完整项目的 $4\,503$ 个库模块中没有自设公理。仍需信任 Lean 的内核实现、逻辑基础及正常的软硬件执行，并由读者核对形式陈述是否符合原题。
+\subn{2}{原生程序验证}
+早期路线已在 Lean 中证明布尔验证器返回真时相应的模型不可能。随后编译运行的原生程序对旧版 v2 的 $3\,693\,809$ 个末端盒给出通过结果。这次运行还依赖编译器、运行库、读入和执行环境。最终主证明改用\refp{tree}{已在内核检查的树}，不把这次原生运行的返回值用作前提。
+\subn{3}{外部程序复算}
+早期 C++ 程序扫描过 $298\,344\,016$ 个盒子。另有浮点规划与 Python 程序寻找权重、生成源码或制作统计。这些程序的返回值均未作为数学假设。哈希清单便于核对版本，不能证明数学断言。
+
+\key{二十八阶的独立对照}\enspace 另写的 C++ 消元程序直接建立 $56\times56$ 矩阵，对全部 $117\,649$ 个输入，逐一与四步传递所得的精确核维数比较，结果一致。全零输入核维数为 $12$，说明非零性证明不可省略。其余输入外部复算至多为 $4$。主证明使用的是\refp{order28}{第 6 页}已由内核验证的上界 $6$，它已足以与下界 $8$ 矛盾。
+
+\key{公周期四十二的对照}\enspace 角型表按分圆整数与有限域两路重算，均留下 $2\,304$ 个输入。对一个例外角型，另逐一比较 $19\,608$ 个归一化输入的 $84$ 阶矩阵消元与三步传递，核维数全部相符。
+\sub{重放能检查什么}
+\mono{leanchecker} 在给定的导入环境中重验声明。加上 \mono{--fresh} 后，它从空环境重放所选模块和依赖。两者都调用 Lean 自身的内核，能发现构建产物与预期不一致等问题，不能独立排除内核实现本身的缺陷。
+\trail{\mono{formal/Audit.lean}、\mono{checkpoint/final-goal.log}、\mono{checkpoint/replay/} 下的 \mono{AxiomAudit.lean}、\mono{rank28.cpp}、\mono{angles42.py} 和 \mono{rank42.cpp}。}
+
+\chapterp{run}{IV\quad 核验与复现}{怎样亲自检查}{只想核对数学结论时，可直接构建锁定的 Lean 工程。无需先重做候选搜索。}
+\subn{1}{从源码重建}
+从新解压的目录开始。请用 Elan，保留 \mono{lean-toolchain} 和 \mono{lake-manifest.json}。Lean 版本为 4.37.1。第一次需要网络以获得依赖，已有匹配缓存时可略过第三行。
+\ibox{paper}{\raggedright\fontsize{11.1}{15.6}\selectfont
+\leanline{cd formal}
+\leanline{export LEAN_NUM_THREADS=1}
+\leanline{lake exe cache get}
+\leanline{lake build Hepta}
+\leanline{lake env lean GoalCheck.lean}
+\leanline{lake env lean Audit.lean}
+\leanline{lake env lean ../checkpoint/Similar.lean}
+\mono{lake env lean ../checkpoint/replay/Regions.lean}}
+若只试读\refp{leaf}{第 16 页}的例子，可将上述命令的第四行及以后各行替换为\par
+{\color{teal}\fontsize{10.8}{14}\selectfont
+\leanline{lake build Hepta.OffInput}
+\leanline{lake env lean ../checkpoint/dual/Mini.lean}}
+已完成全库构建时，直接复算实际角带中的同一片叶子可用\par
+{\color{teal}\fontsize{10.8}{14}\selectfont
+\leanline{lake env lean ../checkpoint/replay/ActualLeaf.lean}}
+\subn{2}{分开看重建与附加重放}
+Linux 上另从没有项目构建产物的目录分两阶段重建，外部依赖沿用缓存。由二十二棵候选树重新生成的 $2\,284$ 个模块及 $22$ 份清单与原版一致。两次 Linux 构建中，$4\,503$ 个模块的五类产物共 $22\,515$ 个文件逐项哈希一致。Apple Silicon 的复核复用了 Linux 的角带产物，未在两种架构上分别从头编译所有模块。
+
+\replaystatus
+\subn{3}{仅核对归档记录}
+返回包含 \mono{formal/} 的目录，使用 Python 3.10 或以上版本运行\par
+{\color{teal}\fontsize{10.8}{14}\selectfont\mono{python3 -B checkpoint/replay/check_record.py}\archiveopt\par}
+这条命令只比较记录与清单。复现详情见 \mono{checkpoint/replay/README.md}。
+\trail{Mathlib 固定提交为 \mono{58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf}。完整的 $4\,511$ 项文件清单见 \mono{checkpoint/sources.sha256}。本册的数学依据为首次完整通过的主证明。}
+\end{document}

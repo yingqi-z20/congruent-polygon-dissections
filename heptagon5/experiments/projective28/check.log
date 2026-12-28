@@ -1,0 +1,77 @@
+All targets up-to-date (7172 jobs).
+Upstream modules through Hepta.Labels 98
++ lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+elapsed 0.07 exit 0
+source formal/Hepta/Check28.lean
++ lean -o Hepta/Check28.olean Hepta/Check28.lean
+elapsed 0.36 exit 0
+source experiments/projective28/Hepta/Checked28.lean
++ lean -o Hepta/Checked28.olean Hepta/Checked28.lean
+elapsed 71.6 exit 0
+source experiments/projective28/Hepta/Interpret28.lean
++ lean -o Hepta/Interpret28.olean Hepta/Interpret28.lean
+elapsed 4.54 exit 0
+source formal/Hepta/Transfer28.lean
++ lean -o Hepta/Transfer28.olean Hepta/Transfer28.lean
+elapsed 1.7 exit 0
+source formal/Hepta/Walk28.lean
++ lean -o Hepta/Walk28.olean Hepta/Walk28.lean
+elapsed 1.84 exit 0
+source experiments/projective28/Hepta/Waves28.lean
++ lean -o Hepta/Waves28.olean Hepta/Waves28.lean
+elapsed 2.46 exit 0
+source formal/Hepta/Standard28.lean
++ lean -o Hepta/Standard28.olean Hepta/Standard28.lean
+elapsed 2.58 exit 0
+source formal/Hepta/Quartic.lean
++ lean -o Hepta/Quartic.olean Hepta/Quartic.lean
+elapsed 1.89 exit 0
+source formal/Hepta/SixCoordinates.lean
++ lean -o Hepta/SixCoordinates.olean Hepta/SixCoordinates.lean
+elapsed 2.13 exit 0
+source formal/Hepta/Shift28.lean
++ lean -o Hepta/Shift28.olean Hepta/Shift28.lean
+elapsed 2.5 exit 0
+source experiments/projective28/Hepta/Exclude28.lean
++ lean -o Hepta/Exclude28.olean Hepta/Exclude28.lean
+elapsed 2.44 exit 0
++ lean Audit28.lean
+Hepta.Q28.Residue.four {P : Hepta.Frame 28} {s : Hepta.Q28.Standard P} (u : Hepta.Q28.Residue s) :
+  ∃ w, Hepta.nullity w.mat ≤ 4
+Hepta.Q28.Residue.eight {P : Hepta.Frame 28} {s : Hepta.Q28.Standard P} (u : Hepta.Q28.Residue s) :
+  8 ≤ Hepta.nullity u.mat
+theorem Hepta.Q28.Residue.impossible : ∀ {P : Hepta.Frame 28} {s : Hepta.Q28.Standard P} (u : Hepta.Q28.Residue s),
+  False :=
+fun {P} {s} u =>
+  Exists.casesOn (Hepta.Q28.Residue.four u) fun w hw =>
+    (have this := of_decide_eq_true (id (Eq.refl true));
+      this)
+      (LE.le.trans (Hepta.Q28.Residue.eight w) hw)
+'Hepta.Q28.checkedA' does not depend on any axioms
+'Hepta.Q28.checkedB' does not depend on any axioms
+'Hepta.Q28.checkedC' does not depend on any axioms
+'Hepta.Q28.checkedD' does not depend on any axioms
+'Hepta.Q28.checkedE' does not depend on any axioms
+'Hepta.Q28.checkedF' does not depend on any axioms
+'Hepta.Q28.Data.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Q28.Residue.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Q28.Residue.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Q28.Residue.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Layout.not_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Layout.twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed 5.81 exit 0
++ leanchecker -v Hepta.Check28 Hepta.Checked28 Hepta.Interpret28 Hepta.Transfer28 Hepta.Walk28 Hepta.Waves28 Hepta.Standard28 Hepta.Quartic Hepta.SixCoordinates Hepta.Shift28 Hepta.Exclude28
+replaying Hepta.Exclude28
+replaying Hepta.Shift28
+replaying Hepta.SixCoordinates
+replaying Hepta.Quartic
+replaying Hepta.Standard28
+replaying Hepta.Waves28
+replaying Hepta.Walk28
+replaying Hepta.Transfer28
+replaying Hepta.Interpret28
+replaying Hepta.Checked28
+replaying Hepta.Check28
+elapsed 170.42 exit 0
+Verified projective alternative 11 modules

@@ -1,0 +1,666 @@
+\setpart{第五部分\psep 最后的连续参数}
+
+\chapter{行和恒等式：一个非零平移带来的约束}
+
+\begin{goalbox}
+在六阶实位移模型里，证明辅助像 $gQ$ 的占用情况满足一条很强的恒等式（行和恒等式），并由它推出一条“支撑限制”。这一章是纯推理，$e\ne0$ 在这里起决定作用。
+\end{goalbox}
+
+本章固定定理~\ref{thm:model} 的模型和一个趋近赋值（第~\ref{sec:germ}~节）。下面出现的每个点都带着它的趋近方式一起变换，“属于”都按趋近赋值判定。
+
+\section{覆盖方程}
+\depth{\full}
+
+对平面上的点 $z$，令
+\[
+ \chi(z)=\begin{cases}1,&z\text{ 属于辅助像 }gQ,\\0,&\text{否则}.\end{cases}
+\]
+$\chi$ 称为辅助像的\term{占用函数}。$gQ$ 是有界集合，所以 $\chi$ 在远处恒为零。
+
+五份是 $Q$、$SQ$、$R(gQ)$、$R^2(gQ)$、$S^\beta J(gQ)$。点 $z$ 属于 $R(gQ)$，当且仅当 $R^{-1}z$ 属于 $gQ$；因为 $R^3$ 是恒等变换，$R^{-1}=R^2$，所以这等价于 $\chi(R^2z)=1$。其余两份类似。五份恰好盖住母图，所以对每个 $z$ 有
+\begin{equation}\label{eq:cover}
+ [z\in Q]+[z\in SQ]+\chi(R^2z)+\chi(Rz)+\chi(JS^\beta z)=[z\in P].
+\end{equation}
+方括号表示真假值：成立为 $1$，不成立为 $0$。这就是\term{覆盖方程}。
+
+\section{与镜像点的方程相减}
+\depth{\full}
+
+把 \eqref{eq:cover} 中的 $z$ 换成它的镜像 $Sz$，再与原式相减。
+
+\begin{itemize}
+\item 右端相消，因为母图关于实轴对称。
+\item 前两项相消，因为 $[Sz\in Q]=[z\in SQ]$，$[Sz\in SQ]=[z\in Q]$，两项只是交换了位置。
+\end{itemize}
+
+剩下三份的贡献。为了整理它们，需要 $S$ 与 $R$、$J$ 的交换关系。$c$ 和 $e$ 都是实数，所以
+\[
+ RS=SR^2,\qquad R^2S=SR,\qquad JS=SJ .
+\]
+（第一式：$R(Sz)=c+\omega(\bar z-c)$，取共轭得 $c+\cj\omega(z-c)=R^{-1}z=R^2z$。）
+
+令
+\[
+ D(z)=\chi(z)-\chi(Sz).
+\]
+$D(z)$ 取值 $0,\pm1$，它衡量辅助像在 $z$ 和在镜像点 $Sz$ 的占用是否相同。相减之后的等式整理成
+\begin{equation}\label{eq:diff}
+ D(Rz)+D(R^2z)+(-1)^\beta D(Jz)=0 .
+\end{equation}
+
+\begin{aside}{逐项核对}
+$\chi(R^2z)-\chi(R^2Sz)=\chi(R^2z)-\chi(SRz)$，$\chi(Rz)-\chi(RSz)=\chi(Rz)-\chi(SR^2z)$。两式相加并重新配对，得 $D(Rz)+D(R^2z)$。
+
+第三份：$\beta=0$ 时是 $\chi(Jz)-\chi(JSz)=\chi(Jz)-\chi(SJz)=D(Jz)$；$\beta=1$ 时是 $\chi(JSz)-\chi(Jz)=-D(Jz)$。
+\end{aside}
+
+\section{行和 $H$}
+\depth{\full}
+
+定义
+\[
+ H(z)=D(z)+D(Rz)+D(R^2z).
+\]
+它是 $D$ 沿着绕 $c$ 的一条三点旋转轨道 $z,Rz,R^2z$ 求和，称为\term{行和}。由 \eqref{eq:diff}，
+\begin{equation}\label{eq:H}
+ H(z)=D(z)-(-1)^\beta D(Jz).
+\end{equation}
+$H$ 有两个表达式，一个由 $R$ 写成，一个由 $J$ 写成。它们各带来一条对称性。
+
+\begin{enumerate}
+\item 由定义，$H(Rz)=H(z)$。
+\item 由 \eqref{eq:H} 和 $J^2=\text{恒等}$，$H(Jz)=D(Jz)-(-1)^\beta D(z)=-(-1)^\beta H(z)$。
+\end{enumerate}
+
+把两条合起来。$H$ 在 $R$ 下不变，在 $J$ 下乘以一个符号。$J$ 用两次，符号抵消：
+\[
+ H\bigl(R^2JRJ\,z\bigr)=H(JRJ\,z)=-(-1)^\beta H(RJ\,z)=-(-1)^\beta H(J\,z)=H(z).
+\]
+
+\section{$R^2JRJ$ 是一个非零的平移}
+\depth{\full}
+
+以 $c$ 为原点，记 $\xi=z-c$。在这个坐标里，$R$ 是乘以 $\omega$，$J$ 是 $\xi\mapsto e-\xi$。依次计算：
+\[
+ \xi\ \xrightarrow{\ J\ }\ e-\xi\ \xrightarrow{\ R\ }\ \omega e-\omega\xi\ \xrightarrow{\ J\ }\ e-\omega e+\omega\xi\ \xrightarrow{\ R^2\ }\ \omega^2e-e+\xi .
+\]
+所以
+\[
+ (R^2JRJ)(z)=z+(\omega^2-1)\,e .
+\]
+这是一个平移。因为 $e\ne0$ 而 $\omega^2\ne1$，平移向量不是零。
+
+\begin{prop}[行和恒等式]\label{prop:balance}
+$H(z)=0$ 对所有 $z$ 成立。
+\end{prop}
+\proofhead 记 $\mathbf t=(\omega^2-1)e\ne0$。上面证明了 $H(z+\mathbf t)=H(z)$。假如某个 $z_0$ 使 $H(z_0)\ne0$，那么 $H(z_0+n\mathbf t)=H(z_0)\ne0$ 对所有正整数 $n$ 成立。但是 $z_0+n\mathbf t$ 走向无穷远，而 $\chi$ 在远处为零，$D$ 和 $H$ 在远处也为零。矛盾。\qed
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.0]
+  \draw[edge,line width=.6pt,fill=paper] (0,0) ellipse (2.3 and 1.25);
+  \node[lab,text=grey] at (0,-1.6) {$\chi$ 只在这个有界区域内非零};
+  \foreach \k in {0,...,5}{\fill[rust] ({-1.2+1.25*\k},{.15+.12*\k}) circle (.055);}
+  \foreach \k in {0,...,4}{\draw[->,rust,line width=.6pt] ({-1.2+1.25*\k+.1},{.15+.12*\k+.01}) -- ({-1.2+1.25*(\k+1)-.1},{.15+.12*(\k+1)-.01});}
+  \node[lab,text=rust,above=3pt] at (-1.2,.15) {$z_0$};
+  \node[lab,text=rust,above=3pt] at (5.05,.75) {$z_0+5\mathbf t$};
+  \node[lab,text=ink,anchor=west] at (2.7,-.45) {$H$ 沿平移 $\mathbf t$ 不变，}; \node[lab,text=ink,anchor=west] at (2.7,-.9) {远处又必须为零};
+\end{tikzpicture}
+\figcap{有界支撑加上非零的平移不变性，迫使 $H$ 恒等于零。}
+\end{fig}
+
+\begin{aside}{$e\ne0$ 的作用}
+如果 $e=0$，$J$ 的中心与 $R$ 的中心重合，$R^2JRJ$ 就是恒等变换，上面的论证什么也得不到。这正是 $e=0$ 必须在第 11 章单独处理的原因。另一方面，论证对 $e$ 的大小没有要求，$|e|$ 再小也成立。
+\end{aside}
+
+\section{两排的占用数相等}
+\depth{\full}
+
+把 $H=0$ 按定义展开：
+\[
+ \underbrace{\chi(z)+\chi(Rz)+\chi(R^2z)}_{\text{正排}}=\underbrace{\chi(Sz)+\chi(SRz)+\chi(SR^2z)}_{\text{反排}} .
+\]
+正排数的是 $z$ 属于 $gQ$、$R^2(gQ)$、$R(gQ)$ 这三个集合中的几个，反排对镜像点数同样的东西。
+
+这三个集合的内部两两不相交。$R(gQ)$ 和 $R^2(gQ)$ 是五等分里的两份，内部不交。把它们同时用 $R^{-1}$ 转回去，得到 $gQ$ 和 $R(gQ)$，内部仍然不交；同时用 $R$ 转过去，得到 $R^2(gQ)$ 和 $gQ$，也是如此。所以每一排的和只能是 $0$ 或 $1$。
+
+\begin{plainbox}
+\key{行和规则。}对每个点 $z$，在三点轨道 $z,Rz,R^2z$ 上，辅助像至多占用一个点；镜像轨道上也是如此；并且两条轨道上的占用数相等。
+\end{plainbox}
+
+\section{支撑限制}
+\depth{\sketch}
+
+行和恒等式还能加强。用相对于 $c$ 的坐标，令
+\[
+ v_i(\xi)=D\bigl(c+\omega^i\xi\bigr)\quad(i=0,1,2),\qquad d_i=\omega^{-i}e .
+\]
+$v_i(\xi)$ 是轨道上第 $i$ 个位置的“正反占用之差”。行和恒等式就是 $\sum_iv_i(\xi)=0$。把同一条恒等式用在经 $J$ 变换之后的视角上，得到第二条
+\[
+ \sum_{i=0}^2v_i(\xi)=0,\qquad\sum_{i=0}^2v_i(\xi+d_i)=0 .
+\]
+
+这两条等式有一个“势函数”解法。可以构造一个只在有界范围内非零的函数 $U$，使每个 $v_i$ 都是 $U$ 的两个平移值之差：
+\[
+ v_i(\xi)=U(\xi+d_{i+1})-U(\xi+d_{i+2})\qquad(\text{下标模 }3).
+\]
+于是“$v_i(\xi)\ne0$”意味着 $U$ 在两个相邻格点上取值不同。沿着格点向两个方向追踪 $U$ 发生变化的位置，再利用母图的凸性把中间的线段填上，得到：
+
+\begin{prop}[支撑限制]\label{prop:support}
+记 $K=\{\xi:\ c+\omega^j\xi\in P,\ j=0,1,2\}$，即“绕 $c$ 转三次都留在母图里”的相对位置的集合。如果 $v_i(\xi)\ne0$，那么存在 $l\ne i$，令 $\psi=\xi+d_l$，使得
+\[
+ \psi-d_r\in K\quad\text{且}\quad-\psi-d_r\in K\qquad\text{对 }r=0,1,2\text{ 都成立}.
+\]
+\end{prop}
+
+也就是说，只要辅助像在某个点和它的镜像点上占用不同，就有六个具体的点必须落在 $K$ 里。$K$ 是三个转过的七边形的交，是一个不大的凸集。这个限制很强。
+
+\begin{takeaway}
+在六阶实位移模型里，辅助像的占用满足行和恒等式 $H\equiv0$，它来自 $R^2JRJ$ 是非零平移这一事实。进一步有支撑限制（命题~\ref{prop:support}）。下一章用它把参数关进一个有界的盒子。
+\end{takeaway}
+
+\leanref{覆盖方程在 \mono{OffGerm}；行和恒等式是 \mono{OffBalance} 的 \mono{Offset.Model.balanced_all} 和 \mono{at_most}；势函数与格点差分在 \mono{OffPotential}、\mono{OffCharge}、\mono{OffStrip}、\mono{OffOrbit}、\mono{OffShift}；支撑限制是 \mono{OffCenter} 的 \mono{Offset.Model.supported}。}
+
+
+\chapter{四个实参数有界，方向分成 $22$ 个角带}
+
+\begin{goalbox}
+证明模型的四个实参数 $c,e,x,y$ 落在一个具体的有界盒子里，并把方向 $\tau$ 的全部可能取值用 $22$ 个小角带盖住。做完这两件事，问题就变成：在每个角带上，证明盒子里没有一组参数能成为真实的模型。
+\end{goalbox}
+
+\section{存在不配对的点}
+\depth{\full}
+
+如果 $D(z)=0$ 对所有 $z$ 成立，就是说辅助像 $gQ$ 关于实轴对称：$S(gQ)=gQ$。那么 $g^{-1}Sg$ 是一个反向的等距变换，它把 $Q$ 变成 $Q$。这是原型的一个反向自对称，命题~\ref{prop:direct} 已经排除。
+
+所以存在点 $z$ 使 $D(z)\ne0$，称为\term{不配对的点}。写 $\xi=z-c$，就是 $v_0(\xi)\ne0$。
+
+\section{参数盒}
+\depth{\full}
+
+对这个不配对的点使用支撑限制（命题~\ref{prop:support}，取 $r=0$，$d_0=e$）：存在 $\psi$ 使
+\[
+ \psi-e\in K,\qquad-\psi-e\in K .
+\]
+$K$ 是若干个凸集的交，所以是凸集，这两点的中点 $-e$ 也属于 $K$。按 $K$ 的定义，$c-e$ 和 $c-\omega e$ 都在母图里，而母图在单位圆盘里。因此
+
+\begin{itemize}
+\item $|c-e|\le1$。
+\item $|c-\omega e|^2=c^2+ce+e^2\le1$。由此 $(c+e)^2=(c^2+ce+e^2)+ce\le1+\tfrac14(c+e)^2$，所以 $(c+e)^2\le\tfrac43$，$|c+e|\le2/\sqrt3<29/25$。
+\end{itemize}
+
+再看 $p$。取 $\rho$ 为一个本原 $42$ 次单位根，使 $\rho^{14}=\omega$，并令
+\[
+ \delta=\rho^{7}-\rho^{35}=\pm i\sqrt3,\qquad p=x+\delta y\quad(x,y\in\R).
+\]
+也就是 $x$ 是 $p$ 的实部，$\sqrt3\,y$ 是虚部（差一个符号）。用 $\delta$ 而不直接用 $i$，是为了让后面所有的数都落在 $42$ 次分圆域里，便于精确计算。
+
+设 $z$ 是不配对的点，$\xi=z-c$。
+
+\begin{itemize}
+\item $z$ 和它的镜像 $Sz$ 之中，恰有一个属于辅助像 $gQ=c+p+\tau Q$。$Q$ 在单位圆盘里，所以这个点到 $c+p$ 的距离不超过 $1$。取镜像不改变实部，于是 $|\re z-c-x|\le1$。
+\item 行和恒等式给出 $D(z)=(-1)^\beta D(Jz)$，所以 $Jz$ 也是不配对的点。对它用上一条，$|\re(Jz)-c-x|\le1$，而 $\re(Jz)=2c+e-\re z$。两个不等式相加，$\re z$ 消去，得到 $|e-2x|\le2$，即 $|x-e/2|\le1$。
+\item 行和规则还有一个推论：不配对的点绕 $c$ 转三次都留在母图里，即 $\xi\in K$。把 $|c+\omega^j\xi|^2\le1$ 对 $j=0,1,2$ 相加，交叉项因为 $1+\omega+\omega^2=0$ 而消失，得到 $c^2+|\xi|^2\le1$，所以 $|\xi|\le1$。于是从 $c$ 到不配对的点（或它的镜像）距离不超过 $1$，从那里到 $c+p$ 距离又不超过 $1$，合起来 $|p|\le2$。$p$ 的虚部是 $\pm\sqrt3\,y$，所以 $|y|\le2/\sqrt3<29/25$。
+\end{itemize}
+
+\begin{plainbox}
+\key{参数盒。}任何六阶实位移模型的四个实参数满足
+\[
+ |c-e|\le1,\qquad|c+e|\le\frac{29}{25},\qquad\Bigl|x-\frac e2\Bigr|\le1,\qquad|y|\le\frac{29}{25}.
+\]
+\end{plainbox}
+
+这四个界对任意小的 $e\ne0$ 都成立。四个组合 $c-e$、$c+e$、$x-e/2$、$y$ 可以当作新的坐标，在这组坐标下参数的范围是一个长方体。
+
+\section{方向 $\tau$ 的 $22$ 个角带}
+\depth{\full}
+
+$\tau$ 是单位圆上的任意一点。$42$ 个方向 $\rho^0,\rho^1,\dots,\rho^{41}$ 均匀分布在单位圆上，相邻两个相差 $2\pi/42$。所以 $\tau$ 到离它最近的那个 $\rho^k$ 的角距离不超过 $\pi/42$。把 $\tau$ 写成
+\[
+ \tau=\rho^{\,k}\cdot\frac{1+\delta w}{1-\delta w},\qquad w\in\R .
+\]
+因为 $\delta$ 是纯虚数，这个分式的分子和分母互为共轭，模恒等于 $1$。它的辐角是 $2\arctan(\sqrt3\,w)$，所以 $w$ 就是偏离角的一半的正切（除以 $\sqrt3$）。取
+\[
+ |w|\le w_0=\frac{90\,112}{4\,096\,000}=0.022
+\]
+时，偏离角的范围略大于 $\pm\pi/42$，足以盖住相邻两个方向的中间。$\tau$ 恰好在正中间时，归到哪一边都可以。
+
+这样需要 $42$ 个角带。还可以减少一半：把整个模型取复共轭，得到的仍是同一类模型，只是 $\tau$ 换成 $\cj\tau$、$\omega$ 换成 $\cj\omega$、若干参数变号。$\rho^k$ 的共轭是 $\cj\rho^{\,k}=\rho^{42-k}$。所以一个落在第 $k$ 号角带（$k>21$）的模型，取共轭并改用 $\cj\rho$ 作基准之后，落在第 $42-k$ 号角带。因此只需要考虑
+\[
+ k=0,1,\dots,21,
+\]
+一共 $22$ 个\term{角带}。
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.0]
+  \begin{scope}
+    \draw[edge,line width=.5pt] (0,0) circle (1.75);
+    \draw[grey,line width=.4pt] (-2.1,0)--(2.1,0);
+    \draw[teal,line width=1.2pt] (1.75,0) arc (0:180:1.75);
+    \foreach \k in {0,...,41}{\pgfmathtruncatemacro{\up}{\k<=21 ? 1 : 0}
+      \ifnum\up=1 \fill[teal] ({\k*360/42}:1.75) circle (.055);\else \fill[edge] ({\k*360/42}:1.75) circle (.04);\fi}
+    \node[lab] at (0:2.05) {$0$}; \node[lab] at (180:2.1) {$21$};
+    \fill[rust] ({6*360/42}:1.75) circle (.07); \node[lab,text=rust] at ({6*360/42}:2.05) {$6$};
+    \draw[rust,line width=.7pt] ({36*360/42}:1.75) circle (.07); \node[lab,text=rust] at ({36*360/42}:2.07) {$36$};
+    \draw[rust,dashed,line width=.5pt] ({6*360/42}:1.75) -- ({36*360/42}:1.75);
+    \node[lab,text=grey] at (0,-2.3) {共轭把 $36$ 号换成 $6$ 号};
+  \end{scope}
+  \begin{scope}[xshift=3.9cm,yshift=.3cm]
+    \draw[edge,line width=.5pt] (0,0)--(7.2,0);
+    \foreach \x/\t in {.6/k{-}1,3.6/k,6.6/k{+}1}{\fill[teal] (\x,0) circle (.07); \node[lab,above=5pt] at (\x,0) {$\rho^{\,\t}$};}
+    \foreach \x in {2.1,5.1}{\draw[rust,dashed,line width=.6pt] (\x,-.35)--(\x,.5); \node[lab,text=rust,above] at (\x,.5) {中点};}
+    \draw[teal,line width=2.4pt] (1.93,0)--(5.27,0);
+    \draw[teal,line width=.4pt] (1.93,-.12)--(1.93,-1.0) (5.27,-.12)--(5.27,-1.0);
+    \draw[<->,teal,line width=.5pt] (1.93,-.85)--(5.27,-.85);
+    \node[lab,text=teal] at (3.6,-1.25) {角带 $k$：$|w|\le w_0$};
+  \end{scope}
+\end{tikzpicture}
+\figcap{左：$42$ 个方向，只需保留上半圈的 $0$ 到 $21$ 号。右：把圆周拉直来看，角带 $k$ 以方向 $\rho^k$ 为中心，两端略微超过与相邻方向的中点。}
+\end{fig}
+
+\section{剩下的任务}
+\depth{\full}
+
+\begin{prop}\label{prop:reduce}
+如果五等分存在，那么（必要时取共轭之后）存在一个角带编号 $k\in\{0,\dots,21\}$、一个实数 $w\in[-w_0,w_0]$ 和参数盒里的一组 $(c,e,x,y)$，使得以它们为参数的六阶实位移模型是一个真实的五等分。
+\end{prop}
+
+所以主定理归结为下面的 $22$ 条断言：
+
+\begin{plainbox}
+对每个 $k=0,1,\dots,21$：不存在 $w\in[-w_0,w_0]$ 和参数盒里的 $(c,e,x,y)$，使相应的模型是真实的五等分。
+\end{plainbox}
+
+在 Lean 里，第 $k$ 条断言写作 \code{Closed k .first []}。其中 \mono{.first} 表示整个初始区间 $[-w_0,w_0]$，\mono{[]} 表示没有任何附加假设。第 15 章会解释这个记号。
+
+\begin{takeaway}
+模型的四个实参数落在一个长方体里，方向 $\tau$ 落在 $22$ 个角带之一。主定理归结为：在每个角带上排除参数盒里的所有参数。
+\end{takeaway}
+
+\leanref{不配对的点在 \mono{OffAsym}；四个界在 \mono{OffSize}、\mono{OffLimits}；方向的参数化在 \mono{ArcRatio}、\mono{ArcUnit}，最近方向在 \mono{ArcCost}、\mono{ArcApprox}；归约到 $22$ 条断言是 \mono{OffGoal} 的 \mono{Offset.Dual.exclude} 和 \mono{not_five_of_dual}。}
+
+
+\chapter{整数证书：用三个整数管住一整段参数}
+
+\begin{goalbox}
+说明怎样在一个角带的一小段 $w$ 上，对参数盒里\emph{所有}的 $(c,e,x,y)$ 同时证明矛盾。办法是把一组几何不等式加权相加，最后只需要比较三个整数。
+\end{goalbox}
+
+\section{观测和脚本}
+\depth{\full}
+
+\begin{defn}
+一条\term{观测}是一个断言“$f>0$”，其中 $f$ 是参数 $(c,e,x,y,w)$ 的函数，它的几何含义是：某个由模型确定的点，严格位于某一条七边形边所在直线的指定一侧。
+\end{defn}
+
+具体地说，取一个由模型确定的点（由 $g,R,J,S$ 复合出来的某个变换作用在一个固定点上），算出它在某条边的法方向上的投影，减去内切圆半径，再乘以一个正的尺度因子，必要时整体变号，就是一个 $f$。
+
+\begin{itemize}
+\item “这个点在七边形内部”需要七条观测同时成立，每条边一条。
+\item “这个点在七边形外部”只需要一条：指定一条边，点在它的外侧。
+\item 由支撑限制排除一个位置，也只需要一条。
+\end{itemize}
+
+\begin{defn}
+一条\term{脚本}是有限条观测 $f_1>0,\dots,f_n>0$ 组成的清单，它具有这样的性质：如果清单里的观测全部成立，就与占用规则（覆盖方程、行和规则、支撑限制）矛盾。
+\end{defn}
+
+“全部成立就矛盾”是一个纯组合的事实：这些观测断定了若干个点在母图内还是外，从而断定了一批占用值，而这批占用值违反行和规则之类的等式。每条脚本的这个性质都由 Lean 验证。
+
+于是，\key{对任何真实的模型，每条脚本里至少有一条观测不成立}，即有某个 $f_i\le0$。
+
+\section{一小段参数上的弦下界}
+\depth{\full}
+
+固定角带 $k$ 和 $w$ 的一个闭子区间 $[w_a,w_b]$。用 $s\in[0,1]$ 把它归一化：$w=(1-s)w_a+s\,w_b$。
+
+对固定的 $w$，每个 $f$ 都是 $(c,e,x,y)$ 的一次函数。这是因为 $g,R,J$ 的平移部分对这四个参数是一次的，而旋转部分只依赖 $w$。当 $w$ 变化时，一次函数的各个系数随着 $w$ 光滑地变化。
+
+在区间的两个端点上，把系数放大一个固定的倍数后向下取整，再从常数项里扣掉两种误差：
+
+\begin{itemize}
+\item 取整带来的误差；
+\item 曲线与弦之间的偏差，即 $f$ 作为 $s$ 的函数偏离“连接两端的直线”的最大幅度。
+\end{itemize}
+
+这样得到两个\key{整系数}的一次式 $A$ 和 $B$，满足
+\begin{equation}\label{eq:chord}
+ f(s)\ \ge\ (1-s)\,A+s\,B\qquad\text{对所有 }s\in[0,1]\text{ 和参数盒里所有的 }(c,e,x,y).
+\end{equation}
+偏差的估计对整段区间有效，所以不需要假设 $f$ 在两端之间单调。
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.0]
+  \draw[->,grey,line width=.5pt] (-.3,0)--(6.6,0) node[lab,right,text=grey]{$s$};
+  \draw[grey,line width=.4pt] (0,-.1)--(0,.1) node[lab,below=6pt,text=grey]{$0$}; \draw[grey,line width=.4pt] (6,-.1)--(6,.1) node[lab,below=6pt,text=grey]{$1$};
+  \draw[teal,line width=1.1pt] (0,1.7) .. controls (2,2.9) and (4,3.2) .. (6,2.5) node[lab,right,text=teal]{$f(s)$};
+  \draw[edge,dashed,line width=.6pt] (0,1.7)--(6,2.5);
+  \draw[rust,line width=1.1pt] (0,1.25)--(6,2.05) node[lab,right,text=rust]{$(1-s)A+sB$};
+  \fill[teal] (0,1.7) circle (.05) (6,2.5) circle (.05); \fill[rust] (0,1.25) circle (.05) (6,2.05) circle (.05);
+  \node[lab,text=rust,left] at (0,1.2) {$A$}; \node[lab,text=grey] at (3,1.25) {向下扣除误差};
+\end{tikzpicture}
+\figcap{弦下界。虚线是连接两端真实值的弦，实线把它向下平移了足够的距离，使它在整段区间上都不超过 $f$。}
+\end{fig}
+
+\section{加权相加}
+\depth{\full}
+
+假设在当前讨论的情形下，已经知道若干个量不大于零：
+\[
+ f_1\le0,\quad f_2\le0,\quad\dots,\quad f_n\le0 .
+\]
+目标是证明这不可能。给每个 $f_i$ 配一对非负整数 $\alpha_i,\beta_i$，并用随 $s$ 变化的权重
+\[
+ \mu_i(s)=(1-s)\,\alpha_i+s\,\beta_i\ \ge0 .
+\]
+一方面，非负的权重乘以不大于零的量再相加，结果不大于零：
+\[
+ \sum_i\mu_i(s)f_i(s)\le0 .
+\]
+另一方面，把弦下界 \eqref{eq:chord} 代进去并展开：
+\begin{equation}\label{eq:three}
+ \sum_i\mu_if_i\ \ge\ (1-s)^2\underbrace{\sum_i\alpha_iA_i}_{D_0}+(1-s)s\underbrace{\sum_i(\alpha_iB_i+\beta_iA_i)}_{D_1}+s^2\underbrace{\sum_i\beta_iB_i}_{D_2}.
+\end{equation}
+$D_0,D_1,D_2$ 都是 $(c,e,x,y)$ 的整系数一次式。
+
+为什么让权重随 $s$ 变化？因为区间两端最合适的权重可能相差很多。用 $\alpha_i$ 照顾左端，$\beta_i$ 照顾右端，中间线性过渡，一组数就能管住整段区间。
+
+\section{用参数盒消去四个实参数}
+\depth{\full}
+
+设 $D=a+C\,c+X\,x+Y\,y+E\,e$ 是任意一个整系数一次式。改用参数盒的四个坐标
+\[
+ \pi_1=c-e,\qquad\pi_2=c+e,\qquad\pi_3=x-\tfrac e2,\qquad\pi_4=y,
+\]
+解出 $c=\tfrac12(\pi_1+\pi_2)$，$e=\tfrac12(\pi_2-\pi_1)$，$x=\pi_3+\tfrac14(\pi_2-\pi_1)$，代入得
+\[
+ D=a+\tfrac14(2C-2E-X)\,\pi_1+\tfrac14(2C+2E+X)\,\pi_2+X\,\pi_3+Y\,\pi_4 .
+\]
+在参数盒里 $|\pi_1|\le1$，$|\pi_2|\le\tfrac{29}{25}$，$|\pi_3|\le1$，$|\pi_4|\le\tfrac{29}{25}$。每一项取最坏的情形，再乘以 $100$：
+\begin{equation}\label{eq:floor}
+ 100\,D\ \ge\ 100a-25\,|2C-2E-X|-29\,|2C+2E+X|-100\,|X|-116\,|Y| .
+\end{equation}
+右边是一个\key{整数}，不再含有任何实参数。
+
+对 $D_0,D_1,D_2$ 分别使用 \eqref{eq:floor}，得到三个整数，记作
+\[
+ L_0,\qquad L_1,\qquad L_2 .
+\]
+因为 $(1-s)^2$、$(1-s)s$、$s^2$ 都非负，由 \eqref{eq:three} 得
+\begin{equation}\label{eq:quad}
+ 100\sum_i\mu_if_i\ \ge\ (1-s)^2L_0+(1-s)s\,L_1+s^2L_2 .
+\end{equation}
+
+\section{判别：三个整数的比较}
+\depth{\full}
+
+\begin{lem}\label{lem:quad}
+设 $L_0>0$，$L_2>0$，并且 $L_1\ge0$ 或者 $L_1^2<4L_0L_2$。那么对所有 $s\in[0,1]$，
+\[
+ (1-s)^2L_0+(1-s)s\,L_1+s^2L_2>0 .
+\]
+\end{lem}
+\proofhead 如果 $L_1\ge0$，三项都非负，而 $(1-s)^2$ 和 $s^2$ 不同时为零，所以和是正的。
+
+如果 $L_1<0$ 而 $L_1^2<4L_0L_2$，把左边乘以正数 $4L_0$ 并配方：
+\[
+ 4L_0\bigl[(1-s)^2L_0+(1-s)sL_1+s^2L_2\bigr]=\bigl(2L_0(1-s)+L_1s\bigr)^2+\bigl(4L_0L_2-L_1^2\bigr)s^2 .
+\]
+$s=0$ 时第一项等于 $4L_0^2>0$；$s>0$ 时第二项为正。\qed
+
+把引理和 \eqref{eq:quad} 合起来：只要三个整数通过检验，就有 $\sum_i\mu_if_i>0$，与 $\sum_i\mu_if_i\le0$ 矛盾。
+
+\begin{plainbox}
+\key{一份证书}就是一张表：用到了哪几个 $f_i$，以及每个 $f_i$ 的两个非负整数 $\alpha_i,\beta_i$。
+
+\key{检查证书}就是：算出 $L_0,L_1,L_2$ 三个整数，检查 $L_0>0$、$L_2>0$、以及 $L_1\ge0$ 或 $L_1^2<4L_0L_2$。
+
+检查通过，就证明了：在这一段 $w$ 上，对参数盒里所有的 $(c,e,x,y)$，“$f_1\le0,\dots,f_n\le0$”不可能同时成立。
+\end{plainbox}
+
+整个检查只涉及整数的加、乘和比较。Lean 内核可以直接执行这种计算（策略 \mono{decide +kernel}），不需要信任任何浮点运算。
+
+\section{一个玩具例子}
+\depth{\full}
+
+去掉 $s$，只留一个参数 $c\in[-1,1]$。假设已知
+\[
+ f_1=2c-1\le0,\qquad f_2=3-4c\le0 .
+\]
+第一个不等式说 $c\le\tfrac12$，第二个说 $c\ge\tfrac34$，显然不相容。证书的写法是：取权重 $2$ 和 $1$，
+\[
+ 2f_1+f_2=(4c-2)+(3-4c)=1>0 ,
+\]
+而左边按假设应该不大于零。权重选得好，参数 $c$ 恰好消掉了。
+
+如果权重选成 $1$ 和 $1$，得到 $f_1+f_2=2-2c$。$c$ 没有消掉，用 $|c|\le1$ 取最坏情形，下界是 $0$，不是正数，检查\emph{失败}。失败只说明这组权重不好，不说明原来的不等式相容。
+
+真实的证书与此相同，只是参数有四个，权重随 $s$ 线性变化，消不干净的部分用参数盒 \eqref{eq:floor} 估计。权重由外部的线性规划程序提出，Lean 只负责检查。
+
+\section{怎样证明一条观测成立}
+\depth{\full}
+
+上面证明的是“一些 $f_i\le0$ 不能同时成立”。有时需要证明某一条观测 $f>0$ \emph{成立}。办法是反证：暂时把 $f\le0$ 加进已知条件，然后用同样的加权检验推出矛盾。
+
+\begin{takeaway}
+在角带的一小段上，一份证书（若干对非负整数权重）经过纯整数计算得到 $L_0,L_1,L_2$。三个数通过检验，就同时排除了这一段上参数盒里的全部参数。
+\end{takeaway}
+
+\leanref{观测与脚本在 \mono{OffAtom}、\mono{OffClause}；弦下界与整数下界 \eqref{eq:floor} 是 \mono{OffChord} 的 \mono{Row.floor}；二次式判别是 \mono{OffQuad} 的 \mono{Quad.test} 和 \mono{reject}。Lean 中三个整数记作 \mono{l}、\mono{m}、\mono{r}。}
+
+
+\chapter{证明树：从一小段回到整个角带}
+
+\begin{goalbox}
+一份证书只管一小段 $w$，而且带着“某些 $f_i\le0$”的假设。本章说明怎样把许多这样的局部结论拼成“整个角带、没有任何假设”的结论，并给出 $22$ 棵树的实际规模。
+\end{goalbox}
+
+\section{结点上的断言}
+\depth{\full}
+
+固定角带 $k$。设 $I$ 是 $w$ 的一个闭区间，$\Gamma$ 是一张\term{符号表}，即形如“$f\le0$”或“$f>0$”的有限条假设。记
+\[
+ \mathcal C(k,I,\Gamma)
+\]
+为下面的断言：
+
+\begin{quote}
+不存在真实的模型，它的方向在角带 $k$ 中，$w\in I$，并且满足 $\Gamma$ 里的全部假设。
+\end{quote}
+
+Lean 里把它写作 \code{Closed k I Γ}。我们的目标是 $\mathcal C(k,[-w_0,w_0],\varnothing)$：区间是整个角带，符号表是空的。
+
+\section{两种分支}
+\depth{\full}
+
+一个断言可以通过两种方式拆成两个更容易的断言。
+
+\begin{plainbox}
+\key{区间二分。}取 $I=[a,b]$ 中间的一点 $m'$：
+\[
+ \frac{\mathcal C(k,[a,m'],\Gamma)\qquad\mathcal C(k,[m',b],\Gamma)}{\mathcal C(k,[a,b],\Gamma)}
+\]
+两个子区间都是闭的，分界点 $m'$ 两边都算，所以父区间的每个点至少被一个子区间盖住。
+
+\medskip
+\key{符号分支。}取一个观测函数 $f$：
+\[
+ \frac{\mathcal C(k,I,\Gamma\cup\{f\le0\})\qquad\mathcal C(k,I,\Gamma\cup\{f>0\})}{\mathcal C(k,I,\Gamma)}
+\]
+任何实数要么不大于零，要么大于零，等号归在第一支，没有遗漏。
+\end{plainbox}
+
+横线上面是前提，下面是结论。两种分支的两个前提都必须证明，缺一不可。
+
+\section{两种叶子}
+\depth{\full}
+
+不再拆分的断言叫\term{叶子}。叶子有两种证法。
+
+\begin{itemize}
+\item \key{直接矛盾叶。}符号表 $\Gamma$ 里的假设本身就不相容。从 $\Gamma$ 里挑出若干条，用第 14 章的证书证明它们不能同时成立。挑出来的可以是“$f\le0$”型的；也可以是“$f>0$”型的，这时把它改写成“$-f\le0$”（比原来弱）再参与加权。
+\item \key{脚本叶。}指定一条脚本，证明它的每一条观测 $f_i>0$ 都成立。成立的理由有两种：$\Gamma$ 里已经有“$f_i>0$”，直接引用；或者用第 14 章最后一节的办法，临时假设 $f_i\le0$ 再用证书推出矛盾。脚本的全部观测都成立，按脚本的定义就矛盾了。
+\end{itemize}
+
+\begin{fig}
+\begin{tikzpicture}[
+  nd/.style={draw=ink,line width=.6pt,rounded corners=2pt,fill=white,font=\sffamily\fontsize{8.4}{11}\selectfont,inner sep=4pt,align=center},
+  lf/.style={draw=teal,line width=.6pt,fill=teal,text=white,font=\sffamily\fontsize{8.2}{11}\selectfont,inner sep=4pt,align=center},
+  sf/.style={draw=teal,line width=.6pt,fill=pale,text=teal,font=\sffamily\fontsize{8.2}{11}\selectfont,inner sep=4pt,align=center},
+  level distance=15mm]
+  \node[nd] (r) at (0,0) {$[-w_0,w_0]$，$\varnothing$};
+  \node[nd] (a) at (-3.6,-1.5) {$[-w_0,0]$，$\varnothing$};
+  \node[nd] (b) at (3.6,-1.5) {$[0,w_0]$，$\varnothing$};
+  \node[nd] (a1) at (-5.6,-3.0) {$[-w_0,0]$\\$f_1\le0$};
+  \node[sf] (a2) at (-1.9,-3.0) {$[-w_0,0]$，$f_1>0$\\脚本叶};
+  \node[lf] (a11) at (-7.0,-4.6) {$f_1\le0,\ f_2\le0$\\直接矛盾叶};
+  \node[lf] (a12) at (-4.1,-4.6) {$f_1\le0,\ f_2>0$\\直接矛盾叶};
+  \node[nd] (b1) at (2.0,-3.0) {$[0,\tfrac12w_0]$，$\varnothing$};
+  \node[nd] (b2) at (5.4,-3.0) {$[\tfrac12w_0,w_0]$，$\varnothing$};
+  \node[lab,text=grey] at (2.0,-3.75) {$\vdots$}; \node[lab,text=grey] at (5.4,-3.75) {$\vdots$};
+  \draw[ink,line width=.6pt] (r)--(a) node[lab,midway,above left=-1pt,text=rust]{二分}; \draw[ink,line width=.6pt] (r)--(b);
+  \draw[ink,line width=.6pt] (a)--(a1) node[lab,midway,above left=-1pt,text=rust]{按 $f_1$}; \draw[ink,line width=.6pt] (a)--(a2);
+  \draw[ink,line width=.6pt] (a1)--(a11) node[lab,midway,left=1pt,text=rust]{按 $f_2$}; \draw[ink,line width=.6pt] (a1)--(a12);
+  \draw[ink,line width=.6pt] (b)--(b1) node[lab,midway,above left=-1pt,text=rust]{二分}; \draw[ink,line width=.6pt] (b)--(b2);
+\end{tikzpicture}
+\figcap{一棵证明树的示意。每个结点标出区间和符号表。内部结点是两种分支之一，叶子是两种叶子之一。只有当每片叶子都证完，根上的断言才成立。}
+\end{fig}
+
+\section{树的可靠性}
+\depth{\full}
+
+把分支和叶子的数据写成一个具体的数据结构，就是一棵\term{证明树}。Lean 里有一个检查函数，输入一棵树、一个区间和一张符号表，按上面的规则逐个结点检查，输出真或假。并且证明了：
+
+\begin{thm}[树的可靠性]
+如果检查函数对树、区间 $I$、符号表 $\Gamma$ 返回真，那么 $\mathcal C(k,I,\Gamma)$ 成立。
+\end{thm}
+
+这条定理（\code{Tree.sound}）是对\emph{任意}的树证明的。所以树从哪里来并不重要。实际的树由 C++ 程序搜索、由浮点线性规划提出权重、由 Python 脚本转写成 Lean 源码。这些程序哪怕有错，后果也只是检查函数返回假，证明通不过，不会证出假命题。
+
+一个角带的树太大，放不进一个文件。实际做法是把树切成许多块，每块单独用 \mono{Tree.sound} 证明一个 $\mathcal C(k,I,\Gamma)$，再用两条分支规则对应的定理 \code{Closed.bisect} 和 \code{Closed.fork} 把它们拼起来。拼接时两个子结论的角带编号、区间端点、符号表是否对得上，由 Lean 的类型检查保证。最后拼出的是
+\[
+ \mathcal C\bigl(k,[-w_0,w_0],\varnothing\bigr),\qquad\text{即}\quad\text{\mono{Closed k .first []}} .
+\]
+
+\section{$22$ 棵树的规模}\label{sec:counts}
+\depth{\machine}
+
+下表的数字不是来自生成树的程序，而是从\key{已经编译通过的证明}里直接数出来的。每一行都满足“叶子数 $=$ 内部结点数 $+1$”，这是二叉树的一般性质，也是对计数的一个校验。
+
+\begin{center}
+\fontsize{9.4}{12.6}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrl@{}}
+\toprule
+\key{角带} & \key{区间二分} & \key{符号分支} & \key{直接矛盾叶} & \key{脚本叶} & \key{叶子总数} & \\
+\midrule
+\numrows
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent 最右一列的条形长度与叶子总数成比例，深色是直接矛盾叶，浅色是脚本叶。
+
+合计的校验：
+\[
+ \underbrace{1\,421\,925}_{\text{直接矛盾叶}}+\underbrace{217\,609}_{\text{脚本叶}}
+ =\underbrace{1\,024\,539}_{\text{区间二分}}+\underbrace{614\,973}_{\text{符号分支}}+\underbrace{22}_{\text{树的棵数}}=1\,639\,534 .
+\]
+
+这些树分布在 $2\,284$ 个 Lean 模块里，可靠性定理 \mono{Tree.sound} 一共被应用 $57\,687$ 次。全部叶子合计做了 $3\,873\,207$ 次加权相加，共 $19\,622\,069$ 项。\sectornote
+
+\begin{takeaway}
+每个角带对应一棵证明树。内部结点把区间二分或按一个观测的符号分支，叶子用整数证书证明矛盾。$22$ 棵树共 $1\,639\,534$ 片叶子，全部由 Lean 内核检查。至此 $22$ 条断言全部成立，主定理得证。
+\end{takeaway}
+
+\leanref{树、检查函数和可靠性定理在 \mono{OffSplit}（\mono{Tree.sound}，两种叶子是 \mono{Tree.endRay} 和 \mono{Tree.endClause}）；证书的整数编码在 \mono{OffInput}。$22$ 个根定理是 \mono{Offset.Dual.S0.done} 到 \mono{S21.done}，汇总在 \mono{DualAll} 的 \mono{Offset.Dual.all_closed}。计数由 \mono{checkpoint/replay/LeafAudit.lean} 从证明项读取，记录在 \mono{leaf-apple.log}，并与 \mono{checkpoint/dual/counts.csv} 逐列核对。}
+
+
+\chapter{亲手验一片叶子}
+
+\begin{goalbox}
+取实际证明里的一片叶子，把证书从头到尾算一遍：读出假设，解码权重，得到三个整数。再故意改坏一个权重，看检查怎样失败。
+\end{goalbox}
+
+\section{这片叶子在哪里}
+\depth{\machine}
+
+叶子取自第 $6$ 号角带，位于模块 \code{Dual06Part0018}。沿树走到这片叶子时，符号表里有五条假设，涉及名为 \mono{a841} 和 \mono{a1355} 的两条脚本。记 $f_{841,j}$ 为脚本 \mono{a841} 的第 $j$ 条观测（$j$ 从 $0$ 数起），$f_{1355,j}$ 类似。五条假设按 Lean 里保存的顺序（也从 $0$ 开始编号）是
+
+\begin{center}
+\begin{tabular}{@{}cll@{}}
+\toprule
+\key{编号} & \key{假设} & \key{在证书里的用法}\\
+\midrule
+0 & $f_{841,4}\le0$ & 直接使用\\
+1 & $f_{841,1}>0$ & 没有用到\\
+2 & $f_{841,3}>0$ & 改写成 $-f_{841,3}\le0$ 使用\\
+3 & $f_{1355,6}\le0$ & 直接使用\\
+4 & $f_{1355,5}>0$ & 没有用到\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+这是一片直接矛盾叶。证书断言：编号 $0$、$2$、$3$ 的三条假设在整个初始区间上不能同时成立。
+
+\section{从一个整数里解出权重}
+\depth{\machine}
+
+在 Lean 源码里，这片叶子的证书是一个自然数：
+
+\begin{center}
+{\fontsize{9.6}{13}\selectfont\ttfamily\leafcode}
+\end{center}
+
+把它写成二进制，从低位读起：
+
+\begin{itemize}
+\item 最低 $4$ 位是项数，这里是 $3$。
+\item 接下来每 $72$ 位是一项，其中低 $8$ 位是假设的编号，然后 $32$ 位是左端权重 $\alpha$，再 $32$ 位是右端权重 $\beta$。
+\end{itemize}
+
+解码的结果：
+
+\begin{center}
+\begin{tabular}{@{}crr@{}}
+\toprule
+\key{假设编号} & \key{左端权重 $\alpha$} & \key{右端权重 $\beta$}\\
+\midrule
+\weightrows
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{算出三个整数}
+\depth{\machine}
+
+按第 14 章的步骤：对三条假设各取弦下界的 $A_i,B_i$，按 \eqref{eq:three} 加权得到 $D_0,D_1,D_2$，再用 \eqref{eq:floor} 化成整数。作为对照，把编号 $3$ 那一项的两个权重都改成 $0$，重算一遍。
+
+\begin{center}
+\fontsize{9.8}{14}\selectfont
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \key{原证书} & \key{编号 3 的权重改为 0}\\
+\midrule
+\scorerows
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item \key{原证书：}$L_0>0$，$L_2>0$，$L_1\ge0$。检验通过，这片叶子成立。
+\item \key{改动后：}三个数都是负的，连 $L_0>0$ 都不满足。检查函数返回假。
+\end{itemize}
+
+两次计算都由 Lean 内核完成（\mono{decide +kernel}），结果作为定理记录在 \mono{ActualLeaf.lean} 里。
+
+\begin{aside}{两点提醒}
+\key{失败不等于反例。}改动后的检查失败，只说明这组权重证不出矛盾。它不说明那三条假设可以同时成立，更不说明存在五等分。
+
+\key{这片叶子带着假设。}它证明的是 \mono{Closed 6 .first signs}，其中 \mono{signs} 是上面五条假设。要得到没有假设的 \mono{Closed 6 .first []}，必须把这片叶子所在的整棵树都证完，一直回到树根。
+\end{aside}
+
+\begin{takeaway}
+一片叶子的检查就是：解码几对整数，做一些整数乘加，比较三个结果的符号。证书被改动时检查会拒绝。全部 $1\,639\,534$ 片叶子做的都是同一件事。
+\end{takeaway}
+
+\leanref{\mono{checkpoint/replay/ActualLeaf.lean} 直接引用实际的角带模块，包含原证书和改动后的两次计算。\mono{checkpoint/dual/Mini.lean} 是同一个例子的精简版，只需要先构建 \mono{Hepta.OffInput}。逐项的中间数字见 \mono{checkpoint/replay/角带六样例.md}。}

@@ -1,0 +1,109 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=22mm,right=22mm,top=24mm,bottom=23.5mm,headheight=22.15pt,headsep=7.8mm,footskip=10.8mm]{geometry}
+\usepackage[UTF8,fontset=none,scheme=plain]{ctex}
+\usepackage{amsmath,amssymb,mathtools,fontspec,booktabs,array,tabularx,graphicx,enumitem,needspace,adjustbox,fancyhdr}
+\usepackage[table]{xcolor}
+\setmainfont{LibertinusSerif-Regular.otf}[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf]
+\setmonofont{lmmonolt10-regular.otf}[Scale=0.96,BoldFont=lmmonolt10-bold.otf]
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\setCJKmonofont{FandolHei-Regular.otf}
+\usepackage[unicode=true,bookmarksnumbered=false,pdfpagelabels=true]{hyperref}
+\usepackage[open,openlevel=1]{bookmark}
+\definecolor{ink}{HTML}{182F44}
+\definecolor{teal}{HTML}{146C73}
+\definecolor{rust}{HTML}{AC472A}
+\definecolor{grey}{HTML}{516579}
+\definecolor{edge}{HTML}{A3BCC3}
+\definecolor{pale}{HTML}{EBF4F2}
+\definecolor{paper}{HTML}{F4F7F8}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={正七边形全等五分的证明详解},pdfsubject={允许反射和不连通的多边形拼块，从端点方程到整数证书},pdflang=zh-CN,pdfdisplaydoctitle=true,pdfstartview=FitH}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\headtitle}{阅读指引}
+\newcommand{\nav}{\hyperlink{toc1}{目录上页}\hspace{4mm}\hyperlink{toc2}{目录下页}}
+\newcommand{\parttitle}{正七边形全等五分}
+\fancyhead[L]{\sffamily\fontsize{9.6}{12}\selectfont\color{grey}\parttitle}
+\fancyhead[R]{\sffamily\fontsize{9.6}{12}\selectfont\color{teal}\headtitle}
+\fancyfoot[L]{\sffamily\fontsize{9.4}{12}\selectfont\nav}
+\fancyfoot[R]{\sffamily\fontsize{10.3}{12}\selectfont\color{grey}\thepage\enspace{\color{edge}/}\enspace\pageref*{lastpage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{edge}\leaders\hrule height .5pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parskip}{4.4pt plus .7pt minus .8pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.6em}
+\setlist{leftmargin=1.7em,itemsep=3pt,topsep=3pt,parsep=1pt}
+\renewcommand{\labelenumi}{\textcolor{teal}{\sffamily\bfseries\arabic{enumi}.}}
+\renewcommand{\labelitemi}{\textcolor{teal}{\raisebox{.18em}{\rule{.43em}{.43em}}}}
+\renewcommand{\arraystretch}{1.24}
+\setlength{\tabcolsep}{6pt}
+\clubpenalty=6500
+\widowpenalty=7800
+\displaywidowpenalty=8000
+\raggedbottom
+\newcommand{\maintext}{\fontsize{11.45}{18.45}\selectfont\color{ink}%
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}%
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{5pt}}
+\newcommand{\compacttext}{\fontsize{11.26}{17.25}\selectfont
+\setlength{\parskip}{3.6pt plus .7pt minus 1pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}}
+\newcommand{\chapterfont}{\maintext\setlength{\parskip}{4.4pt plus .7pt minus .8pt}}
+\newcommand{\code}[1]{{\color{teal}\ttfamily\fontsize{10.2}{14}\selectfont #1}}
+\newcommand{\key}[1]{{\sffamily\bfseries\color{ink}#1}}
+\newcommand{\bkt}[2]{\hypertarget{#1}{}\bookmark[dest=#1,level=0]{#2}}
+\newcommand{\titlepg}{%
+\thispagestyle{empty}
+\noindent\bkt{cover}{扉页}{\sffamily\color{teal}\bfseries\fontsize{12}{14}\selectfont 平面分割\quad{\color{edge}/}\quad 形式化数学\hfill LEAN 4.37.1}
+\par\vspace{3mm}\noindent{\color{edge}\rule{\linewidth}{.75pt}}\par
+\vspace{9mm}
+{\sffamily\bfseries\fontsize{33}{42}\selectfont 正七边形全等五分的\textcolor{teal}{证明详解}\par}
+\vspace{3mm}
+{\sffamily\color{grey}\fontsize{15.3}{23}\selectfont 从端点方程、群阶归约到连续参数的整数证书\par}
+\vspace{7mm}
+{\centering\includegraphics[width=0.975\linewidth]{atlas.pdf}\par}
+\vfill
+{\sffamily\color{rust}\bfseries\fontsize{12}{15}\selectfont 总定理\hspace{6mm}{\ttfamily\color{ink}\fontsize{16}{21}\selectfont Hepta.not\_five\enspace :\enspace $\neg$ Hepta.Five 7}\par}
+\vspace{2mm}
+{\fontsize{12.3}{20.3}\selectfont 允许反射和共同边界。每份是有限个具有非空内部的闭凸多边形的并，允许非凸、断开和有孔。\par}
+\vspace{6mm}
+{\color{edge}\rule{\linewidth}{.75pt}}\par
+{\sffamily\color{grey}\fontsize{11}{14}\selectfont 六编\enspace/\enspace 三十六章\hfill\hyperlink{toc1}{进入目录}\qquad\hyperlink{c34}{数值算例}\qquad\hyperlink{c36}{复核方法}}\par}
+\newcommand{\catalogtitle}[2]{%
+\clearpage\renewcommand{\headtitle}{证明详解\enspace/\enspace 阅读指引}
+\noindent\bkt{toc#1}{目录 · #2}{\sffamily\bfseries\fontsize{23}{30}\selectfont 目录\quad{\fontsize{14}{18}\selectfont\color{teal}#2}}\par\vspace{2mm}}
+\newcommand{\tocpart}[1]{\par\vspace{4.2pt}\noindent{\color{teal}\sffamily\bfseries\fontsize{12.6}{16}\selectfont #1}\par\nobreak\vspace{1pt}}
+\newcommand{\tocitem}[2]{\noindent\hyperlink{c#1}{\makebox[9.5mm][l]{\sffamily\bfseries\color{rust}#1}{\color{ink}#2}\enspace{\color{edge}\leaders\hbox to 4pt{\hss.\hss}\hfill}\enspace\makebox[8mm][r]{\sffamily\bfseries\pageref*{chap#1}}}\par}
+\newcommand{\tocguide}[1]{\par\vfill{\setlength{\fboxsep}{3.5mm}\colorbox{pale}{\parbox{\dimexpr\linewidth-7mm}{\fontsize{10.75}{16.7}\selectfont\color{ink}#1}}}\par}
+\newcommand{\chtitle}[3]{%
+\noindent\hypertarget{c#1}{}\phantomsection\label{chap#1}\bookmark[dest=c#1,level=1]{#1　#2}%
+{\sffamily\bfseries\fontsize{21}{28}\selectfont\textcolor{rust}{#1}\enspace #2}\par
+\nobreak\vspace{3.5pt}
+\noindent{\setlength{\fboxsep}{3.4mm}\colorbox{pale}{\parbox{\dimexpr\linewidth-6.8mm}{\fontsize{11.15}{17.7}\selectfont\color{ink}#3}}}\par\nobreak\vspace{3pt}}
+\newcommand{\sect}[3]{\par\Needspace{5.4\baselineskip}\vspace{5.7pt}
+\noindent\hypertarget{#1}{}\bookmark[dest=#1,level=2]{#2　#3}%
+{\sffamily\bfseries\fontsize{13.7}{17}\selectfont\color{teal}#2\enspace #3}\par\nobreak\vspace{.5pt}}
+\newcommand{\plate}[3]{\par\vspace{2pt}\noindent\begin{minipage}{\linewidth}
+\centering\includegraphics[width=#2\linewidth]{#1.pdf}\par
+\vspace{1pt}{\raggedright\fontsize{10.1}{15.5}\selectfont\color{grey}#3\par}
+\end{minipage}\par\vspace{2pt}}
+\newcommand{\snippet}[1]{\par\noindent{\setlength{\fboxsep}{2.6mm}\colorbox{paper}{\parbox{\dimexpr\linewidth-5.2mm}{\ttfamily\fontsize{10.1}{14}\selectfont\color{ink}\raggedright #1}}}\par}
+\newcommand{\reading}[1]{\par\vspace{6pt}\noindent\begin{minipage}{\linewidth}
+{\color{edge}\rule{\linewidth}{.5pt}}\par\vspace{3.5pt}
+{\sffamily\bfseries\color{teal}\fontsize{10.4}{13}\selectfont 源码对读}\hfill{\sffamily\fontsize{9.8}{12}\selectfont\color{grey}以下文件均在\enspace\texttt{formal/Hepta/}}\par\vspace{4pt}
+\setlength{\tabcolsep}{0pt}\renewcommand{\arraystretch}{1.09}%
+{\fontsize{9.75}{12.6}\selectfont\ttfamily
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll}#1\end{tabular*}}\end{minipage}\par}
+\newcommand{\srcref}[2]{\textcolor{ink}{#1}&\textcolor{grey}{#2.lean}\\}
+\newcommand{\hdrrow}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newenvironment{booktable}[2]{\par\vspace{2pt}\noindent\begin{minipage}{\linewidth}
+\centering\fontsize{#2}{13.3}\selectfont
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{@{}#1@{}}\toprule\arrayrulecolor{edge}}%
+{\bottomrule\end{tabular}\end{adjustbox}\end{minipage}\par\vspace{3pt}}
+\begin{document}
+\maintext
+\titlepg
+\input{contents}
+\input{chapters}
+\label{lastpage}
+\end{document}

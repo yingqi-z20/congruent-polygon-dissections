@@ -1,0 +1,3 @@
+Hepta.not_five_similar (d : Plane ≃ᵈ Plane) : ¬∃ P f, Dissects (⇑d '' polygon 7) P f
+'Hepta.Dissects.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.not_five_similar' depends on axioms: [propext, Classical.choice, Quot.sound]

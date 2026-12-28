@@ -1,0 +1,144 @@
+\renewcommand{\chaptermark}[1]{\markboth{附录 \thechapter\enspace #1}{}}
+\renewcommand{\curpart}{附录}
+\addcontentsline{toc}{part}{附录}
+
+\newcommand{\gl}[3]{\par\addvspace{3pt}\noindent\hangindent=2em\hangafter=1%
+  {\sffamily\bfseries\color{teal}#1}\enspace{\sffamily\fontsize{8.6}{12}\selectfont\color{grey}第 #2 章}\enspace #3\par}
+
+\chapter{术语表}
+
+按首次出现的顺序排列。括号里是全书固定使用的记号。
+
+\gl{母图（$P$）}{1}{内接于单位圆的正七边形，顶点是 $1,\zeta,\dots,\zeta^6$，$\zeta=e^{2\pi i/7}$。}
+\gl{原型（$Q$）}{1}{有限个闭凸多边形的并，每个凸多边形内部非空。五份都是它的等距像。可以非凸、有孔、不连通。}
+\gl{放置（$f_i$）}{1}{平面的等距变换，形如 $z\mapsto t+uz$（保向）或 $z\mapsto t+u\bar z$（反向）。$u$ 是线性系数，$|u|=1$；$t$ 是平移量。}
+\gl{份}{1}{原型在一个放置下的像 $f_i(Q)$。}
+\gl{五等分}{1}{一个原型和五个放置，使五份的并等于母图，并且五份的内部两两不相交。}
+\gl{特化}{2}{把含未定元的矩阵里的未定元换成具体的值。特化不会使秩变大，所以核只会变大。在特化之后证明的核维数上界，对原矩阵同样成立。}
+\gl{对称伙伴}{3}{两份 $f_i(Q)$、$f_j(Q)$，其中一份是另一份在母图的某个非平凡对称下的像。对称是旋转时叫旋转伙伴，是反射时叫反射伙伴。}
+\gl{标记、角标}{3}{母图的一个顶点连同从它出发的一条边叫标记，共 $14$ 个。原型的凸包的一个顶点连同一条边叫角标。}
+\gl{截距}{3}{在凸包的一条边上，从端点量到原型轮廓的一个指定类型的端点的距离。最短的截距用来找出对称伙伴。}
+\gl{端点数据（$\partial_d$）}{4}{把一个多边形区域的边界上所有平行于方向 $d$ 的线段的两个端点，带符号地记成点的形式和。}
+\gl{单项式（$X^v$）}{4}{用来记录“平面上的点 $v$”的形式记号，满足 $X^vX^w=X^{v+w}$。}
+\gl{视角}{4}{保持原点不动的等距变换。用不同的视角观察同一个五等分，得到不同的方程。}
+\gl{端点方程（$TF=G$）}{4}{把“五份的端点数据之和等于母图的端点数据”对所有视角写出来得到的线性方程组。$F$ 是原型的未知端点数据，$G$ 是母图的已知数据。}
+\gl{端点矩阵（$T$）、角度矩阵（$T_0$）}{4}{$T$ 是端点方程的系数矩阵，矩阵元是单项式 $X^{y(t_i)}$。$T_0$ 是把所有单项式换成 $1$ 得到的 $0$--$1$ 矩阵，只记得转角。}
+\gl{同向、相对转角系数}{5}{两个放置都保向或都反向，叫同向。这时 $u_j/u_i$ 是它们之间的相对转角系数。}
+\gl{公周期、最小公周期（$m$）}{5}{使所有同向的相对转角系数满足 $(u_j/u_i)^n=1$ 的正整数 $n$ 叫公周期。最小的一个记作 $m$。$b=\varphi(m)/6$。}
+\gl{频率（$j$）、奇异频率}{5}{把角度矩阵按旋转群的特征分解，得到一串 $2\times2$ 的块 $M_j$，下标 $j$ 叫频率。$\det M_j=0$ 的频率叫奇异频率，只有它们对核有贡献。}
+\gl{角型}{7}{公周期为 $42$ 时，五个线性系数的一种组合方式（去掉重复之后）。角型组成一张有限的目录。注意与“角带”区分。}
+\gl{对齐形式}{8}{反射伙伴之外的三份，必要时复合一次共轭，统一写成 $z\mapsto t_i+u_iz$ 的形式。$\epsilon_i=\pm1$ 记录是否复合了共轭。}
+\gl{相对阶（$h$）}{8}{使 $u_1^h=u_2^h=u_3^h$ 成立的最小正整数。它只反映三份彼此之间的转角。$q$ 是公共值 $u_1^h$ 的阶，并且 $m=hq$。\key{$h$ 不是 $m$。}}
+\gl{相消频率}{8}{$C_j=A_j-B_j=0$ 的频率。在这样的频率上，三个带符号的系数 $\epsilon_iu_i^{\,j}$ 之和为零，构成正三角形。}
+\gl{混合定向}{8}{三份在对齐之前定向不全相同。}
+\gl{中心模型}{9}{$h>6$ 时得到的形状：三份的对齐形式都是 $z\mapsto C+u_i(z+A)$，$C$ 是实数。三份绕实轴上的同一个点转动。}
+\gl{趋近赋值}{10}{趋向母图里一个点的超滤子，从内部趋近并避开所有面积为零的集合。它给“边界上的点属于哪一份”一个确定的答案：恰好属于一份。}
+\gl{成等差}{10}{三个对齐系数中有一个是另两个的中项：$u_au_b=u_c^{\,2}$。}
+\gl{实位移（$e$）}{11}{$h=6$ 时，中间一份的平移量相对于两端多出来的实数。$e=0$ 另行排除，之后恒有 $e\ne0$。}
+\gl{辅助像（$gQ$）}{11}{原型的一个保向的像，$g(z)=c+p+\tau z$。它本身不是五份之一，后三份都由它经 $R$、$R^2$、$J$ 得到。}
+\gl{六阶实位移模型}{11}{全部归约之后唯一剩下的形状：五份是 $Q$、$SQ$、$R(gQ)$、$R^2(gQ)$、$S^\beta J(gQ)$。$S$ 是共轭，$R$ 是绕 $c$ 转 $120^\circ$，$J$ 是绕 $c+e/2$ 转半周。}
+\gl{占用函数（$\chi$）}{12}{$\chi(z)=1$ 当且仅当 $z$ 属于辅助像。$D(z)=\chi(z)-\chi(Sz)$ 比较一个点和它的镜像。}
+\gl{覆盖方程}{12}{“五份恰好盖住母图”用占用函数写成的等式。}
+\gl{行和（$H$）}{12}{$H(z)=D(z)+D(Rz)+D(R^2z)$。行和恒等式说 $H\equiv0$。}
+\gl{不配对的点}{13}{$D(z)\ne0$ 的点：它和它的镜像之中恰有一个属于辅助像。}
+\gl{参数盒}{13}{四个实参数满足的界：$|c-e|\le1$，$|c+e|\le\frac{29}{25}$，$|x-\frac e2|\le1$，$|y|\le\frac{29}{25}$。}
+\gl{角带（$k$）}{13}{方向 $\tau$ 的取值范围被 $22$ 个小弧段盖住，第 $k$ 个以 $\rho^k$ 为中心，$k=0,\dots,21$。带内的位置用 $w\in[-w_0,w_0]$ 表示。注意与“角型”区分。}
+\gl{观测}{14}{断言“$f>0$”，表示某个由模型确定的点严格位于七边形某条边所在直线的指定一侧。}
+\gl{脚本}{14}{有限条观测的清单，它们全部成立就与占用规则矛盾。所以对真实的模型，每条脚本里至少有一条观测不成立。}
+\gl{弦下界}{14}{在 $w$ 的一小段上，用两个端点处的整系数一次式 $A$、$B$ 给出的下界 $f\ge(1-s)A+sB$。}
+\gl{证书}{14}{若干对非负整数权重 $(\alpha_i,\beta_i)$。检查证书就是算出三个整数 $L_0,L_1,L_2$ 并比较符号。}
+\gl{符号表（$\Gamma$）}{15}{沿证明树走到某个结点时，已经假设的那些“$f\le0$”或“$f>0$”。}
+\gl{证明树}{15}{每个角带一棵。内部结点是区间二分或符号分支，叶子是直接矛盾叶或脚本叶。}
+\gl{区间二分}{15}{把 $w$ 的闭区间从中间分成两个闭区间，两半都要证明。}
+\gl{符号分支}{15}{对一个观测函数 $f$，分成 $f\le0$ 和 $f>0$ 两支，两支都要证明。}
+\gl{直接矛盾叶}{15}{用一份证书证明符号表里的若干条假设不能同时成立。}
+\gl{脚本叶}{15}{指定一条脚本，逐条证明它的观测都成立，从而得到矛盾。}
+
+
+\chapter{章节与 Lean 模块对照}
+
+模块都在 \mono{formal/Hepta/} 目录下，文件名是模块名加 \mono{.lean}。这里只列每一章的主要模块，完整的依赖关系以源码的导入为准。
+
+\begingroup
+\fontsize{9.6}{14}\selectfont
+\begin{longtable}{@{}rp{.27\linewidth}p{.6\linewidth}@{}}
+\toprule
+\key{章} & \key{内容} & \key{主要模块}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & 定理的陈述 & \mono{Basic}，\mono{DualAll}\\
+3 & 对称伙伴 & \mono{Layout}，\mono{Transfer}，\mono{Intercept}，\mono{Partner}\\
+4 & 端点方程 & \mono{Equation}，\mono{Direct}，\mono{Frobenius}，\mono{Pairing}\\
+5 & 最小公周期 $m$ & \mono{FiniteAngles}，\mono{SevenDivides}，\mono{Height}，\mono{RankTheorem}，\mono{NoThird}\\
+6 & 排除 $m=28$ & \mono{SixCoordinates}，\mono{Transfer28}，\mono{Checked28}，\mono{Interpret28}，\mono{Walk28}，\mono{Waves28}，\mono{Exclude28}\\
+7 & 排除公周期 $42$ & \mono{RotationOrder}，\mono{SeriesRank}，\mono{LiftKernel}，\mono{JetMode}，\mono{Catalog42}，\mono{Checked42}，\mono{WingAlg19}，\mono{WingAlg22}，\mono{VerifiedWings}，\mono{Exclude42}\\
+8 & 相对阶与正三角形 & \mono{MirrorFrame}，\mono{ForceTriangle}，\mono{TriangleGrid}，\mono{NoFlat}，\mono{SimpleSpectrum}，\mono{ThinSpectrum}\\
+9 & 共同的实中心 & \mono{MomentPencil}，\mono{PencilDimension}，\mono{LargePencil}，\mono{BeamOrigin}，\mono{ThreeWeights}，\mono{CenterWeights}，\mono{DeleteColumns}，\mono{OffsetKernel}，\mono{NoLarge84}\\
+10 & 排除 $h=3$ 和 $h>6$ & \mono{Germ}，\mono{NoThree}，\mono{ProgressAll}，\mono{BowFinish}，\mono{TipCast}，\mono{TipSlots}，\mono{TipClose}，\mono{NoHub}\\
+11 & $h=6$ 的模型 & \mono{HexModel}，\mono{HexPair}，\mono{HexTwo}，\mono{HexRoots}，\mono{HexGcd}，\mono{HexAligned}，\mono{NoAligned}，\mono{All6}，\mono{HexOffset}，\mono{OffModel}\\
+12 & 行和恒等式 & \mono{OffGerm}，\mono{OffBalance}，\mono{OffPotential}，\mono{OffCharge}，\mono{OffStrip}，\mono{OffOrbit}，\mono{OffShift}，\mono{OffCenter}\\
+13 & 参数盒与角带 & \mono{OffAsym}，\mono{OffSize}，\mono{OffLimits}，\mono{ArcRatio}，\mono{ArcUnit}，\mono{ArcCost}，\mono{ArcApprox}，\mono{OffGoal}\\
+14 & 整数证书 & \mono{OffAtom}，\mono{OffClause}，\mono{OffChord}，\mono{OffQuad}\\
+15 & 证明树 & \mono{OffSplit}，\mono{OffInput}，\mono{Dual00Join} 至 \mono{Dual21Join}，\mono{DualAll}\\
+16 & 一片叶子 & \mono{Dual06Part0018}；\mono{checkpoint/replay/ActualLeaf.lean}，\mono{checkpoint/dual/Mini.lean}\\
+17 & 总定理的拼接 & \mono{OffGoal}，\mono{DualAll}；\mono{formal/GoalCheck.lean}，\mono{formal/Audit.lean}\\
+\end{longtable}
+\endgroup
+
+\noindent 第 2 章是全书的概览，第 18、19 章讨论核验和复现，它们不对应单独的模块。
+
+
+\chapter{数字一览}
+
+书里出现的主要数字集中在这里，便于查对。“来源”一栏说明这个数是怎样得到的：\key{推理}表示由数学论证确定；\key{内核}表示它是 Lean 内核实际检查的情形数；\key{计数}表示它是从已编译的证明或源码里数出来的，只用于核对，不是证明的前提。
+
+\begingroup
+\fontsize{9.6}{14}\selectfont
+\begin{longtable}{@{}rp{.55\linewidth}cc@{}}
+\toprule
+\key{数字} & \key{含义} & \key{章} & \key{来源}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+$14$ & 母图的对称个数；也是标记的个数 & 3 & 推理\\
+$28$，$21\mid m$ & 最小公周期的两种可能 & 5 & 推理\\
+$4b=2\varphi(m)/3$ & 端点方程的核维数下界 & 5 & 推理\\
+$117\,649=7^6$ & $m=28$ 时检查的输入组数 & 6 & 内核\\
+$8$ 与 $6$ & $m=28$ 时同一个特化矩阵的核维数下界与上界 & 6 & 推理、内核\\
+$148\,176$ & 旋转伙伴一步里检查的指数组合数 & 7 & 内核\\
+$36$，$82$ & 公周期 $42$ 的最后两个角型：方向组数、区间数 & 7 & 内核\\
+$63$ & 排除 $28$ 和 $42$ 之后 $m$ 的最小可能值 & 7 & 推理\\
+$2q+12$ & 反射布局下核维数的上界 & 8 & 推理\\
+$6$ & 矩阵族 $N(z)$ 的奇异点个数上界 & 9 & 推理\\
+$264$，$145\,302$ & $h\in\{9,12,15,18\}$ 的等差情形：角区数、叶子数 & 10 & 内核\\
+$827$ & 混合定向情形最后五张表的叶子数 & 10 & 内核\\
+$29\,617\,961\,472$ & 证明 $A=B$ 的多项式恒等式里的常数 & 11 & 内核\\
+$35\,179$ & 排除 $e=0$ 时的末端盒数 & 11 & 内核\\
+$1$，$\tfrac{29}{25}$，$1$，$\tfrac{29}{25}$ & 参数盒的四个界 & 13 & 推理\\
+$22$ & 角带的个数 & 13 & 推理\\
+$90\,112/4\,096\,000$ & 角带的半宽 $w_0$ & 13 & 推理\\
+$1\,024\,539$ & $22$ 棵树的区间二分结点数 & 15 & 计数\\
+$614\,973$ & 符号分支结点数 & 15 & 计数\\
+$1\,421\,925$ & 直接矛盾叶的片数 & 15 & 计数\\
+$217\,609$ & 脚本叶的片数 & 15 & 计数\\
+$1\,639\,534$ & 叶子总数 & 15 & 计数\\
+$3\,873\,207$ & 加权相加的次数 & 15 & 计数\\
+$19\,622\,069$ & 加权相加的总项数 & 15 & 计数\\
+$2\,284$ & 存放角带证书的模块数 & 15 & 计数\\
+$57\,687$ & \mono{Tree.sound} 的应用次数 & 15 & 计数\\
+$4\,502$ & 项目库的子模块数 & 19 & 计数\\
+$449\,519$ & 总定理实际依赖的声明数 & 17 & 计数\\
+$386\,363$，$4\,473$ & 其中由本项目提供的声明数、所在模块数 & 17 & 计数\\
+$665=633+32$ & 关键声明的查询数：在依赖内、不在依赖内 & 17 & 计数\\
+$18\,554$ & 题目比较时在空环境重放的声明数 & 17 & 计数\\
+$18\,933$ & 拼接审计时在空环境重放的声明数 & 17 & 计数\\
+$8\,410$ & 与 Lean 核心库逐个比较的声明数 & 18 & 计数\\
+$22\,515$ & 两次 Linux 构建中哈希一致的产物文件数 & 18 & 计数\\
+$3$ & 总定理依赖的公理条数 & 18 & 内核\\
+\end{longtable}
+\endgroup
+
+\noindent 下面两个数字出现在早期的验证路线里，\key{没有}被最终证明使用：旧原生程序检查的 $3\,693\,809$ 个末端盒，和早期 C++ 扫描的 $298\,344\,016$ 个盒子。

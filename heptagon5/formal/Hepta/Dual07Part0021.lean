@@ -1,0 +1,22 @@
+module
+public import Hepta.Dual07Clauses00
+public import Hepta.Dual07Clauses01
+public import Hepta.Dual07Clauses02
+public import Hepta.Dual07Clauses03
+public import Hepta.Dual07Clauses05
+
+namespace Hepta.Offset.Dual.S7
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+set_option linter.style.longLine false
+def tree0021x0 : Tree 7 := (.fork (a226.select 2)
+(.bisect
+(stop 11489082769605480870420534984189572423197174469522497341596164200312213493237689839347241651176123026675183685)
+(stop 11489082769605480870420534984189572423197174469522497341596164200312213493237689839347241651176123026675183685))
+(close a226 [149719348198801647254870928288447931983586210415467082730960838659,66933853662757316991805591945874182222078182436759358848627996037188832551204164747415487884918666951862596839015852375752089133158,0,13653682051354837989702241779474920451596756290038916319895719662254996703719701032148822249945862595744207014497085010397702897846,16,32,356811923093413220490310876306637003255963650,356811923093413220489933086988007431638867970]))
+theorem goal0021x0 : Closed 7 ⟨-90112,90112⟩ [(a226.select 4).hi,(a226.select 5).hi,(a198.select 2).lo,(a204.select 4).lo,(a814.select 1).lo,(a814.select 4).hi,(a1073.select 4).lo,(a26.select 5).lo,(a26.select 4).hi,(a148.select 3).lo,(a148.select 4).hi,(a140.select 4).lo,(a384.select 1).lo,(a469.select 5).lo,(a146.select 3).lo,(a187.select 4).lo,(a461.select 3).lo,(a1221.select 6).lo] :=
+  tree0021x0.sound (by decide +kernel)
+public theorem piece0021 : Closed 7 ⟨-90112,90112⟩ [(a226.select 4).hi,(a226.select 5).hi,(a198.select 2).lo,(a204.select 4).lo,(a814.select 1).lo,(a814.select 4).hi,(a1073.select 4).lo,(a26.select 5).lo,(a26.select 4).hi,(a148.select 3).lo,(a148.select 4).hi,(a140.select 4).lo,(a384.select 1).lo,(a469.select 5).lo,(a146.select 3).lo,(a187.select 4).lo,(a461.select 3).lo,(a1221.select 6).lo] :=
+  goal0021x0
+
+end Hepta.Offset.Dual.S7

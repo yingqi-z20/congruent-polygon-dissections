@@ -1,0 +1,1120 @@
+n=13 h=9 step=1 beta=0 v=0/16 boxes=39916 certificates=338 0:39/275 1:299/3385 2:0/175
+n=13 h=9 step=1 beta=0 v=1/16 boxes=91912 certificates=514 0:60/694 1:428/11801 2:1/6435 3:22/1448 4:3/4
+n=13 h=9 step=1 beta=0 v=2/16 boxes=46950 certificates=439 0:54/386 1:375/3901 2:3/191 3:7/7
+n=13 h=9 step=1 beta=0 v=3/16 boxes=62609 certificates=11964 0:48/1932 1:326/51387 2:18/43253 3:12/46 10:11560/12954
+n=13 h=9 step=1 beta=0 v=4/16 boxes=369153 certificates=587 0:75/991 1:250/19841 2:12/13833 3:250/1052
+n=13 h=9 step=1 beta=0 v=5/16 boxes=189247 certificates=578 0:89/1476 1:232/32475 2:4/25476 3:253/711
+n=13 h=9 step=1 beta=0 v=6/16 boxes=804968 certificates=517 0:69/1229 1:291/27404 2:10/20335 3:147/942
+n=13 h=9 step=1 beta=0 v=7/16 boxes=51707 certificates=348 0:52/392 1:238/6233 2:3/2297 3:55/219
+n=13 h=9 step=1 beta=0 v=8/16 boxes=81578 certificates=394 0:60/885 1:282/19788 2:14/6784 3:38/329
+n=13 h=9 step=1 beta=0 v=9/16 boxes=53159 certificates=302 0:48/370 1:226/8173 2:19/2019 3:9/38
+n=13 h=9 step=1 beta=0 v=10/16 boxes=83618 certificates=298 0:58/351 1:210/17300 2:22/1346 3:8/37
+n=13 h=9 step=1 beta=0 v=11/16 boxes=232552 certificates=646 0:83/2960 1:366/102425 2:79/34533 3:85/10004 4:33/983 5:0/35
+n=13 h=9 step=1 beta=0 v=12/16 boxes=80893 certificates=363 0:36/972 1:252/24170 2:44/1442 3:31/42
+n=13 h=9 step=1 beta=0 v=13/16 boxes=192046 certificates=571 0:47/1498 1:374/36109 2:54/20148 3:96/1693
+n=13 h=9 step=1 beta=0 v=14/16 boxes=184787 certificates=913 0:48/1840 1:488/39570 2:77/26789 3:300/2903
+n=13 h=9 step=1 beta=0 v=15/16 boxes=120550 certificates=456 0:17/772 1:320/19314 2:53/7223 3:66/135
+n=13 h=9 step=2 beta=0 v=0/16 boxes=66765 certificates=449 0:47/760 1:278/14453 2:1/10248 3:120/796 4:3/3
+n=13 h=9 step=2 beta=0 v=1/16 boxes=43348 certificates=321 0:35/450 1:233/8132 2:4/4617 3:49/60
+n=13 h=9 step=2 beta=0 v=2/16 boxes=80685 certificates=379 0:53/601 1:251/11186 2:8/6766 3:67/94
+n=13 h=9 step=2 beta=0 v=3/16 boxes=35219 certificates=278 0:36/355 1:206/6001 2:3/2813 3:33/37
+n=13 h=9 step=2 beta=0 v=4/16 boxes=35677 certificates=247 0:52/324 1:162/5425 2:1/2957 3:32/44
+n=13 h=9 step=2 beta=0 v=5/16 boxes=57771 certificates=382 0:73/640 1:251/11632 2:15/6310 3:43/62
+n=13 h=9 step=2 beta=0 v=6/16 boxes=36327 certificates=262 0:31/499 1:167/10305 2:1/7254 3:61/905 4:2/4
+n=13 h=9 step=2 beta=0 v=7/16 boxes=48861 certificates=309 0:53/553 1:207/11033 2:9/6819 3:36/467 4:4/9
+n=13 h=9 step=2 beta=0 v=8/16 boxes=37865 certificates=300 0:34/463 1:213/9031 2:7/4639 3:46/166
+n=13 h=9 step=2 beta=0 v=9/16 boxes=41674 certificates=274 0:46/364 1:192/6881 2:17/2303 3:19/101
+n=13 h=9 step=2 beta=0 v=10/16 boxes=82628 certificates=633 0:81/890 1:291/15488 2:100/9302 3:161/400
+n=13 h=9 step=2 beta=0 v=11/16 boxes=85613 certificates=687 0:37/919 1:300/18260 2:139/9359 3:211/391
+n=13 h=9 step=2 beta=0 v=12/16 boxes=142826 certificates=797 0:81/1362 1:336/25972 2:140/17722 3:240/604
+n=13 h=9 step=2 beta=0 v=13/16 boxes=94896 certificates=657 0:58/998 1:332/18645 2:122/7825 3:145/224
+n=13 h=9 step=2 beta=0 v=14/16 boxes=122674 certificates=648 0:85/1553 1:319/36858 2:73/13392 3:168/1482 4:3/3
+n=13 h=9 step=2 beta=0 v=15/16 boxes=41587 certificates=306 0:59/322 1:217/5432 2:28/832 3:2/2
+n=13 h=9 step=4 beta=0 v=0/16 boxes=104581 certificates=630 0:68/917 1:330/16716 2:82/10327 3:150/918
+n=13 h=9 step=4 beta=0 v=1/16 boxes=79279 certificates=564 0:49/823 1:303/14883 2:72/9072 3:140/276
+n=13 h=9 step=4 beta=0 v=2/16 boxes=97808 certificates=709 0:98/1101 1:261/19954 2:109/13817 3:241/626
+n=13 h=9 step=4 beta=0 v=3/16 boxes=65240 certificates=465 0:60/690 1:194/13187 2:60/8133 3:151/400
+n=13 h=9 step=4 beta=0 v=4/16 boxes=69584 certificates=505 0:55/809 1:224/15577 2:72/10428 3:154/765
+n=13 h=9 step=4 beta=0 v=5/16 boxes=86448 certificates=591 0:40/885 1:265/15821 2:73/10315 3:213/529
+n=13 h=9 step=4 beta=0 v=6/16 boxes=134242 certificates=794 0:35/1397 1:290/27829 2:101/20682 3:368/1415
+n=13 h=9 step=4 beta=0 v=7/16 boxes=207441 certificates=1145 0:53/2204 1:332/46511 2:137/35927 3:601/5870 4:22/30
+n=13 h=9 step=4 beta=0 v=8/16 boxes=157706 certificates=931 0:59/1705 1:333/33415 2:65/23871 3:474/2439
+n=13 h=9 step=4 beta=0 v=9/16 boxes=601521 certificates=1268 0:75/2387 1:368/46032 2:73/37187 3:742/5603 4:10/26
+n=13 h=9 step=4 beta=0 v=10/16 boxes=236988 certificates=1097 0:55/2054 1:331/39207 2:67/29862 3:644/2085
+n=13 h=9 step=4 beta=0 v=11/16 boxes=168735 certificates=1056 0:42/1728 1:397/43477 2:68/19932 3:545/2833 4:4/7
+n=13 h=9 step=4 beta=0 v=12/16 boxes=154666 certificates=1203 0:72/1893 1:458/31724 2:35/24239 3:638/2169
+n=13 h=9 step=4 beta=0 v=13/16 boxes=105389 certificates=750 0:53/1083 1:415/18236 2:26/11899 3:256/601
+n=13 h=9 step=4 beta=0 v=14/16 boxes=47308 certificates=431 0:47/568 1:286/9503 2:2/5606 3:96/1022
+n=13 h=9 step=4 beta=0 v=15/16 boxes=26520 certificates=223 0:20/182 1:199/2163 2:3/96 3:1/4
+n=13 h=12 step=1 beta=0 v=0/16 boxes=106005 certificates=841 0:90/1256 1:493/21956 2:12/13747 3:246/809
+n=13 h=12 step=1 beta=0 v=1/16 boxes=113160 certificates=826 0:91/1021 1:547/15813 2:11/7021 3:177/318
+n=13 h=12 step=1 beta=0 v=2/16 boxes=285966 certificates=1173 0:234/2158 1:656/40888 2:18/30397 3:225/7109 4:40/1083 5:0/77
+n=13 h=12 step=1 beta=0 v=3/16 boxes=811565 certificates=1566 0:250/4865 1:494/109687 2:56/100392 3:766/3739
+n=13 h=12 step=1 beta=0 v=4/16 boxes=5161696 certificates=1686 0:247/3959 1:475/82768 2:47/70576 3:861/14415 4:56/130
+n=13 h=12 step=1 beta=0 v=5/16 boxes=8039514 certificates=1003 0:115/2487 1:290/53581 2:41/36331 3:557/1824
+n=13 h=12 step=1 beta=0 v=6/16 boxes=839919 certificates=1220 0:139/4293 1:319/102361 2:15/69963 3:713/10668 4:34/61
+n=13 h=12 step=1 beta=0 v=7/16 boxes=811646 certificates=797 0:191/2463 1:376/57034 2:15/42835 3:214/1257 4:1/1
+n=13 h=12 step=1 beta=0 v=8/16 boxes=223501 certificates=565 0:156/1337 1:256/36559 2:8/18164 3:145/354
+n=13 h=12 step=1 beta=0 v=9/16 boxes=176948 certificates=541 0:94/1271 1:334/29063 2:17/18643 3:96/717
+n=13 h=12 step=1 beta=0 v=10/16 boxes=81206 certificates=335 0:80/563 1:224/12439 2:6/5464 3:25/62
+n=13 h=12 step=1 beta=0 v=11/16 boxes=102746 certificates=508 0:134/763 1:309/14392 2:16/6162 3:49/139
+n=13 h=12 step=1 beta=0 v=12/16 boxes=267612 certificates=807 0:132/2385 1:429/57306 2:46/40455 3:195/3283 4:5/14
+n=13 h=12 step=1 beta=0 v=13/16 boxes=99301 certificates=366 0:73/586 1:230/13669 2:21/5397 3:42/165
+n=13 h=12 step=1 beta=0 v=14/16 boxes=547032 certificates=1349 0:172/5599 1:700/137531 2:57/112269 3:384/15776 4:36/296
+n=13 h=12 step=1 beta=0 v=15/16 boxes=169639 certificates=359 0:56/696 1:269/18318 2:22/6416 3:12/22
+n=13 h=12 step=5 beta=0 v=0/16 boxes=63922 certificates=539 0:139/839 1:282/16119 2:57/9933 3:61/111
+n=13 h=12 step=5 beta=0 v=1/16 boxes=63807 certificates=597 0:144/1191 1:316/24516 2:61/18601 3:76/101
+n=13 h=12 step=5 beta=0 v=2/16 boxes=65367 certificates=530 0:123/1297 1:258/28937 2:52/23252 3:97/161
+n=13 h=12 step=5 beta=0 v=3/16 boxes=58956 certificates=647 0:194/1259 1:300/25710 2:83/19323 3:70/108
+n=13 h=12 step=5 beta=0 v=4/16 boxes=81402 certificates=752 0:289/1256 1:280/23627 2:77/17557 3:106/200
+n=13 h=12 step=5 beta=0 v=5/16 boxes=95611 certificates=592 0:108/1513 1:222/33271 2:66/27097 3:196/503
+n=13 h=12 step=5 beta=0 v=6/16 boxes=167652 certificates=842 0:151/1987 1:289/41714 2:93/34960 3:297/3058 4:12/29
+n=13 h=12 step=5 beta=0 v=7/16 boxes=112634 certificates=811 0:232/2004 1:307/42796 2:62/34116 3:209/657 4:1/4
+n=13 h=12 step=5 beta=0 v=8/16 boxes=199525 certificates=998 0:275/2011 1:337/39605 2:103/31714 3:281/849 4:2/2
+n=13 h=12 step=5 beta=0 v=9/16 boxes=275942 certificates=1512 0:294/3152 1:419/60705 2:63/51226 3:663/9906 4:73/111
+n=13 h=12 step=5 beta=0 v=10/16 boxes=201018 certificates=1224 0:229/2359 1:351/44604 2:78/36100 3:566/1573
+n=13 h=12 step=5 beta=0 v=11/16 boxes=193994 certificates=1233 0:217/2475 1:389/48972 2:110/40737 3:481/5903 4:36/60
+n=13 h=12 step=5 beta=0 v=12/16 boxes=166963 certificates=1044 0:262/1759 1:456/35384 2:103/19009 3:223/1273
+n=13 h=12 step=5 beta=0 v=13/16 boxes=98679 certificates=804 0:211/1169 1:411/19006 2:34/12913 3:148/379
+n=13 h=12 step=5 beta=0 v=14/16 boxes=71831 certificates=587 0:121/732 1:374/10684 2:11/5814 3:81/352
+n=13 h=12 step=5 beta=0 v=15/16 boxes=40049 certificates=398 0:102/410 1:287/4465 2:1/1196 3:8/11
+n=13 h=12 step=1 beta=1 v=0/16 boxes=117192 certificates=920 0:53/1434 1:580/24706 2:16/16552 3:270/3316 4:1/1
+n=13 h=12 step=1 beta=1 v=1/16 boxes=125726 certificates=917 0:88/1169 1:568/17274 2:28/8811 3:233/760
+n=13 h=12 step=1 beta=1 v=2/16 boxes=284114 certificates=1271 0:142/2198 1:733/40418 2:27/29036 3:343/5281 4:26/232
+n=13 h=12 step=1 beta=1 v=3/16 boxes=356784 certificates=1690 0:72/3075 1:542/57740 2:65/47172 3:1011/4270
+n=13 h=12 step=1 beta=1 v=4/16 boxes=1082912 certificates=1602 0:142/3731 1:526/77201 2:50/65567 3:829/12744 4:55/142
+n=13 h=12 step=1 beta=1 v=5/16 boxes=421233 certificates=1018 0:107/2837 1:301/63303 2:48/51777 3:562/1927
+n=13 h=12 step=1 beta=1 v=6/16 boxes=436114 certificates=1283 0:96/4705 1:373/138250 2:9/62118 3:780/10561 4:25/59
+n=13 h=12 step=1 beta=1 v=7/16 boxes=2250723 certificates=741 0:74/3131 1:353/76505 2:22/59909 3:289/1467 4:3/3
+n=13 h=12 step=1 beta=1 v=8/16 boxes=107721 certificates=498 0:41/1578 1:256/37620 2:4/31004 3:197/884
+n=13 h=12 step=1 beta=1 v=9/16 boxes=200615 certificates=683 0:94/1930 1:379/45158 2:18/34693 3:192/1762
+n=13 h=12 step=1 beta=1 v=10/16 boxes=75537 certificates=315 0:54/565 1:240/13724 2:7/6634 3:14/83
+n=13 h=12 step=1 beta=1 v=11/16 boxes=85007 certificates=436 0:52/665 1:281/14036 2:23/5367 3:80/151
+n=13 h=12 step=1 beta=1 v=12/16 boxes=248163 certificates=728 0:66/2266 1:410/68149 2:55/40562 3:193/3462 4:4/11
+n=13 h=12 step=1 beta=1 v=13/16 boxes=104688 certificates=370 0:36/815 1:248/20705 2:19/11337 3:67/307
+n=13 h=12 step=1 beta=1 v=14/16 boxes=246225 certificates=39106 0:34/5007 1:483/132651 2:63/114628 3:299/6148 4:6/186 10:38221/112124
+n=13 h=12 step=1 beta=1 v=15/16 boxes=210113 certificates=710 0:43/1293 1:468/28290 2:40/13460 3:159/885
+n=13 h=12 step=5 beta=1 v=0/16 boxes=218040 certificates=742 0:77/3488 1:364/86851 2:83/58742 3:218/471
+n=13 h=12 step=5 beta=1 v=1/16 boxes=166325 certificates=919 0:166/2369 1:370/52046 2:122/44182 3:261/550
+n=13 h=12 step=5 beta=1 v=2/16 boxes=111324 certificates=759 0:112/1549 1:273/49900 2:87/26467 3:287/1270
+n=13 h=12 step=5 beta=1 v=3/16 boxes=102799 certificates=684 0:83/1726 1:312/46536 2:117/28576 3:172/296
+n=13 h=12 step=5 beta=1 v=4/16 boxes=65582 certificates=627 0:99/1393 1:301/29997 2:97/23116 3:130/263
+n=13 h=12 step=5 beta=1 v=5/16 boxes=108251 certificates=588 0:59/1732 1:251/39446 2:69/29007 3:209/564
+n=13 h=12 step=5 beta=1 v=6/16 boxes=190885 certificates=1008 0:108/2225 1:372/45266 2:92/37855 3:416/5408 4:20/48
+n=13 h=12 step=5 beta=1 v=7/16 boxes=113384 certificates=892 0:65/1727 1:349/33392 2:90/26274 3:387/1888 4:1/4
+n=13 h=12 step=5 beta=1 v=8/16 boxes=291602 certificates=1145 0:103/3121 1:413/67659 2:120/57357 3:508/1569 4:1/1
+n=13 h=12 step=5 beta=1 v=9/16 boxes=312520 certificates=1916 0:189/4157 1:540/81901 2:132/68539 3:1001/8308 4:54/87
+n=13 h=12 step=5 beta=1 v=10/16 boxes=234864 certificates=1441 0:194/3121 1:354/63076 2:91/53326 3:802/2334
+n=13 h=12 step=5 beta=1 v=11/16 boxes=212464 certificates=1246 0:78/2422 1:425/47116 2:106/39058 3:595/6294 4:42/69
+n=13 h=12 step=5 beta=1 v=12/16 boxes=158617 certificates=1050 0:92/2248 1:460/45205 2:104/31857 3:394/1527
+n=13 h=12 step=5 beta=1 v=13/16 boxes=80901 certificates=678 0:67/1035 1:420/17671 2:37/11752 3:152/790 4:2/2
+n=13 h=12 step=5 beta=1 v=14/16 boxes=72188 certificates=629 0:84/875 1:437/13833 2:6/8436 3:102/434
+n=13 h=12 step=5 beta=1 v=15/16 boxes=33244 certificates=361 0:55/372 1:294/4232 2:3/913 3:9/13
+n=13 h=15 step=1 beta=0 v=0/16 boxes=19310 certificates=228 0:75/347 1:153/10244 2:0/35
+n=13 h=15 step=1 beta=0 v=1/16 boxes=20015 certificates=203 0:59/255 1:144/8687 2:0/35
+n=13 h=15 step=1 beta=0 v=2/16 boxes=22529 certificates=250 0:107/400 1:119/11075 2:3/2569 3:21/23
+n=13 h=15 step=1 beta=0 v=3/16 boxes=25683 certificates=312 0:157/459 1:106/10217 2:1/3296 3:48/66
+n=13 h=15 step=1 beta=0 v=4/16 boxes=55471 certificates=363 0:166/678 1:73/15487 2:5/8491 3:119/631
+n=13 h=15 step=1 beta=0 v=5/16 boxes=41101 certificates=300 0:117/488 1:76/10886 2:1/4263 3:106/288
+n=13 h=15 step=1 beta=0 v=6/16 boxes=24242 certificates=246 0:120/347 1:61/7484 2:1/2694 3:64/236
+n=13 h=15 step=1 beta=0 v=7/16 boxes=28806 certificates=246 0:109/408 1:78/8835 2:3/4309 3:56/154
+n=13 h=15 step=1 beta=0 v=8/16 boxes=16404 certificates=143 0:69/215 1:55/4767 2:0/1645 3:19/78
+n=13 h=15 step=1 beta=0 v=9/16 boxes=16943 certificates=142 0:67/213 1:59/5045 2:0/1862 3:16/56
+n=13 h=15 step=1 beta=0 v=10/16 boxes=21826 certificates=95 0:41/180 1:54/5980 2:0/1295
+n=13 h=15 step=1 beta=0 v=11/16 boxes=20887 certificates=120 0:50/210 1:65/5533 2:0/2380 3:5/8
+n=13 h=15 step=1 beta=0 v=12/16 boxes=20444 certificates=114 0:55/162 1:58/4533 2:1/836
+n=13 h=15 step=1 beta=0 v=13/16 boxes=25312 certificates=98 0:26/171 1:64/5553 2:7/1108 3:1/2
+n=13 h=15 step=1 beta=0 v=14/16 boxes=21834 certificates=86 0:31/104 1:52/3570 2:3/192
+n=13 h=15 step=1 beta=0 v=15/16 boxes=57164 certificates=154 0:41/226 1:98/6404 2:13/1596 3:2/2
+n=13 h=15 step=2 beta=0 v=0/16 boxes=35378 certificates=357 0:167/319 1:183/3349 2:0/770 3:7/24
+n=13 h=15 step=2 beta=0 v=1/16 boxes=41563 certificates=296 0:127/233 1:169/2249 2:0/49
+n=13 h=15 step=2 beta=0 v=2/16 boxes=41913 certificates=303 0:123/255 1:174/3494 2:3/477 3:3/3
+n=13 h=15 step=2 beta=0 v=3/16 boxes=45237 certificates=292 0:109/291 1:174/5110 2:4/1444 3:5/5
+n=13 h=15 step=2 beta=0 v=4/16 boxes=89616 certificates=440 0:186/554 1:176/9821 2:10/6099 3:68/142
+n=13 h=15 step=2 beta=0 v=5/16 boxes=111048 certificates=560 0:188/950 1:217/18963 2:35/13465 3:120/323
+n=13 h=15 step=2 beta=0 v=6/16 boxes=95867 certificates=429 0:200/600 1:170/11435 2:12/6672 3:47/93
+n=13 h=15 step=2 beta=0 v=7/16 boxes=74367 certificates=367 0:171/497 1:169/9103 2:12/4944 3:15/41
+n=13 h=15 step=2 beta=0 v=8/16 boxes=74596 certificates=322 0:137/417 1:158/8217 2:12/3762 3:15/38
+n=13 h=15 step=2 beta=0 v=9/16 boxes=65187 certificates=266 0:131/250 1:132/22625 2:1/878 3:2/5
+n=13 h=15 step=2 beta=0 v=10/16 boxes=66733 certificates=287 0:111/317 1:160/15866 2:16/1070
+n=13 h=15 step=2 beta=0 v=11/16 boxes=49251 certificates=251 0:94/245 1:151/5008 2:6/137
+n=13 h=15 step=2 beta=0 v=12/16 boxes=66194 certificates=356 0:136/413 1:194/7368 2:20/1345 3:6/9
+n=13 h=15 step=2 beta=0 v=13/16 boxes=109920 certificates=429 0:139/588 1:224/12315 2:51/4660 3:15/45
+n=13 h=15 step=2 beta=0 v=14/16 boxes=73233 certificates=337 0:127/387 1:177/7984 2:17/1919 3:16/80
+n=13 h=15 step=2 beta=0 v=15/16 boxes=57283 certificates=330 0:128/348 1:184/6819 2:18/563
+n=13 h=15 step=4 beta=0 v=0/16 boxes=74731 certificates=569 0:218/766 1:267/13332 2:18/8143 3:66/155
+n=13 h=15 step=4 beta=0 v=1/16 boxes=97170 certificates=633 0:278/904 1:265/15804 2:18/10064 3:72/127
+n=13 h=15 step=4 beta=0 v=2/16 boxes=66793 certificates=464 0:173/569 1:174/8768 2:21/4892 3:96/149
+n=13 h=15 step=4 beta=0 v=3/16 boxes=64869 certificates=416 0:160/660 1:171/12318 2:19/8264 3:66/101
+n=13 h=15 step=4 beta=0 v=4/16 boxes=78602 certificates=523 0:220/731 1:174/13195 2:20/8798 3:109/269
+n=13 h=15 step=4 beta=0 v=5/16 boxes=155222 certificates=590 0:207/1202 1:160/24851 2:18/19970 3:205/740
+n=13 h=15 step=4 beta=0 v=6/16 boxes=91518 certificates=500 0:184/838 1:188/16168 2:11/10563 3:111/865 4:6/6
+n=13 h=15 step=4 beta=0 v=7/16 boxes=46448 certificates=393 0:199/609 1:157/11666 2:7/7386 3:30/55
+n=13 h=15 step=4 beta=0 v=8/16 boxes=73991 certificates=566 0:243/799 1:181/13159 2:19/7927 3:123/344
+n=13 h=15 step=4 beta=0 v=9/16 boxes=133117 certificates=1076 0:412/1493 1:247/22541 2:64/15890 3:353/1007
+n=13 h=15 step=4 beta=0 v=10/16 boxes=158605 certificates=1202 0:419/1596 1:274/23351 2:93/15929 3:416/900
+n=13 h=15 step=4 beta=0 v=11/16 boxes=154853 certificates=1121 0:416/1582 1:356/26724 2:124/17446 3:225/441
+n=13 h=15 step=4 beta=0 v=12/16 boxes=131164 certificates=1043 0:342/1407 1:343/21904 2:105/14638 3:253/353
+n=13 h=15 step=4 beta=0 v=13/16 boxes=74561 certificates=518 0:182/606 1:229/9766 2:65/4525 3:42/57
+n=13 h=15 step=4 beta=0 v=14/16 boxes=70150 certificates=441 0:188/521 1:213/7631 2:24/3165 3:16/35
+n=13 h=15 step=4 beta=0 v=15/16 boxes=42199 certificates=306 0:97/306 1:177/4714 2:28/1183 3:4/4
+n=13 h=15 step=7 beta=0 v=0/16 boxes=85524 certificates=745 0:280/919 1:303/15056 2:101/8412 3:61/258
+n=13 h=15 step=7 beta=0 v=1/16 boxes=112071 certificates=841 0:341/938 1:303/25570 2:98/4493 3:99/179
+n=13 h=15 step=7 beta=0 v=2/16 boxes=101168 certificates=715 0:266/799 1:242/14608 2:119/5554 3:88/155
+n=13 h=15 step=7 beta=0 v=3/16 boxes=65504 certificates=523 0:169/644 1:194/10413 2:93/4028 3:67/182
+n=13 h=15 step=7 beta=0 v=4/16 boxes=67151 certificates=630 0:277/716 1:201/10501 2:103/4693 3:49/89
+n=13 h=15 step=7 beta=0 v=5/16 boxes=72358 certificates=665 0:207/722 1:215/9559 2:112/3992 3:131/224
+n=13 h=15 step=7 beta=0 v=6/16 boxes=201371 certificates=650 0:248/870 1:205/13764 2:78/8301 3:119/279
+n=13 h=15 step=7 beta=0 v=7/16 boxes=1043922 certificates=669 0:278/868 1:181/14161 2:99/8191 3:111/281
+n=13 h=15 step=7 beta=0 v=8/16 boxes=100561 certificates=637 0:227/882 1:190/16194 2:88/10550 3:132/605
+n=13 h=15 step=7 beta=0 v=9/16 boxes=123980 certificates=826 0:361/1150 1:232/18148 2:55/11875 3:178/913
+n=13 h=15 step=7 beta=0 v=10/16 boxes=101693 certificates=718 0:254/957 1:200/15956 2:68/8879 3:196/394
+n=13 h=15 step=7 beta=0 v=11/16 boxes=125314 certificates=785 0:257/1362 1:212/26949 2:84/15415 3:232/883
+n=13 h=15 step=7 beta=0 v=12/16 boxes=106787 certificates=773 0:341/953 1:238/13257 2:43/7549 3:151/303
+n=13 h=15 step=7 beta=0 v=13/16 boxes=54434 certificates=470 0:181/578 1:192/9578 2:35/5140 3:62/98
+n=13 h=15 step=7 beta=0 v=14/16 boxes=60216 certificates=447 0:158/598 1:210/10543 2:24/5886 3:55/280
+n=13 h=15 step=7 beta=0 v=15/16 boxes=30575 certificates=273 0:91/238 1:176/3529 2:6/463
+n=13 h=18 step=1 beta=0 v=0/16 boxes=12304 certificates=113 0:51/71 1:62/1138 2:0/14
+n=13 h=18 step=1 beta=0 v=1/16 boxes=10289 certificates=118 0:56/74 1:61/1769 2:1/90
+n=13 h=18 step=1 beta=0 v=2/16 boxes=11429 certificates=123 0:63/95 1:53/1375 2:3/60 3:4/5
+n=13 h=18 step=1 beta=0 v=3/16 boxes=14370 certificates=194 0:118/171 1:64/1813 2:0/168 3:12/12
+n=13 h=18 step=1 beta=0 v=4/16 boxes=27158 certificates=292 0:158/325 1:67/4409 2:1/2140 3:66/112
+n=13 h=18 step=1 beta=0 v=5/16 boxes=23592 certificates=235 0:120/280 1:48/3939 2:0/2114 3:67/151
+n=13 h=18 step=1 beta=0 v=6/16 boxes=18563 certificates=218 0:141/214 1:59/1987 2:0/560 3:18/65
+n=13 h=18 step=1 beta=0 v=7/16 boxes=13873 certificates=179 0:96/180 1:50/2330 2:2/1006 3:31/72
+n=13 h=18 step=1 beta=0 v=8/16 boxes=15095 certificates=157 0:87/168 1:59/2316 2:0/728 3:11/29
+n=13 h=18 step=1 beta=0 v=9/16 boxes=11187 certificates=96 0:47/79 1:49/1558 2:0/63
+n=13 h=18 step=1 beta=0 v=10/16 boxes=12519 certificates=76 0:41/67 1:35/1665 2:0/7
+n=13 h=18 step=1 beta=0 v=11/16 boxes=12703 certificates=116 0:62/107 1:53/2058 2:0/245 3:1/1
+n=13 h=18 step=1 beta=0 v=12/16 boxes=15242 certificates=130 0:78/117 1:52/2000 2:0/14
+n=13 h=18 step=1 beta=0 v=13/16 boxes=18294 certificates=96 0:46/114 1:46/3330 2:4/292
+n=13 h=18 step=1 beta=0 v=14/16 boxes=18641 certificates=94 0:42/92 1:51/2616 2:1/115
+n=13 h=18 step=1 beta=0 v=15/16 boxes=43611 certificates=135 0:54/159 1:70/4187 2:6/914 3:5/7
+n=13 h=18 step=5 beta=0 v=0/16 boxes=71022 certificates=562 0:229/783 1:237/13316 2:17/8204 3:79/140
+n=13 h=18 step=5 beta=0 v=1/16 boxes=89722 certificates=565 0:244/808 1:216/13457 2:5/8617 3:100/191
+n=13 h=18 step=5 beta=0 v=2/16 boxes=59634 certificates=495 0:240/625 1:167/9247 2:6/5627 3:82/111
+n=13 h=18 step=5 beta=0 v=3/16 boxes=73507 certificates=465 0:204/660 1:184/11102 2:15/6909 3:62/80
+n=13 h=18 step=5 beta=0 v=4/16 boxes=78626 certificates=492 0:220/696 1:156/11280 2:4/7649 3:112/254
+n=13 h=18 step=5 beta=0 v=5/16 boxes=89651 certificates=480 0:188/959 1:152/19894 2:2/15990 3:138/400
+n=13 h=18 step=5 beta=0 v=6/16 boxes=61598 certificates=449 0:211/580 1:167/9731 2:6/5300 3:62/389 4:3/3
+n=13 h=18 step=5 beta=0 v=7/16 boxes=49349 certificates=470 0:260/598 1:161/10033 2:3/5243 3:46/78
+n=13 h=18 step=5 beta=0 v=8/16 boxes=65477 certificates=644 0:313/864 1:188/13743 2:50/8394 3:93/170
+n=13 h=18 step=5 beta=0 v=9/16 boxes=113970 certificates=838 0:391/1131 1:211/17782 2:70/10492 3:166/278
+n=13 h=18 step=5 beta=0 v=10/16 boxes=158223 certificates=1069 0:433/1518 1:241/25078 2:100/16756 3:295/553
+n=13 h=18 step=5 beta=0 v=11/16 boxes=118529 certificates=961 0:439/1483 1:277/25267 2:83/12653 3:162/387
+n=13 h=18 step=5 beta=0 v=12/16 boxes=89358 certificates=839 0:422/966 1:262/12350 2:83/5680 3:72/143
+n=13 h=18 step=5 beta=0 v=13/16 boxes=68227 certificates=659 0:298/764 1:259/12527 2:71/5030 3:31/38
+n=13 h=18 step=5 beta=0 v=14/16 boxes=95481 certificates=407 0:191/569 1:192/23429 2:12/1535 3:12/12
+n=13 h=18 step=5 beta=0 v=15/16 boxes=35529 certificates=310 0:142/275 1:159/3304 2:9/237
+n=13 h=18 step=7 beta=0 v=0/16 boxes=117002 certificates=1028 0:412/1446 1:359/25020 2:80/18163 3:177/889
+n=13 h=18 step=7 beta=0 v=1/16 boxes=74840 certificates=777 0:340/908 1:266/13492 2:50/8058 3:121/416
+n=13 h=18 step=7 beta=0 v=2/16 boxes=121905 certificates=1041 0:479/1245 1:320/18231 2:79/12195 3:163/433
+n=13 h=18 step=7 beta=0 v=3/16 boxes=124117 certificates=915 0:362/1345 1:221/23243 2:108/14634 3:224/648
+n=13 h=18 step=7 beta=0 v=4/16 boxes=149258 certificates=1000 0:434/1348 1:209/21410 2:78/15219 3:279/747
+n=13 h=18 step=7 beta=0 v=5/16 boxes=160495 certificates=1117 0:470/1781 1:221/31577 2:80/22136 3:346/784
+n=13 h=18 step=7 beta=0 v=6/16 boxes=170261 certificates=1208 0:578/1891 1:232/32961 2:70/25557 3:326/1061 4:2/3
+n=13 h=18 step=7 beta=0 v=7/16 boxes=163438 certificates=1242 0:626/1875 1:254/31481 2:44/24299 3:318/898
+n=13 h=18 step=7 beta=0 v=8/16 boxes=180180 certificates=954 0:474/2391 1:221/50749 2:31/22000 3:228/540
+n=13 h=18 step=7 beta=0 v=9/16 boxes=262129 certificates=1630 0:796/2759 1:302/46428 2:24/38128 3:495/2768 4:13/21
+n=13 h=18 step=7 beta=0 v=10/16 boxes=205935 certificates=1249 0:612/1940 1:265/30155 2:22/22897 3:350/812
+n=13 h=18 step=7 beta=0 v=11/16 boxes=217855 certificates=1403 0:626/2143 1:296/34265 2:35/27179 3:444/2390 4:2/2
+n=13 h=18 step=7 beta=0 v=12/16 boxes=145608 certificates=1030 0:513/1679 1:350/28961 2:19/22754 3:147/778 4:1/1
+n=13 h=18 step=7 beta=0 v=13/16 boxes=71367 certificates=631 0:294/716 1:250/9605 2:30/4920 3:57/150
+n=13 h=18 step=7 beta=0 v=14/16 boxes=71482 certificates=579 0:262/741 1:248/10786 2:3/7073 3:65/1035 4:1/1
+n=13 h=18 step=7 beta=0 v=15/16 boxes=36606 certificates=362 0:183/336 1:178/2617 2:1/292
+n=13 h=18 step=1 beta=1 v=0/16 boxes=10595 certificates=112 0:40/64 1:70/1243 2:1/42 3:1/1
+n=13 h=18 step=1 beta=1 v=1/16 boxes=9534 certificates=118 0:50/79 1:67/1581 2:1/97
+n=13 h=18 step=1 beta=1 v=2/16 boxes=10934 certificates=120 0:54/93 1:58/1425 2:4/56 3:4/5
+n=13 h=18 step=1 beta=1 v=3/16 boxes=15647 certificates=182 0:102/166 1:64/2096 2:2/334 3:14/14
+n=13 h=18 step=1 beta=1 v=4/16 boxes=26973 certificates=210 0:114/242 1:63/3522 2:4/1165 3:29/31
+n=13 h=18 step=1 beta=1 v=5/16 boxes=44859 certificates=259 0:136/347 1:63/5390 2:2/2859 3:58/106
+n=13 h=18 step=1 beta=1 v=6/16 boxes=19728 certificates=213 0:129/230 1:56/2504 2:3/1236 3:25/76
+n=13 h=18 step=1 beta=1 v=7/16 boxes=14886 certificates=145 0:66/175 1:50/2713 2:1/1245 3:28/71
+n=13 h=18 step=1 beta=1 v=8/16 boxes=13499 certificates=141 0:76/145 1:55/2156 2:0/553 3:10/32
+n=13 h=18 step=1 beta=1 v=9/16 boxes=10178 certificates=80 0:42/68 1:38/1438 2:0/56
+n=13 h=18 step=1 beta=1 v=10/16 boxes=12794 certificates=115 0:56/96 1:59/1833
+n=13 h=18 step=1 beta=1 v=11/16 boxes=12782 certificates=90 0:39/73 1:51/1942 2:0/126
+n=13 h=18 step=1 beta=1 v=12/16 boxes=15699 certificates=110 0:52/102 1:58/2520 2:0/70
+n=13 h=18 step=1 beta=1 v=13/16 boxes=18570 certificates=94 0:45/138 1:44/4129 2:5/873
+n=13 h=18 step=1 beta=1 v=14/16 boxes=25082 certificates=86 0:36/81 1:49/2474 2:1/108
+n=13 h=18 step=1 beta=1 v=15/16 boxes=40153 certificates=146 0:56/190 1:76/5029 2:9/1446 3:5/7
+n=13 h=18 step=5 beta=1 v=0/16 boxes=56651 certificates=466 0:205/591 1:215/9285 2:2/4858 3:44/65
+n=13 h=18 step=5 beta=1 v=1/16 boxes=65480 certificates=482 0:168/698 1:205/11581 2:3/7295 3:106/151
+n=13 h=18 step=5 beta=1 v=2/16 boxes=73182 certificates=475 0:202/629 1:168/11828 2:7/6243 3:98/196
+n=13 h=18 step=5 beta=1 v=3/16 boxes=65200 certificates=412 0:134/625 1:183/11415 2:7/7644 3:88/142
+n=13 h=18 step=5 beta=1 v=4/16 boxes=70713 certificates=459 0:216/753 1:132/13885 2:2/10761 3:109/286
+n=13 h=18 step=5 beta=1 v=5/16 boxes=92742 certificates=522 0:206/1083 1:169/22447 2:1/18768 3:146/457
+n=13 h=18 step=5 beta=1 v=6/16 boxes=60765 certificates=412 0:173/581 1:160/10664 2:5/5976 3:71/510 4:3/3
+n=13 h=18 step=5 beta=1 v=7/16 boxes=53305 certificates=427 0:210/804 1:182/16554 2:6/11806 3:29/60
+n=13 h=18 step=5 beta=1 v=8/16 boxes=65120 certificates=505 0:224/788 1:161/22085 2:40/9617 3:80/164
+n=13 h=18 step=5 beta=1 v=9/16 boxes=134241 certificates=971 0:414/1464 1:233/23792 2:89/13838 3:234/555 4:1/1
+n=13 h=18 step=5 beta=1 v=10/16 boxes=143139 certificates=1017 0:470/1532 1:239/25736 2:105/17996 3:203/405
+n=13 h=18 step=5 beta=1 v=11/16 boxes=90732 certificates=709 0:291/1105 1:249/19527 2:86/13028 3:83/162
+n=13 h=18 step=5 beta=1 v=12/16 boxes=76849 certificates=712 0:290/791 1:251/10369 2:89/3952 3:82/103
+n=13 h=18 step=5 beta=1 v=13/16 boxes=77677 certificates=503 0:193/600 1:222/23405 2:60/4444 3:28/36
+n=13 h=18 step=5 beta=1 v=14/16 boxes=85710 certificates=336 0:126/376 1:192/21798 2:15/2019 3:3/3
+n=13 h=18 step=5 beta=1 v=15/16 boxes=37522 certificates=314 0:151/282 1:151/3273 2:12/185
+n=13 h=18 step=7 beta=1 v=0/16 boxes=16295421 certificates=869 0:331/1140 1:344/18662 2:88/11776 3:106/397
+n=13 h=18 step=7 beta=1 v=1/16 boxes=94582 certificates=760 0:266/1079 1:270/18790 2:62/12815 3:162/466
+n=13 h=18 step=7 beta=1 v=2/16 boxes=165584 certificates=1091 0:457/1630 1:253/28417 2:101/22108 3:280/821
+n=13 h=18 step=7 beta=1 v=3/16 boxes=134493 certificates=849 0:258/1515 1:189/29648 2:125/23449 3:277/1011
+n=13 h=18 step=7 beta=1 v=4/16 boxes=162302 certificates=1022 0:433/1625 1:173/30111 2:114/23155 3:302/960
+n=13 h=18 step=7 beta=1 v=5/16 boxes=112968 certificates=881 0:347/1497 1:195/28639 2:68/21478 3:271/647
+n=13 h=18 step=7 beta=1 v=6/16 boxes=157331 certificates=904 0:347/1668 1:205/32567 2:69/25875 3:281/916 4:2/2
+n=13 h=18 step=7 beta=1 v=7/16 boxes=172989 certificates=988 0:393/1899 1:239/36254 2:45/27434 3:311/1081
+n=13 h=18 step=7 beta=1 v=8/16 boxes=191771 certificates=1132 0:483/2137 1:244/40222 2:43/32978 3:362/1225
+n=13 h=18 step=7 beta=1 v=9/16 boxes=300504 certificates=1211 0:576/2329 1:257/45152 2:20/34375 3:343/3473 4:15/46
+n=13 h=18 step=7 beta=1 v=10/16 boxes=163730 certificates=978 0:401/1587 1:240/27475 2:29/20041 3:308/1080
+n=13 h=18 step=7 beta=1 v=11/16 boxes=186104 certificates=1062 0:436/1990 1:274/37116 2:26/30429 3:324/2769 4:2/2
+n=13 h=18 step=7 beta=1 v=12/16 boxes=123641 certificates=776 0:308/1258 1:302/22312 2:22/16286 3:144/480
+n=13 h=18 step=7 beta=1 v=13/16 boxes=61337 certificates=583 0:227/652 1:266/8415 2:18/4276 3:72/148
+n=13 h=18 step=7 beta=1 v=14/16 boxes=72356 certificates=501 0:219/684 1:215/10709 2:4/7242 3:63/238
+n=13 h=18 step=7 beta=1 v=15/16 boxes=30020 certificates=308 0:150/271 1:157/2308 2:1/187
+n=13 h=21 step=1 beta=0 v=0/16 boxes=8392 certificates=76 0:35/40 1:41/939 2:0/7
+n=13 h=21 step=1 beta=0 v=1/16 boxes=9670 certificates=115 0:59/93 1:56/1169 2:0/105
+n=13 h=21 step=1 beta=0 v=2/16 boxes=9076 certificates=110 0:57/82 1:51/898 2:2/33
+n=13 h=21 step=1 beta=0 v=3/16 boxes=7814 certificates=102 0:52/79 1:47/1154 2:1/181 3:2/2
+n=13 h=21 step=1 beta=0 v=4/16 boxes=12018 certificates=151 0:92/152 1:39/2061 2:0/847 3:20/36
+n=13 h=21 step=1 beta=0 v=5/16 boxes=22382 certificates=246 0:140/332 1:47/4951 2:2/3216 3:57/131
+n=13 h=21 step=1 beta=0 v=6/16 boxes=16253 certificates=174 0:96/217 1:50/3550 2:5/2039 3:23/53
+n=13 h=21 step=1 beta=0 v=7/16 boxes=14304 certificates=154 0:93/157 1:47/2153 2:6/1072 3:8/12
+n=13 h=21 step=1 beta=0 v=8/16 boxes=10817 certificates=93 0:57/91 1:36/1191 2:0/224
+n=13 h=21 step=1 beta=0 v=9/16 boxes=10493 certificates=64 0:32/45 1:32/902
+n=13 h=21 step=1 beta=0 v=10/16 boxes=10699 certificates=80 0:42/68 1:38/1113
+n=13 h=21 step=1 beta=0 v=11/16 boxes=12462 certificates=122 0:77/118 1:45/1653 2:0/77
+n=13 h=21 step=1 beta=0 v=12/16 boxes=11431 certificates=84 0:51/75 1:33/1623
+n=13 h=21 step=1 beta=0 v=13/16 boxes=17890 certificates=81 0:48/97 1:33/2545 2:0/476
+n=13 h=21 step=1 beta=0 v=14/16 boxes=20621 certificates=101 0:65/105 1:36/2071 2:0/70
+n=13 h=21 step=1 beta=0 v=15/16 boxes=58526 certificates=141 0:66/144 1:66/3188 2:9/355
+n=13 h=21 step=2 beta=0 v=0/16 boxes=38948 certificates=348 0:161/369 1:161/5992 2:1/2816 3:25/65
+n=13 h=21 step=2 beta=0 v=1/16 boxes=49921 certificates=411 0:197/378 1:201/5011 2:1/883 3:12/13
+n=13 h=21 step=2 beta=0 v=2/16 boxes=46255 certificates=315 0:159/276 1:152/4187 2:4/631
+n=13 h=21 step=2 beta=0 v=3/16 boxes=73616 certificates=471 0:223/549 1:192/9280 2:5/4612 3:51/82
+n=13 h=21 step=2 beta=0 v=4/16 boxes=115289 certificates=728 0:385/936 1:205/14680 2:19/8791 3:119/333
+n=13 h=21 step=2 beta=0 v=5/16 boxes=140987 certificates=696 0:324/1193 1:160/22327 2:50/13077 3:162/431
+n=13 h=21 step=2 beta=0 v=6/16 boxes=183467 certificates=499 0:267/2475 1:142/67543 2:22/39290 3:68/569
+n=13 h=21 step=2 beta=0 v=7/16 boxes=97969 certificates=440 0:228/765 1:147/16557 2:8/8858 3:57/139
+n=13 h=21 step=2 beta=0 v=8/16 boxes=64978 certificates=385 0:216/505 1:135/9103 2:7/4798 3:27/69
+n=13 h=21 step=2 beta=0 v=9/16 boxes=95572 certificates=385 0:204/647 1:161/13894 2:13/6744 3:7/15
+n=13 h=21 step=2 beta=0 v=10/16 boxes=78888 certificates=263 0:135/260 1:122/5196 2:3/731 3:3/11
+n=13 h=21 step=2 beta=0 v=11/16 boxes=75148 certificates=325 0:154/401 1:150/13647 2:19/1889 3:2/6
+n=13 h=21 step=2 beta=0 v=12/16 boxes=87690 certificates=426 0:228/491 1:175/9591 2:11/2238 3:12/13
+n=13 h=21 step=2 beta=0 v=13/16 boxes=107411 certificates=354 0:180/669 1:152/16627 2:9/1716 3:13/26
+n=13 h=21 step=2 beta=0 v=14/16 boxes=192437 certificates=565 0:269/900 1:230/34420 2:33/9704 3:33/173
+n=13 h=21 step=2 beta=0 v=15/16 boxes=84705 certificates=328 0:136/382 1:166/10223 2:26/1655
+n=13 h=21 step=4 beta=0 v=0/16 boxes=13329509 certificates=340 0:152/318 1:166/4912 2:6/1363 3:16/16
+n=13 h=21 step=4 beta=0 v=1/16 boxes=59925 certificates=379 0:177/370 1:185/5072 2:3/1478 3:14/15
+n=13 h=21 step=4 beta=0 v=2/16 boxes=39592 certificates=283 0:137/241 1:146/2876 2:0/280
+n=13 h=21 step=4 beta=0 v=3/16 boxes=51572 certificates=250 0:105/221 1:140/3686 2:4/280 3:1/1
+n=13 h=21 step=4 beta=0 v=4/16 boxes=42406 certificates=310 0:145/293 1:159/4062 2:5/655 3:1/1
+n=13 h=21 step=4 beta=0 v=5/16 boxes=40918 certificates=262 0:129/232 1:132/3070 2:1/722
+n=13 h=21 step=4 beta=0 v=6/16 boxes=48897 certificates=324 0:149/370 1:157/6492 2:11/2591 3:7/25
+n=13 h=21 step=4 beta=0 v=7/16 boxes=33595 certificates=236 0:113/218 1:118/3401 2:3/851 3:2/7
+n=13 h=21 step=4 beta=0 v=8/16 boxes=60794 certificates=288 0:145/256 1:137/3311 2:6/154
+n=13 h=21 step=4 beta=0 v=9/16 boxes=46751 certificates=296 0:154/278 1:132/4053 2:10/171
+n=13 h=21 step=4 beta=0 v=10/16 boxes=41659 certificates=337 0:180/319 1:146/4660 2:11/442
+n=13 h=21 step=4 beta=0 v=11/16 boxes=85821 certificates=493 0:265/508 1:181/7090 2:42/864 3:5/5
+n=13 h=21 step=4 beta=0 v=12/16 boxes=58164 certificates=456 0:247/463 1:160/6340 2:42/1036 3:7/10
+n=13 h=21 step=4 beta=0 v=13/16 boxes=87712 certificates=509 0:267/536 1:193/37207 2:47/1413 3:2/3
+n=13 h=21 step=4 beta=0 v=14/16 boxes=81716 certificates=466 0:245/649 1:198/11477 2:21/1410 3:2/2
+n=13 h=21 step=4 beta=0 v=15/16 boxes=41738 certificates=253 0:95/232 1:135/4793 2:23/343
+n=13 h=21 step=5 beta=0 v=0/16 boxes=139085 certificates=860 0:409/1380 1:330/26177 2:11/19263 3:110/371
+n=13 h=21 step=5 beta=0 v=1/16 boxes=107439 certificates=809 0:427/1024 1:262/15170 2:15/9273 3:105/120
+n=13 h=21 step=5 beta=0 v=2/16 boxes=125625 certificates=690 0:359/1005 1:231/18655 2:17/12623 3:83/104
+n=13 h=21 step=5 beta=0 v=3/16 boxes=84102 certificates=596 0:311/893 1:174/17002 2:10/12305 3:101/176
+n=13 h=21 step=5 beta=0 v=4/16 boxes=129887 certificates=652 0:277/1188 1:168/22991 2:20/18254 3:187/939
+n=13 h=21 step=5 beta=0 v=5/16 boxes=131527 certificates=704 0:326/1165 1:174/22128 2:14/17083 3:190/557
+n=13 h=21 step=5 beta=0 v=6/16 boxes=135171 certificates=574 0:286/1222 1:174/26336 2:11/21016 3:99/1319 4:4/4
+n=13 h=21 step=5 beta=0 v=7/16 boxes=78786 certificates=521 0:254/912 1:183/17303 2:13/10972 3:70/321 4:1/1
+n=13 h=21 step=5 beta=0 v=8/16 boxes=67014 certificates=466 0:256/685 1:164/12007 2:4/6749 3:42/114
+n=13 h=21 step=5 beta=0 v=9/16 boxes=94519 certificates=623 0:298/852 1:208/14053 2:43/7779 3:74/153
+n=13 h=21 step=5 beta=0 v=10/16 boxes=134492 certificates=818 0:401/1222 1:217/20711 2:58/13974 3:142/386
+n=13 h=21 step=5 beta=0 v=11/16 boxes=146060 certificates=889 0:460/1511 1:241/27184 2:57/18813 3:131/454
+n=13 h=21 step=5 beta=0 v=12/16 boxes=117268 certificates=774 0:391/1124 1:257/18882 2:52/11903 3:74/321
+n=13 h=21 step=5 beta=0 v=13/16 boxes=63334 certificates=523 0:278/631 1:195/9702 2:24/5088 3:26/75
+n=13 h=21 step=5 beta=0 v=14/16 boxes=80905 certificates=468 0:238/633 1:186/10896 2:24/5860 3:20/55
+n=13 h=21 step=5 beta=0 v=15/16 boxes=43850 certificates=314 0:157/266 1:147/3132 2:10/209
+n=13 h=21 step=8 beta=0 v=0/16 boxes=115547 certificates=781 0:355/1057 1:279/17677 2:31/12401 3:116/487
+n=13 h=21 step=8 beta=0 v=1/16 boxes=114166 certificates=677 0:350/779 1:224/11830 2:36/7135 3:67/142
+n=13 h=21 step=8 beta=0 v=2/16 boxes=121117 certificates=919 0:453/1268 1:253/20414 2:50/14749 3:163/309
+n=13 h=21 step=8 beta=0 v=3/16 boxes=123141 certificates=908 0:454/1262 1:208/20889 2:46/14856 3:200/426
+n=13 h=21 step=8 beta=0 v=4/16 boxes=189807 certificates=1000 0:487/1682 1:210/31131 2:48/22418 3:255/541
+n=13 h=21 step=8 beta=0 v=5/16 boxes=163761 certificates=1246 0:667/1916 1:232/32306 2:73/25543 3:274/686
+n=13 h=21 step=8 beta=0 v=6/16 boxes=219966 certificates=1124 0:595/1986 1:215/36855 2:51/27130 3:263/551
+n=13 h=21 step=8 beta=0 v=7/16 boxes=154955 certificates=1057 0:569/1869 1:217/33464 2:38/23435 3:233/480
+n=13 h=21 step=8 beta=0 v=8/16 boxes=128472 certificates=903 0:483/1611 1:175/30429 2:29/23802 3:216/414
+n=13 h=21 step=8 beta=0 v=9/16 boxes=175668 certificates=1110 0:631/2080 1:257/37276 2:16/29544 3:198/1354 4:8/26
+n=13 h=21 step=8 beta=0 v=10/16 boxes=199815 certificates=1154 0:633/1848 1:229/31050 2:20/22459 3:272/800
+n=13 h=21 step=8 beta=0 v=11/16 boxes=211509 certificates=1269 0:674/2839 1:268/56548 2:18/49079 3:308/1477 4:1/1
+n=13 h=21 step=8 beta=0 v=12/16 boxes=139765 certificates=1037 0:587/1597 1:299/26055 2:18/18925 3:133/505
+n=13 h=21 step=8 beta=0 v=13/16 boxes=93599 certificates=854 0:445/1052 1:295/14872 2:25/9075 3:89/190
+n=13 h=21 step=8 beta=0 v=14/16 boxes=127281 certificates=842 0:465/1098 1:284/15648 2:11/10694 3:82/254
+n=13 h=21 step=8 beta=0 v=15/16 boxes=63048 certificates=576 0:297/621 1:252/7718 2:9/3523 3:18/41
+n=13 h=21 step=10 beta=0 v=0/16 boxes=69283 certificates=586 0:281/645 1:226/9627 2:59/3771 3:20/33
+n=13 h=21 step=10 beta=0 v=1/16 boxes=70479 certificates=530 0:250/652 1:226/10636 2:46/2933 3:8/10
+n=13 h=21 step=10 beta=0 v=2/16 boxes=79503 certificates=518 0:239/574 1:198/24322 2:53/3341 3:28/40
+n=13 h=21 step=10 beta=0 v=3/16 boxes=55193 certificates=472 0:242/493 1:166/6978 2:53/1842 3:11/12
+n=13 h=21 step=10 beta=0 v=4/16 boxes=82657 certificates=473 0:250/560 1:149/18093 2:52/3684 3:22/27
+n=13 h=21 step=10 beta=0 v=5/16 boxes=67664 certificates=510 0:273/584 1:153/8561 2:64/3467 3:20/21
+n=13 h=21 step=10 beta=0 v=6/16 boxes=86708 certificates=589 0:328/712 1:159/10258 2:60/5379 3:42/58
+n=13 h=21 step=10 beta=0 v=7/16 boxes=92941 certificates=580 0:296/842 1:148/14132 2:54/8043 3:79/456 4:3/3
+n=13 h=21 step=10 beta=0 v=8/16 boxes=83975 certificates=466 0:270/542 1:119/8143 2:50/3652 3:27/48
+n=13 h=21 step=10 beta=0 v=9/16 boxes=62339 certificates=464 0:252/537 1:148/8373 2:38/3274 3:26/65
+n=13 h=21 step=10 beta=0 v=10/16 boxes=63651 certificates=442 0:228/530 1:147/9348 2:28/4237 3:39/73
+n=13 h=21 step=10 beta=0 v=11/16 boxes=57774 certificates=433 0:215/494 1:143/8705 2:30/3694 3:45/87
+n=13 h=21 step=10 beta=0 v=12/16 boxes=51318 certificates=344 0:153/403 1:148/7718 2:25/3342 3:18/57
+n=13 h=21 step=10 beta=0 v=13/16 boxes=31355 certificates=253 0:117/216 1:115/3548 2:17/763 3:4/5
+n=13 h=21 step=10 beta=0 v=14/16 boxes=38806 certificates=273 0:120/302 1:135/5029 2:9/1707 3:9/21
+n=13 h=21 step=10 beta=0 v=15/16 boxes=34276 certificates=193 0:85/148 1:106/2299 2:2/93
+n=13 h=24 step=1 beta=0 v=0/16 boxes=2806196 certificates=100 0:45/64 1:55/846
+n=13 h=24 step=1 beta=0 v=1/16 boxes=6536 certificates=74 0:34/41 1:40/809
+n=13 h=24 step=1 beta=0 v=2/16 boxes=6323 certificates=64 0:23/36 1:41/1314
+n=13 h=24 step=1 beta=0 v=3/16 boxes=11499 certificates=140 0:76/131 1:52/1915 2:6/638 3:6/6
+n=13 h=24 step=1 beta=0 v=4/16 boxes=12867 certificates=140 0:75/131 1:43/1747 2:1/411 3:21/23
+n=13 h=24 step=1 beta=0 v=5/16 boxes=26122 certificates=217 0:120/252 1:47/3259 2:1/1860 3:49/79
+n=13 h=24 step=1 beta=0 v=6/16 boxes=13460 certificates=147 0:78/153 1:49/2122 2:3/865 3:17/28
+n=13 h=24 step=1 beta=0 v=7/16 boxes=17175 certificates=147 0:90/148 1:41/1441 2:7/511 3:9/9
+n=13 h=24 step=1 beta=0 v=8/16 boxes=9237 certificates=79 0:43/63 1:36/879 2:0/14
+n=13 h=24 step=1 beta=0 v=9/16 boxes=8220 certificates=58 0:31/45 1:27/798
+n=13 h=24 step=1 beta=0 v=10/16 boxes=10556 certificates=89 0:44/74 1:45/1150
+n=13 h=24 step=1 beta=0 v=11/16 boxes=12439 certificates=107 0:67/103 1:40/1132 2:0/7
+n=13 h=24 step=1 beta=0 v=12/16 boxes=11506 certificates=99 0:58/83 1:41/1138
+n=13 h=24 step=1 beta=0 v=13/16 boxes=17720 certificates=85 0:54/81 1:31/2088 2:0/63
+n=13 h=24 step=1 beta=0 v=14/16 boxes=15555 certificates=81 0:45/77 1:36/1925 2:0/42
+n=13 h=24 step=1 beta=0 v=15/16 boxes=32019 certificates=116 0:56/167 1:47/4454 2:12/1362 3:1/1
+n=13 h=24 step=5 beta=0 v=0/16 boxes=48221 certificates=351 0:159/406 1:169/6659 2:2/2809 3:21/26
+n=13 h=24 step=5 beta=0 v=1/16 boxes=38502 certificates=328 0:166/320 1:152/4495 2:1/1066 3:9/10
+n=13 h=24 step=5 beta=0 v=2/16 boxes=41349 certificates=271 0:135/265 1:133/3805 2:2/788 3:1/1
+n=13 h=24 step=5 beta=0 v=3/16 boxes=37545 certificates=256 0:118/479 1:129/10867 2:7/824 3:2/2
+n=13 h=24 step=5 beta=0 v=4/16 boxes=28236 certificates=201 0:85/169 1:112/2823 2:3/465 3:1/1
+n=13 h=24 step=5 beta=0 v=5/16 boxes=50828 certificates=295 0:136/279 1:148/4272 2:8/1249 3:3/3
+n=13 h=24 step=5 beta=0 v=6/16 boxes=29185 certificates=237 0:118/217 1:113/2758 2:3/614 3:3/6
+n=13 h=24 step=5 beta=0 v=7/16 boxes=38541 certificates=243 0:118/224 1:124/3169 2:1/335
+n=13 h=24 step=5 beta=0 v=8/16 boxes=38557 certificates=293 0:152/272 1:135/3809 2:3/478 3:3/13
+n=13 h=24 step=5 beta=0 v=9/16 boxes=38109 certificates=348 0:196/347 1:145/4483 2:6/565 3:1/5
+n=13 h=24 step=5 beta=0 v=10/16 boxes=59327 certificates=433 0:222/487 1:168/7650 2:32/1979 3:11/12
+n=13 h=24 step=5 beta=0 v=11/16 boxes=73529 certificates=474 0:249/564 1:173/9385 2:40/2463 3:12/17
+n=13 h=24 step=5 beta=0 v=12/16 boxes=116854 certificates=401 0:200/406 1:167/70303 2:30/1075 3:4/5
+n=13 h=24 step=5 beta=0 v=13/16 boxes=78858 certificates=487 0:235/544 1:192/8885 2:48/2315 3:12/13
+n=13 h=24 step=5 beta=0 v=14/16 boxes=109665 certificates=386 0:194/389 1:171/18907 2:14/1329 3:7/28
+n=13 h=24 step=5 beta=0 v=15/16 boxes=44445 certificates=308 0:142/274 1:146/4302 2:20/352
+n=13 h=24 step=7 beta=0 v=0/16 boxes=100792 certificates=634 0:283/962 1:264/17673 2:20/11877 3:67/91
+n=13 h=24 step=7 beta=0 v=1/16 boxes=76216 certificates=663 0:326/746 1:203/9994 2:23/5750 3:111/156
+n=13 h=24 step=7 beta=0 v=2/16 boxes=94350 certificates=552 0:265/777 1:160/13119 2:18/8833 3:109/134
+n=13 h=24 step=7 beta=0 v=3/16 boxes=106774 certificates=662 0:336/922 1:179/14821 2:14/9131 3:133/197
+n=13 h=24 step=7 beta=0 v=4/16 boxes=97273 certificates=536 0:268/1117 1:151/22375 2:10/13974 3:107/265
+n=13 h=24 step=7 beta=0 v=5/16 boxes=124129 certificates=511 0:217/965 1:159/19838 2:4/15089 3:131/401
+n=13 h=24 step=7 beta=0 v=6/16 boxes=95496 certificates=536 0:284/918 1:161/17935 2:7/12368 3:84/1123
+n=13 h=24 step=7 beta=0 v=7/16 boxes=63996 certificates=545 0:285/727 1:189/11940 2:9/5980 3:62/118
+n=13 h=24 step=7 beta=0 v=8/16 boxes=101545 certificates=970 0:513/1324 1:215/19413 2:37/9068 3:205/341
+n=13 h=24 step=7 beta=0 v=9/16 boxes=115051 certificates=1075 0:565/1406 1:185/19624 2:68/12087 3:257/411
+n=13 h=24 step=7 beta=0 v=10/16 boxes=168950 certificates=1044 0:546/2265 1:221/45096 2:58/25756 3:219/483
+n=13 h=24 step=7 beta=0 v=11/16 boxes=153810 certificates=1151 0:569/1852 1:269/32426 2:103/24388 3:210/409
+n=13 h=24 step=7 beta=0 v=12/16 boxes=81721 certificates=699 0:334/914 1:212/14978 2:53/9017 3:100/178
+n=13 h=24 step=7 beta=0 v=13/16 boxes=81348 certificates=667 0:348/722 1:197/9739 2:58/3322 3:64/72
+n=13 h=24 step=7 beta=0 v=14/16 boxes=76160 certificates=487 0:252/512 1:201/6734 2:24/2141 3:10/10
+n=13 h=24 step=7 beta=0 v=15/16 boxes=50435 certificates=400 0:204/359 1:177/3772 2:17/527 3:2/2
+n=13 h=24 step=11 beta=0 v=0/16 boxes=93554 certificates=691 0:333/777 1:250/11882 2:65/6032 3:43/151
+n=13 h=24 step=11 beta=0 v=1/16 boxes=71693 certificates=760 0:361/770 1:282/10576 2:68/4206 3:49/124
+n=13 h=24 step=11 beta=0 v=2/16 boxes=88845 certificates=756 0:381/841 1:241/11961 2:72/5729 3:62/149
+n=13 h=24 step=11 beta=0 v=3/16 boxes=119362 certificates=741 0:398/955 1:212/48725 2:61/9858 3:70/177
+n=13 h=24 step=11 beta=0 v=4/16 boxes=73418 certificates=753 0:420/839 1:204/10749 2:54/5630 3:75/179
+n=13 h=24 step=11 beta=0 v=5/16 boxes=87841 certificates=836 0:447/1045 1:218/15308 2:79/8963 3:92/185
+n=13 h=24 step=11 beta=0 v=6/16 boxes=86281 certificates=881 0:523/1087 1:186/15112 2:58/8673 3:114/233
+n=13 h=24 step=11 beta=0 v=7/16 boxes=109353 certificates=1041 0:574/1466 1:215/23233 2:68/14766 3:184/327
+n=13 h=24 step=11 beta=0 v=8/16 boxes=156818 certificates=1149 0:619/2200 1:215/41130 2:77/27194 3:238/484
+n=13 h=24 step=11 beta=0 v=9/16 boxes=206898 certificates=1242 0:669/2563 1:213/49745 2:61/40397 3:280/2937 4:19/52
+n=13 h=24 step=11 beta=0 v=10/16 boxes=333927 certificates=1324 0:685/2774 1:230/55984 2:88/37284 3:321/760
+n=13 h=24 step=11 beta=0 v=11/16 boxes=7208310 certificates=1410 0:737/3058 1:273/61311 2:86/50897 3:312/2068 4:2/2
+n=13 h=24 step=11 beta=0 v=12/16 boxes=251054 certificates=1390 0:673/3299 1:308/66887 2:58/54456 3:351/1398
+n=13 h=24 step=11 beta=0 v=13/16 boxes=164636 certificates=1210 0:553/1749 1:332/28131 2:68/20689 3:257/465
+n=13 h=24 step=11 beta=0 v=14/16 boxes=99281 certificates=787 0:427/1239 1:292/20643 2:16/14506 3:52/116
+n=13 h=24 step=11 beta=0 v=15/16 boxes=66195 certificates=642 0:323/624 1:313/7020 2:5/1542 3:1/1
+n=13 h=24 step=1 beta=1 v=0/16 boxes=1824969 certificates=79 0:38/48 1:41/664
+n=13 h=24 step=1 beta=1 v=1/16 boxes=6145 certificates=69 0:30/39 1:39/825
+n=13 h=24 step=1 beta=1 v=2/16 boxes=4928 certificates=51 0:15/23 1:36/1476
+n=13 h=24 step=1 beta=1 v=3/16 boxes=10323 certificates=134 0:66/118 1:51/1405 2:8/230 3:9/10
+n=13 h=24 step=1 beta=1 v=4/16 boxes=8708 certificates=95 0:42/73 1:38/1392 2:0/119 3:15/16
+n=13 h=24 step=1 beta=1 v=5/16 boxes=11634 certificates=140 0:69/133 1:46/1640 2:0/315 3:25/33
+n=13 h=24 step=1 beta=1 v=6/16 boxes=9821 certificates=71 0:33/61 1:37/1281 2:0/161 3:1/1
+n=13 h=24 step=1 beta=1 v=7/16 boxes=16250 certificates=139 0:88/129 1:35/1286 2:7/273 3:9/9
+n=13 h=24 step=1 beta=1 v=8/16 boxes=10408 certificates=94 0:54/80 1:40/857 2:0/7
+n=13 h=24 step=1 beta=1 v=9/16 boxes=9588 certificates=67 0:33/54 1:34/890
+n=13 h=24 step=1 beta=1 v=10/16 boxes=10243 certificates=78 0:30/59 1:48/1168 2:0/7
+n=13 h=24 step=1 beta=1 v=11/16 boxes=12667 certificates=113 0:69/106 1:44/1366
+n=13 h=24 step=1 beta=1 v=12/16 boxes=13038 certificates=93 0:55/82 1:38/1378
+n=13 h=24 step=1 beta=1 v=13/16 boxes=14703 certificates=105 0:57/108 1:47/2458 2:1/77
+n=13 h=24 step=1 beta=1 v=14/16 boxes=12798 certificates=56 0:21/52 1:35/2090 2:0/49
+n=13 h=24 step=1 beta=1 v=15/16 boxes=31372 certificates=123 0:56/173 1:60/4740 2:7/1115
+n=13 h=24 step=5 beta=1 v=0/16 boxes=40027 certificates=353 0:146/387 1:181/6347 2:6/2766 3:20/27
+n=13 h=24 step=5 beta=1 v=1/16 boxes=30999 certificates=287 0:141/279 1:137/4225 2:1/1150 3:8/9
+n=13 h=24 step=5 beta=1 v=2/16 boxes=48955 certificates=252 0:108/257 1:141/4208 2:0/1169 3:3/3
+n=13 h=24 step=5 beta=1 v=3/16 boxes=28969 certificates=233 0:94/250 1:126/4582 2:7/1001 3:6/7
+n=13 h=24 step=5 beta=1 v=4/16 boxes=25239 certificates=179 0:73/231 1:103/4747 2:2/2413 3:1/1
+n=13 h=24 step=5 beta=1 v=5/16 boxes=37940 certificates=252 0:109/245 1:139/3957 2:4/861
+n=13 h=24 step=5 beta=1 v=6/16 boxes=25250 certificates=196 0:86/172 1:107/2787 2:2/472 3:1/1
+n=13 h=24 step=5 beta=1 v=7/16 boxes=26977 certificates=258 0:128/245 1:127/3474 2:2/686 3:1/1
+n=13 h=24 step=5 beta=1 v=8/16 boxes=36451 certificates=276 0:140/255 1:131/3319 2:2/104 3:3/11
+n=13 h=24 step=5 beta=1 v=9/16 boxes=36517 certificates=278 0:142/269 1:128/3980 2:7/356 3:1/5
+n=13 h=24 step=5 beta=1 v=10/16 boxes=47381 certificates=401 0:187/441 1:168/7079 2:26/1641 3:20/46
+n=13 h=24 step=5 beta=1 v=11/16 boxes=67967 certificates=450 0:213/482 1:180/8010 2:43/1949 3:14/46
+n=13 h=24 step=5 beta=1 v=12/16 boxes=51280 certificates=374 0:181/391 1:160/5803 2:33/1013
+n=13 h=24 step=5 beta=1 v=13/16 boxes=82612 certificates=386 0:171/420 1:171/7641 2:44/1377
+n=13 h=24 step=5 beta=1 v=14/16 boxes=57346 certificates=320 0:141/301 1:161/7046 2:18/486
+n=13 h=24 step=5 beta=1 v=15/16 boxes=34812 certificates=280 0:115/246 1:153/4052 2:12/216
+n=13 h=24 step=7 beta=1 v=0/16 boxes=81098 certificates=513 0:201/737 1:241/14043 2:22/8420 3:49/85
+n=13 h=24 step=7 beta=1 v=1/16 boxes=88334 certificates=549 0:283/674 1:189/10102 2:25/5792 3:52/64
+n=13 h=24 step=7 beta=1 v=2/16 boxes=72472 certificates=527 0:185/989 1:174/18535 2:14/14327 3:154/184
+n=13 h=24 step=7 beta=1 v=3/16 boxes=75797 certificates=480 0:195/633 1:169/9921 2:12/6135 3:104/141
+n=13 h=24 step=7 beta=1 v=4/16 boxes=84721 certificates=454 0:222/699 1:139/12560 2:7/8942 3:86/227
+n=13 h=24 step=7 beta=1 v=5/16 boxes=115777 certificates=557 0:251/885 1:151/15972 2:5/11171 3:150/466
+n=13 h=24 step=7 beta=1 v=6/16 boxes=68937 certificates=441 0:177/1000 1:156/22139 2:4/16057 3:97/1422 4:7/8
+n=13 h=24 step=7 beta=1 v=7/16 boxes=70085 certificates=465 0:219/664 1:200/12009 2:13/6477 3:33/91
+n=13 h=24 step=7 beta=1 v=8/16 boxes=88838 certificates=751 0:380/1342 1:190/25169 2:39/10101 3:142/287
+n=13 h=24 step=7 beta=1 v=9/16 boxes=129319 certificates=853 0:428/2809 1:192/63554 2:61/27996 3:172/279
+n=13 h=24 step=7 beta=1 v=10/16 boxes=135247 certificates=944 0:419/1477 1:230/24732 2:66/13801 3:229/396
+n=13 h=24 step=7 beta=1 v=11/16 boxes=137638 certificates=877 0:398/1451 1:235/25878 2:86/18333 3:158/340
+n=13 h=24 step=7 beta=1 v=12/16 boxes=83823 certificates=636 0:302/820 1:220/14805 2:61/6352 3:53/74
+n=13 h=24 step=7 beta=1 v=13/16 boxes=74982 certificates=555 0:259/770 1:220/13471 2:43/2676 3:33/36
+n=13 h=24 step=7 beta=1 v=14/16 boxes=76599 certificates=429 0:199/435 1:199/16490 2:25/1234 3:6/6
+n=13 h=24 step=7 beta=1 v=15/16 boxes=34564 certificates=329 0:158/299 1:155/3520 2:16/486
+n=13 h=24 step=11 beta=1 v=0/16 boxes=72743 certificates=576 0:247/618 1:220/9604 2:67/4359 3:42/126
+n=13 h=24 step=11 beta=1 v=1/16 boxes=72796 certificates=621 0:267/715 1:221/11189 2:74/5576 3:59/146
+n=13 h=24 step=11 beta=1 v=2/16 boxes=96321 certificates=718 0:333/1144 1:238/21118 2:71/9749 3:76/214
+n=13 h=24 step=11 beta=1 v=3/16 boxes=69534 certificates=565 0:274/678 1:180/10650 2:64/4593 3:47/79
+n=13 h=24 step=11 beta=1 v=4/16 boxes=136119 certificates=755 0:391/954 1:211/47984 2:69/8544 3:84/195
+n=13 h=24 step=11 beta=1 v=5/16 boxes=89293 certificates=740 0:350/1111 1:205/19944 2:90/9302 3:95/207
+n=13 h=24 step=11 beta=1 v=6/16 boxes=88276 certificates=756 0:393/1001 1:201/15454 2:62/8769 3:100/197
+n=13 h=24 step=11 beta=1 v=7/16 boxes=127232 certificates=886 0:461/1348 1:210/22294 2:75/14627 3:140/256
+n=13 h=24 step=11 beta=1 v=8/16 boxes=193103 certificates=1095 0:558/2348 1:238/47530 2:85/36004 3:214/408
+n=13 h=24 step=11 beta=1 v=9/16 boxes=247943 certificates=1171 0:545/2689 1:251/54472 2:64/44247 3:286/3014 4:25/54
+n=13 h=24 step=11 beta=1 v=10/16 boxes=222512 certificates=1146 0:586/1718 1:259/29315 2:91/18308 3:210/424
+n=13 h=24 step=11 beta=1 v=11/16 boxes=468480 certificates=1256 0:556/3472 1:247/75861 2:72/58998 3:364/3826 4:17/26
+n=13 h=24 step=11 beta=1 v=12/16 boxes=249676 certificates=1137 0:463/3349 1:297/73009 2:30/50350 3:343/1594 4:4/7
+n=13 h=24 step=11 beta=1 v=13/16 boxes=122469 certificates=868 0:391/1869 1:294/37558 2:49/23702 3:134/296
+n=13 h=24 step=11 beta=1 v=14/16 boxes=76079 certificates=629 0:300/859 1:283/13171 2:10/7469 3:36/64
+n=13 h=24 step=11 beta=1 v=15/16 boxes=52184 certificates=509 0:255/533 1:246/6465 2:8/1418
+n=13 h=27 step=1 beta=0 v=0/16 boxes=8547 certificates=91 0:50/59 1:41/576
+n=13 h=27 step=1 beta=0 v=1/16 boxes=8014 certificates=83 0:40/51 1:43/676 2:0/7
+n=13 h=27 step=1 beta=0 v=2/16 boxes=4279 certificates=50 0:18/23 1:32/687
+n=13 h=27 step=1 beta=0 v=3/16 boxes=10923 certificates=142 0:77/141 1:53/1949 2:6/1023 3:6/6
+n=13 h=27 step=1 beta=0 v=4/16 boxes=10497 certificates=114 0:57/104 1:48/1796 2:1/460 3:8/11
+n=13 h=27 step=1 beta=0 v=5/16 boxes=17797 certificates=213 0:106/233 1:59/2714 2:0/1337 3:48/79
+n=13 h=27 step=1 beta=0 v=6/16 boxes=10888 certificates=125 0:66/131 1:52/1954 2:2/614 3:5/10
+n=13 h=27 step=1 beta=0 v=7/16 boxes=10967 certificates=117 0:60/110 1:44/1400 2:2/579 3:11/16
+n=13 h=27 step=1 beta=0 v=8/16 boxes=6424 certificates=67 0:34/53 1:33/1065 2:0/42
+n=13 h=27 step=1 beta=0 v=9/16 boxes=8028 certificates=74 0:42/62 1:32/1001
+n=13 h=27 step=1 beta=0 v=10/16 boxes=9931 certificates=88 0:47/73 1:41/1115
+n=13 h=27 step=1 beta=0 v=11/16 boxes=12858 certificates=120 0:75/110 1:45/1112
+n=13 h=27 step=1 beta=0 v=12/16 boxes=9221 certificates=60 0:28/43 1:32/1180
+n=13 h=27 step=1 beta=0 v=13/16 boxes=9451 certificates=64 0:34/61 1:30/1678 2:0/14
+n=13 h=27 step=1 beta=0 v=14/16 boxes=13536 certificates=79 0:45/76 1:34/1893
+n=13 h=27 step=1 beta=0 v=15/16 boxes=29671 certificates=105 0:56/126 1:47/3667 2:2/676
+n=13 h=27 step=2 beta=0 v=0/16 boxes=14617 certificates=122 0:58/102 1:64/1461 2:0/126
+n=13 h=27 step=2 beta=0 v=1/16 boxes=16501 certificates=130 0:67/115 1:63/1732 2:0/21
+n=13 h=27 step=2 beta=0 v=2/16 boxes=20344 certificates=146 0:66/185 1:64/3454 2:0/1596 3:16/17
+n=13 h=27 step=2 beta=0 v=3/16 boxes=59841 certificates=408 0:207/606 1:93/9795 2:9/7114 3:99/229
+n=13 h=27 step=2 beta=0 v=4/16 boxes=106173 certificates=253 0:143/467 1:53/8769 2:0/5992 3:57/116
+n=13 h=27 step=2 beta=0 v=5/16 boxes=115432 certificates=454 0:250/750 1:68/13034 2:13/9293 3:123/252
+n=13 h=27 step=2 beta=0 v=6/16 boxes=226523 certificates=308 0:163/950 1:57/21581 2:8/12221 3:80/538
+n=13 h=27 step=2 beta=0 v=7/16 boxes=26504 certificates=208 0:119/246 1:64/3782 2:10/1894 3:15/52
+n=13 h=27 step=2 beta=0 v=8/16 boxes=28353 certificates=195 0:113/322 1:54/5964 2:0/4326 3:28/107
+n=13 h=27 step=2 beta=0 v=9/16 boxes=27455 certificates=171 0:92/239 1:48/4096 2:1/2232 3:30/121
+n=13 h=27 step=2 beta=0 v=10/16 boxes=41176 certificates=155 0:91/331 1:59/8324 2:5/5032
+n=13 h=27 step=2 beta=0 v=11/16 boxes=28083 certificates=150 0:81/207 1:65/4282 2:3/1488 3:1/5
+n=13 h=27 step=2 beta=0 v=12/16 boxes=25954 certificates=121 0:58/172 1:57/4524 2:6/697
+n=13 h=27 step=2 beta=0 v=13/16 boxes=23864 certificates=119 0:64/134 1:53/3568 2:2/284
+n=13 h=27 step=2 beta=0 v=14/16 boxes=27047 certificates=107 0:44/146 1:54/4552 2:9/507
+n=13 h=27 step=2 beta=0 v=15/16 boxes=39237 certificates=146 0:54/169 1:84/4902 2:8/476
+n=13 h=27 step=4 beta=0 v=0/16 boxes=60571 certificates=480 0:227/601 1:191/9337 2:6/5614 3:56/117
+n=13 h=27 step=4 beta=0 v=1/16 boxes=55202 certificates=389 0:188/433 1:168/6618 2:5/3134 3:28/29
+n=13 h=27 step=4 beta=0 v=2/16 boxes=81590 certificates=332 0:147/416 1:161/7718 2:5/3725 3:19/19
+n=13 h=27 step=4 beta=0 v=3/16 boxes=42814 certificates=276 0:128/290 1:140/5512 2:3/1916 3:5/5
+n=13 h=27 step=4 beta=0 v=4/16 boxes=64889 certificates=413 0:196/581 1:193/11261 2:5/6391 3:19/41
+n=13 h=27 step=4 beta=0 v=5/16 boxes=142632 certificates=465 0:188/849 1:198/18425 2:20/12688 3:59/140
+n=13 h=27 step=4 beta=0 v=6/16 boxes=131745 certificates=512 0:255/864 1:183/17148 2:3/12262 3:67/764 4:4/4
+n=13 h=27 step=4 beta=0 v=7/16 boxes=78299 certificates=456 0:236/806 1:187/16375 2:8/8899 3:25/65
+n=13 h=27 step=4 beta=0 v=8/16 boxes=42005 certificates=288 0:151/310 1:128/5521 2:1/1891 3:8/21
+n=13 h=27 step=4 beta=0 v=9/16 boxes=38688 certificates=312 0:178/352 1:127/5793 2:6/1458 3:1/2
+n=13 h=27 step=4 beta=0 v=10/16 boxes=48666 certificates=304 0:161/336 1:124/6110 2:13/1429 3:6/10
+n=13 h=27 step=4 beta=0 v=11/16 boxes=44195 certificates=287 0:142/271 1:138/5198 2:6/557 3:1/2
+n=13 h=27 step=4 beta=0 v=12/16 boxes=62671 certificates=442 0:222/540 1:173/9711 2:34/2803 3:13/24
+n=13 h=27 step=4 beta=0 v=13/16 boxes=92576 certificates=419 0:220/796 1:171/16622 2:23/10847 3:5/6
+n=13 h=27 step=4 beta=0 v=14/16 boxes=125349 certificates=505 0:246/706 1:202/23241 2:21/6401 3:36/83
+n=13 h=27 step=4 beta=0 v=15/16 boxes=65646 certificates=313 0:143/318 1:158/6341 2:12/471
+n=13 h=27 step=5 beta=0 v=0/16 boxes=49077935 certificates=345 0:167/329 1:170/5242 2:2/1278 3:6/7
+n=13 h=27 step=5 beta=0 v=1/16 boxes=72639 certificates=396 0:182/434 1:186/6629 2:7/2649 3:21/23
+n=13 h=27 step=5 beta=0 v=2/16 boxes=37359 certificates=287 0:133/236 1:153/3081 2:0/231 3:1/1
+n=13 h=27 step=5 beta=0 v=3/16 boxes=60327 certificates=269 0:124/226 1:139/3269 2:5/176 3:1/1
+n=13 h=27 step=5 beta=0 v=4/16 boxes=34964 certificates=260 0:116/226 1:136/3631 2:8/279
+n=13 h=27 step=5 beta=0 v=5/16 boxes=53970 certificates=271 0:127/420 1:138/8767 2:4/997 3:2/2
+n=13 h=27 step=5 beta=0 v=6/16 boxes=56109 certificates=401 0:206/436 1:171/6989 2:13/2895 3:10/134 4:1/1
+n=13 h=27 step=5 beta=0 v=7/16 boxes=37976 certificates=270 0:140/241 1:125/3563 2:3/738 3:2/9
+n=13 h=27 step=5 beta=0 v=8/16 boxes=31182 certificates=316 0:165/285 1:146/3557 2:5/90
+n=13 h=27 step=5 beta=0 v=9/16 boxes=38373 certificates=311 0:152/302 1:152/4986 2:7/506
+n=13 h=27 step=5 beta=0 v=10/16 boxes=43517 certificates=346 0:182/332 1:156/4870 2:6/561 3:2/10
+n=13 h=27 step=5 beta=0 v=11/16 boxes=65187 certificates=480 0:230/499 1:191/7623 2:44/1458 3:15/24
+n=13 h=27 step=5 beta=0 v=12/16 boxes=60758 certificates=426 0:207/421 1:168/6508 2:39/1160 3:12/17
+n=13 h=27 step=5 beta=0 v=13/16 boxes=66674 certificates=461 0:228/515 1:193/8767 2:38/2592 3:2/4
+n=13 h=27 step=5 beta=0 v=14/16 boxes=91300 certificates=428 0:203/514 1:188/9035 2:34/2423 3:3/5
+n=13 h=27 step=5 beta=0 v=15/16 boxes=51200 certificates=290 0:127/268 1:142/4754 2:21/343
+n=13 h=27 step=7 beta=0 v=0/16 boxes=105643 certificates=577 0:251/823 1:258/15132 2:18/9337 3:50/89
+n=13 h=27 step=7 beta=0 v=1/16 boxes=150509 certificates=699 0:321/1350 1:237/27067 2:27/21308 3:114/204
+n=13 h=27 step=7 beta=0 v=2/16 boxes=87295 certificates=494 0:238/736 1:150/13115 2:17/4732 3:89/137
+n=13 h=27 step=7 beta=0 v=3/16 boxes=80202 certificates=466 0:228/787 1:138/15189 2:15/10924 3:85/115
+n=13 h=27 step=7 beta=0 v=4/16 boxes=85009 certificates=453 0:193/719 1:148/13495 2:27/9473 3:85/167
+n=13 h=27 step=7 beta=0 v=5/16 boxes=90649 certificates=404 0:170/721 1:120/14956 2:14/10670 3:100/303
+n=13 h=27 step=7 beta=0 v=6/16 boxes=81001 certificates=514 0:232/770 1:174/14583 2:18/9036 3:90/363
+n=13 h=27 step=7 beta=0 v=7/16 boxes=57882 certificates=474 0:260/813 1:167/15539 2:14/6847 3:33/66
+n=13 h=27 step=7 beta=0 v=8/16 boxes=77486 certificates=531 0:277/758 1:171/13226 2:19/8047 3:64/123
+n=13 h=27 step=7 beta=0 v=9/16 boxes=150742 certificates=772 0:380/1631 1:193/42321 2:49/13662 3:150/410
+n=13 h=27 step=7 beta=0 v=10/16 boxes=182117 certificates=1017 0:483/2159 1:258/50515 2:62/14929 3:214/438
+n=13 h=27 step=7 beta=0 v=11/16 boxes=200813 certificates=914 0:439/2034 1:281/46336 2:82/26445 3:112/236
+n=13 h=27 step=7 beta=0 v=12/16 boxes=120153 certificates=736 0:370/1101 1:231/19345 2:64/7487 3:71/154
+n=13 h=27 step=7 beta=0 v=13/16 boxes=60599 certificates=493 0:221/535 1:199/7962 2:54/2855 3:19/24
+n=13 h=27 step=7 beta=0 v=14/16 boxes=82780 certificates=499 0:272/1100 1:186/23359 2:29/2767 3:12/13
+n=13 h=27 step=7 beta=0 v=15/16 boxes=40671 certificates=252 0:99/227 1:140/3662 2:12/444 3:1/1
+n=13 h=27 step=8 beta=0 v=0/16 boxes=162018 certificates=749 0:343/1261 1:294/23442 2:31/17209 3:81/165
+n=13 h=27 step=8 beta=0 v=1/16 boxes=106173 certificates=754 0:376/1011 1:229/15658 2:38/10511 3:111/172
+n=13 h=27 step=8 beta=0 v=2/16 boxes=139751 certificates=484 0:209/779 1:174/15108 2:30/10740 3:71/114
+n=13 h=27 step=8 beta=0 v=3/16 boxes=142157 certificates=693 0:336/1251 1:200/24151 2:41/18737 3:116/157
+n=13 h=27 step=8 beta=0 v=4/16 boxes=113351 certificates=562 0:250/1288 1:145/27438 2:21/19892 3:146/753
+n=13 h=27 step=8 beta=0 v=5/16 boxes=169830 certificates=546 0:237/1328 1:163/29343 2:9/23015 3:137/396
+n=13 h=27 step=8 beta=0 v=6/16 boxes=143752 certificates=665 0:316/1238 1:194/25142 2:6/19247 3:141/1462 4:8/8
+n=13 h=27 step=8 beta=0 v=7/16 boxes=92966 certificates=616 0:293/1009 1:216/18981 2:25/12251 3:82/254
+n=13 h=27 step=8 beta=0 v=8/16 boxes=130656 certificates=1012 0:548/1732 1:210/36832 2:56/14983 3:198/320
+n=13 h=27 step=8 beta=0 v=9/16 boxes=163531 certificates=1161 0:609/2116 1:220/39045 2:81/20701 3:250/544 4:1/1
+n=13 h=27 step=8 beta=0 v=10/16 boxes=216087 certificates=1298 0:658/1873 1:278/28785 2:93/14253 3:269/513
+n=13 h=27 step=8 beta=0 v=11/16 boxes=211122 certificates=1337 0:616/1936 1:303/31533 2:126/22059 3:292/526
+n=13 h=27 step=8 beta=0 v=12/16 boxes=128076 certificates=979 0:478/1390 1:253/23097 2:91/15677 3:157/309
+n=13 h=27 step=8 beta=0 v=13/16 boxes=84554 certificates=768 0:382/894 1:237/12041 2:75/5183 3:74/84
+n=13 h=27 step=8 beta=0 v=14/16 boxes=85538 certificates=564 0:288/620 1:213/7933 2:44/3095 3:19/71
+n=13 h=27 step=8 beta=0 v=15/16 boxes=46052 certificates=354 0:153/326 1:178/4696 2:23/833
+n=13 h=27 step=10 beta=0 v=0/16 boxes=122032 certificates=607 0:289/810 1:245/14115 2:25/9068 3:48/329
+n=13 h=27 step=10 beta=0 v=1/16 boxes=79288 certificates=540 0:268/663 1:178/11043 2:28/6485 3:66/98
+n=13 h=27 step=10 beta=0 v=2/16 boxes=92681 certificates=569 0:297/1001 1:170/20159 2:29/13051 3:73/89
+n=13 h=27 step=10 beta=0 v=3/16 boxes=100187 certificates=794 0:382/1066 1:170/17266 2:48/11354 3:194/236
+n=13 h=27 step=10 beta=0 v=4/16 boxes=143872 certificates=786 0:381/1264 1:174/22970 2:33/16294 3:198/291
+n=13 h=27 step=10 beta=0 v=5/16 boxes=146857 certificates=1018 0:533/1702 1:200/30468 2:32/20478 3:253/428
+n=13 h=27 step=10 beta=0 v=6/16 boxes=192954 certificates=1030 0:527/2509 1:200/53030 2:42/26302 3:261/414
+n=13 h=27 step=10 beta=0 v=7/16 boxes=175268 certificates=1043 0:557/2379 1:198/49343 2:52/40495 3:236/375
+n=13 h=27 step=10 beta=0 v=8/16 boxes=116083 certificates=854 0:513/1656 1:180/38010 2:28/23670 3:133/224
+n=13 h=27 step=10 beta=0 v=9/16 boxes=157570 certificates=938 0:517/1554 1:205/27102 2:19/19754 3:192/968 4:5/5
+n=13 h=27 step=10 beta=0 v=10/16 boxes=199330 certificates=1066 0:589/1833 1:227/32790 2:24/24297 3:226/664
+n=13 h=27 step=10 beta=0 v=11/16 boxes=157992 certificates=1022 0:514/2182 1:279/43946 2:18/37305 3:210/993 4:1/1
+n=13 h=27 step=10 beta=0 v=12/16 boxes=128500 certificates=966 0:513/1436 1:269/22382 2:36/15965 3:148/293
+n=13 h=27 step=10 beta=0 v=13/16 boxes=97310 certificates=737 0:405/1315 1:235/23921 2:31/19215 3:66/91
+n=13 h=27 step=10 beta=0 v=14/16 boxes=73453 certificates=524 0:265/616 1:201/8451 2:10/4506 3:48/194
+n=13 h=27 step=10 beta=0 v=15/16 boxes=52483 certificates=422 0:211/380 1:205/3582 2:6/594
+n=13 h=27 step=11 beta=0 v=0/16 boxes=72833 certificates=656 0:316/739 1:248/10322 2:48/4870 3:44/89
+n=13 h=27 step=11 beta=0 v=1/16 boxes=73042 certificates=620 0:273/671 1:229/9884 2:57/4454 3:61/72
+n=13 h=27 step=11 beta=0 v=2/16 boxes=89926 certificates=534 0:254/618 1:192/9994 2:51/4956 3:37/40
+n=13 h=27 step=11 beta=0 v=3/16 boxes=87984 certificates=601 0:291/785 1:174/13462 2:61/5043 3:75/85
+n=13 h=27 step=11 beta=0 v=4/16 boxes=129285 certificates=757 0:359/882 1:201/34505 2:84/6502 3:113/168
+n=13 h=27 step=11 beta=0 v=5/16 boxes=122268 certificates=788 0:403/1346 1:178/25903 2:85/8568 3:122/226
+n=13 h=27 step=11 beta=0 v=6/16 boxes=218018 certificates=989 0:463/1604 1:225/28506 2:71/20828 3:230/442
+n=13 h=27 step=11 beta=0 v=7/16 boxes=101639 certificates=844 0:449/1214 1:193/20519 2:63/13182 3:139/258
+n=13 h=27 step=11 beta=0 v=8/16 boxes=137465 certificates=1042 0:553/1453 1:205/22643 2:65/15228 3:219/367
+n=13 h=27 step=11 beta=0 v=9/16 boxes=214101 certificates=1241 0:643/2228 1:229/40266 2:69/22006 3:295/1046 4:5/5
+n=13 h=27 step=11 beta=0 v=10/16 boxes=255138 certificates=1252 0:659/2614 1:242/50791 2:50/41361 3:301/679
+n=13 h=27 step=11 beta=0 v=11/16 boxes=246420 certificates=1077 0:501/2710 1:240/57673 2:68/43762 3:268/1175
+n=13 h=27 step=11 beta=0 v=12/16 boxes=139877 certificates=848 0:406/2117 1:268/44807 2:44/29188 3:130/356
+n=13 h=27 step=11 beta=0 v=13/16 boxes=57416 certificates=546 0:284/596 1:234/7520 2:17/3128 3:11/17
+n=13 h=27 step=11 beta=0 v=14/16 boxes=48958 certificates=451 0:208/439 1:230/5228 2:7/1270 3:6/63
+n=13 h=27 step=11 beta=0 v=15/16 boxes=27503 certificates=299 0:150/246 1:146/2427 2:2/100 3:1/1
+n=13 h=27 step=13 beta=0 v=0/16 boxes=65474 certificates=524 0:247/540 1:196/7833 2:59/2052 3:22/29
+n=13 h=27 step=13 beta=0 v=1/16 boxes=71237 certificates=622 0:304/653 1:236/8886 2:70/2420 3:12/12
+n=13 h=27 step=13 beta=0 v=2/16 boxes=158427 certificates=518 0:251/814 1:182/32439 2:59/1895 3:26/33
+n=13 h=27 step=13 beta=0 v=3/16 boxes=62462 certificates=526 0:274/534 1:181/10837 2:55/1818 3:16/19
+n=13 h=27 step=13 beta=0 v=4/16 boxes=87411 certificates=440 0:225/521 1:151/22648 2:43/1304 3:21/22
+n=13 h=27 step=13 beta=0 v=5/16 boxes=72405 certificates=525 0:304/591 1:142/7853 2:61/2768 3:18/21
+n=13 h=27 step=13 beta=0 v=6/16 boxes=70371 certificates=521 0:305/581 1:154/7517 2:44/2251 3:18/20
+n=13 h=27 step=13 beta=0 v=7/16 boxes=57612 certificates=482 0:265/535 1:146/7237 2:45/2817 3:26/31
+n=13 h=27 step=13 beta=0 v=8/16 boxes=71789 certificates=428 0:234/469 1:126/7004 2:46/2064 3:22/25
+n=13 h=27 step=13 beta=0 v=9/16 boxes=82414 certificates=523 0:276/647 1:175/10170 2:35/4744 3:37/56
+n=13 h=27 step=13 beta=0 v=10/16 boxes=80964 certificates=552 0:285/639 1:174/9461 2:39/4185 3:54/84
+n=13 h=27 step=13 beta=0 v=11/16 boxes=70790 certificates=429 0:225/448 1:150/7046 2:38/2040 3:16/17
+n=13 h=27 step=13 beta=0 v=12/16 boxes=54083 certificates=294 0:133/288 1:133/4937 2:16/1213 3:12/14
+n=13 h=27 step=13 beta=0 v=13/16 boxes=31846 certificates=226 0:105/190 1:110/2811 2:10/403 3:1/1
+n=13 h=27 step=13 beta=0 v=14/16 boxes=45099 certificates=274 0:131/300 1:124/4517 2:10/1547 3:9/23
+n=13 h=27 step=13 beta=0 v=15/16 boxes=21519 certificates=148 0:52/98 1:96/1956 2:0/21
+n=13 h=30 step=1 beta=0 v=0/16 boxes=8811 certificates=77 0:37/48 1:40/566
+n=13 h=30 step=1 beta=0 v=1/16 boxes=7689 certificates=86 0:32/41 1:54/851
+n=13 h=30 step=1 beta=0 v=2/16 boxes=6178 certificates=64 0:21/32 1:43/1241
+n=13 h=30 step=1 beta=0 v=3/16 boxes=9712 certificates=107 0:65/89 1:40/1055 2:2/208
+n=13 h=30 step=1 beta=0 v=4/16 boxes=9470 certificates=127 0:66/110 1:37/1298 2:2/228 3:22/43
+n=13 h=30 step=1 beta=0 v=5/16 boxes=18613 certificates=254 0:151/269 1:48/2488 2:1/1280 3:54/90
+n=13 h=30 step=1 beta=0 v=6/16 boxes=9815 certificates=144 0:81/139 1:56/1797 2:2/334 3:5/5
+n=13 h=30 step=1 beta=0 v=7/16 boxes=9119 certificates=110 0:66/101 1:41/955 2:3/158
+n=13 h=30 step=1 beta=0 v=8/16 boxes=6195 certificates=51 0:24/34 1:27/970 2:0/7
+n=13 h=30 step=1 beta=0 v=9/16 boxes=8615 certificates=83 0:50/72 1:33/715
+n=13 h=30 step=1 beta=0 v=10/16 boxes=11638 certificates=105 0:56/93 1:49/981
+n=13 h=30 step=1 beta=0 v=11/16 boxes=9397 certificates=109 0:61/98 1:48/1045
+n=13 h=30 step=1 beta=0 v=12/16 boxes=8832 certificates=77 0:32/58 1:45/1255 2:0/7
+n=13 h=30 step=1 beta=0 v=13/16 boxes=9321 certificates=66 0:38/58 1:28/1301 2:0/7
+n=13 h=30 step=1 beta=0 v=14/16 boxes=10560 certificates=67 0:37/70 1:30/2194
+n=13 h=30 step=1 beta=0 v=15/16 boxes=28919 certificates=83 0:39/81 1:42/3048 2:2/233
+n=13 h=30 step=7 beta=0 v=0/16 boxes=186377 certificates=1172 0:538/2005 1:354/37453 2:42/22910 3:238/1043
+n=13 h=30 step=7 beta=0 v=1/16 boxes=144814 certificates=864 0:404/1203 1:277/20345 2:35/15069 3:148/331
+n=13 h=30 step=7 beta=0 v=2/16 boxes=139334 certificates=750 0:360/1156 1:254/25761 2:22/14520 3:114/238
+n=13 h=30 step=7 beta=0 v=3/16 boxes=110871 certificates=705 0:320/1602 1:213/34237 2:10/29793 3:162/425
+n=13 h=30 step=7 beta=0 v=4/16 boxes=136766 certificates=728 0:340/1652 1:183/35899 2:13/30325 3:182/1710 4:10/23
+n=13 h=30 step=7 beta=0 v=5/16 boxes=237775 certificates=743 0:314/2855 1:175/67770 2:13/20267 3:241/745
+n=13 h=30 step=7 beta=0 v=6/16 boxes=122242 certificates=658 0:315/1405 1:175/29559 2:2/24790 3:158/1193 4:8/8
+n=13 h=30 step=7 beta=0 v=7/16 boxes=113189 certificates=565 0:254/1299 1:163/27595 2:12/22536 3:130/1155 4:6/6
+n=13 h=30 step=7 beta=0 v=8/16 boxes=69922 certificates=587 0:385/1594 1:147/37070 2:7/32059 3:48/175
+n=13 h=30 step=7 beta=0 v=9/16 boxes=103460 certificates=739 0:379/1366 1:241/27704 2:55/16254 3:64/137
+n=13 h=30 step=7 beta=0 v=10/16 boxes=140664 certificates=851 0:393/1528 1:235/29418 2:73/17612 3:150/598
+n=13 h=30 step=7 beta=0 v=11/16 boxes=204983 certificates=901 0:463/1727 1:239/34410 2:70/21733 3:129/421
+n=13 h=30 step=7 beta=0 v=12/16 boxes=125793 certificates=681 0:349/1028 1:223/19146 2:56/11495 3:53/208
+n=13 h=30 step=7 beta=0 v=13/16 boxes=95213 certificates=614 0:310/962 1:218/17883 2:43/7949 3:43/105
+n=13 h=30 step=7 beta=0 v=14/16 boxes=121818 certificates=529 0:250/959 1:194/18936 2:38/6012 3:47/115
+n=13 h=30 step=7 beta=0 v=15/16 boxes=44743 certificates=289 0:141/264 1:135/3990 2:13/313
+n=13 h=30 step=11 beta=0 v=0/16 boxes=95015 certificates=707 0:330/968 1:262/16697 2:33/11664 3:82/164
+n=13 h=30 step=11 beta=0 v=1/16 boxes=125961 certificates=638 0:297/792 1:198/12036 2:36/6992 3:107/121
+n=13 h=30 step=11 beta=0 v=2/16 boxes=118287 certificates=715 0:340/1277 1:174/24116 2:31/11880 3:170/180
+n=13 h=30 step=11 beta=0 v=3/16 boxes=88882 certificates=661 0:320/875 1:153/13518 2:26/8721 3:162/180
+n=13 h=30 step=11 beta=0 v=4/16 boxes=128945 certificates=847 0:433/1462 1:187/26395 2:19/20151 3:208/259
+n=13 h=30 step=11 beta=0 v=5/16 boxes=182420 certificates=955 0:454/1693 1:194/36127 2:39/24274 3:268/427
+n=13 h=30 step=11 beta=0 v=6/16 boxes=152236 certificates=927 0:471/2345 1:206/60430 2:48/18517 3:202/297
+n=13 h=30 step=11 beta=0 v=7/16 boxes=164618 certificates=1056 0:560/2412 1:216/49219 2:40/41607 3:240/383
+n=13 h=30 step=11 beta=0 v=8/16 boxes=105386 certificates=905 0:503/1337 1:201/22046 2:34/15941 3:167/274
+n=13 h=30 step=11 beta=0 v=9/16 boxes=166173 certificates=999 0:543/1747 1:226/30470 2:22/20628 3:205/664 4:3/3
+n=13 h=30 step=11 beta=0 v=10/16 boxes=201989 certificates=1148 0:562/2011 1:269/35486 2:30/26611 3:287/779
+n=13 h=30 step=11 beta=0 v=11/16 boxes=136044 certificates=962 0:477/1607 1:261/28438 2:25/21502 3:198/1269 4:1/1
+n=13 h=30 step=11 beta=0 v=12/16 boxes=92458 certificates=716 0:364/998 1:245/15665 2:29/10020 3:78/169
+n=13 h=30 step=11 beta=0 v=13/16 boxes=93464 certificates=755 0:386/984 1:250/14758 2:35/9562 3:84/120
+n=13 h=30 step=11 beta=0 v=14/16 boxes=65310 certificates=478 0:238/579 1:211/8370 2:8/4285 3:21/61
+n=13 h=30 step=11 beta=0 v=15/16 boxes=38709 certificates=359 0:173/330 1:182/3442 2:4/897
+n=13 h=30 step=13 beta=0 v=0/16 boxes=55753 certificates=547 0:234/633 1:212/10196 2:54/4926 3:47/64
+n=13 h=30 step=13 beta=0 v=1/16 boxes=70686 certificates=557 0:261/616 1:206/9720 2:64/3323 3:26/27
+n=13 h=30 step=13 beta=0 v=2/16 boxes=65601 certificates=501 0:259/529 1:167/8118 2:42/2835 3:33/34
+n=13 h=30 step=13 beta=0 v=3/16 boxes=74251 certificates=508 0:245/648 1:143/11327 2:66/4496 3:54/61
+n=13 h=30 step=13 beta=0 v=4/16 boxes=89531 certificates=583 0:278/892 1:162/16516 2:75/6715 3:68/88
+n=13 h=30 step=13 beta=0 v=5/16 boxes=107981 certificates=685 0:352/875 1:164/13480 2:76/6629 3:93/125
+n=13 h=30 step=13 beta=0 v=6/16 boxes=127865 certificates=739 0:402/1071 1:202/17780 2:51/9151 3:84/187
+n=13 h=30 step=13 beta=0 v=7/16 boxes=106096 certificates=775 0:389/1130 1:185/19316 2:70/12858 3:131/228
+n=13 h=30 step=13 beta=0 v=8/16 boxes=102807 certificates=888 0:462/1316 1:207/21361 2:68/14225 3:151/320
+n=13 h=30 step=13 beta=0 v=9/16 boxes=253503 certificates=1031 0:542/2074 1:213/43019 2:67/26578 3:205/942 4:4/4
+n=13 h=30 step=13 beta=0 v=10/16 boxes=186338 certificates=1008 0:517/1734 1:166/32436 2:98/21769 3:227/455
+n=13 h=30 step=13 beta=0 v=11/16 boxes=164511 certificates=975 0:475/1507 1:231/26091 2:115/15003 3:154/383
+n=13 h=30 step=13 beta=0 v=12/16 boxes=95268 certificates=798 0:401/1039 1:218/16136 2:98/9209 3:81/119
+n=13 h=30 step=13 beta=0 v=13/16 boxes=64148 certificates=657 0:364/689 1:232/8543 2:38/3279 3:23/28
+n=13 h=30 step=13 beta=0 v=14/16 boxes=50326 certificates=429 0:210/627 1:205/10812 2:5/2489 3:9/57
+n=13 h=30 step=13 beta=0 v=15/16 boxes=39182 certificates=293 0:138/255 1:152/2166 2:3/75
+n=13 h=30 step=1 beta=1 v=0/16 boxes=7124 certificates=64 0:27/37 1:37/604
+n=13 h=30 step=1 beta=1 v=1/16 boxes=8754 certificates=98 0:44/58 1:54/819 2:0/21
+n=13 h=30 step=1 beta=1 v=2/16 boxes=4460 certificates=52 0:16/19 1:36/1193
+n=13 h=30 step=1 beta=1 v=3/16 boxes=9171 certificates=98 0:55/77 1:42/914 2:1/62
+n=13 h=30 step=1 beta=1 v=4/16 boxes=10081 certificates=127 0:71/112 1:33/1252 2:1/223 3:22/43
+n=13 h=30 step=1 beta=1 v=5/16 boxes=10287 certificates=174 0:95/158 1:41/1201 2:1/292 3:37/62
+n=13 h=30 step=1 beta=1 v=6/16 boxes=10019 certificates=107 0:55/90 1:46/1382 2:2/110 3:4/4
+n=13 h=30 step=1 beta=1 v=7/16 boxes=9780 certificates=92 0:52/85 1:38/1219 2:2/334
+n=13 h=30 step=1 beta=1 v=8/16 boxes=8584 certificates=67 0:31/48 1:36/809
+n=13 h=30 step=1 beta=1 v=9/16 boxes=9815 certificates=88 0:48/72 1:40/952
+n=13 h=30 step=1 beta=1 v=10/16 boxes=10450 certificates=103 0:62/89 1:41/1034
+n=13 h=30 step=1 beta=1 v=11/16 boxes=12844 certificates=116 0:68/108 1:48/1259 2:0/14
+n=13 h=30 step=1 beta=1 v=12/16 boxes=9163 certificates=83 0:45/65 1:38/1270
+n=13 h=30 step=1 beta=1 v=13/16 boxes=11318 certificates=85 0:52/80 1:33/1620
+n=13 h=30 step=1 beta=1 v=14/16 boxes=15746 certificates=85 0:55/78 1:30/2041
+n=13 h=30 step=1 beta=1 v=15/16 boxes=34666 certificates=83 0:42/74 1:41/2793 2:0/56
+n=13 h=30 step=7 beta=1 v=0/16 boxes=119725 certificates=717 0:297/1299 1:300/25306 2:16/18653 3:103/557 4:1/1
+n=13 h=30 step=7 beta=1 v=1/16 boxes=89910 certificates=652 0:285/922 1:247/14911 2:11/10535 3:109/217
+n=13 h=30 step=7 beta=1 v=2/16 boxes=67338 certificates=650 0:319/853 1:227/13358 2:11/8677 3:93/175
+n=13 h=30 step=7 beta=1 v=3/16 boxes=90089 certificates=623 0:282/996 1:213/18521 2:12/13675 3:116/303
+n=13 h=30 step=7 beta=1 v=4/16 boxes=130209 certificates=765 0:309/1305 1:166/24465 2:13/20449 3:276/1046 4:1/1
+n=13 h=30 step=7 beta=1 v=5/16 boxes=113861 certificates=625 0:210/2511 1:176/60436 2:10/43115 3:229/572
+n=13 h=30 step=7 beta=1 v=6/16 boxes=104036 certificates=636 0:258/1399 1:158/29371 2:4/24933 3:210/1686 4:6/6
+n=13 h=30 step=7 beta=1 v=7/16 boxes=80164 certificates=532 0:237/1381 1:183/30264 2:12/21114 3:99/455 4:1/1
+n=13 h=30 step=7 beta=1 v=8/16 boxes=67537 certificates=422 0:213/869 1:168/18276 2:9/12979 3:32/93
+n=13 h=30 step=7 beta=1 v=9/16 boxes=104022 certificates=686 0:336/943 1:257/15193 2:39/8930 3:54/144
+n=13 h=30 step=7 beta=1 v=10/16 boxes=149168 certificates=688 0:299/1596 1:230/35042 2:59/10370 3:100/316
+n=13 h=30 step=7 beta=1 v=11/16 boxes=153185 certificates=626 0:289/1244 1:212/26113 2:46/15401 3:79/368
+n=13 h=30 step=7 beta=1 v=12/16 boxes=122199 certificates=663 0:316/1046 1:246/19348 2:55/12102 3:46/424
+n=13 h=30 step=7 beta=1 v=13/16 boxes=75912 certificates=501 0:239/556 1:207/8291 2:38/2850 3:17/34
+n=13 h=30 step=7 beta=1 v=14/16 boxes=71270 certificates=439 0:224/733 1:170/13935 2:34/3065 3:11/25
+n=13 h=30 step=7 beta=1 v=15/16 boxes=46657 certificates=295 0:142/272 1:141/3895 2:11/269 3:1/1
+n=13 h=30 step=11 beta=1 v=0/16 boxes=69030 certificates=476 0:209/605 1:223/10598 2:14/5917 3:30/78
+n=13 h=30 step=11 beta=1 v=1/16 boxes=52100 certificates=404 0:160/589 1:169/10807 2:22/6618 3:53/56
+n=13 h=30 step=11 beta=1 v=2/16 boxes=63666 certificates=472 0:219/732 1:147/14271 2:27/9553 3:79/81
+n=13 h=30 step=11 beta=1 v=3/16 boxes=76709 certificates=545 0:235/854 1:143/16220 2:40/10694 3:127/141
+n=13 h=30 step=11 beta=1 v=4/16 boxes=63328 certificates=488 0:226/753 1:138/14424 2:28/8619 3:96/101
+n=13 h=30 step=11 beta=1 v=5/16 boxes=147273 certificates=537 0:237/1987 1:150/48172 2:33/36515 3:117/158
+n=13 h=30 step=11 beta=1 v=6/16 boxes=128898 certificates=692 0:314/1483 1:156/30901 2:33/19878 3:189/281
+n=13 h=30 step=11 beta=1 v=7/16 boxes=106286 certificates=642 0:323/1412 1:174/30044 2:33/20159 3:112/205
+n=13 h=30 step=11 beta=1 v=8/16 boxes=70947 certificates=548 0:283/982 1:149/18672 2:26/11013 3:90/164
+n=13 h=30 step=11 beta=1 v=9/16 boxes=129889 certificates=737 0:383/1313 1:192/36459 2:26/16005 3:136/1053
+n=13 h=30 step=11 beta=1 v=10/16 boxes=127765 certificates=700 0:322/1397 1:204/27672 2:23/17815 3:151/393
+n=13 h=30 step=11 beta=1 v=11/16 boxes=102114 certificates=654 0:303/1193 1:246/23123 2:15/16283 3:90/286
+n=13 h=30 step=11 beta=1 v=12/16 boxes=65323 certificates=447 0:189/622 1:206/10573 2:15/5081 3:37/100
+n=13 h=30 step=11 beta=1 v=13/16 boxes=54436 certificates=445 0:220/505 1:180/7285 2:10/2960 3:35/39
+n=13 h=30 step=11 beta=1 v=14/16 boxes=58836 certificates=368 0:180/444 1:165/6891 2:6/3344 3:17/41
+n=13 h=30 step=11 beta=1 v=15/16 boxes=31169 certificates=304 0:153/257 1:149/2518 2:2/244
+n=13 h=30 step=13 beta=1 v=0/16 boxes=51424 certificates=482 0:214/540 1:207/8400 2:42/3270 3:19/41
+n=13 h=30 step=13 beta=1 v=1/16 boxes=61538 certificates=517 0:224/569 1:201/8993 2:53/3403 3:39/39
+n=13 h=30 step=13 beta=1 v=2/16 boxes=47790 certificates=433 0:190/465 1:169/7547 2:37/2949 3:37/39
+n=13 h=30 step=13 beta=1 v=3/16 boxes=63637 certificates=450 0:202/557 1:142/9436 2:64/4375 3:42/42
+n=13 h=30 step=13 beta=1 v=4/16 boxes=69953 certificates=444 0:193/544 1:151/9330 2:55/3172 3:45/48
+n=13 h=30 step=13 beta=1 v=5/16 boxes=68429 certificates=516 0:220/728 1:159/13312 2:76/8105 3:61/84
+n=13 h=30 step=13 beta=1 v=6/16 boxes=98246 certificates=544 0:252/790 1:156/14261 2:34/7532 3:102/216
+n=13 h=30 step=13 beta=1 v=7/16 boxes=82894 certificates=611 0:296/947 1:157/16926 2:46/9655 3:112/211
+n=13 h=30 step=13 beta=1 v=8/16 boxes=75095 certificates=604 0:291/872 1:185/14770 2:45/4842 3:83/149
+n=13 h=30 step=13 beta=1 v=9/16 boxes=111210 certificates=695 0:345/1177 1:169/22225 2:85/12712 3:96/175
+n=13 h=30 step=13 beta=1 v=10/16 boxes=104866 certificates=681 0:347/1039 1:170/18365 2:67/11029 3:97/208
+n=13 h=30 step=13 beta=1 v=11/16 boxes=109963 certificates=696 0:285/1529 1:205/32235 2:66/14011 3:140/278
+n=13 h=30 step=13 beta=1 v=12/16 boxes=73432 certificates=617 0:314/779 1:212/12645 2:40/6375 3:51/68
+n=13 h=30 step=13 beta=1 v=13/16 boxes=65801 certificates=551 0:269/734 1:227/12205 2:23/6926 3:32/33
+n=13 h=30 step=13 beta=1 v=14/16 boxes=60543 certificates=398 0:187/685 1:207/12461 2:1/9179 3:3/3
+n=13 h=30 step=13 beta=1 v=15/16 boxes=24025 certificates=245 0:101/202 1:142/2306 2:2/117
+n=13 h=33 step=1 beta=0 v=0/16 boxes=7507 certificates=70 0:26/35 1:44/731
+n=13 h=33 step=1 beta=0 v=1/16 boxes=8351 certificates=91 0:34/39 1:57/1061 2:0/7
+n=13 h=33 step=1 beta=0 v=2/16 boxes=5232 certificates=52 0:14/20 1:38/1358
+n=13 h=33 step=1 beta=0 v=3/16 boxes=10134 certificates=112 0:62/87 1:48/799 2:1/34 3:1/1
+n=13 h=33 step=1 beta=0 v=4/16 boxes=9101 certificates=109 0:62/89 1:37/1010 2:0/91 3:10/11
+n=13 h=33 step=1 beta=0 v=5/16 boxes=17502 certificates=189 0:108/194 1:47/2248 2:0/1134 3:34/61
+n=13 h=33 step=1 beta=0 v=6/16 boxes=8348 certificates=101 0:49/82 1:49/1211 2:0/63 3:3/3
+n=13 h=33 step=1 beta=0 v=7/16 boxes=9677 certificates=87 0:50/78 1:35/765 2:2/19
+n=13 h=33 step=1 beta=0 v=8/16 boxes=7098 certificates=70 0:42/56 1:28/658 2:0/14
+n=13 h=33 step=1 beta=0 v=9/16 boxes=7554 certificates=84 0:49/71 1:35/1006
+n=13 h=33 step=1 beta=0 v=10/16 boxes=10362 certificates=82 0:35/63 1:47/978
+n=13 h=33 step=1 beta=0 v=11/16 boxes=9133 certificates=92 0:51/81 1:41/1098
+n=13 h=33 step=1 beta=0 v=12/16 boxes=10369 certificates=58 0:25/38 1:33/1229
+n=13 h=33 step=1 beta=0 v=13/16 boxes=7338 certificates=62 0:37/53 1:25/1200
+n=13 h=33 step=1 beta=0 v=14/16 boxes=11185 certificates=99 0:59/90 1:40/1691
+n=13 h=33 step=1 beta=0 v=15/16 boxes=22729 certificates=74 0:40/59 1:34/2015 2:0/7
+n=13 h=33 step=2 beta=0 v=0/16 boxes=11547 certificates=114 0:40/62 1:73/1658 2:1/67
+n=13 h=33 step=2 beta=0 v=1/16 boxes=8848 certificates=101 0:32/60 1:68/1658 2:1/145
+n=13 h=33 step=2 beta=0 v=2/16 boxes=13972 certificates=174 0:85/179 1:70/3019 2:5/1240 3:14/15
+n=13 h=33 step=2 beta=0 v=3/16 boxes=20297 certificates=239 0:135/256 1:72/3950 2:4/1500 3:28/30
+n=13 h=33 step=2 beta=0 v=4/16 boxes=43572 certificates=323 0:171/435 1:78/6872 2:4/3822 3:70/93
+n=13 h=33 step=2 beta=0 v=5/16 boxes=48437 certificates=317 0:182/413 1:59/6178 2:1/3981 3:75/180
+n=13 h=33 step=2 beta=0 v=6/16 boxes=25786 certificates=232 0:124/243 1:63/3213 2:6/1513 3:39/102
+n=13 h=33 step=2 beta=0 v=7/16 boxes=21972 certificates=188 0:111/209 1:47/3182 2:6/1499 3:24/73
+n=13 h=33 step=2 beta=0 v=8/16 boxes=15118 certificates=166 0:94/172 1:68/2500 2:0/805 3:4/16
+n=13 h=33 step=2 beta=0 v=9/16 boxes=11880 certificates=132 0:76/127 1:52/2218 2:3/614 3:1/5
+n=13 h=33 step=2 beta=0 v=10/16 boxes=14071 certificates=99 0:58/107 1:40/2388 2:1/174
+n=13 h=33 step=2 beta=0 v=11/16 boxes=10855 certificates=85 0:42/76 1:43/1534 2:0/49
+n=13 h=33 step=2 beta=0 v=12/16 boxes=13725 certificates=103 0:53/104 1:48/2539 2:2/140
+n=13 h=33 step=2 beta=0 v=13/16 boxes=14768 certificates=79 0:42/72 1:37/2291 2:0/35
+n=13 h=33 step=2 beta=0 v=14/16 boxes=18051 certificates=75 0:34/70 1:41/2322 2:0/21
+n=13 h=33 step=2 beta=0 v=15/16 boxes=28546 certificates=122 0:57/134 1:62/3766 2:3/512
+n=13 h=33 step=4 beta=0 v=0/16 boxes=53470 certificates=283 0:133/239 1:150/2827 2:0/420
+n=13 h=33 step=4 beta=0 v=1/16 boxes=27093 certificates=291 0:150/228 1:140/2474 2:1/75
+n=13 h=33 step=4 beta=0 v=2/16 boxes=29034 certificates=280 0:137/217 1:141/2475 2:2/117
+n=13 h=33 step=4 beta=0 v=3/16 boxes=39624 certificates=352 0:179/368 1:152/5449 2:6/1755 3:15/17
+n=13 h=33 step=4 beta=0 v=4/16 boxes=67967 certificates=464 0:227/557 1:152/9440 2:23/5225 3:62/131
+n=13 h=33 step=4 beta=0 v=5/16 boxes=137008 certificates=694 0:314/1014 1:177/18518 2:49/12754 3:154/406
+n=13 h=33 step=4 beta=0 v=6/16 boxes=97706 certificates=403 0:208/592 1:147/11355 2:20/6476 3:28/41
+n=13 h=33 step=4 beta=0 v=7/16 boxes=50168 certificates=321 0:166/334 1:138/5390 2:4/2176 3:13/35
+n=13 h=33 step=4 beta=0 v=8/16 boxes=52259 certificates=287 0:139/358 1:132/7593 2:13/791 3:3/3
+n=13 h=33 step=4 beta=0 v=9/16 boxes=60728 certificates=241 0:124/203 1:117/3135 2:0/70
+n=13 h=33 step=4 beta=0 v=10/16 boxes=48291 certificates=290 0:141/290 1:139/5408 2:9/674 3:1/1
+n=13 h=33 step=4 beta=0 v=11/16 boxes=56736 certificates=315 0:157/319 1:143/5257 2:15/682
+n=13 h=33 step=4 beta=0 v=12/16 boxes=53522 certificates=257 0:123/227 1:127/4722 2:7/206
+n=13 h=33 step=4 beta=0 v=13/16 boxes=90409 certificates=397 0:169/857 1:192/23633 2:34/3645 3:2/2
+n=13 h=33 step=4 beta=0 v=14/16 boxes=78475 certificates=356 0:170/432 1:165/14941 2:11/2980 3:10/13
+n=13 h=33 step=4 beta=0 v=15/16 boxes=59873 certificates=314 0:131/319 1:161/6846 2:22/657
+n=13 h=33 step=5 beta=0 v=0/16 boxes=23589754 certificates=557 0:275/1022 1:208/20407 2:5/11671 3:69/159
+n=13 h=33 step=5 beta=0 v=1/16 boxes=47878 certificates=392 0:185/464 1:178/7456 2:1/4115 3:28/28
+n=13 h=33 step=5 beta=0 v=2/16 boxes=49751 certificates=380 0:165/437 1:178/6852 2:8/3283 3:29/31
+n=13 h=33 step=5 beta=0 v=3/16 boxes=49582 certificates=350 0:174/406 1:158/6665 2:0/3185 3:18/19
+n=13 h=33 step=5 beta=0 v=4/16 boxes=70805 certificates=450 0:221/624 1:179/11190 2:7/6756 3:43/317
+n=13 h=33 step=5 beta=0 v=5/16 boxes=126248 certificates=627 0:280/947 1:222/19360 2:19/12216 3:106/240
+n=13 h=33 step=5 beta=0 v=6/16 boxes=132718 certificates=568 0:276/2497 1:193/61695 2:19/17987 3:80/958
+n=13 h=33 step=5 beta=0 v=7/16 boxes=97699 certificates=563 0:278/968 1:191/19164 2:11/12263 3:81/335 4:2/2
+n=13 h=33 step=5 beta=0 v=8/16 boxes=51391 certificates=283 0:138/347 1:133/7014 2:1/3369 3:11/30
+n=13 h=33 step=5 beta=0 v=9/16 boxes=44910 certificates=319 0:153/421 1:146/8212 2:11/3421 3:9/27
+n=13 h=33 step=5 beta=0 v=10/16 boxes=52833 certificates=338 0:161/370 1:159/6395 2:10/1592 3:8/14
+n=13 h=33 step=5 beta=0 v=11/16 boxes=57608 certificates=360 0:190/455 1:158/8280 2:4/3250 3:8/19
+n=13 h=33 step=5 beta=0 v=12/16 boxes=79734 certificates=481 0:240/611 1:180/10847 2:40/3978 3:21/33
+n=13 h=33 step=5 beta=0 v=13/16 boxes=97771 certificates=485 0:260/561 1:189/9563 2:25/2940 3:11/24
+n=13 h=33 step=5 beta=0 v=14/16 boxes=119925 certificates=593 0:310/882 1:195/15751 2:27/8640 3:61/195
+n=13 h=33 step=5 beta=0 v=15/16 boxes=58390 certificates=311 0:136/318 1:160/6601 2:15/549
+n=13 h=33 step=7 beta=0 v=0/16 boxes=59779 certificates=416 0:178/589 1:193/10524 2:8/6630 3:37/51
+n=13 h=33 step=7 beta=0 v=1/16 boxes=40923 certificates=309 0:164/294 1:137/3838 2:0/728 3:8/10
+n=13 h=33 step=7 beta=0 v=2/16 boxes=39386 certificates=233 0:96/220 1:130/3829 2:4/554 3:3/3
+n=13 h=33 step=7 beta=0 v=3/16 boxes=34079 certificates=282 0:130/281 1:144/4094 2:4/833 3:4/4
+n=13 h=33 step=7 beta=0 v=4/16 boxes=28013 certificates=219 0:97/189 1:116/2575 2:5/379 3:1/1
+n=13 h=33 step=7 beta=0 v=5/16 boxes=44265 certificates=288 0:124/298 1:142/4315 2:7/1444 3:15/16
+n=13 h=33 step=7 beta=0 v=6/16 boxes=39691 certificates=197 0:91/165 1:100/2824 2:6/298
+n=13 h=33 step=7 beta=0 v=7/16 boxes=30817 certificates=285 0:139/282 1:140/4002 2:2/816 3:4/10
+n=13 h=33 step=7 beta=0 v=8/16 boxes=38148 certificates=325 0:169/350 1:146/5174 2:7/1582 3:3/14
+n=13 h=33 step=7 beta=0 v=9/16 boxes=36071 certificates=325 0:191/320 1:128/4391 2:5/458 3:1/1
+n=13 h=33 step=7 beta=0 v=10/16 boxes=58793 certificates=476 0:242/537 1:182/8200 2:37/2375 3:15/26
+n=13 h=33 step=7 beta=0 v=11/16 boxes=54623 certificates=487 0:248/531 1:171/8168 2:47/2623 3:21/31
+n=13 h=33 step=7 beta=0 v=12/16 boxes=67805 certificates=431 0:209/459 1:169/6878 2:40/1763 3:13/17
+n=13 h=33 step=7 beta=0 v=13/16 boxes=51503 certificates=436 0:195/479 1:181/8351 2:50/2882 3:10/11
+n=13 h=33 step=7 beta=0 v=14/16 boxes=55546 certificates=353 0:157/359 1:158/5360 2:30/1353 3:8/9
+n=13 h=33 step=7 beta=0 v=15/16 boxes=43702 certificates=318 0:158/277 1:141/4180 2:19/314
+n=13 h=33 step=8 beta=0 v=0/16 boxes=364065 certificates=835 0:373/1284 1:314/23942 2:24/16857 3:124/184
+n=13 h=33 step=8 beta=0 v=1/16 boxes=139447 certificates=717 0:355/1166 1:246/21595 2:22/16002 3:94/129
+n=13 h=33 step=8 beta=0 v=2/16 boxes=106285 certificates=612 0:282/836 1:217/13860 2:24/7201 3:89/123
+n=13 h=33 step=8 beta=0 v=3/16 boxes=103031 certificates=472 0:207/657 1:160/12042 2:18/8198 3:87/123
+n=13 h=33 step=8 beta=0 v=4/16 boxes=101260 certificates=469 0:197/705 1:143/13056 2:17/8396 3:112/198
+n=13 h=33 step=8 beta=0 v=5/16 boxes=147743 certificates=565 0:217/1555 1:160/35114 2:16/23923 3:172/461
+n=13 h=33 step=8 beta=0 v=6/16 boxes=143633 certificates=615 0:298/1434 1:179/31124 2:4/25841 3:132/1032 4:2/2
+n=13 h=33 step=8 beta=0 v=7/16 boxes=93508 certificates=552 0:252/1292 1:184/27879 2:12/21661 3:104/320
+n=13 h=33 step=8 beta=0 v=8/16 boxes=63869 certificates=478 0:279/687 1:150/12056 2:4/6374 3:45/104
+n=13 h=33 step=8 beta=0 v=9/16 boxes=100637 certificates=748 0:381/1083 1:215/18035 2:69/11141 3:83/125
+n=13 h=33 step=8 beta=0 v=10/16 boxes=156315 certificates=1207 0:587/1552 1:274/22112 2:86/12976 3:260/422
+n=13 h=33 step=8 beta=0 v=11/16 boxes=182147 certificates=1052 0:536/1631 1:265/27973 2:89/19047 3:162/375
+n=13 h=33 step=8 beta=0 v=12/16 boxes=137061 certificates=757 0:351/1124 1:250/20245 2:83/12384 3:73/249
+n=13 h=33 step=8 beta=0 v=13/16 boxes=61013 certificates=428 0:203/585 1:182/10326 2:28/2806 3:15/41
+n=13 h=33 step=8 beta=0 v=14/16 boxes=82271 certificates=515 0:255/648 1:195/9941 2:33/4904 3:32/121
+n=13 h=33 step=8 beta=0 v=15/16 boxes=38784 certificates=294 0:142/262 1:142/3053 2:8/217 3:2/2
+n=13 h=33 step=10 beta=0 v=0/16 boxes=142154 certificates=1036 0:478/1481 1:316/24559 2:32/18703 3:210/857
+n=13 h=33 step=10 beta=0 v=1/16 boxes=180020 certificates=958 0:465/1771 1:297/33914 2:42/25643 3:154/241
+n=13 h=33 step=10 beta=0 v=2/16 boxes=174525 certificates=770 0:350/1435 1:219/49350 2:46/22680 3:155/228
+n=13 h=33 step=10 beta=0 v=3/16 boxes=143271 certificates=643 0:286/1341 1:180/28382 2:22/22982 3:155/229
+n=13 h=33 step=10 beta=0 v=4/16 boxes=108260 certificates=590 0:266/1179 1:165/23923 2:7/16689 3:151/836 4:1/1
+n=13 h=33 step=10 beta=0 v=5/16 boxes=252500 certificates=766 0:309/2827 1:216/66420 2:6/44569 3:235/619
+n=13 h=33 step=10 beta=0 v=6/16 boxes=175230 certificates=701 0:360/2065 1:190/46899 2:15/39598 3:134/889 4:2/2
+n=13 h=33 step=10 beta=0 v=7/16 boxes=118900 certificates=951 0:479/1548 1:234/26967 2:38/19852 3:199/630 4:1/1
+n=13 h=33 step=10 beta=0 v=8/16 boxes=176300 certificates=1263 0:626/3016 1:212/61692 2:91/43011 3:333/1264 4:1/3
+n=13 h=33 step=10 beta=0 v=9/16 boxes=245838 certificates=1466 0:699/2677 1:239/48343 2:132/29717 3:396/794
+n=13 h=33 step=10 beta=0 v=10/16 boxes=234872 certificates=1566 0:748/3089 1:305/58665 2:153/35461 3:360/741
+n=13 h=33 step=10 beta=0 v=11/16 boxes=248489 certificates=1681 0:696/3069 1:305/69219 2:250/31705 3:430/1236
+n=13 h=33 step=10 beta=0 v=12/16 boxes=157336 certificates=1184 0:552/2143 1:294/39800 2:138/18480 3:200/1619
+n=13 h=33 step=10 beta=0 v=13/16 boxes=88412 certificates=848 0:422/919 1:234/11320 2:98/4990 3:94/137
+n=13 h=33 step=10 beta=0 v=14/16 boxes=123172 certificates=909 0:423/1111 1:271/14409 2:74/9185 3:141/372
+n=13 h=33 step=10 beta=0 v=15/16 boxes=57549 certificates=477 0:238/483 1:203/5782 2:27/1564 3:9/9
+n=13 h=33 step=13 beta=0 v=0/16 boxes=111034 certificates=862 0:368/1146 1:289/19020 2:63/12400 3:142/363
+n=13 h=33 step=13 beta=0 v=1/16 boxes=93409 certificates=767 0:373/921 1:246/13565 2:54/8204 3:94/111
+n=13 h=33 step=13 beta=0 v=2/16 boxes=98632 certificates=759 0:334/1064 1:222/18531 2:63/12287 3:140/213
+n=13 h=33 step=13 beta=0 v=3/16 boxes=159641 certificates=805 0:390/1137 1:205/19590 2:67/13789 3:143/203
+n=13 h=33 step=13 beta=0 v=4/16 boxes=164972 certificates=847 0:375/1302 1:186/23615 2:70/17827 3:216/378
+n=13 h=33 step=13 beta=0 v=5/16 boxes=182128 certificates=989 0:432/1584 1:181/29042 2:82/22367 3:294/506
+n=13 h=33 step=13 beta=0 v=6/16 boxes=178315 certificates=1031 0:517/1683 1:213/28612 2:43/22049 3:258/977
+n=13 h=33 step=13 beta=0 v=7/16 boxes=192562 certificates=1181 0:521/2590 1:203/51737 2:64/31509 3:391/964 4:2/2
+n=13 h=33 step=13 beta=0 v=8/16 boxes=170236 certificates=1199 0:582/1982 1:212/34940 2:86/26169 3:319/601
+n=13 h=33 step=13 beta=0 v=9/16 boxes=272948 certificates=1378 0:675/3705 1:248/81668 2:56/54379 3:393/1530 4:6/15
+n=13 h=33 step=13 beta=0 v=10/16 boxes=309636 certificates=1493 0:715/3969 1:258/89771 2:39/54973 3:481/1220
+n=13 h=33 step=13 beta=0 v=11/16 boxes=209734 certificates=1250 0:594/2786 1:279/55986 2:53/47899 3:324/983
+n=13 h=33 step=13 beta=0 v=12/16 boxes=149498 certificates=828 0:399/1355 1:285/35653 2:33/17440 3:111/341
+n=13 h=33 step=13 beta=0 v=13/16 boxes=54875 certificates=510 0:245/584 1:217/8673 2:25/4045 3:23/41
+n=13 h=33 step=13 beta=0 v=14/16 boxes=65741 certificates=523 0:262/639 1:212/8505 2:9/5073 3:40/149
+n=13 h=33 step=13 beta=0 v=15/16 boxes=27531 certificates=254 0:111/209 1:143/1952 2:0/35
+n=13 h=33 step=14 beta=0 v=0/16 boxes=64105 certificates=615 0:286/739 1:243/11637 2:49/6333 3:37/43
+n=13 h=33 step=14 beta=0 v=1/16 boxes=84700 certificates=640 0:307/699 1:214/9937 2:75/4365 3:44/45
+n=13 h=33 step=14 beta=0 v=2/16 boxes=67432 certificates=500 0:239/732 1:174/13782 2:57/4160 3:30/30
+n=13 h=33 step=14 beta=0 v=3/16 boxes=88473 certificates=671 0:307/870 1:198/16191 2:88/9094 3:78/93
+n=13 h=33 step=14 beta=0 v=4/16 boxes=98193 certificates=705 0:366/1193 1:183/22711 2:87/16915 3:69/110
+n=13 h=33 step=14 beta=0 v=5/16 boxes=120698 certificates=737 0:368/1359 1:171/27089 2:94/13240 3:104/160
+n=13 h=33 step=14 beta=0 v=6/16 boxes=110631 certificates=769 0:383/1225 1:193/22649 2:63/16684 3:126/841 4:4/5
+n=13 h=33 step=14 beta=0 v=7/16 boxes=146385 certificates=919 0:451/1869 1:222/37332 2:74/15678 3:169/774 4:3/3
+n=13 h=33 step=14 beta=0 v=8/16 boxes=148156 certificates=1108 0:538/1862 1:242/34023 2:107/25347 3:218/820 4:3/3
+n=13 h=33 step=14 beta=0 v=9/16 boxes=242683 certificates=1223 0:607/2403 1:221/45812 2:78/36104 3:306/2328 4:11/14
+n=13 h=33 step=14 beta=0 v=10/16 boxes=173114 certificates=1111 0:528/1946 1:221/35817 2:79/26934 3:283/674
+n=13 h=33 step=14 beta=0 v=11/16 boxes=193408 certificates=1162 0:526/2349 1:241/46641 2:93/34538 3:298/1643 4:4/5
+n=13 h=33 step=14 beta=0 v=12/16 boxes=162110 certificates=1158 0:547/1907 1:284/32301 2:83/25717 3:244/483
+n=13 h=33 step=14 beta=0 v=13/16 boxes=93050 certificates=768 0:394/982 1:262/14236 2:37/8647 3:75/131
+n=13 h=33 step=14 beta=0 v=14/16 boxes=56770 certificates=582 0:296/651 1:259/8088 2:16/3777 3:11/15
+n=13 h=33 step=14 beta=0 v=15/16 boxes=40867 certificates=413 0:203/428 1:199/4739 2:1/1927 3:10/15
+n=13 h=33 step=16 beta=0 v=0/16 boxes=92600 certificates=516 0:216/726 1:205/27370 2:75/6234 3:20/24
+n=13 h=33 step=16 beta=0 v=1/16 boxes=104913 certificates=635 0:298/1013 1:242/19275 2:72/2177 3:23/24
+n=13 h=33 step=16 beta=0 v=2/16 boxes=109831 certificates=547 0:274/1274 1:194/39054 2:60/1694 3:19/30
+n=13 h=33 step=16 beta=0 v=3/16 boxes=82926 certificates=507 0:271/512 1:168/18662 2:60/1307 3:8/8
+n=13 h=33 step=16 beta=0 v=4/16 boxes=58631 certificates=452 0:243/464 1:155/6091 2:41/994 3:13/13
+n=13 h=33 step=16 beta=0 v=5/16 boxes=70976 certificates=534 0:304/553 1:148/6683 2:57/1765 3:25/25
+n=13 h=33 step=16 beta=0 v=6/16 boxes=87007 certificates=560 0:313/591 1:168/6919 2:58/1542 3:21/21
+n=13 h=33 step=16 beta=0 v=7/16 boxes=67296 certificates=502 0:260/526 1:143/6858 2:53/2175 3:46/55
+n=13 h=33 step=16 beta=0 v=8/16 boxes=73155 certificates=479 0:247/480 1:129/6435 2:66/1908 3:37/61
+n=13 h=33 step=16 beta=0 v=9/16 boxes=78741 certificates=560 0:308/592 1:160/7456 2:57/2257 3:35/36
+n=13 h=33 step=16 beta=0 v=10/16 boxes=81032 certificates=482 0:230/804 1:153/15864 2:43/4949 3:56/89
+n=13 h=33 step=16 beta=0 v=11/16 boxes=47771 certificates=392 0:171/386 1:154/6172 2:41/1493 3:26/26
+n=13 h=33 step=16 beta=0 v=12/16 boxes=38382 certificates=284 0:108/270 1:141/5175 2:32/1189 3:3/3
+n=13 h=33 step=16 beta=0 v=13/16 boxes=27435 certificates=221 0:94/193 1:109/3422 2:15/732 3:3/3
+n=13 h=33 step=16 beta=0 v=14/16 boxes=43756 certificates=251 0:117/254 1:110/3965 2:19/1209 3:5/5
+n=13 h=33 step=16 beta=0 v=15/16 boxes=32981 certificates=182 0:70/123 1:111/2113 2:1/102
+n=13 h=36 step=1 beta=0 v=0/16 boxes=5995 certificates=69 0:30/33 1:39/1309
+n=13 h=36 step=1 beta=0 v=1/16 boxes=9467 certificates=85 0:39/43 1:46/1027
+n=13 h=36 step=1 beta=0 v=2/16 boxes=9382 certificates=91 0:48/63 1:43/870
+n=13 h=36 step=1 beta=0 v=3/16 boxes=5552 certificates=67 0:29/39 1:37/1156 2:1/48
+n=13 h=36 step=1 beta=0 v=4/16 boxes=10340 certificates=127 0:71/110 1:45/1550 2:1/201 3:10/10
+n=13 h=36 step=1 beta=0 v=5/16 boxes=13756 certificates=161 0:93/158 1:50/1880 2:0/651 3:18/22
+n=13 h=36 step=1 beta=0 v=6/16 boxes=8642 certificates=110 0:66/100 1:44/1045 2:0/63
+n=13 h=36 step=1 beta=0 v=7/16 boxes=8112 certificates=76 0:41/61 1:34/988 2:0/21 3:1/1
+n=13 h=36 step=1 beta=0 v=8/16 boxes=4812 certificates=44 0:19/26 1:25/665
+n=13 h=36 step=1 beta=0 v=9/16 boxes=6370 certificates=44 0:20/26 1:24/809
+n=13 h=36 step=1 beta=0 v=10/16 boxes=9172 certificates=69 0:37/54 1:32/917
+n=13 h=36 step=1 beta=0 v=11/16 boxes=9375 certificates=79 0:38/66 1:41/1196 2:0/28
+n=13 h=36 step=1 beta=0 v=12/16 boxes=8354 certificates=59 0:23/36 1:36/1315
+n=13 h=36 step=1 beta=0 v=13/16 boxes=8339 certificates=90 0:53/81 1:37/1308
+n=13 h=36 step=1 beta=0 v=14/16 boxes=15935 certificates=65 0:34/57 1:31/1750
+n=13 h=36 step=1 beta=0 v=15/16 boxes=16841 certificates=52 0:25/57 1:27/2237
+n=13 h=36 step=5 beta=0 v=0/16 boxes=47360 certificates=414 0:187/537 1:170/8570 2:1/4474 3:56/128
+n=13 h=36 step=5 beta=0 v=1/16 boxes=34453 certificates=251 0:119/194 1:132/2269 2:0/35
+n=13 h=36 step=5 beta=0 v=2/16 boxes=39831 certificates=277 0:116/264 1:148/3676 2:6/766 3:7/7
+n=13 h=36 step=5 beta=0 v=3/16 boxes=40992 certificates=279 0:117/251 1:157/3978 2:3/766 3:2/2
+n=13 h=36 step=5 beta=0 v=4/16 boxes=50044 certificates=339 0:145/379 1:162/6344 2:8/2787 3:24/51
+n=13 h=36 step=5 beta=0 v=5/16 boxes=109081 certificates=480 0:195/701 1:185/13476 2:18/8068 3:82/168
+n=13 h=36 step=5 beta=0 v=6/16 boxes=76626 certificates=421 0:222/540 1:155/9415 2:10/5192 3:34/78
+n=13 h=36 step=5 beta=0 v=7/16 boxes=72348 certificates=387 0:205/659 1:161/15412 2:6/8881 3:15/31
+n=13 h=36 step=5 beta=0 v=8/16 boxes=52591 certificates=225 0:111/220 1:109/4294 2:5/558
+n=13 h=36 step=5 beta=0 v=9/16 boxes=38782 certificates=243 0:126/216 1:113/3335 2:3/377 3:1/5
+n=13 h=36 step=5 beta=0 v=10/16 boxes=55531 certificates=275 0:145/295 1:120/13902 2:10/510
+n=13 h=36 step=5 beta=0 v=11/16 boxes=43636 certificates=253 0:124/230 1:128/3816 2:1/79
+n=13 h=36 step=5 beta=0 v=12/16 boxes=61628 certificates=310 0:136/365 1:156/7597 2:18/1255
+n=13 h=36 step=5 beta=0 v=13/16 boxes=76330 certificates=332 0:134/428 1:161/13248 2:35/1227 3:2/2
+n=13 h=36 step=5 beta=0 v=14/16 boxes=74126 certificates=385 0:179/415 1:181/6871 2:14/1628 3:11/32
+n=13 h=36 step=5 beta=0 v=15/16 boxes=53319 certificates=276 0:117/264 1:145/5346 2:14/310
+n=13 h=36 step=7 beta=0 v=0/16 boxes=13334770 certificates=355 0:161/385 1:181/6088 2:9/2299 3:4/4
+n=13 h=36 step=7 beta=0 v=1/16 boxes=42305 certificates=333 0:154/464 1:159/8299 2:3/2944 3:17/17
+n=13 h=36 step=7 beta=0 v=2/16 boxes=42748 certificates=260 0:122/222 1:137/2764 2:1/99
+n=13 h=36 step=7 beta=0 v=3/16 boxes=36848 certificates=201 0:83/173 1:112/3466 2:6/258
+n=13 h=36 step=7 beta=0 v=4/16 boxes=38797 certificates=286 0:124/278 1:153/4080 2:4/1410 3:5/5
+n=13 h=36 step=7 beta=0 v=5/16 boxes=39160 certificates=236 0:110/198 1:121/2345 2:5/70
+n=13 h=36 step=7 beta=0 v=6/16 boxes=76040 certificates=278 0:127/280 1:147/4584 2:4/1396
+n=13 h=36 step=7 beta=0 v=7/16 boxes=30757 certificates=258 0:139/232 1:117/2853 2:2/405
+n=13 h=36 step=7 beta=0 v=8/16 boxes=39151 certificates=289 0:143/274 1:138/3768 2:8/161
+n=13 h=36 step=7 beta=0 v=9/16 boxes=32830 certificates=245 0:117/236 1:121/4089 2:7/170
+n=13 h=36 step=7 beta=0 v=10/16 boxes=39887 certificates=336 0:163/325 1:161/4635 2:12/345
+n=13 h=36 step=7 beta=0 v=11/16 boxes=66630 certificates=485 0:230/516 1:186/10478 2:61/1733 3:8/9
+n=13 h=36 step=7 beta=0 v=12/16 boxes=79129 certificates=402 0:186/435 1:154/6949 2:50/1993 3:12/13
+n=13 h=36 step=7 beta=0 v=13/16 boxes=72325 certificates=461 0:220/523 1:181/8658 2:52/2512 3:8/9
+n=13 h=36 step=7 beta=0 v=14/16 boxes=85280 certificates=348 0:165/624 1:158/12923 2:21/2603 3:4/4
+n=13 h=36 step=7 beta=0 v=15/16 boxes=42611 certificates=272 0:114/241 1:133/4512 2:25/327
+n=13 h=36 step=11 beta=0 v=0/16 boxes=163943 certificates=946 0:431/1474 1:302/25624 2:31/19715 3:176/1726 4:6/6
+n=13 h=36 step=11 beta=0 v=1/16 boxes=162224 certificates=849 0:352/1566 1:289/30523 2:40/21074 3:168/307
+n=13 h=36 step=11 beta=0 v=2/16 boxes=174097 certificates=887 0:422/1915 1:264/39750 2:30/27865 3:171/295
+n=13 h=36 step=11 beta=0 v=3/16 boxes=167534 certificates=713 0:345/1853 1:224/42431 2:16/37302 3:128/245
+n=13 h=36 step=11 beta=0 v=4/16 boxes=143747 certificates=729 0:348/1752 1:204/37671 2:14/29076 3:161/593 4:2/2
+n=13 h=36 step=11 beta=0 v=5/16 boxes=315539 certificates=831 0:352/3029 1:213/71528 2:9/46117 3:257/700
+n=13 h=36 step=11 beta=0 v=6/16 boxes=122413 certificates=556 0:281/925 1:175/21970 2:14/12374 3:85/360 4:1/2
+n=13 h=36 step=11 beta=0 v=7/16 boxes=112220 certificates=935 0:473/1288 1:242/19135 2:49/13343 3:167/763 4:4/4
+n=13 h=36 step=11 beta=0 v=8/16 boxes=157823 certificates=1013 0:506/1859 1:224/33494 2:74/16021 3:207/770 4:2/6
+n=13 h=36 step=11 beta=0 v=9/16 boxes=183076 certificates=1366 0:637/2604 1:240/51997 2:127/29547 3:362/776
+n=13 h=36 step=11 beta=0 v=10/16 boxes=246985 certificates=1557 0:693/2604 1:293/55629 2:178/22600 3:393/754
+n=13 h=36 step=11 beta=0 v=11/16 boxes=254725 certificates=1735 0:679/2616 1:302/57601 2:243/32166 3:511/1208
+n=13 h=36 step=11 beta=0 v=12/16 boxes=196308 certificates=1473 0:618/2568 1:326/46785 2:176/32174 3:352/703 4:1/1
+n=13 h=36 step=11 beta=0 v=13/16 boxes=100035 certificates=777 0:310/928 1:228/13862 2:99/7457 3:140/221
+n=13 h=36 step=11 beta=0 v=14/16 boxes=132238 certificates=1003 0:432/1269 1:274/19307 2:132/12592 3:165/354
+n=13 h=36 step=11 beta=0 v=15/16 boxes=60647 certificates=442 0:203/431 1:200/5368 2:38/1292 3:1/1
+n=13 h=36 step=13 beta=0 v=0/16 boxes=77575 certificates=604 0:282/780 1:245/12872 2:26/7812 3:51/86
+n=13 h=36 step=13 beta=0 v=1/16 boxes=87985 certificates=613 0:262/842 1:203/13749 2:19/9245 3:129/163
+n=13 h=36 step=13 beta=0 v=2/16 boxes=94159 certificates=616 0:272/945 1:193/16389 2:25/11699 3:126/132
+n=13 h=36 step=13 beta=0 v=3/16 boxes=108275 certificates=605 0:249/1140 1:167/22516 2:14/10135 3:175/206
+n=13 h=36 step=13 beta=0 v=4/16 boxes=120419 certificates=717 0:300/1440 1:180/28103 2:16/14614 3:221/262
+n=13 h=36 step=13 beta=0 v=5/16 boxes=151328 certificates=828 0:382/1416 1:179/25685 2:20/17976 3:247/311
+n=13 h=36 step=13 beta=0 v=6/16 boxes=212741 certificates=876 0:405/1779 1:202/34668 2:21/23646 3:248/329
+n=13 h=36 step=13 beta=0 v=7/16 boxes=158874 certificates=874 0:435/2103 1:213/44696 2:32/20574 3:194/257
+n=13 h=36 step=13 beta=0 v=8/16 boxes=116226 certificates=725 0:361/1333 1:171/27300 2:28/10945 3:165/213
+n=13 h=36 step=13 beta=0 v=9/16 boxes=160893 certificates=955 0:471/1868 1:254/35530 2:22/19531 3:208/356
+n=13 h=36 step=13 beta=0 v=10/16 boxes=174594 certificates=906 0:423/2336 1:240/49057 2:4/34956 3:239/551
+n=13 h=36 step=13 beta=0 v=11/16 boxes=137999 certificates=957 0:425/2060 1:281/40772 2:13/30579 3:238/600
+n=13 h=36 step=13 beta=0 v=12/16 boxes=87590 certificates=670 0:319/1002 1:240/16126 2:7/9730 3:104/298
+n=13 h=36 step=13 beta=0 v=13/16 boxes=72596 certificates=608 0:285/773 1:228/11342 2:10/6806 3:85/136
+n=13 h=36 step=13 beta=0 v=14/16 boxes=46506 certificates=364 0:155/409 1:196/5980 2:1/2506 3:12/17
+n=13 h=36 step=13 beta=0 v=15/16 boxes=41138 certificates=338 0:162/305 1:171/3053 2:3/614 3:2/5
+n=13 h=36 step=17 beta=0 v=0/16 boxes=139377 certificates=595 0:274/719 1:221/38765 2:74/5375 3:26/66
+n=13 h=36 step=17 beta=0 v=1/16 boxes=83485 certificates=609 0:280/698 1:238/11481 2:69/4094 3:22/24
+n=13 h=36 step=17 beta=0 v=2/16 boxes=65053 certificates=491 0:217/550 1:195/8402 2:65/3251 3:14/17
+n=13 h=36 step=17 beta=0 v=3/16 boxes=78838 certificates=483 0:242/515 1:169/6956 2:51/2200 3:21/23
+n=13 h=36 step=17 beta=0 v=4/16 boxes=76741 certificates=525 0:258/614 1:167/8064 2:51/3556 3:49/54
+n=13 h=36 step=17 beta=0 v=5/16 boxes=59173 certificates=485 0:259/565 1:151/7922 2:50/3258 3:25/25
+n=13 h=36 step=17 beta=0 v=6/16 boxes=72305 certificates=518 0:253/732 1:131/12052 2:49/7669 3:85/150
+n=13 h=36 step=17 beta=0 v=7/16 boxes=70175 certificates=501 0:226/671 1:153/11022 2:56/6369 3:66/118
+n=13 h=36 step=17 beta=0 v=8/16 boxes=78241 certificates=555 0:276/674 1:133/10066 2:54/4543 3:92/201
+n=13 h=36 step=17 beta=0 v=9/16 boxes=72991 certificates=507 0:228/749 1:135/14052 2:54/8129 3:90/295
+n=13 h=36 step=17 beta=0 v=10/16 boxes=116619 certificates=435 0:176/1960 1:138/49491 2:52/13005 3:69/117
+n=13 h=36 step=17 beta=0 v=11/16 boxes=79476 certificates=497 0:216/755 1:161/14996 2:42/9465 3:78/153
+n=13 h=36 step=17 beta=0 v=12/16 boxes=59470 certificates=391 0:152/597 1:161/12649 2:35/4560 3:43/75
+n=13 h=36 step=17 beta=0 v=13/16 boxes=28623 certificates=250 0:117/234 1:109/3599 2:15/1033 3:9/10
+n=13 h=36 step=17 beta=0 v=14/16 boxes=34040 certificates=265 0:137/278 1:118/4319 2:3/1549 3:7/10
+n=13 h=36 step=17 beta=0 v=15/16 boxes=28221 certificates=178 0:73/134 1:105/2236 2:0/49
+n=13 h=36 step=1 beta=1 v=0/16 boxes=6655 certificates=69 0:33/36 1:36/1234
+n=13 h=36 step=1 beta=1 v=1/16 boxes=9922 certificates=77 0:43/51 1:34/1067
+n=13 h=36 step=1 beta=1 v=2/16 boxes=6037 certificates=53 0:21/26 1:32/831
+n=13 h=36 step=1 beta=1 v=3/16 boxes=5040 certificates=74 0:31/44 1:43/1156
+n=13 h=36 step=1 beta=1 v=4/16 boxes=9504 certificates=116 0:63/94 1:45/1493 2:1/145 3:7/7
+n=13 h=36 step=1 beta=1 v=5/16 boxes=8755 certificates=103 0:62/83 1:39/1073 2:0/14 3:2/2
+n=13 h=36 step=1 beta=1 v=6/16 boxes=10120 certificates=109 0:61/97 1:48/1088 2:0/63
+n=13 h=36 step=1 beta=1 v=7/16 boxes=7528 certificates=74 0:35/62 1:37/1138 2:1/76 3:1/1
+n=13 h=36 step=1 beta=1 v=8/16 boxes=5705 certificates=48 0:23/35 1:25/834
+n=13 h=36 step=1 beta=1 v=9/16 boxes=6846 certificates=66 0:35/48 1:31/776 2:0/7
+n=13 h=36 step=1 beta=1 v=10/16 boxes=9771 certificates=80 0:40/68 1:40/1089
+n=13 h=36 step=1 beta=1 v=11/16 boxes=10676 certificates=101 0:57/88 1:44/1276
+n=13 h=36 step=1 beta=1 v=12/16 boxes=9161 certificates=74 0:36/53 1:38/1438
+n=13 h=36 step=1 beta=1 v=13/16 boxes=9350 certificates=72 0:39/64 1:33/1765 2:0/7
+n=13 h=36 step=1 beta=1 v=14/16 boxes=20192 certificates=68 0:32/62 1:36/2206
+n=13 h=36 step=1 beta=1 v=15/16 boxes=22246 certificates=57 0:23/41 1:34/2066
+n=13 h=36 step=5 beta=1 v=0/16 boxes=35716 certificates=263 0:118/252 1:128/3432 2:1/1149 3:16/39
+n=13 h=36 step=5 beta=1 v=1/16 boxes=45533 certificates=228 0:108/176 1:120/2164 2:0/14
+n=13 h=36 step=5 beta=1 v=2/16 boxes=38434 certificates=220 0:86/214 1:131/3900 2:2/961 3:1/1
+n=13 h=36 step=5 beta=1 v=3/16 boxes=41702 certificates=262 0:102/243 1:154/4015 2:3/875 3:3/3
+n=13 h=36 step=5 beta=1 v=4/16 boxes=45558 certificates=338 0:145/361 1:168/5826 2:5/2044 3:20/37
+n=13 h=36 step=5 beta=1 v=5/16 boxes=79136 certificates=367 0:165/562 1:169/11070 2:7/2968 3:26/35
+n=13 h=36 step=5 beta=1 v=6/16 boxes=85716 certificates=291 0:137/382 1:120/7707 2:6/3955 3:28/129
+n=13 h=36 step=5 beta=1 v=7/16 boxes=49602 certificates=312 0:161/411 1:128/7385 2:8/3517 3:15/49
+n=13 h=36 step=5 beta=1 v=8/16 boxes=57560 certificates=241 0:121/227 1:112/4269 2:6/614 3:2/5
+n=13 h=36 step=5 beta=1 v=9/16 boxes=37561 certificates=255 0:129/211 1:125/3189 2:1/205
+n=13 h=36 step=5 beta=1 v=10/16 boxes=48135 certificates=262 0:124/244 1:136/15936 2:2/247
+n=13 h=36 step=5 beta=1 v=11/16 boxes=44483 certificates=233 0:111/185 1:118/3639 2:4/41
+n=13 h=36 step=5 beta=1 v=12/16 boxes=49834 certificates=282 0:128/305 1:146/5996 2:8/652
+n=13 h=36 step=5 beta=1 v=13/16 boxes=97944 certificates=312 0:157/300 1:138/5657 2:17/457
+n=13 h=36 step=5 beta=1 v=14/16 boxes=68583 certificates=309 0:141/327 1:148/6173 2:20/659
+n=13 h=36 step=5 beta=1 v=15/16 boxes=54906 certificates=284 0:133/273 1:145/6022 2:6/241
+n=13 h=36 step=7 beta=1 v=0/16 boxes=18905947 certificates=258 0:114/247 1:129/3803 2:9/1015 3:6/6
+n=13 h=36 step=7 beta=1 v=1/16 boxes=31328 certificates=272 0:114/256 1:148/4034 2:6/889 3:4/4
+n=13 h=36 step=7 beta=1 v=2/16 boxes=39565 certificates=201 0:91/155 1:110/2459 2:0/56
+n=13 h=36 step=7 beta=1 v=3/16 boxes=34407 certificates=199 0:78/192 1:119/3871 2:2/428
+n=13 h=36 step=7 beta=1 v=4/16 boxes=27198 certificates=217 0:93/192 1:122/3089 2:1/429 3:1/1
+n=13 h=36 step=7 beta=1 v=5/16 boxes=44362 certificates=212 0:95/178 1:112/6698 2:5/343
+n=13 h=36 step=7 beta=1 v=6/16 boxes=38460 certificates=244 0:104/261 1:135/4924 2:5/1775
+n=13 h=36 step=7 beta=1 v=7/16 boxes=27386 certificates=231 0:119/202 1:111/2904 2:0/413 3:1/3
+n=13 h=36 step=7 beta=1 v=8/16 boxes=35621 certificates=304 0:149/268 1:151/3406 2:4/125
+n=13 h=36 step=7 beta=1 v=9/16 boxes=32170 certificates=234 0:117/227 1:114/3871 2:3/68
+n=13 h=36 step=7 beta=1 v=10/16 boxes=39962 certificates=341 0:170/327 1:160/4758 2:11/434
+n=13 h=36 step=7 beta=1 v=11/16 boxes=44078 certificates=358 0:176/350 1:155/5736 2:27/887
+n=13 h=36 step=7 beta=1 v=12/16 boxes=57749 certificates=426 0:223/442 1:169/6320 2:34/915
+n=13 h=36 step=7 beta=1 v=13/16 boxes=107292 certificates=329 0:163/331 1:140/48217 2:26/641
+n=13 h=36 step=7 beta=1 v=14/16 boxes=63201 certificates=294 0:137/294 1:137/4927 2:19/720 3:1/1
+n=13 h=36 step=7 beta=1 v=15/16 boxes=47701 certificates=209 0:86/176 1:110/3645 2:13/183
+n=13 h=36 step=11 beta=1 v=0/16 boxes=99759 certificates=721 0:330/1154 1:279/20636 2:14/14607 3:98/509
+n=13 h=36 step=11 beta=1 v=1/16 boxes=75194 certificates=564 0:258/857 1:180/15960 2:50/10908 3:76/135
+n=13 h=36 step=11 beta=1 v=2/16 boxes=110268 certificates=708 0:312/1369 1:206/28015 2:55/22380 3:135/212
+n=13 h=36 step=11 beta=1 v=3/16 boxes=130893 certificates=677 0:372/1401 1:170/30198 2:36/25466 3:99/158
+n=13 h=36 step=11 beta=1 v=4/16 boxes=135276 certificates=635 0:259/1343 1:160/27310 2:9/23122 3:203/1991 4:4/5
+n=13 h=36 step=11 beta=1 v=5/16 boxes=149473 certificates=718 0:297/1508 1:196/30271 2:5/20634 3:220/573
+n=13 h=36 step=11 beta=1 v=6/16 boxes=95126 certificates=632 0:259/1733 1:166/39373 2:6/29868 3:195/2421 4:6/6
+n=13 h=36 step=11 beta=1 v=7/16 boxes=127140 certificates=821 0:421/1728 1:189/35545 2:62/28184 3:149/324
+n=13 h=36 step=11 beta=1 v=8/16 boxes=134668 certificates=788 0:377/1181 1:174/46098 2:83/13401 3:154/364
+n=13 h=36 step=11 beta=1 v=9/16 boxes=99119 certificates=926 0:468/1393 1:190/23109 2:105/14249 3:163/320
+n=13 h=36 step=11 beta=1 v=10/16 boxes=139126 certificates=981 0:463/1619 1:228/29364 2:103/17751 3:187/370
+n=13 h=36 step=11 beta=1 v=11/16 boxes=113263 certificates=957 0:387/1485 1:204/25335 2:136/12874 3:230/445
+n=13 h=36 step=11 beta=1 v=12/16 boxes=118378 certificates=872 0:409/1639 1:224/31595 2:106/11060 3:133/211
+n=13 h=36 step=11 beta=1 v=13/16 boxes=69967 certificates=605 0:285/643 1:181/12867 2:76/2789 3:63/67
+n=13 h=36 step=11 beta=1 v=14/16 boxes=107555 certificates=575 0:261/764 1:193/12140 2:72/5301 3:49/56
+n=13 h=36 step=11 beta=1 v=15/16 boxes=58435 certificates=401 0:195/384 1:176/4504 2:29/918 3:1/1
+n=13 h=36 step=13 beta=1 v=0/16 boxes=55865 certificates=467 0:219/666 1:197/11895 2:17/7570 3:34/56
+n=13 h=36 step=13 beta=1 v=1/16 boxes=47290 certificates=382 0:168/578 1:142/10678 2:21/7043 3:51/56
+n=13 h=36 step=13 beta=1 v=2/16 boxes=54578 certificates=410 0:177/533 1:143/9408 2:32/4633 3:58/63
+n=13 h=36 step=13 beta=1 v=3/16 boxes=71352 certificates=435 0:193/913 1:130/19511 2:26/7200 3:86/90
+n=13 h=36 step=13 beta=1 v=4/16 boxes=61421 certificates=468 0:219/757 1:152/14639 2:18/8904 3:79/81
+n=13 h=36 step=13 beta=1 v=5/16 boxes=85232 certificates=483 0:230/975 1:149/20720 2:25/13787 3:79/92
+n=13 h=36 step=13 beta=1 v=6/16 boxes=104459 certificates=563 0:285/1820 1:155/42830 2:22/19833 3:101/155
+n=13 h=36 step=13 beta=1 v=7/16 boxes=124036 certificates=639 0:314/1274 1:201/27685 2:27/16939 3:97/173
+n=13 h=36 step=13 beta=1 v=8/16 boxes=75581 certificates=535 0:266/982 1:156/19071 2:26/12764 3:87/159
+n=13 h=36 step=13 beta=1 v=9/16 boxes=100732 certificates=697 0:377/1237 1:188/22495 2:6/14886 3:126/674
+n=13 h=36 step=13 beta=1 v=10/16 boxes=121826 certificates=694 0:340/1322 1:189/25022 2:9/18291 3:156/361
+n=13 h=36 step=13 beta=1 v=11/16 boxes=89233 certificates=578 0:252/1018 1:211/19623 2:19/13560 3:96/329
+n=13 h=36 step=13 beta=1 v=12/16 boxes=53054 certificates=487 0:238/741 1:182/13314 2:8/8549 3:59/150
+n=13 h=36 step=13 beta=1 v=13/16 boxes=58409 certificates=463 0:219/607 1:194/9193 2:6/4986 3:44/51
+n=13 h=36 step=13 beta=1 v=14/16 boxes=43719 certificates=311 0:147/325 1:147/4511 2:9/1443 3:8/10
+n=13 h=36 step=13 beta=1 v=15/16 boxes=28322 certificates=261 0:114/218 1:146/2409 2:1/136
+n=13 h=36 step=17 beta=1 v=0/16 boxes=72538 certificates=485 0:205/515 1:209/16379 2:56/2552 3:15/19
+n=13 h=36 step=17 beta=1 v=1/16 boxes=60726 certificates=483 0:218/856 1:203/17029 2:39/2176 3:23/23
+n=13 h=36 step=17 beta=1 v=2/16 boxes=80193 certificates=498 0:250/719 1:176/12479 2:54/2288 3:18/19
+n=13 h=36 step=17 beta=1 v=3/16 boxes=64931 certificates=443 0:197/450 1:168/6254 2:51/1265 3:27/30
+n=13 h=36 step=17 beta=1 v=4/16 boxes=98180 certificates=425 0:199/442 1:173/26665 2:38/1598 3:15/15
+n=13 h=36 step=17 beta=1 v=5/16 boxes=71103 certificates=441 0:226/462 1:140/6501 2:59/1777 3:16/16
+n=13 h=36 step=17 beta=1 v=6/16 boxes=60583 certificates=473 0:258/550 1:138/7204 2:50/2650 3:27/28
+n=13 h=36 step=17 beta=1 v=7/16 boxes=55013 certificates=369 0:194/470 1:125/7469 2:29/3631 3:21/29
+n=13 h=36 step=17 beta=1 v=8/16 boxes=62223 certificates=396 0:209/414 1:126/5526 2:33/1392 3:28/30
+n=13 h=36 step=17 beta=1 v=9/16 boxes=54711 certificates=390 0:195/454 1:149/7116 2:31/2297 3:15/20
+n=13 h=36 step=17 beta=1 v=10/16 boxes=58183 certificates=388 0:173/433 1:160/7223 2:37/2219 3:18/20
+n=13 h=36 step=17 beta=1 v=11/16 boxes=61600 certificates=390 0:155/620 1:149/12598 2:39/8011 3:47/64
+n=13 h=36 step=17 beta=1 v=12/16 boxes=51682 certificates=311 0:131/565 1:141/12143 2:20/2293 3:19/30
+n=13 h=36 step=17 beta=1 v=13/16 boxes=29591 certificates=234 0:112/198 1:111/3139 2:11/523
+n=13 h=36 step=17 beta=1 v=14/16 boxes=29086 certificates=238 0:119/237 1:110/3596 2:3/812 3:6/6
+n=13 h=36 step=17 beta=1 v=15/16 boxes=21214 certificates=171 0:77/127 1:93/2050 2:1/22

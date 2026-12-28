@@ -1,0 +1,285 @@
+\setpart{第三部分\psep 两个有限的周期}
+
+\chapter{排除 $m=28$}
+
+\begin{goalbox}
+证明最小公周期不可能等于 $28$。这是“核维数上下夹逼”的第一个完整例子：对同一个矩阵，下界是 $8$，上界是 $6$。
+\end{goalbox}
+
+\section{五个放置的规范形}
+\depth{\sketch}
+
+设 $m=28$。上一章排除 $3\mid m$ 时的分析在这里给出很具体的信息。经过重新排列五份的次序和换原型，五个放置的线性部分可以写成
+\[
+ 1,\qquad r,\qquad r^3,\qquad S,\qquad dS .
+\]
+其中 $r$ 是一个本原七次单位根，代表“乘以 $r$”这个旋转；$d$ 满足 $d^2=-1$，代表转四分之一周；$S$ 是一个反射。也就是说：
+
+\begin{itemize}
+\item 三份保向，它们之间相差七次单位根的旋转；
+\item 两份反向，它们的两条反射轴夹角是 $45^\circ$。
+\end{itemize}
+
+再分别调整原型和母图的坐标原点，可以让第一份的平移量为零，两个反向放置的平移量各自落在自己的反射轴上。
+
+\section{平移量不全为零}
+\depth{\full}
+
+如果五个平移量全是零，那么五个放置都保持原点不动，它们把同一个点送到了同一个点。第 5 章证明 $7\mid m$ 的过程中已经顺带排除了这种情况：五个放置不可能有公共的“输入点”和公共的“输出点”。所以五个平移量不全为零。
+
+这一步看起来不起眼，但不能省略。本章末尾会看到，平移量全为零时下面的上界并不成立。
+
+\section{把平移量投影到 $\F_7^2$}
+\depth{\sketch}
+
+令 $\Lambda$ 是由五个平移量以及它们在 $r,d,S$ 作用下的全部像生成的加法群。它是有限生成的，不含有限阶元素，并且不是零。
+
+可以找到一个非零的加法同态 $\pi:\Lambda\to\F_7$，使得 $\pi(rv)=\pi(v)$。它存在的理由是：在模 $7$ 的世界里 $(r-1)^7=r^7-1=0$，幂零的线性变换一定有非零的不动向量。还可以进一步要求 $\pi(Sv)=\pi(v)$。
+
+用 $\bigl(\pi(v),\,-\pi(dv)\bigr)\in\F_7^2$ 作为 $v$ 的坐标。在这组坐标下，三个变换的作用非常简单：
+\[
+ r:\ (a,b)\mapsto(a,b),\qquad d:\ (a,b)\mapsto(-b,a),\qquad S:\ (a,b)\mapsto(a,-b).
+\]
+五个平移量的坐标依次是
+\[
+ (0,0),\qquad(n_1,n_2),\qquad(n_3,n_4),\qquad(n_5,0),\qquad(n_6,n_6),
+\]
+其中 $n_1,\dots,n_6\in\F_7$。后两个的特殊形状来自“平移量落在反射轴上”。六个数不全为零，否则 $\pi$ 在 $\Lambda$ 的生成元上全为零。
+
+\section{特化到 $\F_{29}$，下界是 $8$}
+\depth{\full}
+
+在 $29$ 元域 $\F_{29}$ 里，$7$ 的乘法阶恰好是 $7$（可以直接验证 $7^7\equiv1\pmod{29}$）。定义特化
+\[
+ X^v\ \longmapsto\ 7^{\,x+2y}\in\F_{29},\qquad (x,y)\text{ 是 }v\text{ 的坐标}.
+\]
+指数只需要模 $7$ 有意义，所以这是良定义的；坐标对 $v$ 是加性的，所以它把 $X^vX^w=X^{v+w}$ 变成普通的乘法。
+
+特化之后，端点矩阵成为 $\F_{29}$ 上的一个 $56$ 阶方阵（$2m=56$），它完全由六个数 $n_1,\dots,n_6$ 决定。一共只有 $7^6=117\,649$ 种可能。
+
+由定理~\ref{thm:rank}，特化之前核的维数至少是 $4b=4\cdot\varphi(28)/6=8$。特化只会让核变大，所以
+
+\begin{plainbox}
+\key{下界。}特化后的 $56$ 阶矩阵，核的维数至少是 $8$。
+\end{plainbox}
+
+\section{四步传递，上界是 $6$}
+\depth{\machine}
+
+把 $56$ 个视角写成 $d^{\,j}r^{\,t}S^{\,\sigma}$，其中 $j$ 模 $4$，$t$ 模 $7$，$\sigma\in\{0,1\}$。
+
+先沿 $t$ 作 Fourier 分解（$\F_{29}$ 里有七次单位根）。这把 $56$ 阶的方程组拆成 $7$ 个互不相干的小方程组，每个频率一个。固定一个频率之后，未知量只剩 $8$ 个，记为 $x_j,y_j$（$j$ 模 $4$），两个字母对应两层。它们满足
+\[
+ A_jx_j+B_jy_j+C_jy_{j+1}=0,\qquad
+ B_{j+1}x_{j+1}+U_{j+1}y_{j+1}+C_jx_j=0 .
+\]
+系数 $A_j,U_j$ 是三个保向放置的权重之和，$B_j,C_j$ 是两个反向放置的权重，它们都不为零。
+
+这两个方程把第 $j$ 步的 $(x_j,y_j)$ 和第 $j+1$ 步的 $(x_{j+1},y_{j+1})$ 联系起来。解出后者：
+\[
+ C_jB_{j+1}\begin{pmatrix}x_{j+1}\\y_{j+1}\end{pmatrix}
+ =\underbrace{\begin{pmatrix}U_{j+1}A_j-C_j^2&U_{j+1}B_j\\-B_{j+1}A_j&-B_{j+1}B_j\end{pmatrix}}_{N_j}
+ \begin{pmatrix}x_j\\y_j\end{pmatrix}.
+\]
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.0]
+  \foreach \k/\a in {0/180,1/90,2/0,3/270}{\node[draw=teal,line width=.8pt,fill=pale,circle,inner sep=1.5pt,font=\sffamily\small] (v\k) at (\a:1.45) {$(x_\k,y_\k)$};}
+  \draw[->,ink,line width=.7pt] (v0) to[bend left=18] node[lab,above left=-1pt]{$N_0$} (v1);
+  \draw[->,ink,line width=.7pt] (v1) to[bend left=18] node[lab,above right=-1pt]{$N_1$} (v2);
+  \draw[->,ink,line width=.7pt] (v2) to[bend left=18] node[lab,below right=-1pt]{$N_2$} (v3);
+  \draw[->,ink,line width=.7pt] (v3) to[bend left=18] node[lab,below left=-1pt]{$N_3$} (v0);
+  \node[lab,text=rust] at (0,0) {$\Tr=2\,$?};
+\end{tikzpicture}
+\figcap{固定一个频率后，解由 $(x_0,y_0)$ 决定，走四步必须回到自己。}
+\end{fig}
+
+从 $(x_0,y_0)$ 出发走四步，回到 $(x_0,y_0)$。所以
+\[
+ \begin{pmatrix}x_0\\y_0\end{pmatrix}=M\begin{pmatrix}x_0\\y_0\end{pmatrix},
+ \qquad M=\frac{N_3N_2N_1N_0}{\prod_jC_jB_{j+1}} .
+\]
+可以验证四个缩放因子的乘积和四个行列式的乘积都等于 $1$，所以 $\det M=1$。一个行列式为 $1$ 的二阶矩阵以 $1$ 为特征值，当且仅当它的迹等于 $2$。因此：
+
+\begin{itemize}
+\item 如果 $\Tr M\ne2$，这个频率上只有零解。
+\item 如果 $\Tr M=2$，这个频率上的解由 $(x_0,y_0)$ 决定，解空间至多 $2$ 维。
+\end{itemize}
+
+Lean 内核对全部 $117\,649$ 组 $(n_1,\dots,n_6)$ 逐一计算了七个频率上的迹，结果是：
+
+\begin{plainbox}
+除了六个数全为零的那一组，每一组参数下，七个频率当中\key{至多有三个}满足 $\Tr M=2$。
+\end{plainbox}
+
+所以核的维数至多是 $2\times3=6$。这与下界 $8$ 矛盾。$m=28$ 被排除。
+
+\begin{aside}{两点说明}
+\key{上界只用了必要条件。}迹等于 $2$ 的频率也许只贡献一维，这里一律按两维计算。这样估计偏大，但已经够用。
+
+\key{非零性不可省。}工程里另有一个独立的 C++ 程序，直接对 $56$ 阶矩阵作消元。对全零的那组参数，核的维数是 $12$，大于 $8$，夹逼在那里失效。对其余 $117\,648$ 组，实际的核维数最大只有 $4$。这个程序只是交叉核对，主证明用的是内核验证过的上界 $6$。
+\end{aside}
+
+\begin{takeaway}
+$m\ne28$。结合上一章，$21\mid m$。
+\end{takeaway}
+
+\leanref{规范形与非零性在 \mono{SixCoordinates}；传递矩阵在 \mono{Transfer28}；$7^6$ 组输入的内核检查是 \mono{Checked28} 的 \mono{Q28.checked}；\mono{Interpret28}、\mono{Walk28}、\mono{Waves28} 把检查结果翻译成核维数的上界；结论是 \mono{Exclude28} 的 \mono{Layout.not_28}。外部交叉核对见 \mono{checkpoint/replay/rank28.cpp}。}
+
+
+\chapter{排除公周期 $42$；伙伴只能是反射}
+
+\begin{goalbox}
+证明两件事。第一，如果伙伴是旋转，$42$ 就一定是公周期。第二，$42$ 不可能是公周期。合起来：伙伴只能是反射，并且 $m\ge63$。
+\end{goalbox}
+
+提醒一下用语：“$42$ 是公周期”的意思是 $m\mid42$。已经知道 $21\mid m$，所以它包含 $m=21$ 和 $m=42$ 两种情形。
+
+\section{旋转伙伴迫使 $42$ 成为公周期}
+\depth{\sketch}\depth{\machine}
+
+\begin{prop}\label{prop:rot42}
+如果五等分中有一对旋转伙伴，那么 $m\mid42$。
+\end{prop}
+
+旋转伙伴的两份同向，线性系数只差一个七次单位根，所以取七次幂之后两个系数相等。命题只用到这一点。
+
+\subsection{想法}
+
+\begin{enumerate}
+\item 在每个奇异频率上，两组单位根的和的模相等。取七次幂之后，伙伴的两项重合。带有重合项的模长等式非常受限：用第~\ref{sec:seventh}~节的两条事实估计各个共轭的大小，可以推出同一组内各项之比要么全是 $42$ 次单位根，要么全是 $28$ 次单位根。于是奇异频率的“阶”只可能是 $3,4,6,21,28,42$。
+\item 哪些阶可以同时出现？把所有系数写成一个 $84$ 次单位根的幂，指数的可能组合一共有 $7\cdot84^2\cdot3=148\,176$ 种。Lean 内核逐一检查，结论是：阶 $4$ 不会出现；阶 $3$ 和阶 $6$ 至多出现一种；阶 $21$、$28$、$42$ 至多出现一种。
+\item 于是奇异频率至多有 $2+12=14$ 个，每个贡献一维。与下界 $2\varphi(m)/3$ 比较，得到 $\varphi(m)\le21$。在 $21$ 的倍数里，只有 $m=21$ 和 $m=42$ 满足。
+\end{enumerate}
+
+\section{幂级数：既保留平移信息，又不损失维数}
+\depth{\full}
+
+现在要排除 $m\mid42$。这一次只看角度矩阵 $T_0$ 是不够的：确实存在一些线性部分的组合，使得奇异频率足够多。必须把平移量也用上。可是端点矩阵 $T$ 的元素是形式单项式，没法直接计算。折中的办法是把 $T$ 展开成幂级数，一阶一阶地比较。
+
+取一个加性映射 $\lambda:\C\to\C$（实际使用的是 $\lambda(v)=v+\bar v$），再取一个形式变量 $\varepsilon$，作特化
+\[
+ X^v\ \longmapsto\ \exp\bigl(\lambda(v)\,\varepsilon\bigr)=1+\lambda(v)\,\varepsilon+\tfrac12\lambda(v)^2\varepsilon^2+\cdots .
+\]
+$\lambda$ 是加性的，所以 $X^vX^w=X^{v+w}$ 被保持。特化后的矩阵是
+\[
+ T(\varepsilon)=T_0+\varepsilon\,T_1+\varepsilon^2T_2+\cdots,
+\]
+零阶项正是角度矩阵，高阶项里带着平移量。方程 $T(\varepsilon)F(\varepsilon)=0$ 的解也写成幂级数 $F(\varepsilon)=F_0+\varepsilon F_1+\varepsilon^2F_2+\cdots$，逐阶比较系数：
+\begin{align*}
+ \text{零阶：}\quad& T_0F_0=0,\\
+ \text{一阶：}\quad& T_0F_1+T_1F_0=0,\\
+ \text{二阶：}\quad& T_0F_2+T_1F_1+T_2F_0=0,\quad\cdots
+\end{align*}
+
+\begin{prop}\label{prop:series}
+全体幂级数解的零阶项 $F_0$ 构成一个向量空间 $U$。对任何五等分都有 $\dim U\ge4b=2\varphi(m)/3$。特别地，当 $42$ 是公周期时 $\dim U\ge8$。
+\end{prop}
+\proofhead 特化不升高秩，所以在幂级数的分式域上，$T(\varepsilon)$ 的核至少是 $4b$ 维（定理~\ref{thm:rank}）。当 $m=21$ 或 $42$ 时 $4b=8$。
+
+设 $\dim U=d$。可以选出 $d$ 个坐标，使得 $U$ 里的向量由这 $d$ 个坐标完全确定。现在取分式域上的任意一个解，假设它在这 $d$ 个坐标上都是零。乘一个 $\varepsilon$ 的幂消去分母，得到一个幂级数解，这 $d$ 个坐标仍然是零。它的零阶项属于 $U$，又在这 $d$ 个坐标上为零，所以零阶项是零。于是整个解可以除以 $\varepsilon$，结果仍是幂级数解，这 $d$ 个坐标仍为零。重复这个过程，每一阶系数都是零。
+
+这说明分式域上的解也由这 $d$ 个坐标确定，所以核的维数不超过 $d$。因此 $d\ge4b$。\qed
+
+论证只把 $\varepsilon$ 当作形式变量，不涉及级数是否收敛。
+
+这个命题的意义在于：$U$ 里的向量不仅要满足 $T_0F_0=0$，还必须能够延拓成一阶、二阶乃至任意阶的解。这些延拓条件里有平移量。所以“$\dim U\ge4b$”是一个\emph{关于平移量}的条件。
+
+\section{每多一阶，频率移动一格}\label{sec:shift}
+\depth{\full}
+
+把逐阶方程放到第~\ref{sec:freq}~节的频率坐标里看。视角 $y$ 的旋转部分记为 $\lambda_y$，它是一个单位根。在这个视角下，平移量 $t_i$ 变成 $\lambda_yt_i$，所以
+\[
+ \lambda\bigl(y(t_i)\bigr)=\lambda_y\,t_i+\cj{\lambda_y}\,\cj{t_i}.
+\]
+它对 $\lambda_y$ 的依赖是 $\lambda_y^{+1}$ 和 $\lambda_y^{-1}$ 两项。而在频率坐标里，乘以 $\lambda_y^{\pm1}$ 就是把频率移动 $\pm1$。所以：
+
+\begin{plainbox}
+$T_1$ 把频率 $j$ 的分量送到频率 $j\pm1$；$T_2$ 送到 $j$ 和 $j\pm2$；依此类推。\key{展开的阶数每升高一阶，牵涉到的频率就向两边多走一格。}
+\end{plainbox}
+
+把 $F_0,F_1,F_2$ 在频率 $j$ 上的分量记为 $u_j,w_j,y_j$，它们都是二维向量。逐阶方程成为
+\begin{align*}
+ &M_ju_j=0,\\
+ &M_jw_j+C_{j-1}u_{j-1}+D_{j+1}u_{j+1}=0,\\
+ &M_jy_j+C_{j-1}w_{j-1}+D_{j+1}w_{j+1}+(\text{$u_{j-2},u_j,u_{j+2}$ 的二次项})=0 .
+\end{align*}
+其中 $M_j$ 是第~\ref{sec:freq}~节的 $2\times2$ 块，$C_j$ 和 $D_j$ 是含 $t_i$ 和 $\cj{t_i}$ 的 $2\times2$ 矩阵。
+
+这组方程应该这样读：
+
+\begin{itemize}
+\item 零阶方程说，$u_j$ 只能在奇异频率上不等于零。
+\item 看一阶方程在频率 $j$ 处的情形。如果 $M_j$ 可逆，$w_j$ 可以直接解出来，没有约束。如果 $M_j$ 奇异，那么从左右邻居传过来的 $C_{j-1}u_{j-1}+D_{j+1}u_{j+1}$ 必须落在 $M_j$ 的像里，这是对平移量的一个方程。
+\item 二阶方程同理，牵涉到相隔两格的频率。
+\end{itemize}
+
+所以\key{相邻或相近的奇异频率会通过平移量相互制约}。这个机制在第 8、9、11 章还会反复出现。
+
+\section{角型目录}
+\depth{\machine}
+
+当 $42$ 是公周期时，归一化之后的五个线性系数都是 $42$ 次单位根，组合方式只有有限多种。把重新排列、换原型、换本原根造成的重复合并之后，得到一张有限的目录。目录里的每一项叫做一个\term{角型}，各有编号。目录没有遗漏，这一点由 Lean 内核检查。
+
+每个角型都要单独排除。排除的方式有三类。
+
+\begin{itemize}
+\item \key{纯代数。}用上一节的逐阶方程证明 $\dim U<8$。具体做法是指定少于 $8$ 个“观测坐标”，证明只要这些坐标为零，$U$ 里的向量就是零。
+\item \key{代数加几何。}逐阶方程把三个平移量限制在几条实直线上，每条直线上只剩一个实的尺度参数。再对直线上的每一个尺度作几何检查，证明母图某个顶点附近的覆盖不能成立。尺度的全部取值用有限个区间盖住。
+\item \key{三份共心旋转的角型。}这几个角型里有三份绕同一点相差 $120^\circ$，用第 10 章处理 $h=3$ 的同一套办法排除。
+\end{itemize}
+
+\section{最后两个角型}
+\depth{\machine}
+
+最难的是第 $19$ 号和第 $22$ 号角型。它们的奇异频率（模 $42$）分成下面几组。表中只列出互为相反数的两组中的一组。
+
+\begin{center}
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+\key{角型} & \key{中心对} & \key{左对} & \key{右对} & \key{三频组}\\
+\midrule
+19 & $41,\ 1$ & $5,\ 7$ & $17,\ 19$ & $11,\ 13,\ 14$\\
+22 & $20,\ 22$ & $2,\ 4$ & $14,\ 16$ & $32,\ 34,\ 35$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+每一组都是彼此相隔一两格的奇异频率，按上一节的机制互相制约。对 $U$ 的维数作预算：在一般情况下，中心对至多贡献 $1$ 维，左右两对之一连同它的镜像至多贡献 $2$ 维，另一对贡献 $0$ 维，三频组连同镜像至多贡献 $4$ 维。总数是
+\[
+ 1+2+0+4=7<8 .
+\]
+所以“一般情况”不可能发生，至少有一组出现了额外的退化，比如某个矩阵恰好是零，或者某个行列式恰好是零。把所有可能的退化方式列举出来，每个角型有 $11$ 个代数分支。
+
+每个分支是关于三个平移量的一组多项式方程。精确的消元把平移量限制在至多三条实直线上。最后的几何检查一共涉及 $36$ 组方向与本原根的组合、$82$ 个尺度区间。两个角型都被排除。
+
+\begin{aside}{关于有限域计算}
+消元过程中用到了模 $43$ 的计算，但只用在一个方向上：有限域上算出的秩是特征零的秩的下界。凡是需要在复数域成立的等式，都另用精确的分圆数运算验证。
+\end{aside}
+
+\section{结论：规范化的反射布局}
+\depth{\full}
+
+由命题~\ref{prop:rot42} 和本章后几节，旋转伙伴不存在。由命题~\ref{prop:partner}，伙伴一定存在，所以它是反射 $z\mapsto\zeta^k\bar z$。
+
+还可以把这个反射摆正。取 $\rho=\zeta^{3k}$，把整幅图乘以 $\rho$。$\rho$ 是母图的旋转对称，母图不变；而反射变成
+\[
+ z\ \longmapsto\ \rho\cdot\zeta^k\cdot\cj{\rho^{-1}z}=\rho^2\zeta^k\,\bar z=\zeta^{7k}\bar z=\bar z .
+\]
+于是反射轴成了实轴。
+
+\begin{prop}[规范化的反射布局]\label{prop:mirror}
+任何五等分经过换原型和上述旋转之后，都可以写成：
+\[
+ f_0(z)=z,\qquad f_1(z)=\bar z,
+\]
+即有两份是 $Q$ 和 $SQ=\cj Q$。此外没有任何一对旋转伙伴，$21\mid m$，并且 $m\ge63$。
+\end{prop}
+
+最后一条是因为 $m$ 是 $21$ 的倍数而不整除 $42$，所以 $m\in\{63,84,105,126,\dots\}$。
+
+\begin{takeaway}
+伙伴只能是反射。五份中的两份是 $Q$ 和它关于实轴的镜像。最小公周期 $m$ 是 $21$ 的倍数，至少是 $63$，没有上界。接下来的三章要处理的正是“$m$ 可以任意大”这个困难。
+\end{takeaway}
+
+\leanref{旋转伙伴的归约是 \mono{RotationOrder} 的 \mono{Layout.HasRotation.period42}，有限表在 \mono{RotBound.checked}。幂级数的维数命题在 \mono{SeriesRank}、\mono{LiftKernel}，逐阶方程在 \mono{JetMode}。角型目录在 \mono{Catalog42}、\mono{Checked42}。最后两型在 \mono{WingAlg19}、\mono{WingAlg22}、\mono{VerifiedWings}。结论是 \mono{Exclude42} 的 \mono{Layout.not_period42} 和 \mono{Five.reflected_large}。}

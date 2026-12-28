@@ -1,0 +1,5 @@
+Linux .lake/packages digest list SHA-256 f3145a2ae2704bd3280b6c37599fd041230dd6245fd55bb03e26d9a944812d6e
+listed 14132 local byte matches 14132 bytes 2744914008
+counts [('LeanSearchClient', 16), ('Qq', 56), ('aesop', 528), ('batteries', 308), ('importGraph', 168), ('mathlib', 12952), ('plausible', 52), ('proofwidgets', 52)]
+mismatches 0 []
+All listed Lean dependencies (.ir and .olean variants) match the local package cache.

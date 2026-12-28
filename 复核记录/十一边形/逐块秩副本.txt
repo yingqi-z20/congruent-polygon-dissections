@@ -1,0 +1,20 @@
+prime 2113 primitive root of order 66 76
+rotation 0 regular 55 systems 20 by (k, rank) {(0, 55): 20}
+rotation 1 regular 55 systems 20 by (k, rank) {(0, 55): 20}
+rotation 2 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+rotation 3 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+rotation 4 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+rotation 5 regular 55 systems 20 by (k, rank) {(0, 55): 20}
+rotation 6 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+rotation 7 regular 55 systems 20 by (k, rank) {(0, 55): 20}
+mirror 0 regular 55 systems 35 by (k, rank) {(0, 56): 5, (1, 55): 10, (1, 56): 10, (2, 55): 10}
+mirror 1 regular 55 systems 35 by (k, rank) {(0, 56): 5, (1, 56): 10, (1, 55): 10, (2, 55): 10}
+mirror 2 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+mirror 3 regular 55 systems 20 by (k, rank) {(0, 55): 20}
+mirror 4 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+mirror 5 regular 55 systems 20 by (k, rank) {(0, 55): 20}
+mirror 6 spans [5, 4, 5, 4]
+mirror 6 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+mirror 7 spans [5, 4, 5, 4]
+mirror 7 regular 54 systems 20 by (k, rank) {(0, 54): 20}
+verified 350 cubic systems {54: 160, 55: 160, 56: 30}

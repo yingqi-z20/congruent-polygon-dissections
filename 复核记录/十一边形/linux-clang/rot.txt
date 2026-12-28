@@ -1,0 +1,1 @@
+covered 212 patterns 18576 intervals 235527686 nodes

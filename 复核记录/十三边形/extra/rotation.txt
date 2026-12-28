@@ -1,0 +1,2 @@
+cycles n=13 interior 20710 six 16 16
+rotation groups=24 intervals= 1458 observations= 565958 inside= 381941 outside= 179103 residual=0

@@ -1,0 +1,14 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+AuditStatement.lean 3529a676b5a442f4d6917eaf14f7df359023a4bd135fd09a7d3c0b22b9e28bae
+CompareStatement.lean a2187fa5f585d8c4a8851c439fce1f576bab0ee8716714bad3f0a1580f794aa2
++ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
++ lean -o AuditStatement.olean AuditStatement.lean
++ lean --run CompareStatement.lean
+Project declarations in type restricted to #[Hepta.Plane, Hepta.vertex, Hepta.vertex._proof_1, Hepta.polygon, Hepta.Polygonal, Hepta.Dissects, Hepta.Five]
+Type dependencies 18552, reference 18547, common 18545, union 18554
+Fresh replay of statement dependencies succeeded without the main theorem
+Definitionally equal to reference n=7 k=5 ? true
+The kernel accepted Eq.refl for equality of the two propositions
+Definitionally equal to reference n=8 k=5 ? false
+Definitionally equal to reference n=7 k=4 ? false

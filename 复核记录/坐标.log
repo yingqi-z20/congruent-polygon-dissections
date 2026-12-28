@@ -1,0 +1,9 @@
+(10, 14) 原型坐标 基线未定 concrete/10-14
+OK. 10 sides, 14 congruent copies, 795 simple polygons, 2629 vertices per copy.
+Twice the area of one copy divided by sin(pi/5) is (280, -140) in the basis (1,f).
+All directional endpoint counts cancelled.
+(12, 14) 原型坐标 基线未定 concrete/12-14
+OK. 12 sides, 14 congruent copies, 627 simple polygons, 2274 vertices per copy.
+Twice the area of one copy is 6048 + (-3024) sqrt(3).
+All directional endpoint counts cancelled.
+有限检查通过，表内 2 项，表外 0 项。用时 0.4 秒。

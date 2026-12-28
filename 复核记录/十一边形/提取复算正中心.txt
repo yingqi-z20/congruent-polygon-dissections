@@ -1,0 +1,29 @@
+completed 4 of 4
+14 m=1 d=4 blocks 1534 trials 2661 lc 6742 dfs 468194 open 0 depth 36 cpu 2.32
+23 m=2 d=3 blocks 545 trials 572 lc 1776 dfs 129472 open 0 depth 34 cpu 1.52
+24 m=2 d=4 blocks 491 trials 0 lc 0 dfs 0 open 0 depth 34 cpu 0.28
+31 m=3 d=1 blocks 90 trials 67 lc 48 dfs 3968 open 0 depth 21 cpu 0.14
+32 m=3 d=2 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.08
+33 m=3 d=3 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.06
+34 m=3 d=4 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.03
+22 m=2 d=2 blocks 1108 trials 4192 lc 21084 dfs 3072148 open 0 depth 34 cpu 21.97
+04 m=0 d=4 blocks 9809 trials 38938 lc 288209 dfs 32779408 open 588 depth 44 cpu 104.66
+13 m=1 d=3 blocks 5246 trials 91070 lc 1084884 dfs 163957464 open 960 depth 42 cpu 802.12
+completed 10 of 10
+tail 150 of 1548
+tail 300 of 1548
+tail 450 of 1548
+tail 588 of 1548
+tail 600 of 1548
+tail 750 of 1548
+tail 900 of 1548
+tail 1050 of 1548
+tail 1200 of 1548
+tail 1350 of 1548
+tail 1500 of 1548
+tail 1548 of 1548
+near 11 open 0
+04 rows 588 resume 53 scan_input 627 retry 0 domains 1339 tiny 0 shifts 221 near 234 trials 21281 nodes 411987 probes 7664808 over 9209 open 0
+13 rows 960 resume 0 scan_input 960 retry 12 domains 990 tiny 20 shifts 0 near 0 trials 17862 nodes 238501 probes 4198166 over 7714 open 0
+success all ten groups 939.3 s
+success positive 939.4 s

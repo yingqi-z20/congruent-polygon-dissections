@@ -1,0 +1,561 @@
+\setpart{第四部分\psep 反射伙伴与任意大的周期}
+
+\chapter{另外三份：相对阶 $h$ 与正三角形}
+
+\begin{goalbox}
+固定反射伙伴 $Q$ 和 $SQ$ 之后，研究其余三份。给它们定义一个相对阶 $h$，证明 $3\mid h$，并说明奇异频率的分布非常稀疏。从这一章开始，最小公周期 $m$ 没有上界，论证不能靠枚举 $m$。
+\end{goalbox}
+
+\section{把三份对齐}
+\depth{\full}
+
+由命题~\ref{prop:mirror}，五份中的两份是 $Q$ 和 $SQ$。把另外三份的放置记作 $\phi_1,\phi_2,\phi_3$，它们有的保向，有的反向。为了能放在一起比较，把反向的先翻回来：
+
+\begin{itemize}
+\item 如果 $\phi_i$ 保向，写 $\phi_i(z)=t_i+u_iz$，并令 $\epsilon_i=+1$。
+\item 如果 $\phi_i$ 反向，那么 $S\circ\phi_i$ 保向，写 $(S\circ\phi_i)(z)=t_i+u_iz$，并令 $\epsilon_i=-1$。
+\end{itemize}
+
+$z\mapsto t_i+u_iz$ 称为第 $i$ 份的\term{对齐形式}。对齐只是为了比较系数。讨论“哪个点属于哪一份”的时候，仍然要用原来的 $\phi_i$。
+
+三个 $u_i$ 都是 $m$ 次单位根。定义
+\[
+ h=\lcm\Bigl(\ord\frac{u_1}{u_2},\ \ord\frac{u_1}{u_3}\Bigr),\qquad q=\ord\bigl(u_1^{\,h}\bigr).
+\]
+$h$ 称为这三份的\term{相对阶}。它是使 $u_1^h=u_2^h=u_3^h$ 成立的最小正整数，只反映三份彼此之间的转角。$q$ 是这个公共值的阶，反映三份作为一个整体相对于 $Q$ 转了多少。可以证明
+\[
+ m=h\,q .
+\]
+
+\begin{aside}{一个例子}
+假如三份彼此相差 $120^\circ$，而它们整体相对于 $Q$ 转过 $2\pi/63$，那么 $h=3$，$q=21$，$m=63$。把 $2\pi/63$ 换成 $2\pi/630$，$h$ 仍然是 $3$，而 $m$ 变成 $630$。本章和后两章的论证只依赖 $h$，这正是它们能够处理任意大的 $m$ 的原因。
+\end{aside}
+
+\section{相消频率}
+\depth{\full}
+
+对每个频率 $j$，令
+\[
+ C_j=\epsilon_1u_1^{\,j}+\epsilon_2u_2^{\,j}+\epsilon_3u_3^{\,j}.
+\]
+它与第~\ref{sec:freq}~节的关系如下。保向的一组由 $Q$ 和 $\epsilon_i=+1$ 的那些份组成，反向的一组由 $SQ$ 和 $\epsilon_i=-1$ 的那些份组成，所以
+\[
+ A_j=1+\sum_{\epsilon_i=+1}u_i^{\,j},\qquad B_j=1+\sum_{\epsilon_i=-1}u_i^{\,j},\qquad C_j=A_j-B_j .
+\]
+频率 $j$ 奇异的条件是 $|A_j|=|B_j|$。如果 $C_j=0$，那么 $A_j=B_j$，当然奇异。这样的 $j$ 称为\term{相消频率}。它是奇异频率里最简单的一类：两边不只是模相等，而是本身相等。
+
+\begin{prop}\label{prop:cancel}
+相消频率一定存在：有某个 $j$ 使 $C_j=0$。
+\end{prop}
+
+\subsection{想法}
+\depth{\sketch}
+
+反设所有 $C_j$ 都不为零。
+
+\begin{enumerate}
+\item \key{提升例外很少。}取一个奇异频率，把各项换成七次幂（第~\ref{sec:seventh}~节）。如果换完之后不再奇异，就称它为一个\emph{例外}。可以证明例外只有两种，对应的频率的阶分别是 $28$ 和 $42$，而且两种不会同时出现。阶为 $28$ 或 $42$ 的频率各有 $\varphi(28)=\varphi(42)=12$ 个，所以例外至多 $12$ 个。
+\item \key{$7$ 的奇数倍。}如果 $j$ 是 $7$ 的奇数倍并且奇异，母图的一阶边界矩在这个频率给出一个右端非零的方程。奇异矩阵要能解这个方程，必须 $C_j=0$。
+\item \key{$7$ 的偶数倍。}如果 $j$ 是 $7$ 的偶数倍、奇异、并且 $C_j\ne0$，用二阶边界矩和第~\ref{sec:shift}~节的“相邻频率”机制可以推出 $j-1$ 和 $j+1$ 也都奇异。
+\item \key{拼起来。}取任意一个奇异频率 $j$。假如它不是例外，那么 $7j$ 也奇异。由第 2 步和反设，$7j$ 不能是奇数，所以是偶数；由第 3 步，$7j-1$ 和 $7j+1$ 都奇异，它们是奇数。奇数的奇异频率一定是例外（否则它的 $7$ 倍是 $7$ 的奇数倍且奇异，违反第 2 步）。所以 $7j\pm1$ 是同一种例外，阶同为 $n\in\{28,42\}$。这两个数相差 $2$ 又都是奇数，所以互素，由此推出 $m\mid n$。这与 $m\ge63$ 矛盾。
+\item 因此所有奇异频率都是例外，至多 $12$ 个，每个只贡献一维。但是 $m\ge63$ 且 $21\mid m$ 时 $\varphi(m)\ge24$，核维数下界是 $2\varphi(m)/3\ge16$。矛盾。
+\end{enumerate}
+
+\section{三个单位向量之和为零}
+\depth{\full}
+
+\begin{lem}\label{lem:triangle}
+设 $a,b,c$ 是三个模为 $1$ 的复数，$a+b+c=0$。那么 $b$ 和 $c$ 分别是 $a\omega$ 和 $a\omega^2$（次序不定），其中 $\omega=e^{2\pi i/3}$。特别地 $a^3=b^3=c^3$，而 $a^2,b^2,c^2$ 两两不同。
+\end{lem}
+\proofhead 由 $a+b=-c$ 得 $|a+b|=1$。展开 $|a+b|^2=2+2\re(a\bar b)=1$，所以 $\re(a\bar b)=-\tfrac12$，即 $b/a$ 是 $\omega$ 或 $\omega^2$。如果 $b=a\omega$，那么 $c=-a(1+\omega)=a\omega^2$；另一种情形同理。\qed
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.35]
+  \draw[edge,line width=.5pt] (0,0) circle (1);
+  \foreach \k/\c/\n in {0/teal/a,1/rust/b,2/ink/c}{\draw[->,\c,line width=1.1pt] (0,0) -- ({-30+120*\k}:1) node[lab,text=\c] at ({-30+120*\k}:1.2) {$\n$};}
+  \draw[edge,dashed,line width=.5pt] (-30:1)--(90:1)--(210:1)--cycle;
+  \draw[rust,line width=.6pt] (-30:.28) arc (-30:90:.28); \node[lab,text=rust] at (32:.52) {$120^\circ$};
+  \draw[->,grey,line width=.7pt] (1.7,0) -- (2.5,0);
+  \begin{scope}[xshift=3.4cm,yshift=-.55cm]
+    \coordinate (p0) at (0,0); \coordinate (p1) at ($(p0)+(-30:1.25)$); \coordinate (p2) at ($(p1)+(90:1.25)$);
+    \draw[->,teal,line width=1.1pt] (p0)--(p1) node[lab,text=teal,midway,below left=-1pt]{$a$};
+    \draw[->,rust,line width=1.1pt] (p1)--(p2) node[lab,text=rust,midway,right=1pt]{$b$};
+    \draw[->,ink,line width=1.1pt] (p2)--(p0) node[lab,midway,above left=-1pt]{$c$};
+    \node[lab,text=grey] at (.55,-1.05) {$a+b+c=0$};
+  \end{scope}
+\end{tikzpicture}
+\figcap{和为零的三个单位向量两两夹角 $120^\circ$，首尾相接构成正三角形。}
+\end{fig}
+
+把引理用在 $C_j=0$ 上，三个数是 $\epsilon_iu_i^{\,j}$。
+
+\begin{itemize}
+\item 立方相等。两边再平方消去符号，得 $u_1^{6j}=u_2^{6j}=u_3^{6j}$，所以 $h\mid 6j$。
+\item 平方两两不同，而 $(\epsilon_iu_i^{\,j})^2=u_i^{2j}$，所以 $u_i^{2j}$ 不全相等，$h\nmid 2j$。
+\end{itemize}
+
+如果 $3\nmid h$，从 $h\mid6j$ 就能推出 $h\mid2j$。所以：
+
+\begin{prop}\label{prop:three}
+$3\mid h$。记 $d=3$ 或 $6$，前者对应三份对齐之前定向相同，后者对应定向不全相同（称为\term{混合定向}）。相消频率恰好是满足
+\[
+ j\equiv\pm\frac hd\pmod h
+\]
+的那些 $j$。它们分成两个剩余类，每类在模 $m$ 意义下有 $q$ 个，一共 $2q$ 个。
+\end{prop}
+
+\section{奇异频率的全貌}
+\depth{\sketch}
+
+除了相消频率，还可能有不相消的奇异频率。进一步的分类表明它们很少：
+
+\begin{prop}\label{prop:thin}
+不相消的奇异频率至多构成一个“额外轨道”，它们的阶同为 $21$、$28$、$42$ 之一，个数不超过 $12$。每个奇异块都只贡献一维。因此
+\[
+ \dim\ker T_0\ \le\ 2q+12 .
+\]
+\end{prop}
+
+与下界 $2\varphi(m)/3$ 合起来看：核里“几乎全是”相消频率的贡献。下一章就从相消频率上榨取关于平移量的信息。
+
+\begin{takeaway}
+另外三份对齐为 $z\mapsto t_i+u_iz$。它们的相对阶 $h$ 是 $3$ 的倍数，并且 $m=hq$。在 $j\equiv\pm h/d\pmod h$ 的频率上，三个带符号的系数 $\epsilon_iu_i^{\,j}$ 构成正三角形。除此之外至多还有 $12$ 个奇异频率。接下来分三种情形：$h=3$，$h=6$，$h>6$。
+\end{takeaway}
+
+\leanref{对齐与 $m=hq$ 在 \mono{MirrorFrame}；相消频率的存在是 \mono{ForceTriangle} 的 \mono{force_triangle}；剩余类的刻画在 \mono{TriangleGrid}；\mono{NoFlat}、\mono{SimpleSpectrum} 排除零块；核维数上界在 \mono{ThinSpectrum}。}
+
+
+\chapter{$h>6$ 时三份共用一个实轴上的中心}
+
+\begin{goalbox}
+设 $h>6$。证明三份的对齐形式是绕同一个点的三个旋转，并且这个点可以取在实轴上。证明不枚举 $m$，靠的是一族 $6$ 阶矩阵。
+\end{goalbox}
+
+\section{相消频率彼此隔得很开}
+\depth{\full}
+
+设 $j$ 和 $j'$ 是两个不同的相消频率。由命题~\ref{prop:three}，$3(j-j')$ 是 $h$ 的倍数，所以 $|j-j'|\ge h/3$。当 $h>6$ 时 $h/3>2$，所以
+
+\begin{plainbox}
+$h>6$ 时，任何两个相消频率至少相隔 $3$ 格。一个相消频率 $j$ 的四个近邻 $j\pm1,j\pm2$ 都不是相消频率。
+\end{plainbox}
+
+回忆第~\ref{sec:shift}~节的幂级数解 $F_0+\varepsilon F_1+\varepsilon^2F_2+\cdots$ 和它在各频率上的分量 $u_j,w_j,y_j$。命题~\ref{prop:series} 的证明对任何 $m$ 都适用：全体零阶项构成的空间 $U$ 满足 $\dim U\ge 2\varphi(m)/3$。
+
+零阶分量 $u_j$ 只能在奇异频率上不为零。先用至多 $12$ 个坐标把“额外轨道”上的零阶分量管住（要求它们为零），剩下的零阶分量就只出现在相消频率上，而且每个相消频率的左右两格之内都没有别的零阶分量。
+
+\section{六个未知量和一族矩阵}
+\depth{\sketch}
+
+取定相消频率的一个剩余类，其中的频率写成 $j=j_0+nh$，$n=0,1,\dots,q-1$。因为 $u_1^h=u_2^h=u_3^h$，三个 $u_i^{\,nh}$ 是同一个数，把它的倒数记为 $z$。当 $n$ 变化时，$z$ 取 $q$ 个不同的值。
+
+在频率 $j$ 附近，保留六个未知量：$j$ 处的零阶分量 $u_j$（两个数），以及 $j-1$ 和 $j+1$ 处的一阶分量 $w_{j-1},w_{j+1}$（各两个数）。它们满足六个方程：
+
+\begin{itemize}
+\item 零阶方程在 $j$ 处的一行；
+\item 一阶方程在 $j-1$ 和 $j+1$ 处，各两行；
+\item 二阶方程在 $j$ 处的两行相减。这两行里最高阶未知量 $y_j$ 的系数相同，相减之后 $y_j$ 消失；$j\pm2$ 处的零阶分量本来就是零。
+\end{itemize}
+
+把六个未知量排成向量 $\mathbf v$，方程写成
+\[
+ N(z)\,\mathbf v=0,\qquad N(z)=N_0+zN_1 .
+\]
+关键在于：\key{$N_0$ 和 $N_1$ 只依赖剩余类 $j_0$，不依赖 $n$。}同一类里 $q$ 个频率的全部差别都集中在一个数 $z$ 上。$q$ 可以任意大，而矩阵始终是 $6$ 阶的。
+
+\section{矩阵族的奇异点至多六个}
+\depth{\full}
+
+\begin{lem}\label{lem:pencil}
+设 $N(z)=N_0+zN_1$ 是 $6$ 阶矩阵。如果有某个数 $a$ 使 $N(a)$ 可逆，那么使 $N(z)$ 不可逆的 $z$ 至多有 $6$ 个。
+\end{lem}
+\proofhead 设 $N(z)$ 不可逆，取非零向量 $\mathbf v$ 使 $N(z)\mathbf v=0$。因为 $N(z)=N(a)+(z-a)N_1$，有
+\[
+ N(a)\mathbf v=-(z-a)N_1\mathbf v,\qquad\text{即}\qquad N(a)^{-1}N_1\,\mathbf v=-\frac1{z-a}\,\mathbf v .
+\]
+这里 $z\ne a$，因为 $N(a)$ 可逆。于是 $-1/(z-a)$ 是 $6$ 阶矩阵 $N(a)^{-1}N_1$ 的特征值。不同的 $z$ 给出不同的特征值，而 $6$ 阶矩阵至多有 $6$ 个特征值。\qed
+
+\section{数维数：必有一类处处奇异}
+\depth{\full}
+
+如果 $N(z)$ 可逆，那么 $\mathbf v=0$，特别地这个频率上的零阶分量 $u_j=0$。所以由引理~\ref{lem:pencil}：
+
+\begin{itemize}
+\item 如果某个剩余类里有一个 $z$ 使 $N(z)$ 可逆，那么这一类里至多 $6$ 个频率带有非零的零阶分量，用 $6$ 个坐标就能管住它们。
+\end{itemize}
+
+假设两个剩余类都是这种情况。那么管住全部零阶分量所需的坐标数至多是
+\[
+ \underbrace{12}_{\text{额外轨道}}+\underbrace{6+6}_{\text{两个剩余类}}=24 .
+\]
+但是 $\dim U\ge2\varphi(m)/3$。只要 $\varphi(m)>36$ 就矛盾。
+
+满足 $21\mid m$、$m\ge63$ 而 $\varphi(m)\le36$ 的 $m$ 只有 $63$、$84$、$126$。当 $m=63$ 或 $126$ 时没有额外轨道，坐标数至多 $12$，而下界是 $24$，仍然矛盾。$m=84$ 且 $h>6$ 的情形用一份单独的有限代数证书直接排除。
+
+所以，除去已经排除的 $m=84$：
+
+\begin{plainbox}
+至少有一个剩余类，使得 $N(z)$ 对\key{所有}复数 $z$ 都不可逆。特别地 $N(0)$ 不可逆。
+\end{plainbox}
+
+注意这里的逻辑：真实的 $z$ 只取 $q$ 个单位根，$z=0$ 并不对应任何频率。但是“处处不可逆”是关于矩阵族 $N_0+zN_1$ 的代数事实，可以在任何 $z$ 处使用，$z=0$ 处的方程最简单。
+
+\section{在 $z=0$ 处读出共同的中心}
+\depth{\full}
+
+$N(0)$ 有非零的核向量。把它归一化之后，六个方程化为下面的形式。存在三个非零的数 $c_1,c_2,c_3$（就是这个剩余类上构成正三角形的三个带符号系数）和两个数 $x,y$，令
+\[
+ X_i=t_i+u_i\,y,\qquad Y_i=\cj{t_i}+\cj{u_i}\,x\qquad(i=1,2,3),
+\]
+则有四个等式
+\begin{equation}\label{eq:four}
+ \sum_ic_i=0,\qquad\sum_ic_iX_i=0,\qquad\sum_ic_iY_i=0,\qquad\sum_ic_iX_iY_i=0 .
+\end{equation}
+
+\begin{prop}[共心]\label{prop:hub}
+由 \eqref{eq:four} 可以推出：存在复数 $A$ 和 $C$，使得
+\[
+ t_i=C+u_iA\qquad(i=1,2,3).
+\]
+\end{prop}
+\proofhead 考虑 $\sum_ic_i(X_i-X_3)(Y_i-Y_2)$。把它展开，
+\[
+ \sum_ic_iX_iY_i-Y_2\sum_ic_iX_i-X_3\sum_ic_iY_i+X_3Y_2\sum_ic_i=0 .
+\]
+另一方面，$i=2$ 的一项含因子 $Y_2-Y_2$，$i=3$ 的一项含因子 $X_3-X_3$，都是零。所以只剩 $i=1$ 的一项：
+\[
+ c_1(X_1-X_3)(Y_1-Y_2)=0 .
+\]
+因为 $c_1\ne0$，所以 $X_1=X_3$ 或者 $Y_1=Y_2$。
+
+如果 $X_1=X_3$，由 $\sum c_iX_i=0$ 和 $\sum c_i=0$ 得 $c_2(X_2-X_1)=0$，所以 $X_2=X_1$。三个 $X_i$ 相等，记公共值为 $C$，则 $t_i=C-u_iy$，取 $A=-y$。
+
+如果 $Y_1=Y_2$，同理三个 $Y_i$ 相等，记公共值为 $\cj C$，则 $t_i=C-u_i\bar x$，取 $A=-\bar x$。\qed
+
+结论的几何意义：对齐形式 $z\mapsto t_i+u_iz=C+u_i(z+A)$ 把点 $-A$ 送到点 $C$，三份都是如此。也就是说，三份的对齐形式是“先把 $-A$ 移到 $C$，再绕 $C$ 转各自的角度”。$-A$ 是原型坐标系里的点，$C$ 是母图坐标系里的点。并不要求 $-A$ 属于原型。
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.0]
+  \draw[grey,line width=.5pt] (-3.4,0)--(3.6,0) node[lab,right,text=grey]{实轴};
+  \coordinate (C) at (.4,0);
+  \foreach \ang/\c in {35/teal,150/rust,262/ink}{
+    \begin{scope}[rotate around={\ang:(C)}]
+      \draw[\c,line width=.9pt,fill=pale,fill opacity=.6] ($(C)+(.55,-.25)$) -- ($(C)+(2.1,-.45)$) -- ($(C)+(2.35,.5)$) -- ($(C)+(1.2,.8)$) -- cycle;
+      \draw[\c,dashed,line width=.5pt] (C) -- ($(C)+(.55,-.25)$);
+    \end{scope}}
+  \fill[rust] (C) circle (.06); \node[lab,text=rust,below=3pt] at (C) {$C$};
+\end{tikzpicture}
+\figcap{共心：三份的对齐形式是同一个图形绕 $C$ 转三个不同的角度。命题~\ref{prop:axis} 说 $C$ 可以取在实轴上。}
+\end{fig}
+
+\section{中心在实轴上}
+\depth{\sketch}
+
+\begin{prop}\label{prop:axis}
+在命题~\ref{prop:hub} 中可以取 $C$ 为实数。
+\end{prop}
+
+\subsection{想法}
+
+反设 $C$ 不是实数。对矩阵族 $N(z)$ 在 $z\to0$ 附近作更细的分析，可以推出 $A$ 必须满足一个特殊关系：三份同向时 $A$ 是实数，混合定向时 $A=-\cj C$。
+
+在这两种特殊情形里，可以\emph{明确写出} $2q$ 个端点矩阵 $T$ 的核向量，它们的分量是整系数的单项式组合。利用这些核向量，可以从 $T$ 里删去 $2q$ 列而不改变它的像。删列之后的矩阵仍然满足核维数下界所需的全部条件，于是
+\[
+ \underbrace{\tfrac23\varphi(m)}_{\ge16}+2q\ \le\ \dim\ker T_0\ \le\ 2q+12 ,
+\]
+即 $16\le12$，矛盾。
+
+\begin{aside}{为什么强调“整系数”}
+删列要求：用核向量把任何一个原像在待删坐标上的分量减成零，而不离开环 $\mathcal R$。这需要核向量在待删坐标上组成一个在 $\mathcal R$ 里可逆的方阵。仅仅知道这些列在分式域上线性相关是不够的。
+\end{aside}
+
+$C$ 是实数还有一个直接的好处：反向的那几份是对齐形式再作用 $S$，而 $S$ 不动实数 $C$，所以对齐之前的三份也共用输出中心 $C$。
+
+\begin{takeaway}
+设 $h>6$。除去另行排除的 $m=84$，三份的对齐形式都是 $z\mapsto C+u_i(z+A)$，其中 $C$ 是实数。这称为\term{中心模型}。下一章排除它。
+\end{takeaway}
+
+\leanref{矩阵族在 \mono{MomentPencil}，奇异点个数在 \mono{PencilDimension}，维数比较在 \mono{LargePencil}；$z=0$ 处的化简在 \mono{BeamOrigin}，三项恒等式在 \mono{ThreeWeights}，共心是 \mono{CenterWeights} 的 \mono{Mirror.Frame.common}。实轴条件和整数删列在 \mono{DeleteColumns}、\mono{OffsetKernel}（\mono{Mirror.Frame.on_mirror}）。$m=84$ 在 \mono{NoLarge84}。}
+
+
+\chapter{排除 $h=3$ 和 $h>6$}
+
+\begin{goalbox}
+证明相对阶 $h$ 既不能是 $3$，也不能大于 $6$。因为 $3\mid h$，剩下的只有 $h=6$。本章的排除都要回到几何：讨论母图里具体的点被哪一份占用。为此先要解决一个技术问题，即边界上的点算谁的。
+\end{goalbox}
+
+\section{边界上的点算谁的：趋近赋值}\label{sec:germ}
+\depth{\full}
+
+五份都是闭集。一条接缝上的点同时属于两份，三条接缝的交点同时属于三份。“点 $z$ 被哪一份占用”这个问题，在接缝上没有确定的答案。可是下面的论证恰恰要在顶点、边界这类地方讨论占用。
+
+解决办法是不问点 $p$ 本身，而问“无限靠近 $p$ 的一般位置的点”。
+
+\begin{defn}[趋近赋值]
+设 $p$ 是母图里的一个点，称为\emph{种子}。$p$ 处的一个\term{趋近赋值}是一个趋向 $p$ 的超滤子，它满足：从母图内部趋向 $p$；并且避开每一个面积为零的集合。
+\end{defn}
+
+不熟悉超滤子的读者可以这样理解：它像是一列趋向 $p$ 的点 $x_1,x_2,\dots$，但比点列更“果断”。对任何一个关于点的性质，这列点要么“最终都满足”，要么“最终都不满足”，不会摇摆不定。
+
+\begin{fig}
+\begin{tikzpicture}[scale=1.0]
+  \fill[pale] (0,0)--(4.4,0)--(4.4,2.6)--(1.6,2.6)--cycle;
+  \fill[cream] (0,0)--(1.6,2.6)--(-.9,2.6)--(-.9,0)--cycle;
+  \draw[ink,line width=.8pt] (0,0)--(1.6,2.6);
+  \fill[ink] (.8,1.3) circle (.055); \node[lab,left=3pt] at (.8,1.3) {$p$};
+  \foreach \x/\y in {3.3/1.05,2.6/1.5,2.1/1.2,1.75/1.42,1.45/1.27,1.25/1.36,1.1/1.29,.98/1.33}{\fill[teal] (\x,\y) circle (.035);}
+  \node[lab,text=teal] at (3.2,.55) {趋向 $p$，避开接缝};
+  \node[lab,text=grey] at (3.4,2.25) {第一份}; \node[lab,text=grey] at (-.2,2.25) {第二份};
+\end{tikzpicture}
+\figcap{种子 $p$ 在接缝上，本身属于两份。趋近赋值选定了一种靠近 $p$ 的方式，于是可以说“$p$ 的近旁属于第一份”。}
+\end{fig}
+
+固定一个趋近赋值之后，对任何等距变换 $g$，下面这类问题都有确定的答案：
+
+\begin{quote}
+“当 $x$ 沿着这个趋近赋值靠近 $p$ 时，$g(x)$ 是否最终落在母图里？是否最终落在第 $i$ 份里？”
+\end{quote}
+
+并且这些答案是相容的：
+
+\begin{itemize}
+\item \key{覆盖。}如果 $g(x)$ 最终落在母图里，那么恰好有一份，使 $g(x)$ 最终落在这一份的内部。“至少一份”是因为五份盖住母图而超滤子不会摇摆；“恰好一份”是因为接缝的面积为零，被避开了，而各份的内部互不相交。
+\item \key{一致。}答案只依赖等距变换 $g$ 本身。如果两条不同的推理路径最后合成的是同一个等距变换，得到的答案一定相同。
+\end{itemize}
+
+\begin{aside}{一个容易犯的错误}
+两个不同的等距变换 $g$ 和 $g'$ 即使满足 $g(p)=g'(p)$，对它们的回答也可以不同。比如 $g$ 是恒等变换，$g'$ 是关于过 $p$ 的某条直线的反射，那么 $g(x)$ 和 $g'(x)$ 从两侧靠近同一个点，可能落在接缝的两边。只有当 $g$ 和 $g'$ 作为变换相等时，才能把两个判断合并。
+\end{aside}
+
+以后说“点 $z$ 被某一份占用”，都是指在某个固定的趋近赋值下的判断。有了它，“占用”就成了一个取值 $0$ 或 $1$ 的函数，覆盖条件成了“五个占用值之和等于 $1$”这样的等式。
+
+\section{情形的划分}
+\depth{\full}
+
+\begin{fig}
+\begin{tikzpicture}[
+  nd/.style={draw=ink,line width=.6pt,rounded corners=2pt,fill=white,font=\sffamily\fontsize{8.8}{12}\selectfont,inner sep=4.5pt,align=left},
+  no/.style={draw=rust,line width=.6pt,rounded corners=2pt,fill=cream,text=rust,font=\sffamily\fontsize{8.8}{12}\selectfont,inner sep=4.5pt,align=left},
+  yes/.style={draw=teal,line width=.6pt,rounded corners=2pt,fill=pale,text=teal,font=\sffamily\fontsize{8.8}{12}\selectfont,inner sep=4.5pt,align=left}]
+  \node[nd,anchor=east] (r) at (0,0) {相对阶 $h$，$3\mid h$};
+  \node[no,anchor=west] (a) at (.9,1.55) {$h=3$：三份绕实轴一点互转 $120^\circ$\\角区间检验，排除};
+  \node[yes,anchor=west] (b) at (.9,0) {$h=6$：留给第 11 章};
+  \node[nd,anchor=west] (c) at (.9,-1.55) {$h>6$：中心模型（第 9 章）};
+  \node[no,anchor=west] (c1) at (6.6,-.85) {三角成等差：$h\in\{9,12,15,18\}$\\$264$ 个角区，$145\,302$ 片叶子，排除};
+  \node[no,anchor=west] (c2) at (6.6,-2.3) {混合定向且不成等差：中心为正\\三条直线，五张表 $827$ 片叶子，排除};
+  \draw[->,ink,line width=.6pt] (r.east) -- (b.west);
+  \draw[->,ink,line width=.6pt] (.45,0) |- (a.west);
+  \draw[->,ink,line width=.6pt] (.45,0) |- (c.west);
+  \draw[ink,line width=.6pt] (c.east) -- (6.15,-1.55);
+  \draw[->,ink,line width=.6pt] (6.15,-1.55) |- (c1.west);
+  \draw[->,ink,line width=.6pt] (6.15,-1.55) |- (c2.west);
+\end{tikzpicture}
+\figcap{本章的情形划分。三份同向时三个角必成等差，所以 $h>6$ 只有图中两个分支。}
+\end{fig}
+
+\section{$h=3$}
+\depth{\sketch}\depth{\machine}
+
+$h=3$ 时三份彼此相差 $120^\circ$，并且对齐之前定向相同。
+
+代数部分与上一章类似而更简单。在每个相消频率 $j$ 上，一阶方程给出一个二次方程，未知数是由 $j$ 决定的一个单位根，系数则由平移量决定而与 $j$ 无关。相消频率很多，同一个二次方程有三个以上不同的根，所以系数全是零。由此推出：三份绕实轴上同一个点 $C$ 互相旋转 $120^\circ$。
+
+剩下的自由度是一个连续的角度（三份整体相对于 $Q$ 转了多少）和少数几个实参数。用趋近赋值写出一条 $120^\circ$ 旋转轨道上的占用规则，再把角度范围切成小区间，在每个小区间上验证这些规则不能同时满足。这一部分由 Lean 定理 \code{Arc.proved3} 完成。
+
+\section{$h>6$，三个角成等差}
+\depth{\sketch}\depth{\machine}
+
+设 $h>6$，于是有中心模型。称三份的角\term{成等差}，如果三个对齐系数中有一个是另两个的“中项”，即 $u_a u_b=u_c^{\,2}$。
+
+\begin{itemize}
+\item 可以证明：三份同向时，三个角必定成等差。
+\item 成等差时，把趋近赋值沿着绕 $C$ 的旋转轨道逐点传递，可以得到一个完整的正 $h$ 边形轨道上的占用信息。再结合母图顶点附近的限制，解析地推出 $h$ 只能是 $9$、$12$、$15$、$18$。
+\item 这四个值逐个用计算排除。对每个 $h$ 和每个可能的角度代表，把连续参数分到 $22$ 个起始角区，每个角区上建一棵矛盾树。
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{@{}rlrr@{}}
+\toprule
+\key{$h$} & \key{角度代表} & \key{起始角区} & \key{叶子}\\
+\midrule
+9 & 1, 2, 4 & 66 & 34\,165\\
+12 & 1, 5 & 44 & 26\,245\\
+15 & 1, 2, 4, 7 & 88 & 46\,889\\
+18 & 1, 5, 7 & 66 & 38\,003\\
+\midrule
+合计 & & 264 & 145\,302\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{$h>6$，混合定向且不成等差}
+\depth{\sketch}\depth{\machine}
+
+这是 $h>6$ 剩下的唯一分支，分三步。
+
+\begin{enumerate}
+\item \key{中心是正的。}利用支撑线、弦长和轨道上的周期差分，排除 $C<0$。$C=0$ 更早就已排除。所以 $C>0$。
+\item \key{只剩三条直线。}用两个角参数 $x,y$ 描述三份的相对转角，以整周为单位。可以证明 $(x,y)$ 必须落在下面三条直线之一上：
+\[
+ x+y=\tfrac12,\qquad x=5y-4,\qquad y=\tfrac56 .
+\]
+\item \key{用顶点的归属收尾。}考察母图的顶点分别被谁占用。一个关键的观察是：如果某个方向被 $Q$“独占”，那么可行的方向被限制在两个开区间里；每个区间都短于 $2/7$ 周，而两个区间之间的空隙恰好是 $2/7$ 周。于是相差 $2/7$ 周的两个方向不可能同时被独占：放在同一个区间里距离不够，分放两个区间里距离又超过了。这样就能选出连续的两个或三个顶点，它们的占用方式被五张有限的表完全列举。五张表一共 $827$ 片矛盾叶，都由内核检查。
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\key{表} & H3 & F2 & F3 & S2 & S3 & 合计\\
+\midrule
+\key{叶子} & 139 & 13 & 84 & 46 & 545 & 827\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{takeaway}
+$h=3$ 和 $h>6$ 都不可能。所以 $h=6$。请注意这并不是 $m=6$：仍然有 $m=6q$，$21\mid m$，$m\ge63$，$q$ 可以任意大。
+\end{takeaway}
+
+\leanref{趋近赋值在 \mono{Germ}。$h=3$ 在 \mono{NoThree}（\mono{Frame.not_three}）。等差情形汇总在 \mono{ProgressAll}。混合定向依次经过 \mono{BowFinish}（中心为正）、\mono{TipCast}、\mono{TipSlots}（$2/7$ 间隔）、\mono{TipClose}。最终结论是 \mono{NoHub} 的 \mono{Mirror.Frame.only_six} 和 \mono{Five.only_hex}。}
+
+
+\chapter{$h=6$：唯一剩下的模型}
+
+\begin{goalbox}
+设 $h=6$。证明五份的位置关系只能是一种具体的形式，其中只有两个实数 $c,e$、一个复数 $p$ 和一个方向 $\tau$ 没有确定，并且 $e\ne0$。
+\end{goalbox}
+
+\section{重新选原型}
+\depth{\sketch}
+
+$h=6$ 时三份之间的相对转角都是六次单位根。令 $\eta$ 是一个本原六次单位根。利用相消频率的结构，可以重新排列三份并重新选一个原型 $W$，使五份写成
+\[
+ a+uW,\qquad \cj a+\cj u\,\cj W,\qquad A+\eta W,\qquad B+\eta^{-1}W,\qquad S^\beta(C+W).
+\]
+这里 $a+uW$ 表示集合 $\{a+uw:w\in W\}$，其余类推。各项的含义是：
+
+\begin{itemize}
+\item 前两份是原来的反射伙伴 $Q$ 和 $SQ$，$u$ 是一个模为 $1$ 的复数，$u\ne\pm1$。
+\item 第三、四份是“两端”，转角分别是 $\eta$ 和 $\eta^{-1}$，平移量是 $A$ 和 $B$。
+\item 第五份是“中间”，转角是 $1$，平移量是 $C$；$\beta\in\{0,1\}$ 表示它是否还要翻面。
+\end{itemize}
+
+原型的选法可以调整到使 $A$、$B$、$C$ 都是\key{实数}。这一点由边界矩方程推出。
+
+\section{两端的平移量相等}
+\depth{\sketch}
+
+\begin{prop}\label{prop:AB}
+$A=B$。
+\end{prop}
+
+\subsection{想法}
+
+反设 $A\ne B$。用非零的差 $A-B$ 把所有量归一化。
+
+相消频率按 $j$ 和 $j+2$ 配成对，其中 $j\equiv5\pmod6$。每一对有一个相位 $z=u^{\,j}$。由核维数下界和边界矩可知，至少有 $8$ 对“活跃”的频率，它们的相位两两不同。
+
+对每一对活跃的频率，用一阶方程消去一阶未知量，代入二阶方程，得到相位 $z$ 必须满足
+\[
+ E_1z+E_2z^2+E_3z^3+u^2E_2z^4+u^4E_1z^5=0 .
+\]
+三个系数 $E_1,E_2,E_3$ 是归一化参数的多项式，\key{与 $z$ 无关}。
+
+\begin{itemize}
+\item 左边是 $z$ 的次数不超过 $5$ 的多项式，却有至少 $8$ 个不同的根。所以它是零多项式：$E_1=E_2=E_3=0$。
+\item 另一方面，存在多项式 $G_1,G_2,G_3$，使得下面的恒等式成立：
+\[
+ G_1E_1+G_2E_2+G_3E_3=29\,617\,961\,472\cdot u^3(u-1)(u+1)^4 .
+\]
+\end{itemize}
+
+左边等于零，右边因为 $u\ne0,\pm1$ 而不等于零。矛盾。
+
+\begin{aside}{关于这个恒等式}
+$G_1,G_2,G_3$ 是用外部的线性代数程序找出来的。但证明并不需要相信那个程序：恒等式两边都是具体的多项式，把左边展开、逐项比较系数即可，这由 Lean 的 \mono{ring} 策略在内核中完成。这是全书的一个通例：\key{找证书可以用任何手段，验证书只用内核。}
+\end{aside}
+
+\section{实位移 $e$；$e=0$ 的排除}
+\depth{\machine}
+
+有了 $A=B$，令
+\[
+ c=A=B,\qquad e=C-A .
+\]
+$c$ 是两端共用的实数，$e$ 是中间一份相对于两端多出来的\term{实位移}。
+
+如果 $e=0$，三份的平移量完全相同，它们绕实轴上的点 $c$ 互相旋转。这种情形与 $h=3$ 的情形同法处理：把连续的角度切成小区间逐段检验。对应的 Lean 定理是 \code{Arc.proved6}，共 $35\,179$ 个末端盒。
+
+所以 $e\ne0$。注意 $e$ 可以任意接近 $0$，后面的论证不能假设 $|e|$ 有下界。
+
+\section{最终的模型}\label{sec:model}
+\depth{\full}
+
+把上面的写法换回以 $Q$ 为原型的写法，结果如下。
+
+\begin{thm}[六阶实位移模型]\label{thm:model}
+如果五等分存在，那么存在实数 $c$ 和 $e\ne0$、一个本原三次单位根 $\omega$、一个保向的等距变换 $g$ 以及 $\beta\in\{0,1\}$，使得五份恰好是
+\[
+ Q,\qquad SQ,\qquad R(gQ),\qquad R^2(gQ),\qquad S^\beta J(gQ),
+\]
+其中
+\[
+ S(z)=\bar z,\qquad R(z)=c+\omega(z-c),\qquad J(z)=2c+e-z .
+\]
+\end{thm}
+
+三个变换的几何意义：
+
+\begin{center}
+\begin{tabularx}{.9\linewidth}{@{}lX@{}}
+\toprule
+$S$ & 关于实轴的反射。\\
+$R$ & 绕实轴上的点 $c$ 旋转三分之一周。\\
+$J$ & 绕实轴上的点 $c+e/2$ 旋转半周（中心对称）。\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+$gQ$ 是原型的一个保向的像，称为\term{辅助像}。\key{它本身不是五份之一}，只是用来统一描述后三份：把 $gQ$ 绕 $c$ 转 $120^\circ$ 和 $240^\circ$ 得到两份，把 $gQ$ 绕 $c+e/2$ 转半周（可能再翻面）得到第三份。
+
+\begin{fig}
+\begin{tikzpicture}[scale=.85]
+  \draw[grey,line width=.5pt] (-4.3,0)--(5.6,0) node[lab,right,text=grey]{实轴};
+  \coordinate (c) at (0,0); \coordinate (m) at (.8,0); \coordinate (ce) at (1.6,0);
+  \newcommand{\blob}{(2.1,.55) -- (3.6,.4) -- (3.9,1.3) -- (2.7,1.65) -- cycle}
+  \draw[grey,dashed,line width=.8pt] \blob; \node[lab,text=grey,anchor=west] at (4.05,1.0) {$gQ$（辅助像）};
+  \begin{scope}[rotate around={120:(c)}]\draw[teal,line width=.9pt,fill=pale] \blob;\end{scope}
+  \begin{scope}[rotate around={240:(c)}]\draw[teal,line width=.9pt,fill=pale] \blob;\end{scope}
+  \begin{scope}[rotate around={180:(m)}]\draw[rust,line width=.9pt,fill=cream] \blob;\end{scope}
+  \node[lab,text=teal,anchor=east] at (-3.25,2.3) {$R(gQ)$}; \node[lab,text=teal,anchor=west] at (.3,-3.3) {$R^2(gQ)$}; \node[lab,text=rust,anchor=east] at (-2.5,-.95) {$J(gQ)$};
+  \fill[ink] (c) circle (.06) (ce) circle (.06); \fill[rust] (m) circle (.06);
+  \node[lab,anchor=south east] at (-.03,.03) {$c$}; \node[lab,anchor=north west] at (1.55,-.08) {$c{+}e$}; \node[lab,text=rust,anchor=north] at (.8,-.1) {$c{+}\frac e2$};
+  \draw[->,teal,line width=.5pt] (20:.95) arc (20:115:.95); \node[lab,text=teal] at (68:1.25) {$R$};
+\end{tikzpicture}
+\figcap{六阶实位移模型的示意（取 $\beta=0$，未画出 $Q$ 和 $SQ$）。如果 $e=0$，$J$ 的中心与 $R$ 的中心重合，三份恰好绕 $c$ 相差 $120^\circ$、$240^\circ$、$180^\circ$。$e\ne0$ 把第三份的旋转中心沿实轴挪开了 $e/2$。}
+\end{fig}
+
+把辅助放置写成
+\[
+ g(z)=c+p+\tau z,\qquad|\tau|=1,\quad p\in\C .
+\]
+到此为止，五等分只剩下这些未定的量：
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+实数 $c$，$e\ne0$ & 中心的位置和实位移\\
+复数 $p$ & 辅助像相对于中心的平移，相当于两个实数\\
+单位复数 $\tau$ & 辅助像的方向，连续取值\\
+$\beta\in\{0,1\}$，$\omega$ 的两种取法 & 有限多种离散的选择\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+四个实数和一个角度都是连续变化的。余下五章的任务是把它们全部排除。
+
+\begin{takeaway}
+任何五等分都必须具有定理~\ref{thm:model} 的形式：$Q$、$SQ$，以及辅助像 $gQ$ 绕 $c$ 转两次、绕 $c+e/2$ 转半周得到的三份。$c,e$ 是实数，$e\ne0$。
+\end{takeaway}
+
+\leanref{重排与新原型在 \mono{HexModel}；成对频率和八组活跃频率在 \mono{HexPair}、\mono{HexTwo}；根数论证在 \mono{HexRoots}；多项式恒等式在 \mono{HexGcd}；$A=B$ 是 \mono{HexAligned} 的 \mono{Mirror.Hex.equal}。$e=0$ 的排除在 \mono{NoAligned}（用到 \mono{All6} 的 \mono{Arc.proved6}）。模型的结构体是 \mono{OffModel} 的 \mono{Offset.Model}，由 \mono{HexOffset} 构造。}

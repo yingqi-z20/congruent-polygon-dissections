@@ -26,7 +26,11 @@ struct Cover{
           seeds.push_back({lround(p.real()),lround(p.imag())});
        }
        for(int j=0;j<12000;j++){
-          C p=polar(H*sqrt(double(rnd()%100000+1)/100000.),pi*double(rnd()%100000)/100000.);
+          // Keep the order of the two generator calls independent of
+          // argument evaluation order. Only the proposal uses these draws.
+          auto radius=rnd()%100000;
+          auto angle=rnd()%100000;
+          C p=polar(H*sqrt(double(radius+1)/100000.),pi*double(angle)/100000.);
           seeds.push_back({lround(p.real()),lround(p.imag())});
        }
     }
@@ -175,3 +179,4 @@ int main(int argc,char**argv){
   must(n>=5&&n<=50&&0<=k&&k<t&&t<=m&&m<=H/2);
   for(int i=k;i<t;i++) Cover(n).run(i,m);
 }
+

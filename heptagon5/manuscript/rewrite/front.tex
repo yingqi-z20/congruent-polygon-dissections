@@ -1,0 +1,99 @@
+% ---------- 封面 ----------
+\begin{titlepage}
+\pdfbookmark[0]{封面}{cover}
+\color{ink}\setlength{\parindent}{0pt}
+{\sffamily\bfseries\color{teal}平面几何\quad{\color{edge}/}\quad 全等分割\hfill\textnormal{\sffamily 重写版\enspace 2026 年 12 月 28 日}\par}
+\vspace{3pt}
+{\color{teal}\rule{\linewidth}{1.25pt}\par}
+\vspace{26pt}
+{\sffamily\fontsize{33}{42}\selectfont\bfseries 正七边形不能全等五分\par}
+\vspace{6pt}
+{\sffamily\fontsize{15.5}{23}\selectfont\color{grey}形式化证明导读：证了什么，分几步，每一步为什么成立\par}
+\vspace{18pt}
+\begin{center}
+\begin{tikzpicture}[scale=3.25]
+  \draw[edge,line width=.5pt] (0,0) circle (1);
+  \foreach \k in {0,...,41}{\draw[edge,line width=.45pt] ({\k*360/42}:1.045) -- ({\k*360/42}:1.085);}
+  \foreach \k in {0,...,6}{\draw[teal,line width=.9pt] ({\k*360/7}:1.03) -- ({\k*360/7}:1.11);}
+  \draw[hept] \heptpath{(0,0)}{1};
+  \foreach \k in {0,...,6}{\draw[thin edge] (0,0) -- ({\k*360/7}:1);}
+  \draw[rust,dashed,line width=.6pt] (-1.28,0) -- (1.34,0);
+  \foreach \k in {0,...,6}{\fill[teal] ({\k*360/7}:1) circle (.022);}
+  \fill[ink] (0,0) circle (.018);
+  \node[lab,below left=1pt] at (0,0) {$0$};
+  \node[lab,above right=0pt] at (1.0,0.01) {$1$};
+  \node[lab] at ({360/7}:1.22) {$\zeta$};
+  \node[lab] at ({2*360/7}:1.22) {$\zeta^2$};
+  \node[lab] at ({3*360/7}:1.22) {$\zeta^3$};
+  \node[lab] at ({4*360/7}:1.22) {$\zeta^4$};
+  \node[lab] at ({5*360/7}:1.22) {$\zeta^5$};
+  \node[lab] at ({6*360/7}:1.22) {$\zeta^6$};
+  \draw[rust,line width=.7pt] (.22,0) arc (0:{360/7}:.22);
+  \node[lab,text=rust] at (25:.36) {$2\pi/7$};
+  \node[lab,text=rust,anchor=west] at (1.36,0) {实轴};
+\end{tikzpicture}
+\end{center}
+{\centering\fontsize{9.8}{14.5}\selectfont\sffamily\color{grey}母图 $P$：以七次单位根 $1,\zeta,\dots,\zeta^6$ 为顶点的正七边形，$\zeta=e^{2\pi i/7}$。\par}
+\vfill
+\noindent{\color{edge}\rule{\linewidth}{.55pt}}\par\vspace{4pt}
+{\sffamily\bfseries\color{teal}主定理}\qquad{\fontsize{12.6}{18}\selectfont\goal}\par
+\vspace{4pt}
+\noindent 取任意一个由有限个凸多边形拼成的图形作原型，允许它断开、有孔、不凸。把它连同整个平面一起移动五次，每次可以平移、旋转、翻面。这五个像不可能恰好铺满正七边形而内部互不重叠。\par
+\vspace{10pt}
+{\sffamily\small\color{grey}证明由 Lean 4.37.1 内核检查；本册是它的数学讲解，是对 20 页图文版的重写。\par}
+\end{titlepage}
+
+% ---------- 阅读说明 ----------
+\chapter*{阅读说明}
+\addcontentsline{toc}{chapter}{阅读说明}
+\markboth{阅读说明}{}
+
+\section*{这本册子是什么}
+
+本册讲解一个定理的证明：\key{正七边形不能分成五个全等的部分。}这个证明已经写成 Lean~4 的形式化证明，定理名为 \code{Hepta.not_five}，由 Lean 内核逐步检查通过。形式化工程有四千五百多个源文件，不是给人从头读到尾的。本册要做的事情是：让读者不打开源码，也能明白证明分几步，每一步证了什么、为什么成立，哪些靠推理，哪些靠计算。
+
+证明的正本是 Lean 源码。本册与源码不一致时，以源码为准。
+
+\section*{与 20 页图文版的关系}
+
+原来的图文版规定每个主题恰好占一页。为了塞进一页，推理被压得很紧，不少术语没有定义就开始使用，同一个字母在不同页面表示不同的东西。本册讲的是同一个证明、同一批数据，但是重新写过：
+
+\begin{itemize}
+\item \key{先全貌，后细节。}第 2 章用一张流程图和一张表交代整个证明，后面每一章只负责流程图上的一格。
+\item \key{每章有头有尾。}开头的“本章目标”说明这一章要证什么，结尾的“本章结论”说明证到了哪里、下一章从什么出发。
+\item \key{术语先定义后使用。}书末附录 A 是术语表，可以随时回查。
+\item \key{符号全书统一。}第 2.4 节有符号表。原版中含义冲突的字母都已改名。
+\item \key{标明详略。}证明太长，本册不可能处处写全。每节标题下有一个标记，说明这一节写到什么程度。
+\end{itemize}
+
+\section*{三种详略标记}
+
+\begin{center}
+\begin{tabularx}{.96\linewidth}{@{}lX@{}}
+\toprule
+\full & 本册给出了完整的推理，读者可以逐行检查。\\
+\sketch & 本册只说明想法和关键等式。完整推理在 Lean 源码中，章末“Lean 对应”列出了文件名。\\
+\machine & 结论依赖一批有限的具体计算。这些计算由 Lean 内核逐项执行并检查。本册说明算的是什么，以及为什么算完就够了。\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section*{需要的预备知识}
+
+复数和单位根；线性代数里的秩、核、特征值；群和域的基本语言。个别地方引用了交换代数的一条定理（Krull 高度定理）和代数整数的一个性质，用到时会把结论写清楚，不要求读者事先熟悉。
+
+\section*{怎样读}
+
+\begin{center}
+\begin{tabularx}{.96\linewidth}{@{}lX@{}}
+\toprule
+\key{只想知道定理的确切范围} & 读第 1 章。\\
+\key{想用二十分钟了解证明} & 读第 1、2 章，再读各章的“本章目标”和“本章结论”。\\
+\key{想跟着走一遍} & 按顺序读第 3 至 16 章。带 \sketch 的小节可以先只看结论。\\
+\key{想判断证明是否可信} & 读第 17 至 19 章。\\
+\key{读到不认识的词} & 查附录 A。\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+{\hypersetup{linkcolor=ink}\tableofcontents}

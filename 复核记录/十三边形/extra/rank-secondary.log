@@ -1,0 +1,20 @@
+prime 39937 primitive root of order 78 3030
+rotation 0 regular 55 systems 35 by (k, rank) {(0, 55): 35}
+rotation 1 regular 55 systems 35 by (k, rank) {(0, 55): 35}
+rotation 2 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+rotation 3 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+rotation 4 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+rotation 5 regular 55 systems 35 by (k, rank) {(0, 55): 35}
+rotation 6 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+rotation 7 regular 55 systems 35 by (k, rank) {(0, 55): 35}
+mirror 0 regular 55 systems 70 by (k, rank) {(0, 56): 15, (1, 55): 20, (1, 56): 20, (2, 55): 15}
+mirror 1 regular 55 systems 70 by (k, rank) {(0, 56): 15, (1, 56): 20, (1, 55): 20, (2, 55): 15}
+mirror 2 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+mirror 3 regular 55 systems 35 by (k, rank) {(0, 55): 35}
+mirror 4 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+mirror 5 regular 55 systems 35 by (k, rank) {(0, 55): 35}
+mirror 6 spans [5, 4, 5, 4]
+mirror 6 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+mirror 7 spans [5, 4, 5, 4]
+mirror 7 regular 54 systems 35 by (k, rank) {(0, 54): 35}
+verified 630 cubic systems {54: 280, 55: 280, 56: 70}

@@ -1,0 +1,3 @@
+ap bands 768 leaves 48643091 plane tests 884529217
+offset bands 128 leaves 59462544 plane tests 2030238597
+tree hashes 176 AP mirror lines 268 offset mirror lines 1313 changed fields 1424

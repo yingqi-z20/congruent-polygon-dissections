@@ -1,0 +1,16 @@
+mixed/logic graphs=54 comparisons=294912 Y=147456 X=147456 feasible=46175 budget_exceeded=47428
+negative/local graphs=54 comparisons=270336 Y=135168 X=135168 feasible=46532 budget_exceeded=90420
+offset states=20 with_w=82 mask_comparisons=529984
+ap h=9 beta=0 rows=37 asym=6
+ap h=12 beta=0 rows=104 asym=6
+ap h=12 beta=1 rows=104 asym=6
+ap h=15 beta=0 rows=315 asym=6
+ap h=18 beta=0 rows=979 asym=6
+ap h=18 beta=1 rows=979 asym=6
+ap h=21 beta=0 rows=3069 asym=6
+ap h=24 beta=0 rows=9648 asym=6
+ap h=24 beta=1 rows=9648 asym=6
+ap h=27 beta=0 rows=30358 asym=6
+ap h=30 beta=0 rows=95551 asym=6
+ap h=30 beta=1 rows=95551 asym=6
+ap forms=12 comparisons=270343

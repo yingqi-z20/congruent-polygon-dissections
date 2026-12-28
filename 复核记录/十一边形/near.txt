@@ -1,0 +1,12 @@
+0 1 4 3 rules, 12 faces verified
+0 1 5 3 rules, 12 faces verified
+0 1 6 1 rules, 12 faces verified
+0 1 7 1 rules, 12 faces verified
+0 1 8 5 rules, 12 faces verified
+0 1 9 2 rules, 12 faces verified
+1 1 5 5 rules, 12 faces verified
+1 1 6 3 rules, 12 faces verified
+1 4 10 8 rules, 12 faces verified
+2 2 2 4 rules, 12 faces verified
+2 2 9 4 rules, 12 faces verified
+checked 11 neighborhoods faces=132 rules=39 splits=190 leaves=413

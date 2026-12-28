@@ -1,0 +1,19 @@
+radius 11 sign 0 G 0 visited 248 surviving 0
+center 0 gap 0 radius 11 points 0 lines 2 polygons 246 residual 0
+identical nodes 248 vertex occurrences 1628
+row 1 radius 12 sign 1 G 0 visited 316 surviving 0
+center 1 gap 0 radius 12 points 0 lines 0 polygons 316 residual 0
+identical nodes 316 vertex occurrences 2164
+row 2 radius 13 sign 1 G 33 visited 10599 surviving 0
+center 1 gap 33 radius 13 points 0 lines 32 polygons 10567 residual 0
+identical nodes 10599 vertex occurrences 74910
+row 3 radius 14 sign 1 G 36 visited 26985 surviving 0
+center 1 gap 36 radius 14 points 10 lines 607 polygons 26368 residual 0
+identical nodes 26985 vertex occurrences 149661
+row 4 radius 12 sign -1 G 33 visited 2424 surviving 0
+center -1 gap 33 radius 12 points 0 lines 1 polygons 2423 residual 0
+identical nodes 2424 vertex occurrences 18501
+row 5 radius 14 sign -1 G 36 visited 4551 surviving 0
+center -1 gap 36 radius 14 points 618 lines 275 polygons 3658 residual 0
+identical nodes 4551 vertex occurrences 25011
+verified 45123 nodes, 271875 vertex occurrences

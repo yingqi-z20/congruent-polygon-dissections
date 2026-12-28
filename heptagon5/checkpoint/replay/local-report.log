@@ -1,0 +1,29 @@
+Project graph 4503 modules including Hepta, 22464 imports
+Base 2216, sector union 2949, shared 665, combined 4500
+Remaining: DualAll and the two import-only entries Hepta and Hepta.VerifiedLines
+28: 343 batches of 343 inputs. 42: 42 catalog batches, 686 X42 batches
+42: types 19 and 22, 36 tickets across six lines, 82 intervals
+AP 9 roots 66 trees 2308 outer joins 2242 leaves 34165
+AP 12 roots 44 trees 1716 outer joins 1672 leaves 26245
+AP 15 roots 88 trees 3086 outer joins 2998 leaves 46889
+AP 18 roots 66 trees 2534 outer joins 2468 leaves 38003
+AP total 145302 Tip H3 F2 F3 S2 S3 [139, 13, 84, 46, 545] total 827
+42: 148176 ordered inputs, 15 representatives, 13 phase rows, 26 normalized runs
+Chapters 09 20 21 25 27 29: matched counts, gap witness, example and 390 active paths
+Checked 306 chapter references in 214 source modules, 284 public names and one private example
+External rank summaries for 28 and 42 agree with their recorded bounds (C++ not run)
+Dependency records: 9 pinned repositories, 14132 external build artifacts in the comparison
+Additional review source digests 12
+Located the example with five signs in Dual06Part0018, matched both scripts
+Sample: verified reports and reproduced 50 endpoint entries, 30 combined entries and 6 bounds
+First Lake project on Linux and Apple agree on goal, 665 reports, trace and similarity
+Unordered families and the original prototype formulation agree
+633 of 665 audited declarations on the proof path, 32 outside
+The independent target and abstracted join match their expected reports
+All 23 argument closures matched between the narrow and full imports
+Compiled imports match source imports, 24 import-only modules, 6 other inactive modules
+392146 project entries minus 52 duplicate occurrences, 386363 active project declarations
+Init comparison: 8410 matches including the three standard axiom declarations
+All 22 kernel term tree inventories agree with source and archived certificate counts
+Tree totals {'blocks': 57687, 'named': 64402, 'leaves': 1639534, 'rays': 3873207, 'terms': 19622069, 'reuse': 721919}
+All requested record checks passed. This is an archive check, not a new Lean run.

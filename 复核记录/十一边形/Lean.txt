@@ -1,0 +1,10 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+'Undecagon.Orbit.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.eq7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.eq8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.bandOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.bandTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.nearSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.nearFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Undecagon.Orbit.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -29,8 +29,8 @@ for n,k in sorted(pairs):
         raise ValueError(('recheck elementary families',n,k))
     print((n,k), cells.get((n,k),'outside'), 'first edition' if (n,k) in v1
           else 'forum mention' if (n,k) == (15,25) else 'added')
-if cells[7,5] != 'unknown':
-    raise ValueError('heptagon baseline changed')
+if any(cells[n,5] != 'unknown' for n in (7,11,13)):
+    raise ValueError('five-part baseline changed')
 with (root/'题表.csv').open(encoding='utf-8-sig', newline='') as stream:
     table = list(csv.DictReader(stream))
 case = {(int(row['边数 n']), int(row['份数 k'])):row['项目状态'] for row in table}
@@ -44,14 +44,15 @@ for key, flag in cells.items():
     if key in pairs:
         continue
     allowed = {'沿用起始表'} if flag != 'unknown' else (
-        {'不可能性证明稿'} if key == (7,5) else {'未解','未解有记录'})
+        {'Lean 已证明不可分'} if key == (7,5) else
+        {'不可能性证明稿'} if key in {(11,5),(13,5)} else {'未解','未解有记录'})
     if case[key] not in allowed:
         raise ValueError(('index status',key))
 left = {key for key in cells if case[key].startswith('未解')}
 with (root/'待解.csv').open(encoding='utf-8-sig', newline='') as stream:
     todo = list(csv.DictReader(stream))
-if len(left) != 513 or len(todo) != 513 or left != {
+if len(left) != 511 or len(todo) != 511 or left != {
         (int(x['边数 n']),int(x['份数 k'])) for x in todo}:
     raise ValueError('open list')
 print('Positive cases: 6 carried over, 24 added. None satisfy the tested families.')
-print('840 cells verified, including the six controls. 513 open under the draft classification.')
+print('840 cells verified, including the six controls. 511 open under the draft classification.')

@@ -1,0 +1,10 @@
+Mon Dec 28 00:47:37 UTC 2026
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+57f2008cbb58eb3dc28dd0cf8367d5e3314cde4580d869b69208bf9f54ccd5be  .lake/build/bin/offcheck
+197e741ff48144373d82086a1ee9d0e3026f2104bc9122d58c36c55d0b5aebb0  CheckOffset.lean
+77ede7da4b42fc7583d314cc8cd212d60d19ac031f0834cd0024564fa4682cac  Hepta/OffCheck.lean
+a8a5659ff769799b28039b38ed8526d8b427359ab1add90986d23a2dd6d6dc08  ../checkpoint/offset-candidates-v2.zip
+49a68c46eae23ed6efc2b75fa25d095b3d2529b7cdecaf273ddd848525cc32df  ../experiments/offset/search.cpp
+arc 0 leaves 61035 pairs 36734 scripts 1071 references 10271 parse_ms 25
+arc 0 verified false check_ms 6472
+negative_control_return_code=1

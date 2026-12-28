@@ -1,0 +1,55 @@
+completed 6 of 6
+completed 20 of 924
+completed 40 of 924
+completed 60 of 924
+completed 80 of 924
+completed 100 of 924
+completed 120 of 924
+completed 140 of 924
+completed 160 of 924
+completed 180 of 924
+completed 200 of 924
+completed 220 of 924
+completed 240 of 924
+completed 260 of 924
+completed 280 of 924
+completed 300 of 924
+completed 320 of 924
+completed 340 of 924
+completed 360 of 924
+completed 380 of 924
+completed 400 of 924
+completed 420 of 924
+completed 440 of 924
+completed 460 of 924
+completed 480 of 924
+completed 500 of 924
+completed 520 of 924
+completed 540 of 924
+completed 560 of 924
+completed 580 of 924
+completed 600 of 924
+completed 620 of 924
+completed 640 of 924
+completed 660 of 924
+completed 680 of 924
+completed 700 of 924
+completed 720 of 924
+completed 740 of 924
+completed 760 of 924
+completed 780 of 924
+completed 800 of 924
+completed 820 of 924
+completed 840 of 924
+completed 860 of 924
+completed 880 of 924
+completed 900 of 924
+completed 920 of 924
+completed 924 of 924
+covered 212 patterns 18576 intervals 235527686 nodes
+negative shift 24 modes 12 unresolved 0
+chord 10
+h3 bands 16 leaves 1723552
+offset bands 128 leaves 59462544
+ap all 768 48643091 303415
+success cpp 644.6 s

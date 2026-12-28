@@ -1,0 +1,206 @@
+% 正七边形不能全等五分 · 证明导读（重写版）
+% 用 build.py 排版：它先核对数据并生成 data.tex，再运行 XeLaTeX。
+\documentclass[UTF8,fontset=none,zihao=false,a4paper,11pt,oneside,openany]{ctexbook}
+\usepackage[a4paper,left=27mm,right=27mm,top=27mm,bottom=27mm,headheight=23pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{amsmath,mathtools}
+\usepackage{unicode-math}
+\usepackage{booktabs,array,tabularx,longtable,graphicx,xcolor,fancyhdr,enumitem,multirow}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,positioning,decorations.pathreplacing,patterns,shapes.geometric}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyvrb}
+\setmainfont{LibertinusSerif-Regular.otf}[BoldFont=LibertinusSerif-Bold.otf,ItalicFont=LibertinusSerif-Italic.otf,BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf]
+\setmonofont{lmmonolt10-regular.otf}[Scale=0.96]
+\setmathfont{LibertinusMath-Regular.otf}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolHei-Regular.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\setCJKmonofont{FandolFang-Regular.otf}
+\usepackage[unicode=true,bookmarksnumbered=true,pdfpagelabels=true]{hyperref}
+\usepackage{bookmark}
+
+\definecolor{ink}{HTML}{182F44}
+\definecolor{teal}{HTML}{146C73}
+\definecolor{rust}{HTML}{AC472A}
+\definecolor{grey}{HTML}{516579}
+\definecolor{edge}{HTML}{A3BCC3}
+\definecolor{pale}{HTML}{EBF4F2}
+\definecolor{paper}{HTML}{F4F7F8}
+\definecolor{cream}{HTML}{FBF1EA}
+\definecolor{gold}{HTML}{8A6A12}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,
+  pdftitle={正七边形全等五分不可行的形式化证明（重写版）},
+  pdfsubject={允许反射与不连通拼块；证明思路、整数证书与 Lean 4 复核的分步讲解},
+  pdflang=zh-CN,pdfdisplaydoctitle=true,pdfstartview=FitH}
+
+\pdfstringdefDisableCommands{\def\mid{ | }\def\F{F}\def\tau{τ}}
+
+% ---------- 版式 ----------
+\linespread{1.42}\selectfont
+\setlength{\parskip}{0.32em plus 0.1em}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt}
+\setlength{\belowdisplayshortskip}{6pt plus 2pt}
+\setlist{leftmargin=2.2em,itemsep=2pt,topsep=3pt,parsep=1pt}
+\renewcommand{\arraystretch}{1.06}
+\raggedbottom
+\color{ink}
+
+\newcommand{\curpart}{}
+\newcommand{\psep}{\texorpdfstring{\quad}{ }}
+\newcommand{\setpart}[1]{\renewcommand{\curpart}{#1}%
+  \addcontentsline{toc}{part}{#1}}
+\ctexset{
+  chapter={
+    name={第,章}, number=\arabic{chapter},
+    format=\raggedright,
+    nameformat={\sffamily\bfseries\fontsize{12}{16}\selectfont\color{teal}},
+    aftername={\par\vspace{3pt}},
+    titleformat={\sffamily\bfseries\fontsize{22}{30}\selectfont\color{ink}},
+    beforeskip=6pt, afterskip=14pt, pagestyle=fancy,
+  },
+  section={
+    format=\raggedright\sffamily\bfseries\fontsize{14}{19}\selectfont\color{ink},
+    beforeskip=16pt plus 3pt, afterskip=6pt,
+    aftername=\hspace{0.7em},
+  },
+  subsection={
+    format=\raggedright\sffamily\bfseries\fontsize{11.6}{16}\selectfont\color{teal},
+    beforeskip=10pt plus 2pt, afterskip=3pt, aftername=\hspace{0.6em},
+  },
+  contentsname={目录},
+}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{grey}正七边形不能全等五分\enspace{\color{edge}/}\enspace 证明导读}
+\fancyhead[R]{\sffamily\small\color{teal}\nouppercase{\leftmark}}
+\fancyfoot[C]{\sffamily\small\color{grey}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{edge}\leaders\hrule height .45pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\chaptermark}[1]{\markboth{第 \thechapter\ 章\enspace #1}{}}
+\renewcommand{\sectionmark}[1]{}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\sffamily\small\color{grey}\thepage}\renewcommand{\headrule}{}}
+
+% ---------- 目录样式 ----------
+\makeatletter
+\renewcommand*\l@part[2]{\addpenalty{-\@highpenalty}\addvspace{1.1em}%
+  {\noindent\sffamily\bfseries\color{rust}#1\par}\nobreak\addvspace{.15em}}
+\renewcommand*\l@chapter[2]{\addpenalty{-\@highpenalty}\vskip .12em
+  {\parindent\z@ \rightskip\@pnumwidth \parfillskip-\@pnumwidth
+   \leavevmode\sffamily\color{ink}#1\nobreak
+   \leaders\hbox{$\m@th\mkern 6mu\cdot\mkern 6mu$}\hfill
+   \nobreak\hb@xt@\@pnumwidth{\hss\color{grey}#2}\par}}
+\renewcommand*\l@section{\@dottedtocline{1}{2.2em}{2.6em}}
+\makeatother
+
+% ---------- 文字命令 ----------
+\newcommand{\mono}[1]{{\ttfamily\detokenize{#1}}}
+\newcommand{\code}[1]{{\color{teal}\ttfamily\detokenize{#1}}}
+\newcommand{\key}[1]{{\sffamily\bfseries #1}}
+\newcommand{\term}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\leanline}[1]{\strut\mono{#1}\par}
+
+% 详略标记
+\newcommand{\dtag}[2]{\raisebox{.12em}{\tcbox[on line,boxsep=0pt,left=5pt,right=5pt,top=1.6pt,bottom=1.6pt,
+  arc=2pt,boxrule=0pt,colback=#1,colframe=#1]{\sffamily\bfseries\fontsize{8.2}{9}\selectfont\color{white}#2}}}
+\newcommand{\full}{\dtag{teal}{完整论证}}
+\newcommand{\sketch}{\dtag{gold}{只讲思路}}
+\newcommand{\machine}{\dtag{rust}{机器核验}}
+\newcommand{\depth}[1]{\par\vspace{-2pt}\noindent #1\par\vspace{2pt}}
+
+% 盒子
+\tcbset{bookbox/.style={enhanced,breakable,boxrule=0pt,frame hidden,sharp corners,
+  left=11pt,right=11pt,top=7pt,bottom=7pt,before skip=10pt,after skip=10pt,
+  before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{.4em}}}}
+\newtcolorbox{goalbox}{bookbox,colback=cream,borderline west={2.4pt}{0pt}{rust},
+  title={本章目标},fonttitle=\sffamily\bfseries\small,coltitle=rust,attach title to upper={\par\smallskip}}
+\newtcolorbox{takeaway}{bookbox,colback=pale,borderline west={2.4pt}{0pt}{teal},
+  title={本章结论},fonttitle=\sffamily\bfseries\small,coltitle=teal,attach title to upper={\par\smallskip}}
+\newtcolorbox{aside}[1]{bookbox,colback=paper,borderline west={2.4pt}{0pt}{edge},
+  title={#1},fonttitle=\sffamily\bfseries\small,coltitle=grey,attach title to upper={\par\smallskip}}
+\newtcolorbox{plainbox}{bookbox,colback=paper}
+
+% 命令与源码清单：cmd 逐字照排；cmdx 允许 \命令{...}，用于插入数学符号
+\tcbset{cmdbox/.style={enhanced,breakable,boxrule=0pt,frame hidden,sharp corners,colback=paper,
+  borderline west={2.4pt}{0pt}{ink},left=9pt,right=5pt,top=1pt,bottom=1pt,before skip=8pt,after skip=8pt}}
+\newenvironment{cmd}{\VerbatimEnvironment\begin{tcolorbox}[cmdbox]%
+  \begin{Verbatim}[fontsize=\fontsize{8.6}{12.6}\selectfont,baselinestretch=1,formatcom=\color{ink}]}
+  {\end{Verbatim}\end{tcolorbox}}
+\newenvironment{cmdx}{\VerbatimEnvironment\begin{tcolorbox}[cmdbox]%
+  \begin{Verbatim}[fontsize=\fontsize{8.6}{12.6}\selectfont,baselinestretch=1,formatcom=\color{ink},commandchars=\\\{\}]}
+  {\end{Verbatim}\end{tcolorbox}}
+
+% 命题类环境（按章统一编号）
+\newcounter{stmt}[chapter]
+\renewcommand{\thestmt}{\thechapter.\arabic{stmt}}
+\NewDocumentEnvironment{stmt}{m o}{\refstepcounter{stmt}%
+  \begin{tcolorbox}[bookbox,colback=pale,borderline west={2.4pt}{0pt}{teal}]%
+  {\sffamily\bfseries\color{teal}#1 \thestmt}\IfValueT{#2}{{\sffamily\bfseries\enspace #2}}\par\smallskip}
+  {\end{tcolorbox}}
+\NewDocumentEnvironment{prop}{o}{\IfValueTF{#1}{\begin{stmt}{命题}[#1]}{\begin{stmt}{命题}}}{\end{stmt}}
+\NewDocumentEnvironment{lem}{o}{\IfValueTF{#1}{\begin{stmt}{引理}[#1]}{\begin{stmt}{引理}}}{\end{stmt}}
+\NewDocumentEnvironment{thm}{o}{\IfValueTF{#1}{\begin{stmt}{定理}[#1]}{\begin{stmt}{定理}}}{\end{stmt}}
+\NewDocumentEnvironment{defn}{o}{\IfValueTF{#1}{\begin{stmt}{定义}[#1]}{\begin{stmt}{定义}}}{\end{stmt}}
+\newcommand{\proofhead}{\par\noindent{\sffamily\bfseries 证明\enspace}}
+\newcommand{\qed}{\hfill{\color{teal}\rule[.05em]{.5em}{.5em}}\par}
+
+% Lean 对应
+\newcommand{\leanref}[1]{\par\addvspace{10pt}\noindent{\color{edge}\rule{\linewidth}{.5pt}}\par\nobreak
+  {\sffamily\raggedright\fontsize{9.2}{13.6}\selectfont\color{grey}{\bfseries\color{teal}Lean 对应}\enspace #1\par}}
+
+% 图
+\newcounter{fig}
+\newcommand{\figcap}[1]{\refstepcounter{fig}\par\vspace{3pt}%
+  {\centering\fontsize{9.6}{14.2}\selectfont\sffamily\color{grey}\parbox{.92\linewidth}{\centering{\bfseries\color{ink}图 \thefig}\enspace #1}\par}}
+% 图与图题放在同一个不可分页的盒子里
+\newenvironment{fig}{\par\addvspace{12pt}\noindent\begin{minipage}{\linewidth}\centering}%
+  {\end{minipage}\par\addvspace{10pt}}
+
+% 数学
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\Tr}{tr}
+\DeclareMathOperator{\intr}{int}
+\DeclareMathOperator{\conv}{conv}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\re}{Re}
+\newcommand{\cj}[1]{\overline{#1}}
+\newcommand{\goal}{\mono{Hepta.not_five}\,\texttt{:}\,\(\neg\)\,\mono{Hepta.Five 7}}
+
+\tikzset{>=Stealth,
+  hept/.style={draw=teal,line width=.9pt,fill=pale},
+  thin edge/.style={draw=edge,line width=.5pt},
+  lab/.style={font=\sffamily\fontsize{8.6}{10}\selectfont,text=ink},
+  flow/.style={draw=ink,line width=.7pt,rounded corners=2pt,fill=white,align=left,
+     font=\sffamily\fontsize{9.4}{13}\selectfont,inner sep=6pt,text=ink},
+  cut/.style={draw=rust,line width=.6pt,rounded corners=2pt,fill=cream,align=left,
+     font=\sffamily\fontsize{8.6}{12}\selectfont,inner sep=5pt,text=rust},
+}
+\newcommand{\heptpath}[2]{% #1 centre, #2 radius
+  ($#1+(0:#2)$)\foreach \k in {1,...,6}{ -- ($#1+({\k*360/7}:#2)$)} -- cycle}
+
+\input{data}
+
+\begin{document}
+\frontmatter
+\input{front}
+\mainmatter
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+\input{part5}
+\input{part6}
+\appendix
+\input{back}
+\end{document}

@@ -2,51 +2,51 @@
 
 [English](README.en.md) · [八页图文导读](output/pdf/正多边形等分研究导读.pdf) · [逐题证明](证明目录.md) · [未解问题](未解问题.md) · [复核记录](VERIFICATION.md) · [原创性核查](PRIOR-ART.md)
 
-**正 $n$ 边形能分成 $k$ 个全等部分吗？** 这里的一份可以有孔，也可以由许多互不相连的小块组成。它必须是有限个非退化闭多边形的并，整份只能一起平移、旋转或反射。各份的内部两两不交，合起来恰好覆盖母图，允许共边。
+**正 $n$ 边形能否分成 $k$ 个全等部分？** 每份由有限个有内部的闭多边形组成，可以有孔，也可以不连通。同一份的所有小块必须一起移动，允许旋转、平移和整体反射。各份的内部两两不交，合起来恰好覆盖母图，允许共边。
 
-下图是两个可直接复算的例子。每幅图中同色的所有小块合起来才是 **一份**，两幅图都恰有 14 份。
+## 2026 年 12 月 29 日更新
+
+[上版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469)已有七边形的反证稿。这次补齐了它的 Lean 证明，另收录十一、十三边形的两份新稿。三者采用上面的同一分割定义。
+
+| 五等分 | 结论与证据 | 阅读入口 |
+|---|---|---|
+| **正七边形** | **不可分，Lean 4 已证明**。总定理 `Hepta.not_five : ¬ Hepta.Five 7` 覆盖旋转和反射两支 | [20 页图解](output/pdf/正七边形全等五分不可行的形式化证明.pdf) · [总定理](heptagon5/formal/Hepta/DualAll.lean) · [题意展开](heptagon5/formal/GoalCheck.lean) · [复核报告](heptagon5/核验记录.md) |
+| **正十一边形** | **不可分的计算机辅助证明稿**。正中心最后两组的 960 和 588 条角域记录已全部排除 | [定理 40](five/十一边形.md) · [146 页合编本](output/pdf/正十一边形的全等五分.pdf) · [校订](five/review/严谨复核.md) · [逐行表](five/positive/logs/trace.tsv) |
+| **正十三边形** | **不可分的计算机辅助证明稿**。等差角 1,120 带和混合型 30 组、188 个顶点集合已全部排除 | [定理 41](five/十三边形.md) · [108 页合编本](output/pdf/正十三边形的全等五分.pdf) · [核验范围](five/thirteen/复核说明.md) · [八轮记录](复核记录/十三边形/mixed/summary.txt) |
+
+七边形的 [84 页详解](output/pdf/正七边形全等五分的证明详解.pdf)可按[声明索引](heptagon5/manuscript/details/声明索引.md)查到 Lean 源文件。另有[按数学推理重排的 97 页版本](output/pdf/正七边形全等五分不可行的形式化证明（重写版）.pdf)。十一、十三边形的两份稿件均待独立审阅。十一边形有[局部 Lean 引理](five/positive/formal/README.md)。这两题的全部反证尚未形式化。
+
+本次发布核对了证明中的关键衔接、归档源码、原运行记录和逐项统计，沿用已有计算结果，未重新编译 Lean 或重跑求解器。七边形总定理与附加分支重放的区别、十一边形的两处校订、十三边形的计算范围，均见[发布复核](VERIFICATION.md)。[在先工作](PRIOR-ART.md)列出已有方法、代码复用和外部引用，不主张优先权。
+
+## 素数边正多边形的全等五分猜想
+
+**[yingqi-z20 提出的猜想](CONJECTURE.md)　对每个素数 $p>5$，正 $p$ 边形都不能分成五个全等部分。** 这里同样允许反射、孔洞和不连通。一般情形仍开放。按上述两篇证明稿暂列，接下来最小的未解素数是 $17$。猜想页说明它与已有的奇数边形问题的关系。
+
+## 可直接查看的分割
+
+下面两个例子都恰有 **14 份**。同色的所有小块合在一起才是一份。
 
 ![正十边形和正十二边形各分成 14 份，同色区域组成同一份。](concrete/fourteen.svg)
 
-[正十边形的坐标与证明](concrete/10-14/README.md) · [正十二边形的坐标与证明](concrete/12-14/README.md) · [下载整个项目](https://github.com/yingqi-z20/congruent-polygon-dissections/archive/refs/heads/main.zip)
+[正十边形的坐标与证明](concrete/10-14/README.md) · [正十二边形的坐标与证明](concrete/12-14/README.md) · [另 12 个扇区实例](concrete/sector_examples/README.md) · [下载项目 ZIP](https://github.com/yingqi-z20/congruent-polygon-dissections/archive/refs/heads/main.zip)
 
-解压后打开 `题表.html` 查题。选择单元格可看结论、证据、未解决之处和复算命令。两个交互图位于 `concrete/10-14/index.html` 和 `concrete/12-14/index.html`，点击一块即可查看整份及其与原型的重合方式。GitHub 上可直接阅读[证明目录](证明目录.md)和[逐题数据](题表.csv)。
-
-## 本版增加了什么
-
-相对[首版六例](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c)，本版新增 **24 项存在性证明稿**。下表按母图列出，粗体表示只用旋转和平移就够。其余稿件允许反射。
-
-| 边数 $n$ | 新增份数 $k$ | 边数 $n$ | 新增份数 $k$ |
-|---:|---|---:|---|
-| 9 | 21、30 | 18 | **15**、21、22 |
-| 14 | 18 | 20 | 18、**25**、28 |
-| 15 | 21、25、27 | 24 | 18、**20**、22、28、**30** |
-| 16 | 20 | 30 | **16**、18、**21**、22、**25**、27 |
-
-共收录 **30 项正面结果**。其中两项有原型的全部坐标，已用两种精确几何方法交叉核验。另外 28 项给出存在性论证和有限证书。30 项的 56 个脚本均已重跑通过。把权重变成有限多边形分割还依赖[整数化引理及相关论证](families/README.md)，应独立审阅。
-
-**[正七边形五等分](heptagon5/README.md)** 新增一份覆盖旋转和反射两支的不可能性证明稿。[Lean 工程](heptagon5/formal/)验证了部分归约和条件秩界。完整结论仍依赖手写证明和计算机辅助排除。另见[合订稿 PDF](output/pdf/正七边形的全等五分.pdf)和[本版重算范围](VERIFICATION.md)。
-
-**[正三角形七等分](triangle7/交接.md)** 已有仅用保向运动和保持三条边方向集合两种情形的排除稿，一般问题仍开放。[正十一边形五等分](five/README.md)也仍有两个分组未决。[判定算法专题](decidability/README.md)给出允许回答“未判定”的渐近结果，尚未解决只输入 $n,k$ 的一般可判定性。
+解压后打开 `题表.html` 查题，或打开 `concrete/sector_examples/index.html` 逐份查看新收录的 12 个分割，导出精确坐标。这 12 例是已有两族构造的展开，不增加[正面清单](baseline/proofs.csv)的题数。两张十四等分图分别位于 `concrete/10-14/index.html` 和 `concrete/12-14/index.html`。
 
 ## 怎样读题表
 
-[固定基线](baseline/README.md)含 $3\le n\le30,\ 1\le k\le30$ 的 840 格。沿用原表的 298 项记录。542 个原未定格按本项目研究稿分为 2 项全坐标、26 项存在性证明稿、1 项不可能性证明稿和 **513 项未解**。另两项正例 $(15,40),(21,56)$ 在表外。统计仅表示稿件状态，未将待审结果视作公认定理。
+[固定基线](baseline/README.md)含 $3\le n\le30,\ 1\le k\le30$ 的 840 格。沿用其中 298 项记录。原未定的 542 格中，本项目有 **2 项全坐标、26 项存在性证明稿、1 项 Lean 反证、2 项计算机辅助反证稿**，还余 [511 格](待解.csv)，其中 [30 格有专项研究记录](未解问题.md)。这里统计本项目的进展。外部已另有正十二边形分 15、21、27 份的证明稿，已在[题表](题表.csv)标明出处。
 
-- [未解清单](待解.csv)含表内 513 格。其中 [32 项有专项研究记录](未解问题.md)，另附表外 $(6,37)$ 的进展。
-- [结果与证明路线](RESULTS.md)按构造、一般定理、限制和判定问题整理。[专题索引](INDEX.md)列出证明、引理和探索记录。
-- [原创性核查](PRIOR-ART.md)区分已知结论、已公开提及和在检索范围内未见同解的项目。$(15,25)$ 已被[论坛](https://chaoli.club/index.php/12478)提及。本版不主张首创。
+另两项正例 $(15,40),(21,56)$ 在表外，正面清单共 30 题。28 项存在性证明仍依赖[整数化引理和相关推导](families/README.md)。[正三角形七等分](triangle7/交接.md)的一般情形与[只输入边数、份数的判定问题](decidability/README.md)仍开放。更多内容见[成果导读](RESULTS.md)和[专题索引](INDEX.md)。
 
-## 复算
+## 检查归档
 
-仓库根目录下运行。以下命令使用 Python 3.10 以上标准库，须保留断言。
+[本次发布与附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29)提供十一、十三边形的原始分割树和七边形的另一套压缩证书。主仓库已包含七边形的完整 Lean 源码。
 
-```sh
-python3 -B verify.py explicit
-python3 -B 复核.py --list
-python3 -B 复核.py 15,25 24,20
-```
+在仓库根目录运行下列命令。第一条仅用 Python 3.10 以上标准库对读源码、记录、表格和网页数据。第二条核对文件摘要。完整重建方法见[七边形](heptagon5/README.md)、[十一边形](复核记录/十一边形/README.md)与[十三边形](复核记录/十三边形/README.md)。
 
-最后一条去掉题号即可串行重算 30 项。其他专题需要额外依赖，详见[复核说明](VERIFICATION.md)、[原始输出](audit/)与[校验清单](SHA256SUMS)。
+~~~sh
+python3 -B audit/records.py
+shasum -a 256 -c SHA256SUMS
+~~~
 
-2026-12-27 研究快照。多名 OpenAI Codex Agent 参与探索、撰写、整理和复核。发布账号负责托管，不指定个人论文作者。所有稿件均未经同行评审。引用时请注明文件、提交号和证据类型。欢迎在 [Issues](https://github.com/yingqi-z20/congruent-polygon-dissections/issues) 提供更早出处、反例或复查意见。
+多名 OpenAI Codex Agent 参与探索、撰写、整理和复核。发布账号负责托管，不指定个人论文作者。所有稿件均未经同行评审。引用时请注明提交号、文件和证据类型。欢迎在 [Issues](https://github.com/yingqi-z20/congruent-polygon-dissections/issues) 提供更早出处、反例或复查意见。

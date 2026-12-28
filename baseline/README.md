@@ -11,14 +11,21 @@
 | 有效范围 | 边数 3 至 30，份数 1 至 30，共 840 格 |
 | 标记计数 | `yes` 225，`special` 56，`no` 17，`unknown` 542 |
 | `unknown` 中本项目给出完整坐标 | (10,14)、(12,14) |
-| `unknown` 中本项目给出存在性论证 | 26 项，其中新增 24 项，见[证明目录](../证明目录.md) |
-| `unknown` 中本项目给出不可能性证明稿 | (7,5)，仍待审阅 |
-| `unknown` 中仍未解决 | 513 项，其中 32 项有专项记录 |
+| `unknown` 中本项目给出存在性论证 | 26 项，其中上版新增 24 项，见[证明目录](../证明目录.md) |
+| `unknown` 中本项目给出 Lean 反证 | [(7,5)](../heptagon5/README.md) |
+| `unknown` 中本项目给出计算机辅助反证稿 | [(11,5)](../five/十一边形.md)、[(13,5)](../five/十三边形.md)，仍待审阅 |
+| `unknown` 中本项目暂列待解 | 511 项，其中 30 项有专项记录 |
 | 超出范围 | (15,40)、(21,56) 为正例，(6,37) 未解决 |
 
 [initial.csv](initial.csv) 为固定版本的格子状态表，来自 dtq1997/polygon-dissection。只保留题号和状态。[proofs.csv](proofs.csv) 列出 30 项正面稿件的入口和检查脚本。`direct` 表示该构造仅需保向运动，`all` 允许反射。关于再利用的来源，见[许可文本](../heptagon5/formal/LICENSE)与[在先工作](../PRIOR-ART.md)。论坛中已提及 $(15,25)$。
 
 这里的“未定”只说明该版本的格子标记。上游的[项目许可](https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/LICENSE)适用于上游文件。
+
+## 后续版本与项目题表的差别
+
+[上游新版 SVG](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/table/table.zh-CN.svg) 的 Git blob 为 `574536ff5c8ea78fb409f45e0e26ad542f2bb641`。上游已把 $(7,5)$ 标为来自本项目的反证稿，$(11,5),(13,5)$ 仍未定。为让两次发布可比，保留本页起始表的 542 个题号。分项计数为 $2+26+1+2+511=542$。
+
+本项目暂列待解的 511 格中，有三格在上游新版标为 `case-plus`，即 $(12,15),(12,21),(12,27)$。对这三题，$g=\gcd(12,k)=3$ 为奇素数，$k/g$ 分别为 $5,7,9$，均非四的倍数，且 $\varphi(12)=4=2\varphi(6)$。它们满足[外部证明稿](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/proofs/totient.md)的相应条件。这里核对了题号和参数，未独立验证该稿的全部证明。三格已标出外部来源，未计入本项目正例。511 是项目内工作清单的长度，不能直接当作目前全领域的开放题数。
 
 ## 复查
 
@@ -29,4 +36,4 @@ python3 baseline/import_table.py table.zh-CN.svg table.csv
 python3 baseline/check.py table.csv
 ```
 
-[解析器](import_table.py)读取 `data-n`、`data-k` 和 `href`，对每个格子检查范围、唯一性和标记。还会打印 Git blob，便于分辨表的版本。发布前把解析出的 840 行与研究起点的 CSV 逐字节比较，完全相同。[复查脚本](check.py)另外核对范围、分布、30 个正面题号、七边形、6 个已知对照项、常见整除族和未解清单。固定版的[检查输出](../audit/baseline.txt)可直接对照。
+[解析器](import_table.py)读取 `data-n`、`data-k` 和 `href`，对每个格子检查范围、唯一性和标记。还会打印 Git blob，便于分辨表的版本。发布前把解析出的 840 行与研究起点的 CSV 逐字节比较，完全相同。[复查脚本](check.py)另外核对范围、分布、30 个正面题号、三项五等分、6 个已知对照项、常见整除族和未解清单。[历史输出](../audit/baseline.txt)记录的是 2026-12-27 的状态。本版统计可在[发布记录](../audit/five-records.txt)中查看。

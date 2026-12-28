@@ -1,0 +1,26 @@
+Machin bounds: pi0 < pi < pi0 + 3e-16; 0 < slope_pi - pi < 1e-12
+rot       m=41 u=31 max term error <= 30716/10000 M-units  final <= 10132/10000 U-units  numerator < 2^115
+h3        m=40 u=30 max term error <= 30713/10000 M-units  final <= 10132/10000 U-units  numerator < 2^122
+offset    m=40 u=30 max term error <= 30713/10000 M-units  final <= 10132/10000 U-units  numerator < 2^124
+ap        m=40 u=30 max term error <= 30713/10000 M-units  final <= 10132/10000 U-units  numerator < 2^127
+chord     m=39 u=22 max term error <= 30712/10000 M-units  final <= 10002/10000 U-units  numerator < 2^127
+negative  m=39 u=26 max term error <= 30712/10000 M-units  final <= 10017/10000 U-units  numerator < 2^126
+mixed     m=40 u=27 max term error <= 30713/10000 M-units  final <= 10017/10000 U-units  numerator < 2^127
+tiny lower on c                margin >= 4271404 * 10^-9
+tiny upper on c                margin >= 2127623 * 10^-9
+C3^2 - C4                      margin >= 13427567 * 10^-9
+S4 - (1-c0)                    margin >= 19631995 * 10^-9
+S4^2 - |p1-c0|^2               margin >= 406144 * 10^-9
+S4 - (H-c0*C3)                 margin >= 22173702 * 10^-9
+forbidden band 11/8..13/8      margin >= 274089 * 10^-9
+sin(5pi/66)^2 - 1/32           margin >= 24332275 * 10^-9
+radial bound d=2               margin >= 443969627 * 10^-9
+radial bound d=3               margin >= 133495067 * 10^-9
+radial bound d=4               margin >= 43315302 * 10^-9
+shift C3 < 2/3                 margin >= 11805932 * 10^-9
+negative S3 > 3/4              margin >= 5749574 * 10^-9
+negative small-angle gap       margin >= 12409275 * 10^-9
+chord z > 2/5                  margin >= 6561697 * 10^-9
+chord arg < 0.45               margin >= 14439654 * 10^-9
+chord 0.45 < 23pi/132          margin >= 97398719 * 10^-9
+Selected integer ranges and safety margins verified.

@@ -1,0 +1,3 @@
+integer cases=252 faces=3024 leaves=3073 rules=556 nodes=1573
+shift cases=24 faces=288 leaves=384 rules=90 nodes=281
+negative normalization: all boxes and faces verified

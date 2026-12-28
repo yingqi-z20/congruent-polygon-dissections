@@ -1,0 +1,104 @@
+2026-12-28T12:40:34+00:00 LEAN_NUM_THREADS 1
+2026-12-28T12:40:34+00:00 sources + python3 -B ../checkpoint/verify_proof.py --sources-only
+2026-12-28T12:40:35+00:00 sources exit 0 elapsed 1.14
+2026-12-28T12:40:35+00:00 scope + python3 -B ../checkpoint/check_scope.py
+2026-12-28T12:40:44+00:00 scope exit 0 elapsed 8.27
+2026-12-28T12:40:44+00:00 version + lake env lean --version
+2026-12-28T12:40:47+00:00 version exit 0 elapsed 3.51
+2026-12-28T12:40:47+00:00 build + lake --no-build --rehash --fail-fast build Hepta
+2026-12-28T12:41:19+00:00 build exit 0 elapsed 31.56
+2026-12-28T12:41:19+00:00 goal + lake env lean GoalCheck.lean
+2026-12-28T12:42:17+00:00 goal exit 0 elapsed 58.67
+2026-12-28T12:42:17+00:00 audit + lake env lean Audit.lean
+2026-12-28T12:42:34+00:00 audit exit 0 elapsed 16.76
+2026-12-28T12:42:34+00:00 similar + lake env lean ../checkpoint/Similar.lean
+2026-12-28T12:42:37+00:00 similar exit 0 elapsed 2.66
+2026-12-28T12:42:37+00:00 trace + lake env lean --run ../checkpoint/TraceProof.lean --modules
+2026-12-28T12:43:35+00:00 trace exit 0 elapsed 58.27
+2026-12-28T12:43:35+00:00 Verified target, 665 reports, dependency trace and similarity
+2026-12-28T12:43:35+00:00 mini + lake env lean ../checkpoint/dual/Mini.lean
+2026-12-28T12:43:47+00:00 mini exit 0 elapsed 11.7
+2026-12-28T12:43:47+00:00 statement + lake env python3 -B ../checkpoint/replay/statement.py
+2026-12-28T12:44:19+00:00 statement exit 0 elapsed 32.67
+2026-12-28T12:44:19+00:00 regions + lake env lean ../checkpoint/replay/Regions.lean
+2026-12-28T12:44:28+00:00 regions exit 0 elapsed 8.95
+Unordered families and the original prototype formulation agree
+2026-12-28T12:44:28+00:00 paths + lake env lean --run ../checkpoint/replay/Paths.lean
+2026-12-28T12:45:12+00:00 paths exit 0 elapsed 43.87
+633 of 665 audited declarations on the proof path, 32 outside
+2026-12-28T12:45:12+00:00 join + lake env lean --run ../checkpoint/replay/JoinAudit.lean
+2026-12-28T12:45:39+00:00 join exit 0 elapsed 26.29
+2026-12-28T12:45:39+00:00 axioms + lake env lean --run ../checkpoint/replay/AxiomAudit.lean --graph
+2026-12-28T12:46:34+00:00 axioms exit 0 elapsed 54.95
+2026-12-28T12:46:34+00:00 leaf + lake env lean --run ../checkpoint/replay/LeafAudit.lean
+2026-12-28T12:47:30+00:00 leaf exit 0 elapsed 56.27
+Project graph 4503 modules including Hepta, 22464 imports
+Base 2216, sector union 2949, shared 665, combined 4500
+Remaining: DualAll and the two import-only entries Hepta and Hepta.VerifiedLines
+28: 343 batches of 343 inputs. 42: 42 catalog rows, 686 X42 batches
+42: types 19 and 22, 36 tickets across six lines, 82 intervals
+AP 9 roots 66 trees 2308 outer joins 2242 leaves 34165
+AP 12 roots 44 trees 1716 outer joins 1672 leaves 26245
+AP 15 roots 88 trees 3086 outer joins 2998 leaves 46889
+AP 18 roots 66 trees 2534 outer joins 2468 leaves 38003
+AP total 145302 Tip H3 F2 F3 S2 S3 [139, 13, 84, 46, 545] total 827
+Compiled imports match source imports, 24 import-only modules, 6 other inactive modules
+392146 project entries minus 52 duplicate occurrences, 386363 active project declarations
+Init comparison: 8410 matches including the three standard axiom declarations
+All 22 kernel term tree inventories agree with source and archived certificate counts
+Tree totals {'blocks': 57687, 'named': 64402, 'leaves': 1639534, 'rays': 3873207, 'terms': 19622069, 'reuse': 721919}
+2026-12-28T12:47:33+00:00 top + lake env leanchecker -v Hepta.DualAll Hepta.VerifiedLines
+2026-12-28T12:48:06+00:00 top exit 0 elapsed 32.68
+2026-12-28T12:48:06+00:00 Verified independent statement, join, axiom signatures, imports, leaf census and top replay
+2026-12-28T12:48:06+00:00 compare-base + lake env lean --run ../checkpoint/replay/JoinAudit.lean base
+2026-12-28T12:49:08+00:00 compare-base exit 0 elapsed 62.46
+2026-12-28T12:49:08+00:00 compare-0 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 0
+2026-12-28T12:49:45+00:00 compare-0 exit 0 elapsed 36.48
+2026-12-28T12:49:45+00:00 compare-1 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 1
+2026-12-28T12:50:13+00:00 compare-1 exit 0 elapsed 27.96
+2026-12-28T12:50:13+00:00 compare-2 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 2
+2026-12-28T12:50:46+00:00 compare-2 exit 0 elapsed 32.62
+2026-12-28T12:50:46+00:00 compare-3 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 3
+2026-12-28T12:51:10+00:00 compare-3 exit 0 elapsed 24.79
+2026-12-28T12:51:10+00:00 compare-4 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 4
+2026-12-28T12:51:33+00:00 compare-4 exit 0 elapsed 22.25
+2026-12-28T12:51:33+00:00 compare-5 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 5
+2026-12-28T12:51:56+00:00 compare-5 exit 0 elapsed 23.49
+2026-12-28T12:51:56+00:00 compare-6 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 6
+2026-12-28T12:52:20+00:00 compare-6 exit 0 elapsed 23.98
+2026-12-28T12:52:20+00:00 compare-7 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 7
+2026-12-28T12:52:43+00:00 compare-7 exit 0 elapsed 23.07
+2026-12-28T12:52:43+00:00 compare-8 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 8
+2026-12-28T12:53:10+00:00 compare-8 exit 0 elapsed 26.74
+2026-12-28T12:53:10+00:00 compare-9 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 9
+2026-12-28T12:53:54+00:00 compare-9 exit 0 elapsed 44.5
+2026-12-28T12:53:54+00:00 compare-10 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 10
+2026-12-28T12:54:21+00:00 compare-10 exit 0 elapsed 26.43
+2026-12-28T12:54:21+00:00 compare-11 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 11
+2026-12-28T12:54:47+00:00 compare-11 exit 0 elapsed 25.94
+2026-12-28T12:54:47+00:00 compare-12 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 12
+2026-12-28T12:55:17+00:00 compare-12 exit 0 elapsed 30.54
+2026-12-28T12:55:17+00:00 compare-13 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 13
+2026-12-28T12:55:51+00:00 compare-13 exit 0 elapsed 33.51
+2026-12-28T12:55:51+00:00 compare-14 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 14
+2026-12-28T12:56:22+00:00 compare-14 exit 0 elapsed 31.1
+2026-12-28T12:56:22+00:00 compare-15 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 15
+2026-12-28T12:56:48+00:00 compare-15 exit 0 elapsed 25.93
+2026-12-28T12:56:48+00:00 compare-16 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 16
+2026-12-28T12:57:20+00:00 compare-16 exit 0 elapsed 32.33
+2026-12-28T12:57:20+00:00 compare-17 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 17
+2026-12-28T12:57:46+00:00 compare-17 exit 0 elapsed 25.9
+2026-12-28T12:57:46+00:00 compare-18 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 18
+2026-12-28T12:58:11+00:00 compare-18 exit 0 elapsed 24.63
+2026-12-28T12:58:11+00:00 compare-19 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 19
+2026-12-28T12:58:36+00:00 compare-19 exit 0 elapsed 25.34
+2026-12-28T12:58:36+00:00 compare-20 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 20
+2026-12-28T12:59:01+00:00 compare-20 exit 0 elapsed 25.2
+2026-12-28T12:59:01+00:00 compare-21 + lake env lean --run ../checkpoint/replay/JoinAudit.lean 21
+2026-12-28T12:59:34+00:00 compare-21 exit 0 elapsed 32.57
+All 23 argument closures matched between the narrow and full imports
+2026-12-28T12:59:34+00:00 Matched the 23 narrower imports
+2026-12-28T12:59:34+00:00 No fresh branch replay requested
+2026-12-28T12:59:34+00:00 final-sources + python3 -B ../checkpoint/verify_proof.py --sources-only
+2026-12-28T12:59:35+00:00 final-sources exit 0 elapsed 1.35
+2026-12-28T12:59:35+00:00 Completed Hepta.not_five : ¬Hepta.Five 7

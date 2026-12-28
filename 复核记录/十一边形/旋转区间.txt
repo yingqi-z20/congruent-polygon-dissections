@@ -1,0 +1,2 @@
+cycles n=11 interior 4489 six 16 16
+rotation groups=20 intervals= 1122 observations= 309446 inside= 206077 outside= 99755 residual=0

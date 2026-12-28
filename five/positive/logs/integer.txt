@@ -1,0 +1,12 @@
+a 0 b 1 t 4 calls 283 ok
+a 0 b 1 t 5 calls 36 ok
+a 0 b 1 t 6 calls 32 ok
+a 0 b 1 t 7 calls 24 ok
+a 0 b 1 t 8 calls 78 ok
+a 0 b 1 t 9 calls 39 ok
+a 1 b 1 t 5 calls 93 ok
+a 1 b 1 t 6 calls 45 ok
+a 1 b 4 t 10 calls 332 ok
+a 2 b 2 t 2 calls 44 ok
+a 2 b 2 t 9 calls 60 ok
+near 11 open 0

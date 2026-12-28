@@ -1,0 +1,12 @@
+Checked archive CRCs and digests 4628 files 584166275 uncompressed bytes
+2da0539d6bdeb82ba8a417216bba152e90e33c9c2274c409c8746e6a2a6c95d5  lean-complete-20261228.zip
+SHA-256 matched 4511 files
+Hepta/ sources reachable by import 4502
+Scan passed 4505 Lean sources 582375285 bytes
+Occurrences of 'decide +kernel' 106577
+Sector modules 2284
+Sector manifests and generated sources matched 2306
+Leaf total in sector manifests 1639534
+This scan is a source cross-check, not a kernel replay.
+checked 273 internal Markdown links, missing 0
+4505 Lean source manifest confirmed

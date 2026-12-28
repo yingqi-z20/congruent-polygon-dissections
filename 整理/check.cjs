@@ -36,7 +36,7 @@ assert.equal(buttons.length,843);
 const byName=new Map(buttons.map(b=>[b.attrs["aria-label"].split("，")[0],b]));
 assert.equal(byName.size,843);
 const read=k=>index.get(k).textContent;
-assert.equal(read("title"),"正 5 边形 · 6 等分");
+assert.equal(read("title"),"正 7 边形 · 5 等分");
 for(const row of data){
   const [n,k,old,kind,pub,note,gap,first,others,cmd]=row;
   const title="正 "+n+" 边形 · "+k+" 等分";
@@ -54,13 +54,16 @@ for(const row of data){
   if(n===10&&k===14){button.events.keydown({key:"ArrowDown",preventDefault(){}});events.hashchange();assert.equal(read("title"),"正 11 边形 · 14 等分")}
 }
 const stop=data.filter(x=>x[2]==="未定"&&x[3]==="未解有记录").map(x=>x[0]+"-"+x[1]);
-assert.equal(stop.length,32);
+assert.equal(stop.length,30);
+assert.deepEqual(data.filter(r=>r[3]==="不可能性证明稿").map(r=>r.slice(0,2)),[[11,5],[13,5]]);
+assert.deepEqual(data.filter(r=>r[3]==="Lean 已证明不可分").map(r=>r.slice(0,2)),[[7,5]]);
 location.hash=stop[0];events.hashchange();
 for(const field of ["next","prev"]){
-  for(let i=0;i<32;i++){
-    assert.equal(location.hash,"#"+stop[(field==="next"?i:32-i)%32]);
+  for(let i=0;i<stop.length;i++){
+    assert.equal(location.hash,"#"+stop[(field==="next"?i:stop.length-i)%stop.length]);
     index.get(field).onclick();events.hashchange();
   }
   assert.equal(location.hash,"#"+stop[0]);
 }
-console.log("逐题索引逻辑通过 843 题，32 个表内专项断点可双向遍历。");
+console.log("逐题索引逻辑通过 843 题，30 个表内专项断点可双向遍历。");
+

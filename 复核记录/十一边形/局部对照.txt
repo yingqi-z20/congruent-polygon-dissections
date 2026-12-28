@@ -1,0 +1,3 @@
+negative masks 4096 subsets 16777216 Y 454 X 299
+positive masks 4096 subsets 16777216 Y 487 X 332
+joint 4096 feasible 880

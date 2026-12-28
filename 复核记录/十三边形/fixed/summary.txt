@@ -1,0 +1,4 @@
+covered 212 patterns 18576 intervals 235527686 nodes
+h3 bands 16 leaves 2252087 open 0
+offset0 bands 64 leaves 20609308 open 0
+offset1 bands 64 leaves 128922141 open 0

@@ -160,7 +160,8 @@ struct Cert{
    bool covers(const Box& b){
       if(abs(b.m[4]-a)+b.r[4]>H/8)return false;
       for(int j=0;j<int(q.size());j++)if(!q[j].covers(b,a)){
-         if(j)swap(q[0],q[j]);return false;
+         if(j)swap(q[0],q[j]);
+         return false;
       }
       return true;
    }

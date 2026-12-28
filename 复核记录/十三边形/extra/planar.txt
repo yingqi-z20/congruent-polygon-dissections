@@ -1,0 +1,6 @@
+center 0 gap 0 radius 11 points 0 lines 0 polygons 216 residual 0
+center 1 gap 0 radius 12 points 0 lines 2 polygons 408 residual 0
+center 1 gap 33 radius 13 points 0 lines 30 polygons 10746 residual 0
+center 1 gap 36 radius 14 points 0 lines 699 polygons 27074 residual 0
+center -1 gap 33 radius 12 points 0 lines 8 polygons 2215 residual 0
+center -1 gap 36 radius 14 points 1558 lines 448 polygons 3555 residual 0

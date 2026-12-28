@@ -1,0 +1,16 @@
+bands 1120
+leaves 259760564
+step_cut 109088
+tree_cut 232469220
+vertex_cut 27132475
+trees 330347
+contacts 245054
+used 567486
+obs 8069655
+inside 457253
+planes 13556691
+tests 5368757212
+depth 73
+path 3
+corner_cut 49781
+cells 62897

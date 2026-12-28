@@ -113,7 +113,7 @@ def sectors(B, i, j, sign, eps, G):
             yield D
 
 
-def run(radius, eps, G, initial):
+def run(radius, eps, G, initial, observe=None):
     count = 0
 
     def visit(used, pending, B):
@@ -121,6 +121,8 @@ def run(radius, eps, G, initial):
         if not feasible(B[0]):
             return
         count += 1
+        if observe:
+            observe(used, pending, B[0])
         assert pending, (radius, eps, G, B)
         best = None
         for r in sorted(pending, key=lambda t: (g.weight(t), t)):

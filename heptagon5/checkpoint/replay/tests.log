@@ -1,0 +1,32 @@
+test_child_changed (__main__.Batches.test_child_changed) ... ok
+test_mixed_modes (__main__.Batches.test_mixed_modes) ... ok
+test_omitted_or_duplicate (__main__.Batches.test_omitted_or_duplicate) ... ok
+test_bad_nonnegative_weight (__main__.Gap.test_bad_nonnegative_weight) ... ok
+test_equal_arm (__main__.Gap.test_equal_arm) ... ok
+test_gap_example (__main__.Gap.test_gap_example) ... ok
+test_gap_parser (__main__.Gap.test_gap_parser) ... ok
+test_lookup_path (__main__.Gap.test_lookup_path) ... ok
+test_one_sided_bound (__main__.Gap.test_one_sided_bound) ... ok
+test_skipped_literal (__main__.Gap.test_skipped_literal) ... ok
+test_wrong_definition_line (__main__.ReaderIndex.test_wrong_definition_line) ... ok
+test_wrong_dependencies (__main__.ReaderIndex.test_wrong_dependencies) ... ok
+test_disagreeing_private_declarations (__main__.Reports.test_disagreeing_private_declarations) ... ok
+test_example_axioms (__main__.Reports.test_example_axioms) ... ok
+test_example_tables (__main__.Reports.test_example_tables) ... ok
+test_lost_leaf (__main__.Reports.test_lost_leaf) ... ok
+test_missing_angular_range (__main__.Reports.test_missing_angular_range) ... ok
+test_missing_axiom_report (__main__.Reports.test_missing_axiom_report) ... ok
+test_missing_join_argument (__main__.Reports.test_missing_join_argument) ... ok
+test_missing_sector_path (__main__.Reports.test_missing_sector_path) ... ok
+test_non_discriminating_statement (__main__.Reports.test_non_discriminating_statement) ... ok
+test_old_condition_in_proof (__main__.Reports.test_old_condition_in_proof) ... ok
+test_other_polygon (__main__.Reports.test_other_polygon) ... ok
+test_phase_row (__main__.Reports.test_phase_row) ... ok
+test_rank_distributions (__main__.Reports.test_rank_distributions) ... ok
+test_replay_evidence (__main__.Reports.test_replay_evidence) ... ok
+test_unexpected_axiom (__main__.Reports.test_unexpected_axiom) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.521s
+
+OK

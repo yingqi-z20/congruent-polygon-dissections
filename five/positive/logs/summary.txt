@@ -1,0 +1,3 @@
+near 11 open 0
+04 rows 588 resume 53 scan_input 627 retry 0 domains 1339 tiny 0 shifts 221 near 234 trials 21281 nodes 411987 probes 7664808 over 9209 open 0
+13 rows 960 resume 0 scan_input 960 retry 12 domains 990 tiny 20 shifts 0 near 0 trials 17862 nodes 238501 probes 4198166 over 7714 open 0

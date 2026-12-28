@@ -22,3 +22,5 @@
 | 指定两轨道放置的上限 | [两轨道的锐上界](../even6/两轨道的锐上界.md) | 只对所述两轨道框架成立，更一般的放置不受该上限约束。 |
 
 还可直接查看[正三角形的 3 的倍数](../triangle_more/README.md)、[正六边形的非平凡平方因子](../hexagon/squares.zh.md)和[正 $6a$ 边形分为 $10a$ 份](../octagon/sector/README.md)。这些统一方案与公开题表已有构造存在交集。渐近定理未给出通用的显式小参数门槛，未被用于更新小表。
+
+[扇区构造的 12 个完整分割](../concrete/sector_examples/index.html)展示了五格棋盘和[两连通块构造](../even6/sector/oddhalf.md)在 $n\le 30$ 时的全部实例，可逐份查看放置并导出[精确坐标](../concrete/sector_examples/README.md)。这两族与上文 28 项待展开的存在性证明没有重合。

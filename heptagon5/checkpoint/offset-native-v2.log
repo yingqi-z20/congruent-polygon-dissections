@@ -1,0 +1,45 @@
+arc 0 leaves 61044 pairs 36742 scripts 1071 references 10273 parse_ms 22
+arc 0 verified true check_ms 8217
+arc 1 leaves 57666 pairs 35020 scripts 1036 references 9578 parse_ms 21
+arc 1 verified true check_ms 7977
+arc 2 leaves 93133 pairs 58669 scripts 1420 references 14470 parse_ms 35
+arc 2 verified true check_ms 13483
+arc 3 leaves 155715 pairs 102487 scripts 2048 references 20416 parse_ms 53
+arc 3 verified true check_ms 24248
+arc 4 leaves 134576 pairs 89171 scripts 1972 references 20309 parse_ms 50
+arc 4 verified true check_ms 20426
+arc 5 leaves 78518 pairs 50002 scripts 1390 references 13330 parse_ms 29
+arc 5 verified true check_ms 11119
+arc 6 leaves 83616 pairs 53308 scripts 1389 references 12385 parse_ms 30
+arc 6 verified true check_ms 11283
+arc 7 leaves 64267 pairs 39330 scripts 1289 references 10780 parse_ms 23
+arc 7 verified true check_ms 9235
+arc 8 leaves 95850 pairs 60146 scripts 1561 references 15269 parse_ms 34
+arc 8 verified true check_ms 13929
+arc 9 leaves 278079 pairs 180205 scripts 3238 references 34010 parse_ms 95
+arc 9 verified true check_ms 45755
+arc 10 leaves 163001 pairs 101468 scripts 2504 references 24885 parse_ms 59
+arc 10 verified true check_ms 28735
+arc 11 leaves 197625 pairs 122160 scripts 3140 references 33481 parse_ms 71
+arc 11 verified true check_ms 37555
+arc 12 leaves 261321 pairs 163362 scripts 3447 references 37483 parse_ms 92
+arc 12 verified true check_ms 47646
+arc 13 leaves 150582 pairs 88831 scripts 2436 references 23104 parse_ms 53
+arc 13 verified true check_ms 25043
+arc 14 leaves 116340 pairs 67566 scripts 1862 references 18098 parse_ms 41
+arc 14 verified true check_ms 16004
+arc 15 leaves 307261 pairs 172147 scripts 3894 references 38172 parse_ms 105
+arc 15 verified true check_ms 48151
+arc 16 leaves 204571 pairs 128764 scripts 2967 references 31794 parse_ms 74
+arc 16 verified true check_ms 31748
+arc 17 leaves 227169 pairs 139488 scripts 3170 references 34295 parse_ms 80
+arc 17 verified true check_ms 38287
+arc 18 leaves 281299 pairs 181330 scripts 4001 references 46941 parse_ms 103
+arc 18 verified true check_ms 58315
+arc 19 leaves 262623 pairs 172742 scripts 3727 references 42586 parse_ms 91
+arc 19 verified true check_ms 52358
+arc 20 leaves 183155 pairs 122367 scripts 2398 references 25743 parse_ms 63
+arc 20 verified true check_ms 26812
+arc 21 leaves 236398 pairs 164516 scripts 2568 references 28214 parse_ms 81
+arc 21 verified true check_ms 34902
+All 22 offset certificates returned true.

@@ -1,0 +1,13 @@
+09 rotation masks: 148176 triples with placement type, 9261 skipped odd, 27783 mod 42, 111132 mod 84
+20 order 84: 72576 wide, 576 oriented and 0 mixed survivors, 6 orbits, 76 tickets, degrees 3/4: 74 2
+21 arc 3 sectors 8 boxes 43780 scripts 6893 stops 47598 planes 91042
+21 arc 6 sectors 22 boxes 35179 scripts 9844 stops 65913 planes 124532
+25 arc 9 sectors 66 boxes 34165 scripts 11913 stops 61274 planes 97425
+25 arc 12 sectors 44 boxes 26245 scripts 8084 stops 46082 planes 69808
+25 arc 15 sectors 88 boxes 46889 scripts 15391 stops 77796 planes 132924
+25 arc 18 sectors 66 boxes 38003 scripts 12110 stops 68319 planes 116452
+25 GapProof replay: .ban=36 .collide=1563 .cut=965 .deny=1368 .pick=952 skipped=868
+25 denials: negative weak 561 negative strict 301 zero strict 506
+27 arch trees: [[1992, 33016], [11268, 192568], [2030, 15888]] totals [15290, 241472]
+29 tip trees: binary, ternary, terminal [94, 364, 827]
+OK chapters 09 20 21 25 27 29

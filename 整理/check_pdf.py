@@ -13,8 +13,8 @@ assert [pdf.get_destination_page_number(b) for b in pdf.outline] == list(range(8
 page_no = {p.indirect_reference.idnum:i for i,p in enumerate(pdf.pages,1)}
 pages = [page.extract_text() for page in pdf.pages]
 assert all("�" not in text and len(text)>120 for text in pages)
-assert "431,970" in pages[5] and "132" in pages[5]
-assert "298,344,016" in pages[4]
+assert all(x in pages[5].replace("\n","") for x in ("1,548", "1,733", "1,097", "11 个邻域", "不可能性证明稿", "1,120", "188 个顶点集合", "八轮后未决记录为零", "replay13.py"))
+assert "298,344,016" in pages[4] and "Hepta.not_five" in pages[4] and "Lean" in pages[4]
 with (root/"题表.csv").open(encoding="utf-8-sig") as f:
     table = list(csv.reader(f))[1:]
 pairs = [(int(x),int(y)) for x,y in re.findall(r"^\((\d+), (\d+)\)$",pages[2],re.M)]
@@ -31,8 +31,8 @@ for row in table:
     n,k = map(int,row[:2])
     if row[2] == "表外":
         continue
-    dest = {"精确坐标":4, "存在性证明稿":3, "不可能性证明稿":5,
-            "未解有记录":6 if (n,k)==(11,5) else 7}.get(row[3])
+    dest = {"精确坐标":4, "存在性证明稿":3, "不可能性证明稿":6, "Lean 已证明不可分":5,
+            "未解有记录":7}.get(row[3])
     if dest:
         targets[n,k] = dest
 assert len(targets) == 61
@@ -63,4 +63,4 @@ assert internal==75 and mapped==targets
 assert len(set(web))==len(web)==3 and all(s.startswith("https://") for s in web)
 assert "https://github.com/yingqi-z20/congruent-polygon-dissections" in web
 print("PDF 核对通过，8 页、8 枚书签、75 条内部链接（含 61 个题格）和 3 条外部链接。")
-print("30 个正例的题号、证据类型、定向、目录及项目首版标记均与题表相符。")
+print("30 个正例的题号、证据类型、定向、目录及本项目首版标记均与题表相符。")

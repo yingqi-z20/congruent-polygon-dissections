@@ -1,0 +1,215 @@
+ap bands 768 leaves 48643091 plane tests 884529217
+offset bands 128 leaves 59462544 plane tests 2030238597
+tree hashes 176 AP mirror lines 268 offset mirror lines 1313 changed fields 1424
+all exported streams verified against both manifests
+checking archived proposals from Linux
+checked 9 2 0 bands 16 leaves 702915
+checked 9 1 0 bands 16 leaves 2595198
+checked 12 1 0 bands 16 leaves 398302
+checked 9 4 0 bands 16 leaves 2034688
+checked 12 1 1 bands 16 leaves 425572
+checked 12 5 0 bands 16 leaves 1460862
+checked 15 1 0 bands 16 leaves 241461
+checked 15 2 0 bands 16 leaves 873092
+checked 12 5 1 bands 16 leaves 1885430
+checked 15 7 0 bands 16 leaves 1096737
+checked 15 4 0 bands 16 leaves 1554745
+checked 18 1 0 bands 16 leaves 182002
+checked 18 7 0 bands 16 leaves 1354876
+checked 18 5 0 bands 16 leaves 1516371
+checked 18 1 1 bands 16 leaves 176543
+checked 18 7 1 bands 16 leaves 1179431
+checked 18 5 1 bands 16 leaves 1483743
+checked 21 1 0 bands 16 leaves 158788
+checked 21 4 0 bands 16 leaves 954962
+checked 21 5 0 bands 16 leaves 588860
+checked 21 2 0 bands 16 leaves 2362740
+checked 21 10 0 bands 16 leaves 896260
+checked 24 1 0 bands 16 leaves 140476
+checked 21 8 0 bands 16 leaves 1456614
+checked 24 5 0 bands 16 leaves 737594
+checked 24 7 0 bands 16 leaves 1492435
+checked 24 1 1 bands 16 leaves 146762
+checked 24 11 0 bands 16 leaves 1357978
+checked 24 5 1 bands 16 leaves 700190
+checked 24 7 1 bands 16 leaves 1104149
+checked 27 1 0 bands 16 leaves 116001
+checked 27 2 0 bands 16 leaves 247092
+checked 24 11 1 bands 16 leaves 1137302
+checked 27 4 0 bands 16 leaves 624505
+checked 27 5 0 bands 16 leaves 1251120
+checked 27 7 0 bands 16 leaves 884018
+checked 27 8 0 bands 16 leaves 1541546
+checked 27 10 0 bands 16 leaves 2149683
+checked 27 11 0 bands 16 leaves 1570513
+checked 27 13 0 bands 16 leaves 873647
+checked 30 1 0 bands 16 leaves 116668
+checked 30 7 0 bands 16 leaves 607237
+checked 30 13 0 bands 16 leaves 1099058
+checked 30 1 1 bands 16 leaves 135539
+checked 30 11 0 bands 16 leaves 2004014
+checked 30 7 1 bands 16 leaves 484627
+checked 30 13 1 bands 16 leaves 1153242
+checked 30 11 1 bands 16 leaves 1387503
+groups 48
+bands 768
+leaves 48643091
+step_cut 59802
+tree_cut 35848175
+vertex_cut 12735114
+trees 171275
+contacts 132140
+used 299157
+obs 2941686
+inside 232490
+planes 5266586
+tests 884529217
+depth 73
+path 3
+checked 0 0 leaves 23052
+checked 0 1 leaves 25053
+checked 0 2 leaves 31122
+checked 0 3 leaves 109175
+checked 0 4 leaves 126360
+checked 0 6 leaves 68127
+checked 0 5 leaves 109921
+checked 0 8 leaves 123703
+checked 0 7 leaves 132654
+checked 0 10 leaves 54776
+checked 0 9 leaves 74690
+checked 0 11 leaves 54567
+checked 0 12 leaves 52767
+checked 0 13 leaves 48792
+checked 0 14 leaves 59862
+checked 0 16 leaves 87259
+checked 0 15 leaves 189815
+checked 0 18 leaves 157631
+checked 0 17 leaves 322434
+checked 0 19 leaves 236831
+checked 0 20 leaves 142600
+checked 0 21 leaves 135723
+checked 0 22 leaves 134217
+checked 0 23 leaves 124425
+checked 0 24 leaves 154657
+checked 0 25 leaves 74778
+checked 0 26 leaves 67877
+checked 0 27 leaves 101531
+checked 0 28 leaves 106893
+checked 0 30 leaves 80075
+checked 0 31 leaves 65972
+checked 0 32 leaves 79595
+checked 0 33 leaves 75046
+checked 0 29 leaves 298516
+checked 0 35 leaves 198964
+checked 0 36 leaves 67211
+checked 0 37 leaves 72118
+checked 0 34 leaves 280594
+checked 0 39 leaves 79757
+checked 0 38 leaves 126783
+checked 0 41 leaves 247700
+checked 0 42 leaves 49803
+checked 0 43 leaves 41599
+checked 0 44 leaves 42727
+checked 0 45 leaves 167556
+checked 0 46 leaves 1040001
+checked 0 47 leaves 109408
+checked 0 48 leaves 78562
+checked 0 49 leaves 88999
+checked 0 50 leaves 247988
+checked 0 51 leaves 125548
+checked 0 40 leaves 1725234
+checked 0 53 leaves 117486
+checked 0 54 leaves 72022
+checked 0 55 leaves 64241
+checked 0 56 leaves 59440
+checked 0 57 leaves 86849
+checked 0 52 leaves 488809
+checked 0 58 leaves 136674
+checked 0 59 leaves 165573
+checked 0 60 leaves 282256
+checked 0 61 leaves 332082
+checked 0 62 leaves 560014
+checked 1 0 leaves 86836
+checked 0 63 leaves 571031
+checked 1 1 leaves 87033
+checked 1 2 leaves 101601
+checked 1 4 leaves 226836
+checked 1 3 leaves 361390
+checked 1 5 leaves 220457
+checked 1 6 leaves 212465
+checked 1 7 leaves 271251
+checked 1 8 leaves 242927
+checked 1 9 leaves 151619
+checked 1 10 leaves 149180
+checked 1 11 leaves 166387
+checked 1 12 leaves 282535
+checked 1 13 leaves 133588
+checked 1 14 leaves 132864
+checked 1 15 leaves 321509
+checked 1 16 leaves 226957
+checked 1 18 leaves 547087
+checked 1 17 leaves 627582
+checked 1 19 leaves 660885
+checked 1 20 leaves 1099105
+checked 1 21 leaves 1583122
+checked 1 22 leaves 1391572
+checked 1 23 leaves 990530
+checked 1 24 leaves 1327874
+checked 1 25 leaves 1774683
+checked 1 26 leaves 1767127
+checked 1 28 leaves 683408
+checked 1 27 leaves 1627507
+checked 1 29 leaves 790669
+checked 1 30 leaves 765975
+checked 1 31 leaves 801424
+checked 1 32 leaves 829083
+checked 1 34 leaves 388666
+checked 1 35 leaves 301510
+checked 1 36 leaves 134846
+checked 1 37 leaves 103228
+checked 1 38 leaves 203392
+checked 1 39 leaves 178989
+checked 1 33 leaves 1436233
+checked 1 41 leaves 159551
+checked 1 42 leaves 65613
+checked 1 43 leaves 52819
+checked 1 44 leaves 61097
+checked 1 45 leaves 147944
+checked 1 46 leaves 1106880
+checked 1 47 leaves 216279
+checked 1 48 leaves 101879
+checked 1 49 leaves 116222
+checked 1 40 leaves 1804026
+checked 1 50 leaves 292293
+checked 1 51 leaves 201073
+checked 1 52 leaves 589171
+checked 1 53 leaves 774332
+checked 1 54 leaves 574179
+checked 1 55 leaves 1022596
+checked 1 56 leaves 1942960
+checked 1 57 leaves 2780308
+checked 1 58 leaves 2698954
+checked 1 59 leaves 3557611
+checked 1 60 leaves 2662967
+checked 1 62 leaves 1117290
+checked 1 61 leaves 1361519
+checked 1 63 leaves 1207524
+bands 128
+leaves 59462544
+shape 102705
+single 41028335
+refined 22728
+paired 18308776
+used 559990
+centers 749
+gates 203179
+trees 356700
+obs 5216607
+gate_pairs 159660
+envelopes 28865
+planes 15433531
+tests 2030238597
+ratios 40037697
+depth 72
+path 9
+all integer tree checks passed

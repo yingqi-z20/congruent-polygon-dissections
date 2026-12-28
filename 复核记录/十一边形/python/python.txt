@@ -1,0 +1,10 @@
+five/certificate ok
+oddsmall/reflection_certificate ok
+oddsmall/reflection_small ok
+oddsmall/verify_span ok
+oddsmall/verify_gap ok
+oddsmall/verify_direct11 ok
+oddsmall/verify_chord11_dual ok
+five/mixed/triple ok
+seven/characters ok
+oddsmall/check_identities ok

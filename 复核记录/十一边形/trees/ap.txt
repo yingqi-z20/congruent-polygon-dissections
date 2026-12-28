@@ -1,0 +1,15 @@
+groups 48
+bands 768
+leaves 48643091
+step_cut 59802
+tree_cut 35848175
+vertex_cut 12735114
+trees 171275
+contacts 132140
+used 299157
+obs 2941686
+inside 232490
+planes 5266586
+tests 884529217
+depth 73
+path 3

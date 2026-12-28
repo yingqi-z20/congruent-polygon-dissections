@@ -1,0 +1,103 @@
+h3 1 / 1 50.2 s
+band 0 leaves 169392 centroid 47 lists 1147 used 1143
+band 1 leaves 232039 centroid 34 lists 1945 used 1933
+band 2 leaves 242102 centroid 33 lists 2268 used 2253
+band 3 leaves 200008 centroid 36 lists 1719 used 1705
+band 4 leaves 174472 centroid 25 lists 1332 used 1321
+band 5 leaves 168260 centroid 16 lists 1122 used 1117
+band 6 leaves 134325 centroid 45 lists 859 used 856
+band 7 leaves 121722 centroid 20 lists 636 used 633
+band 8 leaves 128270 centroid 14 lists 729 used 725
+band 9 leaves 119202 centroid 20 lists 620 used 617
+band 10 leaves 106512 centroid 18 lists 668 used 663
+band 11 leaves 121109 centroid 11 lists 737 used 733
+band 12 leaves 92773 centroid 11 lists 545 used 542
+band 13 leaves 89171 centroid 18 lists 464 used 460
+band 14 leaves 73411 centroid 23 lists 306 used 303
+band 15 leaves 79319 centroid 23 lists 560 used 552
+bands 16 leaves 2252087 centroid 394 by list 2251693 depth 42
+lists 15657 used 15556 observations 140092 inside 38628 outside 101464 path length <= 9
+planes 603628 strict tests 69287828
+In file included from ap_src/write_ap.cpp:7:
+ap_src/ap_base.cpp: In function ‘int old_ap_main(int, char**)’:
+ap_src/ap_base.cpp:719:3: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+  719 |   for(int i=k;i<t;i++) Cover(n,h,step,beta).run(i,m);return 0;
+      |   ^~~
+ap_src/ap_base.cpp:719:54: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  719 |   for(int i=k;i<t;i++) Cover(n,h,step,beta).run(i,m);return 0;
+      |                                                      ^~~~~~
+ap_src/write_ap.cpp: In function ‘int main(int, char**)’:
+ap_src/write_ap.cpp:191:4: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  191 |    if(argc>2)return old_ap_main(argc,argv);must(argc==2);
+      |    ^~
+ap_src/ap_base.cpp:25:17: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   25 | #define must(x) do{if(!(x)){fprintf(stderr,"fail %s:%d %s\n",__FILE__,__LINE__,#x);throw logic_error("invalid certificate");}}while(0)
+      |                 ^~
+ap_src/write_ap.cpp:191:44: note: in expansion of macro ‘must’
+  191 |    if(argc>2)return old_ap_main(argc,argv);must(argc==2);
+      |                                            ^~~~
+ap 64 / 1120 12.07 s
+ap 128 / 1120 20.62 s
+ap 192 / 1120 24.63 s
+ap 256 / 1120 30.21 s
+ap 320 / 1120 34.48 s
+ap 384 / 1120 38.92 s
+ap 448 / 1120 43.09 s
+ap 512 / 1120 47.55 s
+ap 576 / 1120 53.62 s
+ap 640 / 1120 59.59 s
+ap 704 / 1120 66.85 s
+ap 768 / 1120 71.47 s
+ap 832 / 1120 73.9 s
+ap 896 / 1120 85.38 s
+ap 960 / 1120 88.01 s
+ap 1024 / 1120 95.9 s
+ap 1088 / 1120 100.97 s
+ap 1120 / 1120 310.13 s
+bands 1120
+leaves 259760564
+step_cut 109088
+tree_cut 232469220
+vertex_cut 27132475
+trees 330347
+contacts 245054
+used 567486
+obs 8069655
+inside 457253
+planes 13556691
+tests 5368757212
+depth 73
+path 3
+corner_cut 49781
+cells 62897
+offset 10 / 128 10.11 s
+offset 20 / 128 15.45 s
+offset 30 / 128 29.14 s
+offset 40 / 128 36.32 s
+offset 50 / 128 63.85 s
+offset 60 / 128 98.2 s
+offset 70 / 128 129.04 s
+offset 80 / 128 249.88 s
+offset 90 / 128 316.67 s
+offset 100 / 128 379.95 s
+offset 110 / 128 619.27 s
+offset 120 / 128 981.41 s
+offset 128 / 128 1660.53 s
+bands 128
+leaves 149531449
+shape 125041
+single 102420090
+refined 67222
+paired 46919096
+used 1290646
+centers 926
+gates 352885
+trees 937909
+obs 14105714
+gate_pairs 329662
+envelopes 53768
+planes 43422632
+tests 6160355098
+ratios 94821141
+depth 72
+path 9

@@ -1,0 +1,4 @@
+Hepta.Review.statement_iff (n : ℕ) : FiveRegions (polygon n) ↔ Five n
+'Hepta.Review.piece_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Review.fiveRegions_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Review.statement_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

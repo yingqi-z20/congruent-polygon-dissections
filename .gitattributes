@@ -8,3 +8,8 @@
 five/offset/logs/*.txt whitespace=-blank-at-eol
 audit/rotation.txt whitespace=-blank-at-eol
 audit/restrictions.txt whitespace=-blank-at-eol
+# Preserve archived research files, including the bytes covered by source and log digests.
+heptagon5/** whitespace=-blank-at-eol,-blank-at-eof
+复核记录/** whitespace=-blank-at-eol,-blank-at-eof
+five/** whitespace=-blank-at-eof
+整理/check.cjs whitespace=-blank-at-eof

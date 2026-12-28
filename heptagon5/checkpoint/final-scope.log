@@ -1,0 +1,7 @@
+Hepta/ sources reachable by import 4502
+Scan passed 4505 Lean sources 582375285 bytes
+Occurrences of 'decide +kernel' 106577
+Sector modules 2284
+Sector manifests and generated sources matched 2306
+Leaf total in sector manifests 1639534
+This scan is a source cross-check, not a kernel replay.

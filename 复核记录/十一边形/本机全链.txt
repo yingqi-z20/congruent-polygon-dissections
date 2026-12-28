@@ -1,0 +1,84 @@
+completed 10 of 10
+completed 6 of 6
+completed 20 of 924
+completed 40 of 924
+completed 60 of 924
+completed 80 of 924
+completed 100 of 924
+completed 120 of 924
+completed 140 of 924
+completed 160 of 924
+completed 180 of 924
+completed 200 of 924
+completed 220 of 924
+completed 240 of 924
+completed 260 of 924
+completed 280 of 924
+completed 300 of 924
+completed 320 of 924
+completed 340 of 924
+completed 360 of 924
+completed 380 of 924
+completed 400 of 924
+completed 420 of 924
+completed 440 of 924
+completed 460 of 924
+completed 480 of 924
+completed 500 of 924
+completed 520 of 924
+completed 540 of 924
+completed 560 of 924
+completed 580 of 924
+completed 600 of 924
+completed 620 of 924
+completed 640 of 924
+completed 660 of 924
+completed 680 of 924
+completed 700 of 924
+completed 720 of 924
+completed 740 of 924
+completed 760 of 924
+completed 780 of 924
+completed 800 of 924
+completed 820 of 924
+completed 840 of 924
+completed 860 of 924
+completed 880 of 924
+completed 900 of 924
+completed 920 of 924
+completed 924 of 924
+covered 212 patterns 18576 intervals 235527686 nodes
+negative shift 24 modes 12 unresolved 0
+chord 10
+h3 bands 16 leaves 1723552
+offset bands 128 leaves 59462544
+ap all 768 48643091 303415
+completed 4 of 4
+22 m=2 d=2 blocks 1108 trials 4192 lc 21084 dfs 3072148 open 0 depth 34 cpu 11.65
+14 m=1 d=4 blocks 1534 trials 2661 lc 6742 dfs 468194 open 0 depth 36 cpu 1.38
+23 m=2 d=3 blocks 545 trials 572 lc 1776 dfs 129472 open 0 depth 34 cpu 0.87
+24 m=2 d=4 blocks 491 trials 0 lc 0 dfs 0 open 0 depth 34 cpu 0.20
+31 m=3 d=1 blocks 90 trials 67 lc 48 dfs 3968 open 0 depth 21 cpu 0.10
+32 m=3 d=2 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.05
+33 m=3 d=3 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.04
+34 m=3 d=4 blocks 88 trials 0 lc 0 dfs 0 open 0 depth 20 cpu 0.02
+04 m=0 d=4 blocks 9809 trials 38938 lc 288209 dfs 32779408 open 588 depth 44 cpu 52.43
+13 m=1 d=3 blocks 5246 trials 91070 lc 1084884 dfs 163957464 open 960 depth 42 cpu 421.65
+completed 10 of 10
+tail 150 of 1548
+tail 300 of 1548
+tail 450 of 1548
+tail 588 of 1548
+tail 600 of 1548
+tail 750 of 1548
+tail 900 of 1548
+tail 1050 of 1548
+tail 1200 of 1548
+tail 1350 of 1548
+tail 1500 of 1548
+tail 1548 of 1548
+near 11 open 0
+04 rows 588 resume 53 scan_input 627 retry 0 domains 1339 tiny 0 shifts 221 near 234 trials 21281 nodes 411987 probes 7664808 over 9209 open 0
+13 rows 960 resume 0 scan_input 960 retry 12 domains 990 tiny 20 shifts 0 near 0 trials 17862 nodes 238501 probes 4198166 over 7714 open 0
+success all ten groups 601.5 s
+success all 1444.9 s

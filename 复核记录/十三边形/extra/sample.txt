@@ -1,0 +1,5 @@
+n=13 h=9 step=1 beta=0 v=3/16 boxes=62609 certificates=11964 0:48/1932 1:326/51387 2:18/43253 3:12/46 10:11560/12954
+n=13 h=12 step=1 beta=1 v=14/16 boxes=246225 certificates=39106 0:34/5007 1:483/132651 2:63/114628 3:299/6148 4:6/186 10:38221/112124
+tilt cells 292 peak 88
+stage 7 inputs 35 split 16 19 trials 31 probes 1913 over 0 open 0
+Sample only. Earlier mixed stages and other bands need separate replay.

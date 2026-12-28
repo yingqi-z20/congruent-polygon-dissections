@@ -1,0 +1,30 @@
+SHA-256 matched 4511 files
++ lake env lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
++ lake --no-build --rehash build Hepta
+All targets up-to-date (16097 jobs).
++ lake env lean GoalCheck.lean
+Hepta.not_five : ¬Hepta.Five 7
+theorem Hepta.not_five : ¬Hepta.Five 7 :=
+Hepta.not_five_of_dual Hepta.Offset.Dual.all_closed
+'Hepta.not_five' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lake env lean Audit.lean
+Verified 665 axiom reports. No axioms for 3 declarations.
+Hepta.not_five depends on ['Classical.choice', 'Quot.sound', 'propext']
++ lake env lean --run ../checkpoint/TraceProof.lean
+Root Hepta.not_five in Hepta
+Declarations 449519 of which theorems 290379
+Hepta declarations 386363 of which theorems 241801 in 4473 modules
+Axioms #[propext, Classical.choice, Quot.sound]
+Reached Hepta.Five
+Reached Hepta.not_five_of_dual
+Reached Hepta.Offset.Dual.all_closed
+Reached Hepta.Layout.not_28
+Reached Hepta.Layout.not_period42
+Reached Hepta.Five.only_hex
+Reached Hepta.Offset.Dual.Tree.sound
+Reached the 22 sector theorems
+Absent Hepta.Offset.Verified
+Absent Hepta.not_five_of_verified
+Absent Hepta.Offset.Certificate.check
+Absent Hepta.Offset.Certificate.sound
