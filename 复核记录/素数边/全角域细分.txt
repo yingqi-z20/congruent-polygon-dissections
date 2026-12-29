@@ -1,0 +1,4 @@
+second pass 7
+long interval 705 flow tests 600640 sign 49381 half 43423 means 39180
+p >= 23 cut 100 joint tests 1223070 exclusions 1384 7230 173748 41029 21273 138680 228 64757
+outer cells 10163 local tests 9495991 orders 1902592 branches 326363 order limits 0 open 0

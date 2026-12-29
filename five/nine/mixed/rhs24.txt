@@ -1,0 +1,58 @@
+type 2
+case 0
+B / I*(B*p**2 - B - U*p**2 - 4*U*p - U) / I*(B*p**2 - B + U*p**2 + 4*U*p + U) / -I*(B*p**2 - B - U*p**2 - 4*U*p - U) / -I*(B*p**2 - B + U*p**2 + 4*U*p + U)
+det(first, Bcol2) 2*I*d*(h - 1)*(B*p**2 - B + U*p**2 + 4*U*p + U)
+second -(-16*I**2*h + 16*I**2 - 30*I*d*h - 30*I*d + 25*d**2*h - 25*d**2)/50
+case 1
+B / -U*(A*p**2 - A + I*p**2 + 4*I*p + I) / U*(A*p**2 - A + I*p**2 + 4*I*p + I) / -U*(A*p**2 - A - I*p**2 - 4*I*p - I) / U*(A*p**2 - A - I*p**2 - 4*I*p - I)
+det(first, Bcol2) 2*I*U*(2*A*h*p**2 - 20*A*h*p - 2*A*h + 2*A*p**2 + 20*A*p - 2*A + 5*d*h*p**2 + 20*d*h*p + 5*d*h - 5*d*p**2 - 20*d*p - 5*d)/5
+first+ at -1 2*(-2*A + d)
+at o=0 -4*A*U*p*(h + 1)/(p - 1)**2
+U real a (d*q*(-2*A + d), -8*A*U*q + 4*A*d*q + 2*A*d - 2*d**2*q + d**2, 8*A*U + 2*A*d*q + 4*A*d + d**2*q - 2*d**2, d*(-2*A + d))
+case 2
+B / C*(3*B*p**2 + 4*B*p + 3*B - 2*C*p**2 - 6*C*p - 2*C - 3*U*p**2 + 3*U) / C*(3*B*p**2 + 4*B*p + 3*B - 2*C*p**2 - 6*C*p - 2*C + 3*U*p**2 - 3*U) / C*(3*B*p**2 + 4*B*p + 3*B - 2*C*p**2 - 6*C*p - 2*C - 3*U*p**2 + 3*U) / C*(3*B*p**2 + 4*B*p + 3*B - 2*C*p**2 - 6*C*p - 2*C + 3*U*p**2 - 3*U)
+det(first, Bcol2) 0
+second -d*(-2*C + d)*(h - 1)/2
+case 3
+B / C*(3*A*p**2 + 4*A*p + 3*A - 2*C*p**2 - 6*C*p - 2*C + 3*I*p**2 - 3*I) / C*(3*A*p**2 + 4*A*p + 3*A - 2*C*p**2 - 6*C*p - 2*C + 3*I*p**2 - 3*I) / C*(3*A*p**2 + 4*A*p + 3*A - 2*C*p**2 - 6*C*p - 2*C - 3*I*p**2 + 3*I) / C*(3*A*p**2 + 4*A*p + 3*A - 2*C*p**2 - 6*C*p - 2*C - 3*I*p**2 + 3*I)
+det(first, Bcol2) 6*C*I*(p - 1)*(2*A*h*p - 2*A*h + 2*A*p - 2*A + 2*C*h*p - 2*C*h + 2*C*p - 2*C + 5*d*h*p + 5*d*h - 5*d*p - 5*d)/5
+at o=0 -2*C*(A - C)*(h + 1)*(p + 1)/(p - 1)
+U real a (q*(-4*A*C - 2*A*d + 4*C**2 + d**2), 4*A*C + 4*A*d*q + 2*A*d - 4*C**2 - 4*C*d - 2*d**2*q + d**2, 4*A*C*q + 2*A*d*q + 4*A*d - 4*C**2*q - 4*C*d*q + d**2*q - 2*d**2, -4*A*C - 2*A*d + 4*C**2 + d**2)
+U (-4*q*(2*A**2 + 14*A*C - 4*A*I - 13*C**2 - 14*C*I + 2*I**2), 4*(4*A**2*q + 3*A**2 + 3*A*C*q + 11*A*C - 8*A*I*q + A*I - C**2*q - 17*C**2 - 28*C*I*q - 19*C*I + 4*I**2*q - 2*I**2), 4*(3*A**2*q + 4*A**2 + 11*A*C*q + 3*A*C - A*I*q + 8*A*I - 17*C**2*q - C**2 + 19*C*I*q + 28*C*I - 2*I**2*q + 4*I**2), -4*(2*A**2 + 14*A*C + 4*A*I - 13*C**2 + 14*C*I + 2*I**2))
+case 4
+B / (C*p - C + V*p + V)**2 / (C*p - C - V*p - V)*(C*p - C + V*p + V) / (C*p - C - V*p - V)*(C*p - C + V*p + V) / (C*p - C - V*p - V)**2
+det(first, Bcol2) 2*V*(C*p - C - V*p - V)*(4*C*h*p - 4*C*h + 4*C*p - 4*C + 5*d*h*p + 5*d*h - 5*d*p - 5*d)/5
+U (-12*q*(C - V)**2, 4*(3*C**2*q - 3*C**2 + 4*C*V*q + 4*C*V - 7*V**2*q + 7*V**2), 12*(C + V)**2)
+
+type 4
+case 0
+B / -I*(B*p**2 - B - U*p**2 + 4*U*p - U) / -I*(B*p**2 - B + U*p**2 - 4*U*p + U) / I*(B*p**2 - B - U*p**2 + 4*U*p - U) / I*(B*p**2 - B + U*p**2 - 4*U*p + U)
+det(first, Bcol2) -2*I*d*(h - 1)*(B*p**2 - B + U*p**2 - 4*U*p + U)
+second -(-16*I**2*h + 16*I**2 - 30*I*d*h - 30*I*d + 25*d**2*h - 25*d**2)/50
+case 1
+B / U*(A*p**2 - A + I*p**2 - 4*I*p + I) / -U*(A*p**2 - A + I*p**2 - 4*I*p + I) / U*(A*p**2 - A - I*p**2 + 4*I*p - I) / -U*(A*p**2 - A - I*p**2 + 4*I*p - I)
+det(first, Bcol2) -2*I*U*(2*A*h*p**2 + 20*A*h*p - 2*A*h + 2*A*p**2 - 20*A*p - 2*A + 5*d*h*p**2 - 20*d*h*p + 5*d*h - 5*d*p**2 + 20*d*p - 5*d)/5
+first+ at -1 2*(-2*A + 3*d)/3
+at o=0 -4*A*U*p*(h + 1)/(p + 1)**2
+U real a (d*q*(-2*A + d), -8*A*U*q - 4*A*d*q - 2*A*d + 2*d**2*q - d**2, -8*A*U + 2*A*d*q + 4*A*d + d**2*q - 2*d**2, -d*(-2*A + d))
+case 2
+B / -C*(3*B*p**2 + 4*B*p + 3*B + 2*C*p**2 + 6*C*p + 2*C - 3*U*p**2 + 3*U) / -C*(3*B*p**2 + 4*B*p + 3*B + 2*C*p**2 + 6*C*p + 2*C + 3*U*p**2 - 3*U) / -C*(3*B*p**2 + 4*B*p + 3*B + 2*C*p**2 + 6*C*p + 2*C - 3*U*p**2 + 3*U) / -C*(3*B*p**2 + 4*B*p + 3*B + 2*C*p**2 + 6*C*p + 2*C + 3*U*p**2 - 3*U)
+det(first, Bcol2) 0
+second -d*(-2*C + d)*(h - 1)/2
+case 3
+B / -C*(3*A*p**2 + 4*A*p + 3*A + 2*C*p**2 + 6*C*p + 2*C + 3*I*p**2 - 3*I) / -C*(3*A*p**2 + 4*A*p + 3*A + 2*C*p**2 + 6*C*p + 2*C + 3*I*p**2 - 3*I) / -C*(3*A*p**2 + 4*A*p + 3*A + 2*C*p**2 + 6*C*p + 2*C - 3*I*p**2 + 3*I) / -C*(3*A*p**2 + 4*A*p + 3*A + 2*C*p**2 + 6*C*p + 2*C - 3*I*p**2 + 3*I)
+det(first, Bcol2) -6*C*I*(p - 1)*(2*A*h*p - 2*A*h + 2*A*p - 2*A - 2*C*h*p + 2*C*h - 2*C*p + 2*C + 5*d*h*p + 5*d*h - 5*d*p - 5*d)/5
+at o=0 -2*C*(A - C)*(h + 1)*(p - 1)/(p + 1)
+U real a (q*(-4*A*C - 2*A*d + 4*C**2 + d**2), -4*A*C - 4*A*d*q - 2*A*d + 4*C**2 + 4*C*d + 2*d**2*q - d**2, 4*A*C*q + 2*A*d*q + 4*A*d - 4*C**2*q - 4*C*d*q + d**2*q - 2*d**2, 4*A*C + 2*A*d - 4*C**2 - d**2)
+U (-4*q*(A - C - I)*(2*A + 13*C - 2*I), -4*(4*A**2*q + 3*A**2 - 3*A*C*q + 4*A*C - 8*A*I*q + A*I - C**2*q - 7*C**2 - 22*C*I*q - 16*C*I + 4*I**2*q - 2*I**2), 4*(3*A**2*q + 4*A**2 + 4*A*C*q - 3*A*C - A*I*q + 8*A*I - 7*C**2*q - C**2 + 16*C*I*q + 22*C*I - 2*I**2*q + 4*I**2), 4*(A - C + I)*(2*A + 13*C + 2*I))
+case 4
+B / -(C*p + C + V*p - V)*(5*C*p + 5*C + V*p - V) / -(C*p + C - V*p + V)*(5*C*p + 5*C + V*p - V) / -(C*p + C + V*p - V)*(5*C*p + 5*C - V*p + V) / -(C*p + C - V*p + V)*(5*C*p + 5*C - V*p + V)
+det(first, Bcol2) -2*V*d*(h - 1)*(p - 1)*(C*p + C - V*p + V)
+U (8*V*q*(15*C + 11*V), 8*V*(15*C*q + 15*C - 19*V*q + 19*V), 8*V*(15*C - 11*V))
+W (-50*C*d - 64*V**2 - 50*V*d + 25*d**2, -50*C*d - 64*V**2 + 50*V*d + 25*d**2)
+case 5
+B / -(C*p + C - V*p + V)*(5*C*p + 5*C - V*p + V) / -(C*p + C - V*p + V)*(5*C*p + 5*C + V*p - V) / -(C*p + C + V*p - V)*(5*C*p + 5*C - V*p + V) / -(C*p + C + V*p - V)*(5*C*p + 5*C + V*p - V)
+det(first, Bcol2) 2*V*d*(h - 1)*(p - 1)*(5*C*p + 5*C + V*p - V)
+U (0,)
+W (d*(-2*C - 2*V + d), d*(-2*C + 2*V + d))
+

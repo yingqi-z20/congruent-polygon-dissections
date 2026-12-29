@@ -1,0 +1,8 @@
+ordinary 184 trees 10221 nodes 3890 boxes 7938 strict corners
+ray 110 side 0 nodes 187
+ray 110 side 1 nodes 139
+ray 240 side 0 nodes 15
+ray 240 side 1 nodes 73
+ray 270 side 0 nodes 53
+ray 270 side 1 nodes 35
+closed squares covered except for the three indicated rays

@@ -1,0 +1,6 @@
+two-step maps, inverse rotations, five exterior tests and farthest vertex OK
+all strict rational estimates OK
+p >= 23 c/r <= 1/20 r/(1-H) >= 13 product x 10000 > 10434
+p >= 41 c/r <= 1/10 r/(1-H) >= 11 product x 10000 > 10793
+p >= 101 c/r <= 3/20 r/(1-H) >= 13 product x 10000 > 10606
+p >= 401 c/r <= 1/5 r/(1-H) >= 45 product x 10000 > 10273

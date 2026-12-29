@@ -1,0 +1,3 @@
+group 0 pairs 81 orders 25 largest (1260, 126)
+group 1 pairs 93 orders 35 largest (1440, 120)
+90090 {0: 498574, 1: 1709520, 'smaller': 232}

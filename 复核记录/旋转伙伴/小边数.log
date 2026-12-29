@@ -1,0 +1,9 @@
+rational angles 103245 signed direct 122316 extra 84174
+type 2 large-center 40452 small-center 1463
+type 4 large-center 41077 small-center 1365
+depth 1 leaves 67330
+depth 2 leaves 14662
+depth 3 leaves 2061
+depth 4 leaves 304
+depth 5 leaves 0
+verified 31 <= n < 401 with gcd(n,30)=1; sides 98 primitive rotations 19926 supplementary trees 84174

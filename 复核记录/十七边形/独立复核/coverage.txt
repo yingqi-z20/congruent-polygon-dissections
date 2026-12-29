@@ -1,0 +1,8 @@
+offset 0 64 bands 80420519 leaves 484071 certificates 19071900 dual 1443 centroid unresolved 0
+offset 1 128 bands 355067565 leaves 2641672 certificates 107409621 dual 0 centroid unresolved 0
+ap 122 groups 1952 bands 614342521 boxes 11621057 certificates
+ap 122 groups 1952 bands 257689863 boxes 11671088 certificates
+identical full records 1949
+changed 27 4 0 0 old 315644437 596 new 29106 3395
+changed 30 7 1 0 old 6021026 811 new 107534 25937
+changed 42 5 1 0 old 35227878 974 new 104043 23080

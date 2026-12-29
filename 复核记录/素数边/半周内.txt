@@ -1,0 +1,5 @@
+front cells 15226 endpoint tests 3201916 orders 1100824 branches 189407 order limits 0 open 0
+gap case 0 nodes 4
+gap case 1 nodes 3
+gap case 2 nodes 1
+cone groups 955 cells 86906 tests 837170 nodes 451736699 limits 0 open 0

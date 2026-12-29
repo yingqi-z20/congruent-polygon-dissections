@@ -1,0 +1,45 @@
+corners verified {'nodes': 5072, 'rational': 211, 'branches': 32353, 'conflicts': 2280, 'special': 47}
+r = 1 checked 625 kept 00000 01324 02413 03142 04231
+r = 2 checked 625 kept 00000 02314 02413 03142 03241
+(2, 1) at 1: 4 sufficient counts: [0, 10, 50]
+(3, 1) at 1: 6 sufficient counts: [0]
+(3, 2) at 1: 0 sufficient counts: [30]
+(4, 1) at 1: 0 sufficient counts: []
+(4, 3) at 1: 8 sufficient counts: [0]
+(5, 1) at 1: 0 sufficient counts: []
+(5, 2) at 1: 0 sufficient counts: []
+(5, 3) at 1: 2 sufficient counts: []
+(5, 4) at 1: 0 sufficient counts: []
+Joint orders and ordered pairs {7: 12, 12: 12, 30: 24}
+(0, 1) candidates (e, k mod 4) [(1, 2)]
+(1, 1) candidates (e, k mod 4) [(1, 1), (1, 2), (1, 3)]
+(1, 2) candidates (e, k mod 4) [(1, 0)]
+(1, 3) candidates (e, k mod 4) [(1, 2)]
+(1, 4) candidates (e, k mod 4) [(1, 0)]
+(0, 1, 2, 3) {0: [3, 5], 5: [6, 10]}
+(0, 1, 2, 4) {0: [3, 5, 6], 2: [3, 6, 10]}
+(0, 2, 3, 6) {0: [5, 6, 9], 4: [3, 10, 18]}
+(0, 1, 4, 7) {0: [5, 9, 12], 5: [10, 12, 18]}
+通过计数界的组数 5
+三点中单独变号者移至 0，(a,b,l) 且 l < b [(1, 3, 2), (1, 7, 4)]
+j = 3 符合计数的 (m,n,e,k mod 2) 共 4 行
+0 1 1 1
+1 0 1 1
+1 1 1 1
+1 1 3 1
+j = 1 符合计数的 (m,n,e,k mod 2) 共 15 行
+0 1 1 1
+0 1 2 1
+0 1 3 1
+1 0 1 0
+1 0 2 1
+1 0 3 0
+1 1 1 0
+1 2 1 1
+1 3 1 1
+2 1 1 0
+2 3 1 1
+3 1 1 1
+3 2 1 0
+3 4 1 1
+4 3 1 0

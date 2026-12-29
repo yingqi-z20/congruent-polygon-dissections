@@ -1,0 +1,21 @@
+direct
+level rows points segments polygons direction_intervals
+0 8448 54 2120 6274 8448
+1 544 0 197 347 1536
+2 591 0 163 428 1634
+3 1 0 0 1 1
+4 0 0 0 0 0
+checked all retained cells
+mixed + control grid
+level rows points segments polygons direction_intervals
+0 62986 207 9262 53517 62986
+1 11448 12 1111 10325 28828
+2 20498 9 1235 19254 47341
+3 23397 8 1102 22287 38541
+4 19998 10 1199 18789 30079
+5 7746 4 573 7169 12072
+6 2808 0 317 2491 7686
+7 3272 0 430 2842 6092
+8 1619 0 417 1202 2360
+9 382 0 40 342 524
+checked all retained cells

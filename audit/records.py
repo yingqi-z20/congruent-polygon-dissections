@@ -198,14 +198,14 @@ def thirteen():
 def tables():
     data = rows(ROOT / '题表.csv')
     pending = rows(ROOT / '待解.csv')
-    assert len(data) == 843 and len(pending) == 511
+    assert len(data) == 843 and len(pending) == 505
     assert [r for r in data if r['起始表'] == '未定' and r['项目状态'].startswith('未解')] == pending
-    assert {r['边数 n'] for r in data if r['项目状态'] == '不可能性证明稿'} == {'11','13'}
+    assert {r['边数 n'] for r in data if r['项目状态'] == '不可能性证明稿'} == {'11','13','17'}
     assert [(r['边数 n'],r['份数 k']) for r in data if r['项目状态']=='Lean 已证明不可分'] == [('7','5')]
-    case = [r for r in pending if (r['边数 n'],r['份数 k']) == ('17','5')]
-    assert len(case) == 1 and case[0]['项目状态'] == '未解有记录' and case[0]['入口'] == 'five/十七边形.md'
+    case = [r for r in pending if (r['边数 n'],r['份数 k']) == ('19','5')]
+    assert len(case) == 1 and case[0]['项目状态'] == '未解有记录' and case[0]['入口'] == 'five/十九边形.md'
     assert sum(int(r['边数 n']) in (7,11,13,17,19,23,29) and 4 < int(r['份数 k']) < int(r['边数 n'])
-               for r in pending) == 81
+               for r in pending) == 80
     html = (ROOT / '题表.html').read_text()
     in_page = json.loads(re.search('const rows = (.*);', html).group(1))
     assert [[str(x) for x in line] for line in in_page] == [list(r.values()) for r in data]
@@ -220,7 +220,7 @@ def tables():
     assert all(len(x['G']) == x['k'] and len(x['Q']) == (4 if x['R']==3 else 270) for x in cases)
     assert not expected & {(int(r['边数 n']),int(r['份数 k'])) for r in data
                            if r['项目状态'] in ('精确坐标','存在性证明稿')}
-    print('Tables match. 840 baseline cells + 3 extras. 511 pending. 12 separate illustrations.')
+    print('Tables match. 840 baseline cells + 3 extras. 505 pending. 12 separate illustrations.')
 
 
 if __name__ == '__main__':

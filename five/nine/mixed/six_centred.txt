@@ -1,0 +1,9 @@
+B1 alpha=0 angle=2 boxes=5981 miss=0 counts=0,465,97,137,188,199,114,20,0, hits=3266 grids=4697 rejected=13346
+B1 alpha=0 angle=4 boxes=6265 miss=0 counts=0,481,134,160,170,150,161,7,0, hits=3436 grids=4859 rejected=11945
+B1 alpha=0 angle=8 boxes=5713 miss=0 counts=0,406,65,99,164,213,108,5,0, hits=3225 grids=4463 rejected=11189
+B1 alpha=1 angle=2 boxes=7077 miss=0 counts=0,475,90,135,190,252,195,49,0, hits=3922 grids=6299 rejected=19274
+B1 alpha=1 angle=4 boxes=5713 miss=0 counts=0,449,134,154,170,146,80,0,0, hits=3152 grids=3971 rejected=8461
+B1 alpha=1 angle=8 boxes=5281 miss=0 counts=0,379,48,99,159,201,89,0,0, hits=2986 grids=3957 rejected=9887
+B2 alpha=0 angle=1 boxes=2553 miss=0 counts=0,221,153,88,76,58,14,0,0, hits=1305 grids=1529 rejected=3860
+B2 alpha=0 angle=5 boxes=217 miss=0 counts=0,75,88,0,0,0,0,0,0, hits=0 grids=1 rejected=0
+B2 alpha=0 angle=7 boxes=1053 miss=0 counts=0,233,78,54,29,2,0,0,0, hits=394 grids=323 rejected=557

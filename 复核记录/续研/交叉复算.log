@@ -1,0 +1,42 @@
+vertices 892741 cells 927973 marked 3887247 low 0 nonpositive 0
+source remaining flags 0
+legal set remaining flags 0
+target remaining flags 0
+OK 10
+vertices 535046 cells 574363 marked 2200267 low 63711 nonpositive 2571
+source remaining flags 0
+legal set remaining flags 0
+target remaining flags 0
+walks (8,1141) (10,566) (12,706) (14,131) (16,27)
+legal steps 25526 debits 12763 separations 2961
+distinct motions 736 subdivisions 0 debit upper bound 2380122808997 < 20736000000000
+OK 15
+vertices 3413905 cells 3278205 marked 14938986 low 1272646 nonpositive 123460
+source remaining flags 0
+legal set remaining flags 0
+target remaining flags 0
+walks (6,18799) (8,93459) (10,8327) (12,2785) (14,90)
+legal steps 978416 debits 489208 separations 69423
+distinct motions 891 subdivisions 101 debit upper bound 27632399922838 < 27648000000000
+OK 30
+vertices 594537 cells 629283 marked 2909725
+source remaining flags 0
+legal set remaining flags 0
+target remaining flags 0
+OK (10,18)
+vertices 1605855 cells 1681907 marked 9293549
+source remaining flags 0
+legal set remaining flags 0
+target remaining flags 0
+OK (10,28)
+10 center words 2
+10 ring 0 total 698 depths [(2, 523), (4, 166), (6, 9)]
+10 ring 2 total 6977 depths [(2, 6977)]
+15 center words 3
+15 ring 0 total 805 depths [(2, 708), (6, 97)]
+15 ring 2 total 7490 depths [(2, 7490)]
+30 center words 2
+30 ring 0 total 1493 depths [(2, 962), (4, 478), (6, 53)]
+30 ring 2 total 6251 depths [(2, 6251)]
+(10,18) 两步、四步、六步 [[6457, 2475, 63], [85671, 442, 0]]
+(10,28) 两步、四步、六步 [[25784, 710, 0], [92072, 0, 0]]

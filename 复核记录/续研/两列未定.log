@@ -1,0 +1,43 @@
+normalized 117 certificates 109 remaining 8
+unproved 00111+-++- 00111+-+-+ 00111+-+-- 00111+--+- 00111+---- 01111++-+- 10011++--+ 10111+-+-+
+00111+-++- nodes 1311196 pending 57 corner_leaves 311480 triple_sections 0 sections 184 vacant 7 ratio 22701 distance 76243 width 0 length 67 color 7461 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 230602 projection 0 parity 0 triple 0 opposite 0 equal 6911 branches 64980349 largest_core 575 depth 91 rays 172 coordinate 13426 intersections 13942063
+00111+-+-+ nodes 721913 pending 505 corner_leaves 190875 triple_sections 0 sections 0 vacant 0 ratio 12867 distance 37115 width 0 length 5 color 5469 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 111208 projection 0 parity 0 triple 0 opposite 0 equal 2913 branches 46432653 largest_core 407 depth 97 rays 181 coordinate 15590 intersections 7047760
+00111+-+-- nodes 429305 pending 41 corner_leaves 142625 triple_sections 0 sections 0 vacant 0 ratio 5697 distance 19627 width 11 length 142 color 4283 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 40846 projection 0 parity 0 triple 0 opposite 0 equal 1381 branches 9439872 largest_core 534 depth 90 rays 167 coordinate 17190 intersections 4225276
+00111+--+- nodes 1193295 pending 1178 corner_leaves 295450 triple_sections 0 sections 0 vacant 0 ratio 18331 distance 64705 width 0 length 105 color 5736 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 203324 projection 0 parity 0 triple 0 opposite 0 equal 7819 branches 42272056 largest_core 461 depth 96 rays 195 coordinate 16770 intersections 12584908
+00111+---- nodes 325565 pending 2 corner_leaves 117167 triple_sections 0 sections 0 vacant 0 ratio 5169 distance 21753 width 3 length 42 color 3418 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 14925 projection 0 parity 0 triple 0 opposite 0 equal 304 branches 6558129 largest_core 311 depth 89 rays 161 coordinate 15410 intersections 3380250
+01111++-+- nodes 1998252 pending 935 corner_leaves 477054 triple_sections 0 sections 14 vacant 54 ratio 25178 distance 148623 width 0 length 797 color 8425 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 153346 projection 161264 parity 0 triple 0 opposite 0 equal 23532 branches 40893461 largest_core 626 depth 108 rays 177 coordinate 16250 intersections 19418872
+10011++--+ nodes 784115 pending 5 corner_leaves 231815 triple_sections 0 sections 0 vacant 0 ratio 8162 distance 29972 width 0 length 168 color 8831 paired 1741 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 108335 projection 0 parity 0 triple 0 opposite 0 equal 3029 branches 47461985 largest_core 318 depth 109 rays 175 coordinate 23030 intersections 6685730
+10111+-+-+ nodes 1290015 pending 18 corner_leaves 283707 triple_sections 0 sections 0 vacant 0 ratio 14427 distance 132478 width 0 length 46 color 7322 paired 0 double_sum 0 upper 0 pitch 0 aligned 0 slope 0 bar 0 ladder 0 strip 0 shape 201247 projection 0 parity 0 triple 0 opposite 4777 equal 986 branches 56160595 largest_core 385 depth 101 rays 177 coordinate 15030 intersections 13101232
+incomplete 8
+sum nodes 8053656
+sum pending 2741
+sum corner_leaves 2050173
+sum triple_sections 0
+sum sections 198
+sum vacant 61
+sum ratio 112532
+sum distance 530516
+sum width 14
+sum length 1372
+sum color 50945
+sum paired 1741
+sum double_sum 0
+sum upper 0
+sum pitch 0
+sum aligned 0
+sum slope 0
+sum bar 0
+sum ladder 0
+sum strip 0
+sum shape 1063833
+sum projection 161264
+sum parity 0
+sum triple 0
+sum opposite 4777
+sum equal 46875
+sum branches 314199100
+max largest_core 626
+max depth 109
+max rays 195
+max coordinate 23030
+sum intersections 80386091

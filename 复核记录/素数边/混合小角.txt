@@ -1,0 +1,11 @@
+two eliminations and four short recurrences OK
+quarter-turn tie 1/3 4/9 4/27 -5/81
+two- and three-step indicator identities OK
+rotation internal 1 (1, -2, -2)
+rotation positive 1 (1, 1, 1)
+rotation negative 1 (1, 1, -1)
+rotation internal -1 (1, 0, 0)
+rotation positive -1 (1, -1, -1)
+rotation negative -1 (-1, 1, 1)
+half-line rational tests 228907 D <= 64 |d| <= 3D
+primitive a <= b retained [(0, 1, -1), (0, 1, 3), (0, 2, 1), (0, 2, 3), (1, 1, -2), (1, 1, 2), (2, 2, -1), (2, 2, 1)]

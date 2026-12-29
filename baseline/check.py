@@ -19,7 +19,7 @@ with (root/'baseline/proofs.csv').open(encoding='utf-8', newline='') as stream:
     proofs = list(csv.DictReader(stream))
 pairs = {(int(row['n']),int(row['k'])) for row in proofs}
 v1 = {(10,14), (12,14), (9,24), (10,24), (15,40), (21,56)}
-if not (len(pairs) == len(proofs) == 30 and v1 <= pairs and
+if not (len(pairs) == len(proofs) == 35 and v1 <= pairs and
         pairs - cells.keys() == {(15,40), (21,56)}):
     raise ValueError('proof list changed')
 for n,k in sorted(pairs):
@@ -29,7 +29,7 @@ for n,k in sorted(pairs):
         raise ValueError(('recheck elementary families',n,k))
     print((n,k), cells.get((n,k),'outside'), 'first edition' if (n,k) in v1
           else 'forum mention' if (n,k) == (15,25) else 'added')
-if any(cells[n,5] != 'unknown' for n in (7,11,13)):
+if any(cells[n,5] != 'unknown' for n in (7,11,13,17)):
     raise ValueError('five-part baseline changed')
 with (root/'题表.csv').open(encoding='utf-8-sig', newline='') as stream:
     table = list(csv.DictReader(stream))
@@ -45,14 +45,14 @@ for key, flag in cells.items():
         continue
     allowed = {'沿用起始表'} if flag != 'unknown' else (
         {'Lean 已证明不可分'} if key == (7,5) else
-        {'不可能性证明稿'} if key in {(11,5),(13,5)} else {'未解','未解有记录'})
+        {'不可能性证明稿'} if key in {(11,5),(13,5),(17,5)} else {'未解','未解有记录'})
     if case[key] not in allowed:
         raise ValueError(('index status',key))
 left = {key for key in cells if case[key].startswith('未解')}
 with (root/'待解.csv').open(encoding='utf-8-sig', newline='') as stream:
     todo = list(csv.DictReader(stream))
-if len(left) != 511 or len(todo) != 511 or left != {
+if len(left) != 505 or len(todo) != 505 or left != {
         (int(x['边数 n']),int(x['份数 k'])) for x in todo}:
     raise ValueError('open list')
-print('Positive cases: 6 carried over, 24 added. None satisfy the tested families.')
-print('840 cells verified, including the six controls. 511 open under the draft classification.')
+print('Positive cases: 6 carried over, 29 added. None satisfy the tested families.')
+print('840 cells verified, including the six controls. 505 open under the draft classification.')

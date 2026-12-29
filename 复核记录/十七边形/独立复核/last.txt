@@ -1,0 +1,14 @@
+stage9 chain 14 24
+stage9 pair 70 70
+stage9 ratio 298 430
+stage7 chain 8 14
+stage7 geometric 2298 3304
+stage7 line 108 469
+stage7 pair 48 48
+stage7 ratio 228 325
+stage7 rectangle 582 1932
+scale rows domains probes failed folded empty ranges kept
+1024 2298 2298 3502884 2393271 356760 3059 404399530 6
+2048 6 30 208569 114342 2239 75 36793296 6
+4096 6 10 32240 17952 0 0 6510231 0
+remaining 0

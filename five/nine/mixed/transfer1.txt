@@ -1,0 +1,2 @@
+CacheInfo(hits=11147, misses=3524, maxsize=None, currsize=3524)
+exceptional pairs checked 16

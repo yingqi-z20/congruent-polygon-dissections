@@ -1,0 +1,7 @@
+verified 780 trees 51897 nodes 5444 test points 67205 quadtree nodes
+remaining 40321 dyadic squares with coordinates in units of 1 / 32768
+total area <= 10322176 / 1073741824
+sign -1 count 2208 x 1280 2560 y -11728 -6368 scale 32768
+norm 198222 366131 x/abs(y) 170868 241555 scale 1000000
+sign 1 count 38113 x -2912 224 y 2400 11424 scale 32768
+norm 84426 358606 x/abs(y) -587097 38889 scale 1000000

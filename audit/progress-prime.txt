@@ -1,0 +1,16 @@
+混合空隙.txt 457 True
+混合竖直.txt 681 True
+混合小角.txt 484 True
+混合平移.txt 111 True
+混合单角.txt 310 True
+混合大平移.txt 350 True
+混合拉普拉斯.txt 150 True
+混合大平移续.txt 630 True
+混合单侧.txt 519 True
+混合大平移再续.txt 797 True
+五分之二周端点.txt 366 True
+近直角权重.txt 33 True
+单角远位移角域.log 1527 True
+单角权重.log 172 True
+单角远位移.log 155 True
+单角远位移中段.log 159 True

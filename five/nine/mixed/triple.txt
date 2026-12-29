@@ -1,0 +1,5 @@
+linear 9 pairs 3 remaining []
+linear 18 pairs 15 remaining [(1, 10), (4, 13), (7, 16)]
+h 1 equations 8 pivots 98 extra 4 constant found
+h 4 equations 8 pivots 30 extra 2 constant found
+h 7 equations 8 pivots 98 extra 4 constant found

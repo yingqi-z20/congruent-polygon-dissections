@@ -1,0 +1,10 @@
+large observations 6 nodes 5 depth 2 UNSAT
+  min constant by slope at L=3/40 [('0', '9/8'), ('1/15', '-3/4')]
+negative observations 12 nodes 12 depth 3 UNSAT
+  norm^2 84 min in 3/4 min out 3/4 ties 1
+zero observations 46 nodes 50 depth 6 UNSAT
+  tie 49c5 1 derivative 9/2
+  tie 5858 2 derivative 339/2
+  tie 65c5 1 derivative 15/2
+  tie 8858 2 derivative 339/2
+  norm^2 433 min in 27/8 min out 3/2 ties 4

@@ -1,0 +1,64 @@
+log half-local 16
+log large-raptor 128
+log small-raptor 4
+log ap_real 36
+log ap_complex 46
+log six_axis 6
+log six_e3b 6
+log six_centred 9
+log eight_axis 6
+log eight_e3b 6
+log eight_centred 3
+log six_e2 3
+log eight_lines 84
+log all_e3b 1
+log turn 12
+log coaxis 72
+log continuous 288
+log axis_all 144
+saved geometry logs: checked indices and counts only
+PASS logs
+run positive block_check
+run positive stripes
+run positive freeze
+run positive signed240
+run mixed sector9
+run mixed ray9
+run mixed sector18
+run mixed line18
+run mixed line3
+run mixed tilt3
+run mixed lucas9
+PASS basic
+run mixed tree_check
+run mixed dual_check
+run mixed field9
+run mixed sub12
+run mixed wide
+PASS core
+run direct angles and mixed ratios
+run mixed ratios
+PASS angles
+run fivecol | fivegame
+PASS colors
+run mixed angles
+run mixed four
+run mixed triple
+run mixed schur
+run mixed six
+run mixed eight
+run mixed thirtysix
+run mixed transfer1
+run mixed planes1
+run mixed planes24
+run mixed moments1
+run mixed moments3
+run mixed zero3
+run mixed rank3c
+PASS algebra
+run mixed rhs24
+run mixed moments24
+run transfer3 -> planes3
+PASS transfer
+run positive search_counts
+PASS search

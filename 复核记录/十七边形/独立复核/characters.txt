@@ -1,0 +1,5 @@
+mirror 51 {'tested': 87456, 'exceptional': 16, 'triangle': 16}
+mirror 102 {'tested': 602912, 'exceptional': 288, 0: 16, 3: 32, 1: 16, 'odd length': 96, 4: 32, 2: 16, 7: 16, 5: 32, 6: 32}
+rotation 51 {'tested': 110976, 'primitive R': 64}
+rotation 102 {'tested': 332928, 'primitive R': 704, 3: 192, 4: 128, 5: 128, 6: 64, 7: 64, 2: 128, 0: 128, 1: 64}
+both exceptional lists covered

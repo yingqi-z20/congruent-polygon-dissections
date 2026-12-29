@@ -3,9 +3,13 @@ n,k,kind,motions,directory,proof,checks
 9,24,existence,all,odd8/nine24,证明.md,verify.py routes.py
 9,30,existence,all,concrete/9-30,README.md,verify.py routes.py
 10,14,coordinates,all,concrete/10-14,README.md,check.py
+10,16,existence,direct,hexagon/ten16,证明.md,verify.py routes.py
+10,18,existence,all,hexagon/ten18,证明.md,verify.py routes.py
 10,24,existence,all,concrete/10-24,README.md,verify.py routes.py
+10,28,existence,all,hexagon/ten28,证明.md,verify.py routes.py
 12,14,coordinates,all,concrete/12-14,README.md,check.py
 14,18,existence,all,odd8/fourteen18,证明.md,verify.py routes.py
+15,16,existence,all,hexagon/fifteen16,证明.md,verify.py routes.py
 15,21,existence,all,hexagon/fifteen21,证明.md,verify.py routes.py
 15,25,existence,all,hexagon/fifteen25,证明.md,verify.py routes.py
 15,27,existence,all,hexagon/fifteen27,证明.md,verify.py routes.py
@@ -28,4 +32,5 @@ n,k,kind,motions,directory,proof,checks
 30,21,existence,direct,hexagon/thirty21,证明.md,verify.py routes.py
 30,22,existence,all,hexagon/thirty22,证明.md,verify.py routes.py
 30,25,existence,direct,even6/c30/proof,证明.md,verify.py routes.py
+30,26,existence,all,hexagon/thirty26,证明.md,verify.py routes.py
 30,27,existence,all,hexagon/thirty27,证明.md,verify.py routes.py

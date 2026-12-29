@@ -1,0 +1,24 @@
+running 8 scale 256 tasks 6397 rows 6397
+progress 8 20 / 6397 11 s
+progress 8 100 / 6397 43 s
+progress 8 500 / 6397 281 s
+progress 8 1000 / 6397 330 s
+progress 8 1500 / 6397 564 s
+progress 8 2000 / 6397 687 s
+progress 8 2500 / 6397 1121 s
+progress 8 3000 / 6397 1141 s
+progress 8 3500 / 6397 1152 s
+progress 8 4000 / 6397 1155 s
+progress 8 4500 / 6397 1158 s
+progress 8 5000 / 6397 1161 s
+progress 8 5500 / 6397 1164 s
+progress 8 6000 / 6397 1170 s
+result 8 256 6397 6397 17181 1171018 60637081 263390297 870366 6019 17659 1962.67 s
+Traceback (most recent call last):
+  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 78, in <module>
+    main()
+  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 74, in main
+    replay.cover(executables, args.out, args.jobs, False, args.last, args.resume)
+  File "/tmp/five-prime.dJU5BE8x/v23/src/p23/replay.py", line 244, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

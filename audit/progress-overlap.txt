@@ -1,0 +1,55 @@
+Input 542 files 32833 distinct windows
+dtq 1493 files 0 exact pairs 80360 windows 0 matching window pairs across 0 file pairs
+4454 24 files 0 exact pairs 1043 windows 0 matching window pairs across 0 file pairs
+kermanx 172 files 0 exact pairs 14799 windows 0 matching window pairs across 0 file pairs
+kuyanov 933 files 0 exact pairs 510 windows 0 matching window pairs across 0 file pairs
+identical previous-project-files five/nineteen/poly.hpp five/seventeen/poly.hpp
+identical previous-project-files five/nineteen/project.hpp five/seventeen/project.hpp
+identical previous-project-files five/nineteen/poly.hpp five/thirteen/poly.hpp
+identical previous-project-files five/nineteen/project.hpp five/thirteen/project.hpp
+previous-project-files 751 files 4 exact pairs 66753 windows 1320 matching window pairs across 45 file pairs
+112 five/seventeen/review/rank.py five/review/rank11.py
+112 five/seventeen/review/rank.py five/thirteen/review/rank.py
+110 five/seventeen/review/offset.cpp five/thirteen/review/offset.cpp
+109 five/seventeen/review/offset.cpp five/review/offset_tree.cpp
+84 five/nineteen/replay.py five/seventeen/replay.py
+69 five/nineteen/orbit.hpp five/seventeen/orbit.hpp
+68 five/nineteen/replay.py five/thirteen/replay_mixed.py
+62 five/nineteen/orbit.hpp five/thirteen/orbit.hpp
+40 five/nineteen/bands.py five/seventeen/bands.py
+39 five/nineteen/sweep.cpp five/thirteen/sweep.cpp
+37 five/nineteen/poly.hpp five/seventeen/poly.hpp
+37 five/nineteen/poly.hpp five/thirteen/poly.hpp
+36 five/nineteen/sweep.cpp five/seventeen/sweep.cpp
+29 five/nineteen/shape.hpp five/seventeen/shape.hpp
+28 five/nineteen/angles.hpp five/seventeen/angles.hpp
+28 five/nineteen/ap19.cpp five/seventeen/ap17.cpp
+26 five/nineteen/shape.hpp five/thirteen/shape.hpp
+25 five/nineteen/ap19.cpp five/thirteen/ap13.cpp
+24 five/seventeen/review/rotation.py five/thirteen/review/rotation.py
+23 five/seventeen/review/rotation.py five/review/rotation11.py
+22 five/nineteen/angles.hpp five/thirteen/angles.hpp
+18 five/nineteen/project.hpp five/seventeen/project.hpp
+18 five/nineteen/project.hpp five/thirteen/project.hpp
+17 five/prime/ap/prog.cpp five/seventeen/ap17.cpp
+15 five/nine/mixed/ratios.cpp oddsmall/verify_angles.cpp
+14 five/nineteen/poly.hpp five/mixed/poly.hpp
+14 five/seventeen/review/characters.py five/review/characters11.py
+14 five/seventeen/review/characters.py five/thirteen/review/characters.py
+12 five/prime/ap/prog.cpp five/thirteen/ap13.cpp
+11 five/nineteen/angles.hpp five/mixed/angles.hpp
+10 five/nineteen/test.hpp five/seventeen/test.hpp
+10 five/nineteen/test.hpp five/thirteen/test.hpp
+8 five/nineteen/gap.hpp five/seventeen/gap.hpp
+8 five/nineteen/gap.hpp five/thirteen/gap.hpp
+7 five/nineteen/orbit.hpp five/positive/edge.hpp
+3 five/nineteen/constants.py five/seventeen/constants.py
+3 five/nineteen/corner.hpp five/seventeen/corner.hpp
+3 five/nineteen/corner.hpp five/thirteen/corner.hpp
+3 five/nineteen/gap.hpp five/mixed/gap.hpp
+3 five/prime/third_lattice.hpp five/h3/verify.cpp
+3 five/twentythree/constants.py five/seventeen/constants.py
+2 five/nineteen/test.hpp five/mixed/test.hpp
+2 hexagon/centerroutes.py hexagon/candidate_routes.py
+1 five/nineteen/finish.py five/seventeen/check_reduction.py
+1 five/nineteen/replay.py five/thirteen/replay_ap.py

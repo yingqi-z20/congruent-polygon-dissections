@@ -1,0 +1,13 @@
+8 9 5 9 columns 148 root choices 2 minimum slack 0
+8 9 6 10 columns 148 root choices 2 minimum slack 0
+8 9 10 14 columns 148 root choices 2 minimum slack 0
+1 9 0 0 columns 196 root choices 2 minimum slack 0
+1 10 1 5 columns 138 root choices 3 minimum slack 0
+1 10 -4 0 columns 158 root choices 1 minimum slack 0
+2 9 -1 2 columns 160 root choices 2 minimum slack 0
+2 9 1 4 columns 150 root choices 3 minimum slack 0
+1 8 -5 -1 columns 148 root choices 2 minimum slack 0
+1 8 -1 3 columns 158 root choices 1 minimum slack 0
+1 13 13 15 columns 172 root choices 2 minimum slack 0
+1 13 9 14 columns 136 root choices 2 minimum slack 0
+tables 12 columns 1860

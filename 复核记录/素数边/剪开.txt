@@ -1,0 +1,4 @@
+through 300 triples 2724 nodes 1587872 solutions 14544 large_gap 14544 residue 12986 cross0 0 cross1 0 both 0 midpoint 14544 hex 14544 determinant 1261
+through 165 triples 1365 nodes 35217 solutions 45 large_gap 45 residue 0 cross0 0 cross1 0 both 0 midpoint 45 hex 45 determinant 6
+through 450 triples 1937 nodes 210113682 solutions 7178509 large_gap 6087212 residue 6087212 cross0 0 cross1 440 both 0 midpoint 7178069 hex 13074 determinant 2
+continuations 27663 half-period tests 2075615 k>0 1769 balanced 1195 clusters 531 short 495

@@ -54,8 +54,8 @@ for(const row of data){
   if(n===10&&k===14){button.events.keydown({key:"ArrowDown",preventDefault(){}});events.hashchange();assert.equal(read("title"),"正 11 边形 · 14 等分")}
 }
 const stop=data.filter(x=>x[2]==="未定"&&x[3]==="未解有记录").map(x=>x[0]+"-"+x[1]);
-assert.equal(stop.length,30);
-assert.deepEqual(data.filter(r=>r[3]==="不可能性证明稿").map(r=>r.slice(0,2)),[[11,5],[13,5]]);
+assert.equal(stop.length,27);
+assert.deepEqual(data.filter(r=>r[3]==="不可能性证明稿").map(r=>r.slice(0,2)),[[11,5],[13,5],[17,5]]);
 assert.deepEqual(data.filter(r=>r[3]==="Lean 已证明不可分").map(r=>r.slice(0,2)),[[7,5]]);
 location.hash=stop[0];events.hashchange();
 for(const field of ["next","prev"]){
@@ -65,5 +65,5 @@ for(const field of ["next","prev"]){
   }
   assert.equal(location.hash,"#"+stop[0]);
 }
-console.log("逐题索引逻辑通过 843 题，30 个表内专项断点可双向遍历。");
+console.log("逐题索引逻辑通过 843 题，27 个表内专项断点可双向遍历。");
 

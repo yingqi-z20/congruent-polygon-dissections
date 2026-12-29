@@ -1,0 +1,16 @@
+band 0/16 leaves 42019 certs 1092 cpu 19.190
+band 1/16 leaves 28178 certs 945 cpu 17.165
+band 2/16 leaves 26740 certs 860 cpu 13.958
+band 3/16 leaves 24382 certs 730 cpu 12.313
+band 4/16 leaves 20166 certs 616 cpu 10.098
+band 5/16 leaves 14327 certs 455 cpu 6.509
+band 6/16 leaves 13693 certs 433 cpu 6.236
+band 7/16 leaves 11593 certs 373 cpu 4.597
+band 8/16 leaves 10359 certs 328 cpu 4.329
+band 9/16 leaves 8544 certs 271 cpu 3.120
+band 10/16 leaves 8942 certs 287 cpu 2.146
+band 11/16 leaves 9387 certs 301 cpu 3.120
+band 12/16 leaves 12348 certs 363 cpu 3.455
+band 13/16 leaves 11415 certs 308 cpu 4.295
+band 14/16 leaves 17703 certs 558 cpu 7.571
+band 15/16 leaves 17937 certs 511 cpu 6.507

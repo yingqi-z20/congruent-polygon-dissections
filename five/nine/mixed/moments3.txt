@@ -1,0 +1,22 @@
+Four second order entries verified
+h = 1: resultant and constant verified
+h = -1: extremes and next coefficient verified
+h = 1/v: extremes verified
+h = -v: extremes and two determinants verified
+order 54: p=q^6, e=q^9, leading term 28*q**17
+order 54: p=q^6, e=q^45, leading term 28*q**17
+order 54: p=q^12, e=q^9, leading term 76*q**17
+order 54: p=q^12, e=q^45, leading term 64*q**17
+order 54: p=q^18, e=q^9, leading term -64*q**16
+order 54: p=q^18, e=q^45, leading term -64*q**16
+order 54: p=q^24, e=q^9, leading term -56*q**17
+order 54: p=q^24, e=q^45, leading term -32*q**17
+order 54: p=q^30, e=q^9, leading term -80*q**17
+order 54: p=q^30, e=q^45, leading term -8*q**17
+order 54: p=q^36, e=q^9, leading term 64*q**16
+order 54: p=q^36, e=q^45, leading term 64*q**16
+order 54: p=q^42, e=q^9, leading term 28*q**17
+order 54: p=q^42, e=q^45, leading term 4*q**17
+order 54: p=q^48, e=q^9, leading term 4*q**17
+order 54: p=q^48, e=q^45, leading term -56*q**17
+ok

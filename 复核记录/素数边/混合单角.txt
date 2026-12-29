@@ -1,0 +1,5 @@
+line endpoints, two-step contact and three-column contradiction OK
+pi units 630 minimum directions 49455 exception tables 98282
+pi units 800 minimum directions 79800 exception tables 158802
+pi units 1155 minimum directions 166176 exception tables 331200
+four polynomial identities and rational inequalities OK

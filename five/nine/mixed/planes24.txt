@@ -1,0 +1,32 @@
+type 2
+terms 121
+nodes 1589 unpruned leaves 39
+spaces 22
+numerator +- degree 2 den 2*q*(4*p**2 + 7*p + 4)
+numerator -+ degree 2 den 2*q*(4*p**2 + 7*p + 4)
+numerator ++ degree 4 den 2*q*(p*q**2 - 1)**2*(4*p**2 + 7*p + 4)
+numerator -- degree 4 den 2*q*(p - q**2)**2*(4*p**2 + 7*p + 4)
+numerator det degree 6 den 4*q**2*(p - q**2)**2*(p*q**2 - 1)**2*(4*p**2 + 7*p + 4)
+numerator step4 degree 4 den 24*(p*q**2 - 1)**2*(p*q**4 - 1)**2
+z=0 0 0 12*A*B*q**3
+z=0 4 1 48*q**8*(A + a)*(B + b)*(-A*B*q**2 + A*b*q**2 + A*b + B*a*q**4 + B*a*q**2 - a*b*q**2)
+z=0 4 2 32*q**8*(A + a)*(B + b)*(q**2 - q + 1)*(q**2 + q + 1)*(2*A*B - A*b - B*a + 2*a*b)
+z=0 5 1 8*q**6*(A + a)*(B + b)*(-2*A**2 + 2*A*a - 2*B**2*q**2 + 2*B*b*q**2 + a**2 + b**2*q**2)
+z=0 5 2 32*q**10*(A + a)*(B + b)*(A**2 + 2*A*B - A*a - A*b + B**2 - B*a - B*b + a**2 + 2*a*b + b**2)
+charts {'empty': 16, 'in target': 4, 'off excluded': 26, 'plane0': 2, 'plane1': 2, 'plane2': 2, 'z=0': 1}
+type 4
+terms 169
+nodes 2269 unpruned leaves 50
+spaces 19
+numerator +- degree 2 den 2*q*(2*p**2 + p + 2)
+numerator -+ degree 2 den 2*q*(2*p**2 + p + 2)
+numerator ++ degree 4 den 2*q*(p*q**2 + 1)**2*(2*p**2 + p + 2)
+numerator -- degree 4 den 2*q*(p + q**2)**2*(2*p**2 + p + 2)
+numerator det degree 6 den 4*q**2*(p + q**2)**2*(p*q**2 + 1)**2*(2*p**2 + p + 2)
+numerator step4 degree 4 den 24*(p*q**2 + 1)**2*(p*q**4 + 1)**2
+z=0 0 0 -12*A*B*q**3
+z=0 4 1 -48*q**8*(A + a)*(B + b)*(-A*B*q**2 + A*b*q**2 + A*b + B*a*q**4 + B*a*q**2 - a*b*q**2)
+z=0 4 2 32*q**8*(A + a)*(B + b)*(q**2 - q + 1)*(q**2 + q + 1)*(A*B - 2*A*b - 2*B*a + a*b)
+z=0 5 1 8*q**6*(A + a)*(B + b)*(-2*A**2 + 2*A*a - 2*B**2*q**2 + 2*B*b*q**2 + a**2 + b**2*q**2)
+z=0 5 2 -32*q**10*(A + a)*(B + b)*(A**2 - A*B - A*a + 2*A*b + B**2 + 2*B*a - B*b + a**2 - a*b + b**2)
+charts {'empty': 10, 'in target': 6, 'off excluded': 24, 'plane0': 2, 'plane1': 2, 'plane2': 2, 'plane3': 2, 'z=0': 1}

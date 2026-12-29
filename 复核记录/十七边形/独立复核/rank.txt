@@ -1,0 +1,20 @@
+prime 61507 primitive root of order 102 7686
+rotation 0 regular 55 systems 84 by (k, rank) {(0, 55): 84}
+rotation 1 regular 55 systems 84 by (k, rank) {(0, 55): 84}
+rotation 2 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+rotation 3 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+rotation 4 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+rotation 5 regular 55 systems 84 by (k, rank) {(0, 55): 84}
+rotation 6 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+rotation 7 regular 55 systems 84 by (k, rank) {(0, 55): 84}
+mirror 0 regular 55 systems 210 by (k, rank) {(0, 56): 70, (1, 55): 56, (1, 56): 56, (2, 55): 28}
+mirror 1 regular 55 systems 210 by (k, rank) {(0, 56): 70, (1, 56): 56, (1, 55): 56, (2, 55): 28}
+mirror 2 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+mirror 3 regular 55 systems 84 by (k, rank) {(0, 55): 84}
+mirror 4 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+mirror 5 regular 55 systems 84 by (k, rank) {(0, 55): 84}
+mirror 6 spans [5, 4, 5, 4]
+mirror 6 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+mirror 7 spans [5, 4, 5, 4]
+mirror 7 regular 54 systems 84 by (k, rank) {(0, 54): 84}
+verified 1596 cubic systems {54: 672, 55: 672, 56: 252}

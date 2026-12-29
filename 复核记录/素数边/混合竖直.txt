@@ -1,0 +1,6 @@
+n 64 input 1056 outcomes [('axial', 2), ('barrier', 692), ('middle', 14), ('rank0', 97), ('rank1', 86), ('rank2', 159), ('split', 6)] queries nodes cutoffs 21302 134390 378
+leftmost ranges 33 passed 33 ratios 1/11 1/8 1/6 2/11 2/9 1/4 3/11 2/7 queries nodes cutoffs 16290 26656 0
+n 128 input 24 outcomes [('barrier', 1), ('rank0', 5), ('rank1', 1), ('rank2', 15), ('split', 2)] queries nodes cutoffs 4984 39838 16
+leftmost ranges 8 passed 8 ratios 1/9 1/8 3/23 1/6 1/5 queries nodes cutoffs 3743 7334 0
+n 256 input 8 outcomes [('rank0', 3), ('rank1', 1), ('rank2', 4)] queries nodes cutoffs 2068 13900 24
+leftmost ranges 2 passed 2 ratios 1/9 2/17 queries nodes cutoffs 910 1812 0

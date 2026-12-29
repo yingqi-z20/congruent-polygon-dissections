@@ -1,0 +1,23 @@
+6 [0, 1, 2, 4] [0]
+rows 392 columns 126 rank 115 codim <= 11
+6 [0, 2, 4] [0, 3]
+rows 336 columns 126 rank 112 codim <= 14
+18 [0, 2, 16] [0, 3]
+rows 2464 columns 792 rank 776 codim <= 16
+18 [0, 2, 16] [0, 9]
+rows 2464 columns 792 rank 776 codim <= 16
+18 [0, 2, 16, 9] [0]
+transverse rank 5
+rows 3584 columns 1287 rank 1253 codim <= 34
+18 [0, 2, 16, 11] [0]
+transverse rank 5
+rows 3584 columns 1287 rank 1253 codim <= 34
+18 [0, 2, 16, 13] [0]
+transverse rank 5
+rows 3584 columns 1287 rank 1253 codim <= 34
+18 [0, 2, 16, 15] [0]
+transverse rank 5
+rows 3584 columns 1287 rank 1253 codim <= 34
+18 [0, 2, 16, 17] [0]
+transverse rank 5
+rows 3584 columns 1287 rank 1253 codim <= 34

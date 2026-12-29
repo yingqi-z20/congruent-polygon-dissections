@@ -1,0 +1,6 @@
+n 64 cells 348 ranges 34 queries 16293 visits 958 cutoffs 0 open 6
+n 128 cells 23 ranges 8 queries 3743 visits 117 cutoffs 0 open 2
+n 256 cells 8 ranges 2 queries 910 visits 66 cutoffs 0 open 0
+n 128 cells 1341 ranges 55 queries 33606 visits 926 cutoffs 0 open 2
+n 256 cells 8 ranges 1 queries 402 visits 48 cutoffs 0 open 0
+n 192 cells 2979 ranges 92 queries 16016 visits 622 cutoffs 0 open 0

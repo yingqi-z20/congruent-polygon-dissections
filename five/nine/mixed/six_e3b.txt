@@ -1,0 +1,6 @@
+E3b k=1 boxes=31 depth=8 miss=0
+E3b k=2 boxes=29 depth=8 miss=0
+E3b k=4 boxes=27 depth=7 miss=0
+E3b k=5 boxes=27 depth=7 miss=0
+E3b k=7 boxes=29 depth=8 miss=0
+E3b k=8 boxes=43 depth=8 miss=0

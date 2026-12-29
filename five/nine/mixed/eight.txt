@@ -1,0 +1,124 @@
+m 1 remaining []
+m 2 remaining []
+m 3 remaining []
+m 6 remaining []
+m 9 remaining [(6, ((0, 1, 3, 6), (0,)))]
+m 18 remaining [(8, ((0, 1, 3, 15), (0,))), (8, ((0, 2, 6), (0, 1))), (12, ((0, 1, 6, 12), (0,)))]
+family A (15, 3, 0, 1, 17) [2, 3, 4, 8, 10, 14, 15, 16] exceptions [4, 4, 5, 5, 5, 5]
+r4
+dim [6, 19, 44, 82, 126, 160, 162, 111, 51, 51, 54, 58, 62, 66]
+dim residual 4 4
+joint 2 outside 2 ranks {4: 2} lines [0, 1]
+g2
+dim [4, 8, 12, 14, 14, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+zero residual
+g1
+dim [4, 10, 18, 22, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]
+dim residual 10 10
+joint 10 outside 10 ranks {0: 4, 3: 4, 5: 2} lines [2, 3]
+g0
+dim [4, 10, 18, 23, 21, 19, 20, 22, 24, 26, 28, 30, 32, 34]
+dim residual 4 4
+joint 4 outside 4 ranks {3: 2, 5: 2} lines [2, 3]
+h2
+dim [4, 8, 12, 14, 14, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+zero residual
+h1
+dim [4, 10, 18, 22, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40]
+dim residual 10 10
+joint 10 outside 10 ranks {0: 4, 3: 4, 5: 2} lines [4, 5]
+h0
+dim [4, 10, 18, 23, 21, 19, 20, 22, 24, 26, 28, 30, 32, 34]
+dim residual 4 4
+joint 4 outside 4 ranks {3: 2, 5: 2} lines [4, 5]
+r0a
+dim [3, 3, 1, 0]
+zero residual
+r0b
+dim [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+zero residual
+r0c
+dim [3, 5, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+dim residual 8 8
+joint 8 outside 8 ranks {0: 4, 3: 4} lines []
+r0d
+dim [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+zero residual
+family B (15, 3, 17, 1, 0) [1, 3, 5, 7, 11, 13, 15, 17] exceptions [4, 4]
+(0, (0, 1, 6), [(0, 0), (1, 1)])
+dim [6, 16, 26, 31, 33, 35, 37, 39, 41, 43, 45, 47]
+dim residual 18 18
+joint 2 outside 2 ranks {0: 1, 3: 1} lines []
+(1, (0, 2, 5), [(0, 0), (2, 2)])
+dim [6, 16, 26, 31, 32, 32, 32, 32, 32, 32, 32, 32]
+dim residual 28 28
+joint 0 outside 0 ranks {} lines []
+(2, (0, 2, 6), [(0, 0), (1, 2)])
+dim [6, 17, 32, 47, 58, 63, 65, 67, 69, 71, 73, 75]
+dim residual 46 46
+joint 3 outside 3 ranks {0: 2, 3: 1} lines []
+(3, (0, 3, 4), [(0, 0), (3, 3)])
+dim [6, 16, 26, 31, 33, 35, 37, 39, 41, 43, 45, 47]
+dim residual 18 18
+joint 1 outside 1 ranks {0: 1} lines []
+(4, (0, 3, 5), [(0, 0), (2, 3)])
+dim [6, 17, 32, 47, 58, 63, 65, 67, 69, 71, 73, 75]
+dim residual 46 46
+joint 2 outside 2 ranks {0: 1, 3: 1} lines []
+(5, (0, 3, 6), [(0, 0), (1, 3)])
+dim [6, 17, 32, 48, 64, 79, 90, 95, 98, 102, 106, 110]
+dim residual 54 54
+joint 6 outside 0 ranks {} lines []
+(6, (0, 4, 5), [(0, 0), (2, 2)])
+dim [6, 16, 26, 31, 32, 32, 32, 32, 32, 32, 32, 32]
+dim residual 32 32
+joint 0 outside 0 ranks {} lines []
+(7, (0, 4, 6), [(0, 0), (1, 2)])
+dim [6, 17, 32, 47, 58, 63, 65, 67, 69, 71, 73, 75]
+dim residual 46 46
+joint 3 outside 3 ranks {0: 2, 3: 1} lines []
+(8, (0, 5, 6), [(0, 0), (1, 1)])
+dim [6, 16, 26, 31, 33, 35, 37, 39, 41, 43, 45, 47]
+dim residual 18 18
+joint 2 outside 2 ranks {0: 1, 3: 1} lines []
+(9, (1, 2, 5), [(0, 1), (2, 2)])
+dim [6, 17, 32, 47, 58, 63, 64, 64, 64, 64, 64, 64]
+dim residual 64 64
+joint 2 outside 2 ranks {3: 2} lines []
+(10, (1, 2, 6), [(0, 0), (2, 2)])
+dim [6, 16, 26, 31, 32, 32, 32, 32, 32, 32, 32, 32]
+dim residual 32 32
+joint 0 outside 0 ranks {} lines []
+(11, (1, 3, 4), [(0, 1), (3, 3)])
+dim [6, 17, 32, 47, 58, 63, 66, 69, 72, 75, 78, 80, 78, 70, 59, 49, 51, 53, 55, 57, 59, 61]
+dim residual 15 15
+joint 8 outside 5 ranks {3: 4, 4: 1} lines [0]
+(12, (1, 3, 5), [(0, 1), (2, 3)])
+dim [6, 18, 38, 64, 90, 110, 122, 127, 128, 128, 128, 128]
+dim residual 120 120
+joint 4 outside 4 ranks {3: 4} lines []
+(13, (1, 3, 6), [(0, 0), (2, 3)])
+dim [6, 17, 32, 47, 58, 63, 65, 67, 69, 71, 73, 75]
+dim residual 46 46
+joint 2 outside 2 ranks {0: 1, 3: 1} lines []
+(14, (1, 4, 5), [(0, 1), (2, 2)])
+dim [6, 17, 32, 47, 58, 63, 64, 64, 64, 64, 64, 64]
+dim residual 64 64
+joint 2 outside 2 ranks {3: 2} lines []
+(15, (1, 4, 6), [(0, 0), (2, 2)])
+dim [6, 16, 26, 31, 32, 32, 32, 32, 32, 32, 32, 32]
+dim residual 28 28
+joint 0 outside 0 ranks {} lines []
+(16, (2, 3, 4), [(0, 2), (3, 3)])
+dim [6, 17, 32, 48, 64, 79, 90, 95, 96, 96, 96, 96]
+dim residual 88 88
+joint 4 outside 0 ranks {} lines []
+(17, (2, 3, 5), [(0, 1), (3, 3)])
+dim [6, 17, 32, 47, 58, 63, 66, 69, 72, 75, 78, 80, 78, 70, 59, 49, 51, 53, 55, 57, 59, 61]
+dim residual 15 15
+joint 8 outside 5 ranks {3: 4, 4: 1} lines [1]
+(18, (2, 3, 6), [(0, 0), (3, 3)])
+dim [6, 16, 26, 31, 33, 35, 37, 39, 41, 43, 45, 47]
+dim residual 18 18
+joint 1 outside 1 ranks {0: 1} lines []
+all systems checked

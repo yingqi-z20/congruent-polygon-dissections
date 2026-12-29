@@ -2,6 +2,54 @@
 
 [首页](README.md) · [结果导读](RESULTS.md) · [题表比对](baseline/README.md) · [复核说明](VERIFICATION.md)
 
+## 2026 年 12 月 30 日核查
+
+**在查到的材料中，未找到五个新增正例或正十九边形五分反证在相同模型下的独立在先解答。** 这里只报告检索结果，不主张优先权。五个正例有可复算的存在性证明稿，十九边形仍是待核初稿。问题来源、论证来源、计算复现和文本重合分别核对。
+
+### 逐题核对
+
+* [超理论坛原题与讨论](https://chaoli.club/index.php/12478/0)和 [dtq1997 的分类问题](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/site/data/open_problems.json#L128-L135)早已覆盖这类问题。以母图、份数、全等、分割、非连通、monohedral tiling、congruent parts 等词组合检索，并核对题表和稿件本身。只选相同模型作直接对照，即每份为有限个非退化闭多边形的并，可反射、可带孔、可不连通，同一份共用一个刚体运动或反射等距变换。
+* [上游题表的十边形三格](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg#L856-L868)、[十五边形 16 份](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg#L1006)、[三十边形 26 份](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg#L1466)均为原问题未定。项目[早期两组候选](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/hexagon/待解候选.md)已有部分路径和近似权重。本版补入可逐项抵消的精确数值、[闭走调权](hexagon/闭走调权.md)、严格扣权余量及[第二套核验](hexagon/crosscheck/README.md)。沿用[配平与整数化](families/README.md)等一般方法。
+* [九边形](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg#L815)和[十九边形](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg#L1115)五分仍未定。九边形的密度逼近不能作可分记录。上游[十七边形的条目](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/site/data/impossibility.json#L185-L229)引用[本项目上版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/20c253e6f6d43e15033f322436378116d00da147)，故不作独立验证或独立在先解。十七边形本次变化在于项目内复核。
+* [Basit 与 Lángi](https://arxiv.org/abs/2109.14264)处理两块或三块全等拓扑圆盘。[MathOverflow 的问题](https://mathoverflow.net/questions/397414/cutting-of-a-regular-polygon-into-congruent-pieces)另有中心位置条件，[Math.SE 的讨论](https://math.stackexchange.com/questions/3629005/congruent-partitions-of-regular-polygons)涉及连通性。这些条件均影响结论能够转用的方向。
+* [素数边猜想](CONJECTURE.md)是本项目较早公开的问题。新稿的旋转伙伴排除、保向非等差角排除和混合型间距界仅处理各自的分支。[七边形六分](heptagon6/README.md)也已有[外部题目](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/site/data/open_problems.json#L344-L354)。对这些中间引理及其他未解题的局部进展，未逐条判定首出处。
+
+### 统一门槛和连续区间的来源
+
+| 项目 | 已有结果与本版的关系 |
+|---|---|
+| $A(3),A(6)$ | [dtq1997 定理 2](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L121-L129)给出两个上界 11,000。[本版](families/扩展/三倍与六倍/README.md)给出 3,800 的充分界，沿用分层、初权、斜格平移与高位逼近，改动角向求积、归一化权重的合并顺序和边上费用估计。没有证明 3,800 最优。 |
+| 连续区间 | [本项目低段稿](families/扩展/任意两阶/README.md)覆盖从 $n+\max(32768,\lceil\sqrt n\rceil)$ 到 $n+\lfloor n^2/700\rfloor$ 的区间。$n\ge98304$ 时接上[外部定理 1](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L21-L23)的高段，$n\ge2^{30}$ 时已有[外部定理 3](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L157)。不把整段或既有上端归作本版新结果。 |
+| 渐近结果 | [两轨道模型](families/扩展/README.md)的高阶项有额外放置限制。一般分割中的可行构造仍然可用，但上界不能直接外推。 |
+
+[研究时引用的外部版本](https://github.com/dtq1997/polygon-dissection/blob/5580f2385526b3a9e7533049b0f52cfb69ac5e63/proofs/explicit.md)和本轮检查的版本都保留。双方稿件有共同依赖和交叉引用。这里核对了陈述、参数及区间接合，没有独立重证所引全部附录。
+
+### 可复查的源码及文本对照
+
+[输入清单](audit/progress-inputs.txt)含 542 份新增非空文稿和程序，包含本版核验代码。对照原始字节摘要，以及去空白后连续六个非空行、合计至少 150 字节的窗口。共 32,833 种本地窗口。外部四个版本均无整份相同文件或窗口匹配。项目上版所选 751 份材料有 45 对文件、1,320 对窗口重合。十九边形的 `poly.hpp` 和 `project.hpp` 与十三、十七边形的同名文件分别完全相同。十七边形的复核程序复用旧题代码，另有[二十三边形从十九边形程序生成的部分](five/twentythree/derive.py)。[结果清单](audit/progress-overlap.txt)给出逐对计数。
+
+在含[上一提交](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/20c253e6f6d43e15033f322436378116d00da147)的 Git 检出中，下载以下固定归档并按链接文字命名。复查时无需解压。原始题表另存为 `upstream.svg`。本次没有改变[起始表](baseline/README.md)。
+
+| 对照项目 | 归档文件 |
+|---|---|
+| [dtq1997/polygon-dissection](https://github.com/dtq1997/polygon-dissection/tree/8e810ecad860ca72449ed6d233bb2cb40adda761) | [dtq.tar.gz](https://codeload.github.com/dtq1997/polygon-dissection/tar.gz/8e810ecad860ca72449ed6d233bb2cb40adda761) |
+| [4454aa/even-sided-regular-polygons-in-eight](https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) | [4454.tar.gz](https://codeload.github.com/4454aa/even-sided-regular-polygons-in-eight/tar.gz/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) |
+| [kermanx/regular-polygon-dissections](https://github.com/kermanx/regular-polygon-dissections/tree/b5f1b1c66081ce1ae2e5576de67c051e032a8951) | [kermanx.tar.gz](https://codeload.github.com/kermanx/regular-polygon-dissections/tar.gz/b5f1b1c66081ce1ae2e5576de67c051e032a8951) |
+| [kuyanov/mathpuz-solver](https://github.com/kuyanov/mathpuz-solver/tree/af5fbe3f1d1d77409af27975aac7d7d352e063c1) | [kuyanov.tar.gz](https://codeload.github.com/kuyanov/mathpuz-solver/tar.gz/af5fbe3f1d1d77409af27975aac7d7d352e063c1) |
+
+[本次上游题表的原文件](https://raw.githubusercontent.com/dtq1997/polygon-dissection/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg)的 Git blob 为 `73016568dca0075764be05296611c002c91f7551`。
+
+~~~sh
+python3 -B audit/progress_overlap.py ./archives
+python3 -B audit/progress.py --svg upstream.svg
+~~~
+
+比对不涵盖全部旧稿的改写部分、网格、日志或未公开工作，不能发现所有短段、重排、翻译、数学同构或共同思路。题表未定、未检到文献以及没有文本命中，均不足以证明首创。
+
+---
+
+以下保留[12 月 29 日及此前的核查原文](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/PRIOR-ART.md)。历史状态和旧版脚本对应当时的提交。
+
 ## 2026 年 12 月 29 日续版
 
 **本轮查阅的公开材料中，未找到独立在先的正十七边形同模型全等五分完整反证或可行构造。** 这里的模型允许反射、孔洞和不连通，要求每份是同一有限闭多边形并的整体等距像。[初稿](five/十七边形.md)尚待独立复核。检索结果不能证明优先权，也不能认证论证正确。

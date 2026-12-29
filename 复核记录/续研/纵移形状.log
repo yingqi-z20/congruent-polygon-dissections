@@ -1,0 +1,5 @@
+scan counts 1417217829 1288340784 239605530 182897217 174896814 588 24
+M 6 required 16 with repeats 16 distinct 16 rows 12
+M 11 required 22 with repeats 22 distinct 20 rows 6
+M 13 required 28 with repeats 32 distinct 28 rows 6
+unpaired candidates [6, 13]

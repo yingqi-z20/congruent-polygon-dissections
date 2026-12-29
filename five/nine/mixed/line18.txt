@@ -1,0 +1,4 @@
+remaining exponent (-2, -1, 1) pairings 25 solutions [(-2, 0, 1), (1, 0, 0)]
+remaining exponent (0, 1, 0) pairings 25 solutions [(1, 0, 0), (2, 1, -1)]
+remaining exponent (2, 0, -1) pairings 25 solutions [(0, -1, 0), (1, 0, 0)]
+intersection [(1, 0, 0)]

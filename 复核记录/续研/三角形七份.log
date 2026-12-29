@@ -1,0 +1,114 @@
+Z3 4.15.4 arith.solver 6
+12a 1 25/24 unsat
+12a 25/24 13/12 unsat
+12a 13/12 9/8 unsat
+12a 9/8 7/6 unsat
+12a 7/6 29/24 unsat
+12a 29/24 5/4 unsat
+12a 5/4 31/24 unsat
+12a 31/24 4/3 unsat
+12a 4/3 11/8 unsat
+12a 11/8 17/12 unsat
+12a 17/12 35/24 unsat
+12a 35/24 3/2 unsat
+12a 3/2 37/24 unsat
+12a 37/24 19/12 unsat
+12a 19/12 13/8 unsat
+12a 13/8 5/3 unsat
+12a 5/3 41/24 unsat
+12a 41/24 7/4 unsat
+12a 7/4 43/24 unsat
+12a 43/24 11/6 unsat
+12a 11/6 15/8 unsat
+12a 15/8 23/12 unsat
+12a 23/12 47/24 unsat
+12a 47/24 2 unsat
+12a 24 intervals 2.35 seconds
+12b 1 25/24 unsat
+12b 25/24 13/12 unsat
+12b 13/12 9/8 unsat
+12b 9/8 7/6 unsat
+12b 7/6 29/24 unsat
+12b 29/24 5/4 unsat
+12b 5/4 31/24 unsat
+12b 31/24 4/3 unsat
+12b 4/3 11/8 unsat
+12b 11/8 17/12 unsat
+12b 17/12 35/24 unsat
+12b 35/24 3/2 unsat
+12b 3/2 37/24 unsat
+12b 37/24 19/12 unsat
+12b 19/12 13/8 unsat
+12b 13/8 5/3 unsat
+12b 5/3 41/24 unsat
+12b 41/24 7/4 unsat
+12b 7/4 43/24 unsat
+12b 43/24 11/6 unsat
+12b 11/6 15/8 unsat
+12b 15/8 23/12 unsat
+12b 23/12 47/24 unsat
+12b 47/24 2 unsat
+12b 24 intervals 73.11 seconds
+Z3 4.15.4 arith.solver 2
+12a 1 25/24 unsat
+12a 25/24 13/12 unsat
+12a 13/12 9/8 unsat
+12a 9/8 7/6 unsat
+12a 7/6 29/24 unsat
+12a 29/24 5/4 unsat
+12a 5/4 31/24 unsat
+12a 31/24 4/3 unsat
+12a 4/3 11/8 unsat
+12a 11/8 17/12 unsat
+12a 17/12 35/24 unsat
+12a 35/24 3/2 unsat
+12a 3/2 37/24 unsat
+12a 37/24 19/12 unsat
+12a 19/12 13/8 unsat
+12a 13/8 5/3 unsat
+12a 5/3 41/24 unsat
+12a 41/24 7/4 unsat
+12a 7/4 43/24 unsat
+12a 43/24 11/6 unsat
+12a 11/6 15/8 unsat
+12a 15/8 23/12 unsat
+12a 23/12 47/24 unsat
+12a 47/24 2 unsat
+12a 24 intervals 15.04 seconds
+12b 1 25/24 unsat
+12b 25/24 13/12 unsat
+12b 13/12 9/8 unsat
+12b 9/8 7/6 unsat
+12b 7/6 29/24 unsat
+12b 29/24 5/4 unsat
+12b 5/4 31/24 unsat
+12b 31/24 4/3 unsat
+12b 4/3 11/8 unsat
+12b 11/8 17/12 unsat
+12b 17/12 35/24 unsat
+12b 35/24 3/2 unsat
+12b 3/2 37/24 unsat
+12b 37/24 19/12 unsat
+12b 19/12 13/8 unsat
+12b 13/8 5/3 unsat
+12b 5/3 41/24 unsat
+12b 41/24 7/4 unsat
+12b 7/4 43/24 unsat
+12b 43/24 11/6 unsat
+12b 11/6 15/8 unsat
+12b 15/8 23/12 unsat
+12b 23/12 47/24 unsat
+12b 47/24 2 unsat
+12b 24 intervals 37.14 seconds
+Symbolic formulas and rational bounds checked.
+Two-point identities checked.
+Coefficient signs and monotonicity checked.
+Verified the grid and two affine tables.
+0 (137, 33, 772, 8) 2.73
+1 (602, 306, 2250, 801) 4.77
+2 (598, 313, 1653, 826) 4.92
+3 (1458, 906, 6008, 2623) 14.31
+4 (388, 171, 1728, 506) 4.44
+5 (506, 306, 1782, 844) 1.89
+6 (281, 156, 1125, 391) 0.97
+OK

@@ -13,3 +13,7 @@ heptagon5/** whitespace=-blank-at-eol,-blank-at-eof
 复核记录/** whitespace=-blank-at-eol,-blank-at-eof
 five/** whitespace=-blank-at-eof
 整理/check.cjs whitespace=-blank-at-eof
+# Preserve the checkers included in the standalone archives byte for byte.
+hexagon/packedflow.py whitespace=-blank-at-eof
+hexagon/sector30.py whitespace=-blank-at-eof
+octagon/ten/twocol/pending.py whitespace=-blank-at-eof

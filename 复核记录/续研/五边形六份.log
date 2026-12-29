@@ -1,0 +1,22 @@
+Laurent width comparisons 35730
+D5 reassembly identities 10
+C5 orbit coefficient cases 500
+Prime factors in the sufficient bound 606
+Minimum distinct prime factors when 5 does not divide finite m 5 607
+Signed four-angle cases 83128 orders [4, 6, 9, 12, 21, 24, 28, 33]
+Free-layer sign samples 416
+m  tested  skipped_by_length  max_d3  upper
+1 3 0 2 2
+2 9 1 3 3
+3 30 0 5 5
+4 55 1 5 5
+7 327 0 8 8
+8 469 1 9 9
+9 746 0 11 11
+11 1492 0 12 12
+13 2678 0 14 14
+14 3017 231 15 15
+16 5234 2 17 17
+17 7008 0 18 18
+19 10518 0 20 20
+21 14961 0 23 23

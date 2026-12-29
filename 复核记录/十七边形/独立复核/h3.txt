@@ -1,0 +1,19 @@
+band 0 leaves 453698 centroid 74 lists 2659 used 2639
+band 1 leaves 604754 centroid 43 lists 5250 used 5226
+band 2 leaves 578273 centroid 28 lists 4313 used 4294
+band 3 leaves 591834 centroid 55 lists 4082 used 4046
+band 4 leaves 718025 centroid 30 lists 3978 used 3960
+band 5 leaves 424145 centroid 31 lists 3246 used 3214
+band 6 leaves 339170 centroid 26 lists 2147 used 2127
+band 7 leaves 292770 centroid 41 lists 1514 used 1496
+band 8 leaves 334489 centroid 28 lists 1471 used 1447
+band 9 leaves 257829 centroid 14 lists 1153 used 1141
+band 10 leaves 202294 centroid 22 lists 1024 used 1020
+band 11 leaves 236637 centroid 17 lists 748 used 745
+band 12 leaves 224772 centroid 21 lists 837 used 830
+band 13 leaves 191539 centroid 13 lists 505 used 501
+band 14 leaves 197505 centroid 19 lists 361 used 360
+band 15 leaves 153232 centroid 16 lists 779 used 777
+bands 16 leaves 5800966 centroid 478 by list 5800488 depth 49
+lists 34067 used 33823 observations 444212 inside 128567 outside 315645 path length <= 9
+planes 2501284 strict tests 232958050

@@ -3,3 +3,11 @@ __pycache__/
 *.py[cod]
 .venv/
 *.dSYM/
+# Restored from progress-2026-12-30 by audit/supplements.py
+/hexagon/ten16/mesh.txt.xz
+/hexagon/ten18/mesh.txt.xz
+/hexagon/ten28/mesh.txt.xz
+/hexagon/fifteen16/mesh.txt.xz
+/hexagon/thirty26/mesh.txt.xz
+/octagon/ten/twocol/proofs/*.cert.xz
+/octagon/ten/twocol/partial/*.cert.xz

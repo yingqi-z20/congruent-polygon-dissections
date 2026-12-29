@@ -1,0 +1,7 @@
+axial 19 2
+n 64 positions 128 cells 348 ranks <=2 or split 98 86 158 6 tests 21284 visits 91960 cutoffs 28
+n 128 positions 256 cells 23 ranks <=2 or split 5 1 15 2 tests 4984 visits 33656 cutoffs 0
+n 256 positions 512 cells 8 ranks <=2 or split 3 1 4 0 tests 2068 visits 9616 cutoffs 0
+n 128 positions 384 cells 1341 ranks <=2 or split 618 236 485 2 tests 213438 visits 841668 cutoffs 234
+n 256 positions 768 cells 8 ranks <=2 or split 3 2 3 0 tests 2760 visits 14622 cutoffs 0
+n 192 positions 384 cells 2979 ranks <=2 or split 1514 490 975 0 tests 459168 visits 2377656 cutoffs 964

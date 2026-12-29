@@ -1,0 +1,3 @@
+coupling resultant norm (degree, leading coefficient, multiplicity) [(1, 1, 8), (4, 1, 2), (16, 163, 1)]
+adjacent pivot resultant norm (degree, leading coefficient, multiplicity) [(1, 1, 4), (4, 1, 1), (28, 4, 1)]
+fourth order entry at frequency 1 verified

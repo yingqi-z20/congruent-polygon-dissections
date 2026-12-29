@@ -1,0 +1,12 @@
+m=9 a=1 lo=-268435456 hi=0 miss=0 counts=1,1,6
+m=9 a=1 lo=19173961 hi=268435456 miss=0 counts=1,0,1,1,6
+m=9 a=2 lo=-268435456 hi=0 miss=0 counts=1,1,4
+m=9 a=2 lo=0 hi=268435456 miss=0 counts=1,2,1
+m=9 a=4 lo=-268435456 hi=0 miss=0 counts=0,1,0
+m=9 a=4 lo=0 hi=268435456 miss=0 counts=1,1,0
+m=18 a=1 lo=-402653184 hi=0 miss=0 counts=1,1,0,3,12
+m=18 a=1 lo=0 hi=402653184 miss=0 counts=3,0,0,1,15
+m=18 a=5 lo=-402653184 hi=0 miss=0 counts=2,2,0
+m=18 a=5 lo=0 hi=402653184 miss=0 counts=3,0,1
+m=18 a=7 lo=-402653184 hi=0 miss=0 counts=3,1,0
+m=18 a=7 lo=0 hi=402653184 miss=0 counts=2,1,1

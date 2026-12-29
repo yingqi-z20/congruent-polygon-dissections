@@ -1,0 +1,10 @@
+X 5/14 3/8 1 4 0 cells 91 budget-hits 0 left [('5/14', '11/14'), ('41/112', '43/56'), ('3/8', '3/4'), ('3/8', '13/16'), ('3/8', '7/8')]
+X 5/14 3/8 -1 4 0 cells 91 budget-hits 0 left [('5/14', '3/14'), ('41/112', '13/56'), ('3/8', '1/8'), ('3/8', '3/16'), ('3/8', '1/4')]
+open angular segments and forbidden columns 23 OK
+angles 14 5 3 t 1 sum -1 minimum x1000 >= 1000
+angles 14 5 4 t 2 sum -28 minimum x1000 >= 415
+angles 16 6 3 t 1 sum -2 minimum x1000 >= 542
+angles 16 6 5 t 1 sum -2 minimum x1000 >= 2114
+angles 22 8 5 t 11 sum -1 minimum x1000 >= 998
+angles 22 8 6 t 2 sum -1 minimum x1000 >= 2138
+two Laurent determinants OK

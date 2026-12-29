@@ -52,6 +52,13 @@ def main():
     args = parser.parse_args()
     initial,tests = index()
     selected = [tuple(map(int,s.split(","))) for s in args.pairs] or tests.keys()
+    if not args.list:
+        needs_mesh = {(10,16), (10,18), (10,28), (15,16), (30,26)}
+        missing = [key for key in selected if key in needs_mesh and
+                   not (root/tests[key]["directory"]/"mesh.txt.xz").is_file()]
+        if missing:
+            parser.error(f"缺少权重网格 {missing}。按 复核记录/续研/README.md 下载资料包后执行 "
+                         "python3 -B audit/supplements.py --install five-positive.zip")
     start = time.monotonic()
     done = extras = 0
     for key in selected:

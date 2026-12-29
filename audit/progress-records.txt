@@ -1,0 +1,117 @@
+7  archived Linux files 49  identical product hashes 22515  extra fresh sectors [0, 1, 5, 6, 7, 8, 13, 14, 20]
+7  final Linux files 65 including all 49 earlier files, fresh base + 22 sectors, ordinary top, fresh join
+7  sources 4511  axiom queries 665  sector inventories 22  terminal cases 1639534
+11 group 04 rows 588 direction intervals 1097 budget deferrals 9209 open 0
+11 group 13 rows 960 direction intervals 1733 budget deferrals 7714 open 0
+13 arithmetic progressions 70  bands 1120  leaves 259760564  directional cuts 49781
+13 AP, H3 and two offset branches [259760564, 2252087, 20609308, 128922141] total leaves 411544100
+13  macOS mixed summary matches Linux. Tree comparison logged.
+13 stage 0 inputs 0 deferred tests 0 remaining 17225
+13 stage 1 inputs 17225 deferred tests 315797 remaining 2788
+13 stage 2 inputs 7070 deferred tests 187005 remaining 2371
+13 stage 3 inputs 2371 deferred tests 73923 remaining 1424
+13 stage 4 inputs 1424 deferred tests 30665 remaining 683
+13 stage 5 inputs 683 deferred tests 16416 remaining 44
+13 stage 6 inputs 44 deferred tests 1048 remaining 35
+13 stage 7 inputs 35 deferred tests 0 remaining 0
+17 rotation: 32 groups, 2535 contiguous intervals
+17 AP: 1952 bands, 614342521 leaves. Largest (27, 4, 0, 0) 315644437
+17 H3: 16 bands, 5800966 leaves
+17 offset: 64 + 128 bands, 80420519 355067565 leaves, unlisted kind 1 hits 1443
+17 AP + H3 + offset: 2160 bands, 1055631571 leaves
+17 mixed 7 rows 3272 bands 6092 in SMT test domains 974 2788
+17 grid 9 rows 382 bands 524 in SMT test domains 382 524
+Tables match. 840 baseline cells + 3 extras. 505 pending. 12 separate illustrations.
+Stage 11: 435 rows 445 row parts 617 bands
+axis 96 96
+price 108 206
+return 13 13
+stride 12 24
+tangent 216 278
+Axis and return: [((1, 8, 0), 2), ((1, 8, 1), 2), ((2, 7, 0), 5), ((2, 7, 1), 4), ((9, 5, 0), 48), ((9, 5, 2), 48)]
+29 order-three 16 13 rows 555776665 leaves 440647 certificates
+29 order-three 256 16 rows 120522651 leaves 371160 certificates
+29 order-three 256 16 rows 105844860 leaves 313565 certificates
+29 order-three 256 15 rows 25567912 leaves 7191 certificates
+29 archived segments 0..254 of 256, interval [255/256, 1] not checked
+closed walks (15, 16) 2571 steps 25526 min remaining numerator 11250686579519
+closed walks (30, 26) 123460 steps 978416 min remaining numerator 5598269771
+positive cases 5 cells 7091731
+octagon 109 trees 27749948 nodes 0 pending leaves
+octagon 8 trees 8053656 nodes 2741 pending leaves
+29 cropped bands 240..254, GCC counts identical, Clang changes [240, 242]
+upstream SVG 73016568dca0075764be05296611c002c91f7551 externally marked plus among pending [(12, 15), (12, 21), (12, 27)]
+(9, 21) unknown added
+(9, 24) unknown first edition
+(9, 30) unknown added
+(10, 14) unknown first edition
+(10, 16) unknown added
+(10, 18) unknown added
+(10, 24) unknown first edition
+(10, 28) unknown added
+(12, 14) unknown first edition
+(14, 18) unknown added
+(15, 16) unknown added
+(15, 21) unknown added
+(15, 25) unknown forum mention
+(15, 27) unknown added
+(15, 40) outside first edition
+(16, 20) unknown added
+(18, 15) unknown added
+(18, 21) unknown added
+(18, 22) unknown added
+(20, 18) unknown added
+(20, 25) unknown added
+(20, 28) unknown added
+(21, 56) outside first edition
+(24, 18) unknown added
+(24, 20) unknown added
+(24, 22) unknown added
+(24, 28) unknown added
+(24, 30) unknown added
+(30, 16) unknown added
+(30, 18) unknown added
+(30, 21) unknown added
+(30, 22) unknown added
+(30, 25) unknown added
+(30, 26) unknown added
+(30, 27) unknown added
+Positive cases: 6 carried over, 29 added. None satisfy the tested families.
+840 cells verified, including the six controls. 505 open under the draft classification.
+(9, 21) 有限证书 基线未定 concrete/9-21
+(9, 24) 有限证书 基线未定 odd8/nine24
+(9, 30) 有限证书 基线未定 concrete/9-30
+(10, 14) 原型坐标 基线未定 concrete/10-14
+(10, 16) 有限证书 基线未定 hexagon/ten16
+(10, 18) 有限证书 基线未定 hexagon/ten18
+(10, 24) 有限证书 基线未定 concrete/10-24
+(10, 28) 有限证书 基线未定 hexagon/ten28
+(12, 14) 原型坐标 基线未定 concrete/12-14
+(14, 18) 有限证书 基线未定 odd8/fourteen18
+(15, 16) 有限证书 基线未定 hexagon/fifteen16
+(15, 21) 有限证书 基线未定 hexagon/fifteen21
+(15, 25) 有限证书 基线未定 hexagon/fifteen25
+(15, 27) 有限证书 基线未定 hexagon/fifteen27
+(15, 40) 有限证书 超出基线 odd8/fifteen40
+(16, 20) 有限证书 基线未定 even6/c16/proof
+(18, 15) 有限证书 基线未定 odd8/eighteen15
+(18, 21) 有限证书 基线未定 odd8/eighteen21
+(18, 22) 有限证书 基线未定 odd8/eighteen22
+(20, 18) 有限证书 基线未定 even6/c20b/proof
+(20, 25) 有限证书 基线未定 odd8/twenty25
+(20, 28) 有限证书 基线未定 odd8/twenty28
+(21, 56) 有限证书 超出基线 odd8/twentyone56
+(24, 18) 有限证书 基线未定 even6/c24b/proof
+(24, 20) 有限证书 基线未定 even6/c24/proof
+(24, 22) 有限证书 基线未定 even6/c24d/proof
+(24, 28) 有限证书 基线未定 concrete/24-28
+(24, 30) 有限证书 基线未定 hexagon/twentyfour30
+(30, 16) 有限证书 基线未定 hexagon/thirty16
+(30, 18) 有限证书 基线未定 even6/c30b/proof
+(30, 21) 有限证书 基线未定 hexagon/thirty21
+(30, 22) 有限证书 基线未定 hexagon/thirty22
+(30, 25) 有限证书 基线未定 even6/c30/proof
+(30, 26) 有限证书 基线未定 hexagon/thirty26
+(30, 27) 有限证书 基线未定 hexagon/thirty27
+仅检查目录，表内 33 项，表外 2 项。
+逐题索引逻辑通过 843 题，27 个表内专项断点可双向遍历。

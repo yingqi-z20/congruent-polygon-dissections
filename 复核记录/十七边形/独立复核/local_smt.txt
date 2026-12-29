@@ -1,0 +1,32 @@
+Z3 4.15.4
+control None sat
+control 7 sat
+rectangle 1 unsat
+line 0 unsat
+line 1 unsat
+line -1 unsat
+chain 0 3 8 1 0 unsat
+chain 0 3 8 0 -1 unsat
+chain 0 3 8 0 1 unsat
+chain 0 3 9 -1 0 unsat
+chain 0 3 9 0 -1 unsat
+chain 0 3 9 0 1 unsat
+chain 0 3 0 0 0 unsat
+chain 1 2 8 1 0 unsat
+chain 1 2 8 0 -1 unsat
+chain 1 2 8 0 1 unsat
+chain 1 2 0 0 0 unsat
+chain 1 4 8 1 0 unsat
+chain 1 4 8 0 -1 unsat
+chain 1 4 8 0 1 unsat
+chain 1 4 0 0 0 unsat
+ratio 0 3 4 29 unsat
+ratio 0 2 6 31 unsat
+ratio 0 2 6 33 unsat
+ratio 1 3 5 30 unsat
+ratio 1 3 5 32 unsat
+ratio 1 2 6 32 unsat
+ratio 1 2 6 0 unsat
+pair 0 3 4 29 unsat
+pair 0 3 5 31 unsat
+verified 28 contradictions

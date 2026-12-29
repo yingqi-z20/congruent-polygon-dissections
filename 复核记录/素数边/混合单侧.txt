@@ -1,0 +1,11 @@
+ticks 22 quadruples and exclusions 21780 3120
+ticks 24 quadruples and exclusions 31680 4700
+ticks 38 quadruples and exclusions 220932 36000
+ticks 46 quadruples and exclusions 488796 81840
+ticks 48 quadruples and exclusions 582912 98252
+ticks 62 quadruples and exclusions 1672140 288960
+ticks 96 quadruples and exclusions 9962496 1775324
+ticks 120 quadruples and exclusions 24638400 4437116
+ticks 144 quadruples and exclusions 51528960 9344300
+ticks 192 quadruples and exclusions 164597760 30104252
+marker subsets 65528

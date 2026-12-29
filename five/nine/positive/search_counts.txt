@@ -1,0 +1,29 @@
+series order cases false unknown all_true
+tilt1 9 288 238 0 50
+tilt1 18 288 216 0 72
+tilt1 27 4320 3223 0 1097
+tilt1 36 1088 811 0 277
+tilt1 45 6336 4632 0 1704
+tilt1 54 4320 3115 0 1205
+tilt1 63 9792 7121 0 2671
+tilt1 72 11200 8159 0 3041
+tilt1 81 14688 10484 0 4204
+tilt1 90 6336 4544 0 1792
+tilt1 total 58656 42543 0 16113
+tiltdeep 9 288 288 0 0
+tiltdeep 18 288 288 0 0
+tiltdeep 27 4320 3962 0 358
+tiltdeep 36 1088 965 0 123
+tiltdeep total 5984 5503 0 481
+tiltint 27 23652 19544 0 4108
+tiltint 36 3128 2568 0 560
+tiltint total 26780 22112 0 4668
+shallow/deep 5984 {'FF': 4488, 'TF': 1015, 'TT': 481}
+orbit36 36 720 250 0 470
+ph9a total 407160 407140 0 20
+ph9b total 20 18 0 2
+ph9c total 2 0 0 2
+jump 110 4914 {'FF': 1900, 'TF': 3014}
+jump 240 540 {'FF': 304, 'TF': 236}
+rational 110 4874 {'FF--': 2381, 'TF?F': 287, 'TFF-': 2206}
+rational 240 1326 {'FF--': 462, 'TF?F': 19, 'TFF-': 845}

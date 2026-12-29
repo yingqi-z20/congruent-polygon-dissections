@@ -1,0 +1,2 @@
+mixed displacement: r/c <= 1/100000 impossible
+annular area ratio at most 90456496/74911375 but at least 27/22

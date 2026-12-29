@@ -38,7 +38,11 @@ struct Finder{
  struct Q{C z;int d;K id;};
  template<bool T> bool seeing(Q q,int k,int need){
    C x=c+w[k]*q.z;
+#ifdef PRIME_TIGHT
+   double e=(!q.id&&k==0)?0.00000005:eps;
+#else
    double e=(!q.id&&k==0)?0.000002:eps;
+#endif
    int plane=-1;
    double m=norm(x);
    if(m<(ap-e)*(ap-e)){

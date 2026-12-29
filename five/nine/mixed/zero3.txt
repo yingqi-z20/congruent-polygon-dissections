@@ -1,0 +1,11 @@
+numerator +- degree 3 den 2*q*(p**2 + 3*p + 1)
+numerator -+ degree 3 den 2*(p**2 + 3*p + 1)
+numerator ++ degree 5 den 2*(p**2*q**4 + 1)*(p**2 + 3*p + 1)
+numerator -- degree 5 den 2*q*(p**2 + q**4)*(p**2 + 3*p + 1)
+numerator det degree 7 den 4*q*(p**2 + q**4)*(p**2*q**4 + 1)*(p**2 + 3*p + 1)
+numerator step4 degree 6 den 24*(p**2*q**4 + 1)*(p**2*q**8 + 1)*(p**2*q**6 - p*q**3 + 1)
+eliminant 21267647932558653966460912964485513216*q**108*(q**2 + 1)**8*(q**2 - q + 1)**2*(q**4 - q**2 + 1)**2*(13*q**4 - 10*q**2 + 13)**2*(q**8 - 6*q**7 + 13*q**6 - 6*q**5 + 12*q**4 - 6*q**3 + 13*q**2 - 6*q + 1)**2*(5*q**16 - 21*q**15 - 9*q**13 + 34*q**12 + 9*q**11 + 21*q**9 - 42*q**8 + 21*q**7 + 9*q**5 + 34*q**4 - 9*q**3 - 21*q + 5)**2*(q**14 - 2*q**13 - 3*q**12 + 2*q**11 - 5*q**10 - 10*q**9 - 5*q**8 + 8*q**7 - 5*q**6 - 10*q**5 - 5*q**4 + 2*q**3 - 3*q**2 - 2*q + 1)**2
+degree, p, image, rows, rank 4 101 8 95 49
+degree, p, image, rows, rank 8 109 59 95 49
+degree, p, image, rows, rank 14 107 68 95 49
+degree, p, image, rows, rank 16 107 17 95 49

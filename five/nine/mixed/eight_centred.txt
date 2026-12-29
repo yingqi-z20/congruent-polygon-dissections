@@ -1,0 +1,3 @@
+B2 alpha=0 angle=2 boxes=1737 miss=0 counts=0,211,115,41,67,52,1,0,0, hits=816 grids=1005 rejected=2721
+B2 alpha=0 angle=4 boxes=169 miss=0 counts=0,54,73,0,0,0,0,0,0, hits=0 grids=1 rejected=0
+B2 alpha=0 angle=8 boxes=3181 miss=0 counts=0,333,85,44,99,67,11,0,0, hits=1747 grids=1805 rejected=4039

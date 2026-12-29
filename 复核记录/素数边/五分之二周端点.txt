@@ -1,0 +1,6 @@
+sign 1 shared angle tests 1518 budget hits 0
+sign -1 shared angle tests 1518 budget hits 0
+x/1000 0 186 sum -6 floors of 1000 * column lower bounds 6843 14769 6220 181006 57194
+x/1000 186 292 sum -3 floors of 1000 * column lower bounds 17136 821931 405923 8955 103706
+x/1000 292 382 sum -32 floors of 1000 * column lower bounds 1487446 227320 1948976 56108 56108
+OK

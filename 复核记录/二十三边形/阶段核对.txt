@@ -1,0 +1,15 @@
+groups 110 forms 10816
+0 mixed input 0 rows 209154 bands 209154 width numerator 5044218888192
+1 mixed input 209154 rows 27266 bands 61713 width numerator 12252355029
+2 mixed input 295981 rows 46540 bands 99260 width numerator 8733082115
+3 mixed input 46540 rows 38861 bands 68165 width numerator 3733410529
+4 mixed input 38861 rows 48705 bands 91302 width numerator 4298969542
+5 endpoints input 48705 rows 42912 bands 55497 width numerator 1559707218
+6 axis input 42912 rows 10916 bands 18696 width numerator 1116344126
+7 deep input 10916 rows 6397 bands 11312 width numerator 324683741
+8 strong input 6397 rows 6019 bands 17659 width numerator 900713157
+9 edge input 6019 rows 5813 bands 17448 width numerator 898996489
+10 reach input 5813 rows 1170 bands 2444 width numerator 45219318
+11 fine input 1170 rows 669 bands 1140 width numerator 20102394
+matched stages 1
+remaining bands 1140

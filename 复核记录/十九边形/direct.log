@@ -1,0 +1,27 @@
+nice: setpriority: Operation not permitted
+running 0 scale seed tasks 6 rows 0
+result 0 seed 6 0 29908 0 0 0 0 12464 12464 0.63 s
+running 1 scale 16 tasks 1042 rows 12464
+progress 1 20 / 1042 11 s
+progress 1 100 / 1042 97 s
+progress 1 500 / 1042 123 s
+progress 1 1000 / 1042 138 s
+result 1 16 1042 12464 20061 413378 1843003 11847686 78537 645 2025 139.59 s
+running 2 scale 32 tasks 258 rows 1290
+progress 2 20 / 258 193 s
+progress 2 100 / 258 363 s
+result 2 32 258 1290 4134 150618 1893117 63019454 87291 807 2575 563.35 s
+running 3 scale 64 tasks 271 rows 807
+progress 3 20 / 271 572 s
+progress 3 100 / 271 621 s
+result 3 64 271 807 2940 33025 443346 16514926 20934 140 140 705.74 s
+running 4 scale 128 tasks 71 rows 140
+progress 4 20 / 71 708 s
+result 4 128 71 140 495 877 18675 627404 476 49 49 711.71 s
+running 5 scale 256 tasks 49 rows 49
+progress 5 20 / 49 713 s
+result 5 256 49 49 205 248 3040 150403 50 50 50 713.96 s
+running 6 scale 512 tasks 50 rows 50
+progress 6 20 / 50 714 s
+result 6 512 50 50 50 0 0 0 0 0 0 714.13 s
+verified groups 6 chains 16 totals 57793 598146 4201181 92159873 187288 open 0

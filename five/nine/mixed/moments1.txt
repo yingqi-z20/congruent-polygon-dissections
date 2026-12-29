@@ -1,0 +1,11 @@
+moments 0 verified
+moments 1 verified
+moments 2 verified
+moments 3 verified
+case 2 m 54 order 27 prime 109 root 97 triples 165
+case 2 m 54 order 54 prime 109 root 36 triples 165
+case 2 m 72 order 72 prime 433 root 37 triples 364
+case 3 m 54 order 27 prime 109 root 97 triples 165
+case 3 m 54 order 54 prime 109 root 36 triples 165
+case 3 m 72 order 72 prime 433 root 37 triples 364
+low orders checked

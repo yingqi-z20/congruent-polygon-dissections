@@ -1,0 +1,4 @@
+110 lattice 6 steps gain >= 1
+110 stripes 60 36 steps gain/eps >= 9393/125000
+240 lattice 4 steps gain >= 1
+240 stripes 60 36 steps gain/eps >= 19763/40000

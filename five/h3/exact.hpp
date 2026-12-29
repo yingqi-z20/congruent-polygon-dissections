@@ -82,9 +82,14 @@ struct Plane{
  I z=0,zc=0,zx=0,zy=0;
  I g=0,gc=0,gx=0,gy=0;
  int ap=0,at=0;
+#ifdef PRIME_TIGHT
+ int allowance=2048;
+#else
+ static constexpr int allowance=2048;
+#endif
  bool covers(const Box& b,I h)const{
     I m=z+zc*b.m[0]+zx*b.m[1]+zy*b.m[2];
-    I r=2048*H+abs(zc)*b.d[0]+abs(zx)*b.d[1]+abs(zy)*b.d[2];
+    I r=allowance*H+abs(zc)*b.d[0]+abs(zx)*b.d[1]+abs(zy)*b.d[2];
     if(m<=r)return false;
     I t=abs(g+gc*b.m[0]+gx*b.m[1]+gy*b.m[2])
        +abs(gc)*b.d[0]+abs(gx)*b.d[1]+abs(gy)*b.d[2];
@@ -117,6 +122,10 @@ struct Plane{
    g=s*i*(p.x*d-p.y*c);
    gc=-s*i*d;
    ap=i*i;
+#ifdef PRIME_TIGHT
+   // Value and derivative errors at path length cnt, h/H < 0.263.
+   allowance=(10*(cnt+1)*(1000+263*cnt)+999)/1000;
+#endif
  }
 };
 struct Cert{

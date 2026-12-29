@@ -1,0 +1,6 @@
+A beta=0 angle=1 boxes=11505 miss=0 counts=175,5579,662,834,148, nodes=228921415
+A beta=0 angle=5 boxes=8579 miss=0 counts=123,4005,752,606,45, nodes=147810507
+A beta=0 angle=7 boxes=14577 miss=0 counts=128,6874,1029,1080,351, nodes=531557026
+A beta=1 angle=1 boxes=13135 miss=0 counts=283,6040,1166,773,134, nodes=250998258
+A beta=1 angle=5 boxes=8819 miss=0 counts=147,4212,716,579,0, nodes=137145550
+A beta=1 angle=7 boxes=17091 miss=0 counts=212,7891,1324,1132,519, nodes=1141348695

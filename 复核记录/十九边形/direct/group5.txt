@@ -1,0 +1,4 @@
+j d idx input domains trials nodes probes over open bands
+0 8 0 17 90 92 955 42256 9 25 25
+0 8 1 31 114 155 2081 108142 41 25 25
+1 8 1 1 1 1 4 5 0 0 0

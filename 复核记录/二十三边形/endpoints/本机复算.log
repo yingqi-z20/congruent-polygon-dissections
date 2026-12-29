@@ -1,0 +1,20 @@
+running 5 scale 32 tasks 8254 rows 48705
+progress 5 20 / 8254 2 s
+progress 5 100 / 8254 9 s
+progress 5 500 / 8254 29 s
+progress 5 1000 / 8254 58 s
+progress 5 1500 / 8254 66 s
+progress 5 2000 / 8254 79 s
+progress 5 2500 / 8254 82 s
+progress 5 3000 / 8254 85 s
+progress 5 3500 / 8254 87 s
+progress 5 4000 / 8254 88 s
+progress 5 4500 / 8254 90 s
+progress 5 5000 / 8254 92 s
+progress 5 5500 / 8254 93 s
+progress 5 6000 / 8254 95 s
+progress 5 6500 / 8254 96 s
+progress 5 7000 / 8254 98 s
+progress 5 7500 / 8254 99 s
+progress 5 8000 / 8254 101 s
+result 5 32 8254 48705 48705 135476 0 0 0 42912 55497 101.8 s

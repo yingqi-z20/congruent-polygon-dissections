@@ -1,0 +1,4 @@
+axial tests 19 2 queries nodes cutoffs 21 152 0
+n 64 input 1056 outcomes [('axial', 2), ('barrier', 692), ('middle', 14), ('rank0', 97), ('rank1', 86), ('rank2', 159), ('split', 6)] queries nodes cutoffs 21302 134390 378
+n 128 input 24 outcomes [('barrier', 1), ('rank0', 5), ('rank1', 1), ('rank2', 15), ('split', 2)] queries nodes cutoffs 4984 39838 16
+n 256 input 8 outcomes [('rank0', 3), ('rank1', 1), ('rank2', 4)] queries nodes cutoffs 2068 13900 24

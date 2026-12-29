@@ -5,7 +5,7 @@
 3,4,已有构造,沿用起始表,,,,baseline/README.md,,
 3,5,已有特别构造,沿用起始表,,,,baseline/README.md,,
 3,6,已有构造,沿用起始表,,,,baseline/README.md,,
-3,7,未定,未解有记录,,保向放置不可行。允许翻面时，若所有相对运动保持母图三条边的无向方向集合，也不可行。原型须无非平凡自等距。,偏转镜轴的六阶群留有 11、12、22 三型。其他朝向群仍须另查。无三阶旋转时只剩阶数为 10 的倍数且角度矩阵奇异的情形。,triangle7/交接.md,triangle7/direct.md | triangle7/mixed.md | triangle_more/README.md,
+3,7,未定,未解有记录,,偏转六阶群剩下的三型均有排除稿。任一解都要有两份同手性放置，其相对转角不是 120° 的整数倍。,一般朝向仍待处理。新稿的 12 型含有理线性算术检查，依赖的旧归约仍需审阅。,triangle7/next/README.md,triangle7/交接.md | triangle7/direct.md | triangle7/mixed.md | triangle_more/README.md,
 3,8,已有构造,沿用起始表,,,,baseline/README.md,,
 3,9,已有构造,沿用起始表,,,,baseline/README.md,,
 3,10,已有构造,沿用起始表,,,,baseline/README.md,,
@@ -64,7 +64,7 @@
 5,3,已有反证,沿用起始表,,,,baseline/README.md,,
 5,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
 5,5,已有构造,沿用起始表,,,,baseline/README.md,,
-5,6,未定,未解有记录,,若有解，必须缩短直径并混用两种定向。已排除若干共心、重角和镜像配对族。,尚未证明总能配成三对镜像。即使能配对，仍缺正向中项、混号轨道等分支。,pent6/README.md,pent6/续研/README.md,
+5,6,未定,未解有记录,,须缩短直径并混用定向。若相对旋转群阶 m 有限且 5 不整除 m，则偶阶须满足 4φ(m)≤m，奇阶须满足 6φ(m)≤m。另有无限阶的配对与代数性限制。,一般镜像配对归约和已配对后的一般平移仍开放。,pent6/next/README.md,pent6/README.md | pent6/续研/README.md,
 5,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 5,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 5,9,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -125,7 +125,7 @@
 7,3,已有反证,沿用起始表,,,,baseline/README.md,,
 7,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
 7,5,未定,Lean 已证明不可分,,Lean 已证明 Hepta.not_five，允许整份翻面、不连通和孔洞。,基础归约和 22 个角带已分别通过空环境重放，顶层为普通重放。适用范围和复核方法见新版 PDF 第 3、18 至 20 页。,output/pdf/正七边形全等五分不可行的形式化证明.pdf,heptagon5/README.md | heptagon5/formal/Hepta/DualAll.lean | heptagon5/formal/GoalCheck.lean | heptagon5/核验记录.md | output/pdf/正七边形全等五分的证明详解.pdf,cd heptagon5/formal && export LEAN_NUM_THREADS=1 && lake exe cache get && lake build Hepta && lake env lean GoalCheck.lean && lake env lean Audit.lean
-7,6,未定,未解有记录,,已排除一批共心角度，必须缩短直径且混用定向。,一般角度和平移。,pent6/七边形共心角度.md,pent6/README.md,
+7,6,未定,未解有记录,,若相对旋转群有限，其阶须为 7 的倍数。恰十四阶的角型由 31 型排除 1 型，另有镜轴、平移与母边薄带限制。,低阶群的剩余平移、更高阶和一般无限群尚未排除。,heptagon6/README.md,heptagon6/复核.md | pent6/七边形共心角度.md | pent6/README.md,
 7,7,已有构造,沿用起始表,,,,baseline/README.md,,
 7,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 7,9,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -159,7 +159,7 @@
 8,7,未定,未解,,,本次没有该格的一般解答。,,,
 8,8,已有构造,沿用起始表,,,,baseline/README.md,,
 8,9,未定,未解,,,本次没有该格的一般解答。,,,
-8,10,未定,未解有记录,,错位镜像和六转四像模型已给出有符号整数解与格上匹配判据。,还缺同时满足所有格子的零一区域，且未限制一般朝向群。,octagon/README.md,octagon/flow/八边形错位镜像.md | octagon/flow/八边形六转四像.md,
+8,10,未定,未解有记录,,奇半数模型取五时，已得到任意四个实参数的排除稿。角点证书后用纵截面跳跃与有序乘积排除剩余分支。四阶朝向群下已给出纵移形状分类，两列模型的 117 种规范排列中有 109 种排除稿。,两列余 8 种未定，多列放置及其他朝向仍开放。,octagon/ten/README.md,octagon/ten/twocol/README.md | octagon/ten/shape/README.md | octagon/ten/奇偶耦合.md | octagon/ten/横移一阶矩.md | octagon/ten/两列投影.md | octagon/ten/四点共线.md | octagon/ten/模五限制.md | octagon/ten/奇横移.md | octagon/ten/等和.md | octagon/ten/二加三.md | octagon/ten/三同向.md | octagon/README.md | octagon/flow/八边形错位镜像.md | octagon/flow/八边形六转四像.md,
 8,11,未定,未解,,,本次没有该格的一般解答。,,,
 8,12,已有构造,沿用起始表,,,,baseline/README.md,,
 8,13,未定,未解,,,本次没有该格的一般解答。,,,
@@ -184,7 +184,7 @@
 9,2,已有构造,沿用起始表,,,,baseline/README.md,,
 9,3,已有构造,沿用起始表,,,,baseline/README.md,,
 9,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-9,5,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
+9,5,未定,未解有记录,,证明稿排除全保向放置和原型自对称。相对旋转群有限且阶数小于 6930 时只余三份共心及镜像对。九阶同轴两方向均能任意接近铺满。,未得到精确分割。共心型、更高阶的其他类型和无限阶异轴特例仍未排除。,five/nine/README.md,five/nine/复核.md | five/nine/positive/条带构造.md | five/nine/mixed/六千九百三十阶以下.md,python3 -B five/nine/replay.py logs basic
 9,6,已有构造,沿用起始表,,,,baseline/README.md,,
 9,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 9,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -225,9 +225,9 @@
 10,13,未定,未解,,,本次没有该格的一般解答。,,,
 10,14,未定,精确坐标,首版六例,可分。原型由 795 个简单多边形表示，共 2629 个顶点记录。,坐标已验。多边形数未作最小化。,concrete/10-14/README.md,concrete/10-14/index.html | concrete/10-14/polygons.txt | concrete/10-14/check.py,"python3 -B 复核.py 10,14"
 10,15,已有构造,沿用起始表,,沿用起始表的已知结果。另附整份放置、坐标导出和离线交互图。,,baseline/README.md,concrete/sector_examples/README.md | concrete/sector_examples/index.html,
-10,16,未定,未解有记录,,指定扇区模型内不可能。,须考虑该模型以外的放置。,even6/sector16/README.md,,
+10,16,未定,存在性证明稿,,手稿主张可分。只需旋转和平移。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。 在全库重算前，请按复核说明导入 five-positive.zip 中的网格。,hexagon/ten16/证明.md,hexagon/ten16/verify.py | hexagon/ten16/routes.py | 复核记录/续研/README.md,"python3 -B 复核.py 10,16"
 10,17,未定,未解,,,本次没有该格的一般解答。,,,
-10,18,未定,未解,,,本次没有该格的一般解答。,,,
+10,18,未定,存在性证明稿,,手稿主张可分。允许反射。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。 在全库重算前，请按复核说明导入 five-positive.zip 中的网格。,hexagon/ten18/证明.md,hexagon/ten18/verify.py | hexagon/ten18/routes.py | 复核记录/续研/README.md,"python3 -B 复核.py 10,18"
 10,19,未定,未解,,,本次没有该格的一般解答。,,,
 10,20,已有构造,沿用起始表,,,,baseline/README.md,,
 10,21,未定,未解,,,本次没有该格的一般解答。,,,
@@ -237,7 +237,7 @@
 10,25,已有构造,沿用起始表,,,,baseline/README.md,,
 10,26,未定,未解,,,本次没有该格的一般解答。,,,
 10,27,未定,未解,,,本次没有该格的一般解答。,,,
-10,28,未定,未解,,,本次没有该格的一般解答。,,,
+10,28,未定,存在性证明稿,,手稿主张可分。允许反射。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。 在全库重算前，请按复核说明导入 five-positive.zip 中的网格。,hexagon/ten28/证明.md,hexagon/ten28/verify.py | hexagon/ten28/routes.py | 复核记录/续研/README.md,"python3 -B 复核.py 10,28"
 10,29,未定,未解,,,本次没有该格的一般解答。,,,
 10,30,已有构造,沿用起始表,,,,baseline/README.md,,
 11,1,已有构造,沿用起始表,,,,baseline/README.md,,
@@ -375,7 +375,7 @@
 15,13,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 15,14,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 15,15,已有构造,沿用起始表,,,,baseline/README.md,,
-15,16,未定,未解有记录,,一个候选的面积、整数关系和全域下降路径已有论证。,仍缺严格正实流。最后一次近似求解有 1123 个负权。,hexagon/待解候选.md,,
+15,16,未定,存在性证明稿,,手稿主张可分。允许反射。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。 在全库重算前，请按复核说明导入 five-positive.zip 中的网格。,hexagon/fifteen16/证明.md,hexagon/fifteen16/verify.py | hexagon/fifteen16/routes.py | 复核记录/续研/README.md,"python3 -B 复核.py 15,16"
 15,17,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 15,18,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 15,19,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -425,7 +425,7 @@
 17,2,已有构造,沿用起始表,,,,baseline/README.md,,
 17,3,已有反证,沿用起始表,,,,baseline/README.md,,
 17,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-17,5,未定,未解有记录,,"已有计算机辅助反证初稿。混合型第 7 轮留下 3,272 条记录，6 条需继续细分，主计算最终无未决项。",已复算部分分支并另验 27 组局部条件。几何归约、边界和全链程序仍待独立审阅。,five/十七边形.md,five/seventeen/README.md | five/seventeen/缩减.md | 复核记录/十七边形/README.md | output/pdf/正十七边形的全等五分-初稿.pdf | VERIFICATION.md | audit/seventeen_smt.py,python3 -B five/seventeen/audit.py --grid
+17,5,未定,不可能性证明稿,,"正十七边形的全等五分反证稿通过项目内独立复核。1,952 个等差角带全部重算，混合型末段已交叉检验。",六阶实位移和混合型中间轮次只做抽查。尚未全程形式化或经同行评审。,five/十七边形.md,five/seventeen/独立复核.md | 复核记录/十七边形/独立复核/README.md | 复核记录/十七边形/README.md | VERIFICATION.md,python3 -B five/seventeen/review/coverage.py --fresh 复核记录/十七边形/独立复核/ap.txt
 17,6,未定,未解,,一般必要条件要求缩短直径且混用两种定向。,本次没有该格的一般解答。,pent6/README.md,,
 17,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 17,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -485,7 +485,7 @@
 19,2,已有构造,沿用起始表,,,,baseline/README.md,,
 19,3,已有反证,沿用起始表,,,,baseline/README.md,,
 19,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-19,5,未定,未解有记录,,已排除母图旋转伙伴和三份绕同一点相差 120 度的指定分组。,反射伙伴的其他分支。,five/README.md,oddsmall/prime.zh.md | five/h3/证明.md,
+19,5,未定,未解有记录,,计算机辅助反证初稿的各支均报告零未决，混合型末轮 435 条记录、617 个方向带已重放。,归约、覆盖和误差界仍待独立复核。本题留在未解清单。,five/十九边形.md,five/nineteen/README.md | five/nineteen/末轮.md | 复核记录/十九边形/README.md | VERIFICATION.md,python3 -B five/nineteen/audit.py
 19,6,未定,未解有记录,,已排除部分母图角度的共心放置。,一般旋角、非共心和平移参数。,pent6/奇数边形共心角界.md,pent6/README.md,
 19,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 19,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -606,7 +606,7 @@
 23,2,已有构造,沿用起始表,,,,baseline/README.md,,
 23,3,已有反证,沿用起始表,,,,baseline/README.md,,
 23,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-23,5,未定,未解有记录,,已排除母图旋转伙伴。,反射伙伴的剩余角度和位移分支。,five/旋转伙伴.md,oddsmall/prime.zh.md,
+23,5,未定,未解有记录,,"已排除旋转伙伴、三阶分组、共同中心的等差角及保向非等差角。混合非等差型第 11 轮仍有 669 条记录、1,140 个方向带。",六阶实位移和混合非等差型仍需继续排除。,复核记录/二十三边形/README.md,five/prime/README.md | five/prime/rotation/README.md | five/prime/direct/全角域.md,python3 -B five/twentythree/audit.py
 23,6,未定,未解,,一般必要条件要求缩短直径且混用两种定向。,本次没有该格的一般解答。,pent6/README.md,,
 23,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 23,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -786,7 +786,7 @@
 29,2,已有构造,沿用起始表,,,,baseline/README.md,,
 29,3,已有反证,沿用起始表,,,,baseline/README.md,,
 29,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-29,5,未定,未解有记录,,已排除母图旋转伙伴。,反射伙伴的剩余角度和位移分支。,five/旋转伙伴.md,oddsmall/prime.zh.md,
+29,5,未定,未解有记录,,旋转伙伴及共同中心保向非等差角有统一排除稿。三阶分组按 1/256 计已记录 255 段的排除。,"三阶分组末段 [255/256,1] 尚待核验。实位移、等差角、混合型也未完成。",复核记录/二十九边形/README.md,five/prime/README.md | five/prime/三阶分组.md,python3 -B five/prime/check_third.py 29
 29,6,未定,未解,,一般必要条件要求缩短直径且混用两种定向。,本次没有该格的一般解答。,pent6/README.md,,
 29,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 29,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -837,7 +837,7 @@
 30,23,未定,未解,,,本次没有该格的一般解答。,,,
 30,24,已有特别构造,沿用起始表,,,,baseline/README.md,,
 30,25,未定,存在性证明稿,,手稿主张可分。只需旋转和平移。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。,even6/c30/proof/证明.md,even6/c30/proof/verify.py | even6/c30/proof/routes.py,"python3 -B 复核.py 30,25"
-30,26,未定,未解有记录,,一个候选的面积、整数关系和全域下降路径已有论证。,仍缺严格正实流。,hexagon/待解候选.md,,
+30,26,未定,存在性证明稿,,手稿主张可分。允许反射。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。 在全库重算前，请按复核说明导入 five-positive.zip 中的网格。,hexagon/thirty26/证明.md,hexagon/thirty26/verify.py | hexagon/thirty26/routes.py | 复核记录/续研/README.md,"python3 -B 复核.py 30,26"
 30,27,未定,存在性证明稿,,手稿主张可分。允许反射。附精确权重证书。,仍需审阅一般引理和实例推导。未展开最终原型的全部坐标。,hexagon/thirty27/证明.md,hexagon/thirty27/verify.py | hexagon/thirty27/routes.py,"python3 -B 复核.py 30,27"
 30,28,未定,未解,,,本次没有该格的一般解答。,,,
 30,29,未定,未解,,,本次没有该格的一般解答。,,,

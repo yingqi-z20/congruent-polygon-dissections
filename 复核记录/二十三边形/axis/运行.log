@@ -1,0 +1,57 @@
+running 6 scale 256 tasks 21539 rows 42912
+progress 6 20 / 21539 0 s
+progress 6 100 / 21539 0 s
+progress 6 500 / 21539 0 s
+progress 6 1000 / 21539 1 s
+progress 6 1500 / 21539 1 s
+progress 6 2000 / 21539 1 s
+progress 6 2500 / 21539 9 s
+progress 6 3000 / 21539 44 s
+progress 6 3500 / 21539 84 s
+progress 6 4000 / 21539 113 s
+progress 6 4500 / 21539 135 s
+progress 6 5000 / 21539 152 s
+progress 6 5500 / 21539 160 s
+progress 6 6000 / 21539 164 s
+progress 6 6500 / 21539 190 s
+progress 6 7000 / 21539 218 s
+progress 6 7500 / 21539 272 s
+progress 6 8000 / 21539 312 s
+progress 6 8500 / 21539 342 s
+progress 6 9000 / 21539 385 s
+progress 6 9500 / 21539 417 s
+progress 6 10000 / 21539 424 s
+progress 6 10500 / 21539 429 s
+progress 6 11000 / 21539 458 s
+progress 6 11500 / 21539 480 s
+progress 6 12000 / 21539 487 s
+progress 6 12500 / 21539 488 s
+progress 6 13000 / 21539 489 s
+progress 6 13500 / 21539 490 s
+progress 6 14000 / 21539 496 s
+progress 6 14500 / 21539 498 s
+progress 6 15000 / 21539 499 s
+progress 6 15500 / 21539 500 s
+progress 6 16000 / 21539 501 s
+progress 6 16500 / 21539 506 s
+progress 6 17000 / 21539 512 s
+progress 6 17500 / 21539 519 s
+progress 6 18000 / 21539 521 s
+progress 6 18500 / 21539 522 s
+progress 6 19000 / 21539 533 s
+progress 6 19500 / 21539 547 s
+progress 6 20000 / 21539 552 s
+progress 6 20500 / 21539 561 s
+progress 6 21000 / 21539 575 s
+progress 6 21500 / 21539 598 s
+result 6 256 21539 42912 141237 652861 23604625 781047574 368366 10916 18696 601.33 s
+Traceback (most recent call last):
+  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 72, in <module>
+    args.out.mkdir(parents=True, exist_ok=False)
+^^^^^^
+  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 68, in main
+    bins[name] = exe
+^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/five-prime.dJU5BE8x/v23/src/p23/replay.py", line 244, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

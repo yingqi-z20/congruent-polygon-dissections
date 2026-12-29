@@ -1,0 +1,2 @@
+h=15 Y margin > 7/250, X margin after errors > 1/1000, angle < 7/1000, x and y strict
+h=18 Y margin > 3/500, X margin after errors > 1/1000, angle < 7/1000, x and y strict
