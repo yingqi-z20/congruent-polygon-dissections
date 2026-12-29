@@ -19,9 +19,17 @@
 
 **两个扇区族的关系。** [论坛第 8、9 楼](https://chaoli.club/index.php/12478/0)及 [dtq1997 的图例来源](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/gallery/SOURCES.md)记录了正 $2d$ 边形的 $3d$ 份构造。Analysis 的图以三角形和六边形组成一份。本项目奇数 $d$ 方案合并一对镜像，用的是对称四边形和六边形，承接 [triple-sides](https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md)。正 $6a$ 边形的 $10a$ 份构造借鉴 [4454aa 的三格棋盘](https://github.com/4454aa/even-sided-regular-polygons-in-eight/blob/58164fb0e1e9445e7ec496ec8349800b1ea84c4a/proof/sector3.md)。[dtq1997 的另一套形式化](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/RegularDissection/README.md)注明本项目的旧稿，并说明两边所用三角阵列的边长和路径不同。
 
-### 素数边五分猜想
+### 素数边全等分割猜想与原五分猜想
 
-本次按 [yingqi-z20 的猜想](CONJECTURE.md)记录所有素数 $p>5$ 的否定判断。[dtq1997 的在先提问](https://github.com/dtq1997/polygon-dissection/blob/90d3b09226c2cd14642e6bd63b04531fb8e2acf4/site/data/open_problems.json#L122-L128)覆盖所有大于三且不被五整除的奇数边数。该问题若得到否定回答，便蕴含这里的素数情形。另以“素数边”“五份”“全等”“猜想”、`prime sides`、`five congruent parts`、`conjecture` 及俄语对应词检索，未定位到同模型的一般证明或反例。此处署名表示向本项目提出这一猜想的人，不判定提法的首创时间。该猜想不计作定理。
+[本项目的五分猜想](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/CONJECTURE.md)固定 $k=5$。[yingqi-z20 提出的推广猜想](CONJECTURE.md)把否定判断推广到每一个整数 $k>4$ 和每一个素数 $p>k$，允许反射、不连通和孔洞。
+
+- [dtq1997 的一般分类问题](https://github.com/dtq1997/polygon-dissection/blob/a9b9c12abca36a8688124c58022606ac1e5c1341/site/data/open_problems.json#L4-L10)涵盖所有 $(n,k)$，包括这里的素数边数。该处另列的不互素猜想只问 $\gcd(n,k)>1$ 是否充分。本猜想涉及的配对都互素。
+- [小份数问题](https://github.com/dtq1997/polygon-dissection/blob/a9b9c12abca36a8688124c58022606ac1e5c1341/site/data/open_problems.json#L120-L128)询问五、六、七等分。其中还问，除三角形外，有没有边数为奇数且不被五整除的正多边形可以全等五分？否定回答将推出原五分猜想，但不能据此排除更多份数。[正七边形六等分](https://github.com/dtq1997/polygon-dissection/blob/a9b9c12abca36a8688124c58022606ac1e5c1341/site/data/open_problems.json#L347-L354)也已单独列为开放问题。
+- [三、四等分结果](https://github.com/dtq1997/polygon-dissection/blob/a9b9c12abca36a8688124c58022606ac1e5c1341/README.zh-CN.md#L25-L30)确定了 $k=3,4$ 的答案。[本项目的保向障碍](oddsmall/orientation.zh.md)限制可用的运动，在允许反射的模型下仍需另证不可分。
+
+本次补查了上述问题清单、[超理论坛讨论](https://chaoli.club/index.php/12478/0)、MathOverflow、相关论文和中英俄文网页，检索词包括“素数边”“份数小于边数”“五等分”“猜想”、`prime sides`、`fewer than n congruent parts` 和 `disconnected`。比对时区分了素数指边数还是份数，也核对了对连通性与反射的要求。例如 [Alexandersson 的问题](https://mathoverflow.net/questions/253494/subdivision-of-pentagon-into-six-congruent-pieces)要求正五边形分成六个连通部分，份数已超过边数。
+
+本次检索未找到在同一模型下对整个 $4<k<p$ 区间作出相同预测的更早公开表述，也未查到可直接推出推广猜想的更强猜想。完整分类问题涵盖这一区间，提问本身未给出答案。署名记录向本项目提出猜想的人，不主张优先权。
 
 ### 代码与文字的有限比对
 

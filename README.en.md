@@ -18,7 +18,9 @@ For this release we inspected the arguments and compared archived sources, outpu
 
 ## Prime-sided polygons
 
-**[Conjecture by yingqi-z20](CONJECTURE.md).** For every prime $p>5$, a regular $p$-gon cannot be dissected into five congruent parts, even allowing reflections, holes and disconnected parts. The general case remains open. The conjecture page explains the connection with an earlier question about odd numbers of sides.
+**[Generalized conjecture by yingqi-z20](CONJECTURE.md).** For every prime $p\ge 5$, the only possible numbers of congruent parts below $p$ for a regular $p$-gon are $1,2,4$. Equivalently, no dissection exists for any integer $k$ with $4<k<p$, even allowing reflections, holes and disconnected parts.
+
+The original five-part conjecture is the case $k=5$. The smallest new case asks whether a regular heptagon can be divided into six congruent parts. It remains open. The [conjecture page](CONJECTURE.md) relates both statements to earlier public questions.
 
 [Download the supplementary archives](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29) for the undecagon and tridecagon subdivision trees and an alternative compact heptagon certificate. All Lean sources for the main heptagon proof are in the repository.
 
