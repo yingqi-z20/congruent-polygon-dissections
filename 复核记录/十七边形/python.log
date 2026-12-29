@@ -1,0 +1,11 @@
+checked oddsmall/reflection_small
+checked oddsmall/verify_span
+checked oddsmall/verify_gap
+checked oddsmall/verify_direct11
+checked oddsmall/verify_direct13
+checked seven/characters
+checked five/certificate
+checked oddsmall/check_identities
+checked oddsmall/reflection_certificate
+completed 9 / 9
+passed python 13.58 s

@@ -4,6 +4,8 @@
 
 若是第一次阅读，可从 [20 页图文版及查证页码](../../manuscript/review/README.md)开始。第 16 页与下文使用同一个实际证书样例。[84 页详解与按问题对照表](../../manuscript/details/README.md)给出从定理到证明项的推导和核对路径。
 
+[全量档案核对](verified.log)已通过。读者可直接检查[完整源码清单](../sources.sha256)、[主要分支的实际引用路径](paths-apple.log)和[独立重建的产物比对](linux/goal/full-compare.log)。
+
 ## 只读档案
 
 只需 Python 3.10 或更高版本的标准库。无需下载 Mathlib。
@@ -11,11 +13,11 @@
 ~~~sh
 python3 -B checkpoint/verify_proof.py --sources-only
 python3 -B checkpoint/check_scope.py
-python3 -B checkpoint/replay/check_record.py --local-only
+python3 -B checkpoint/replay/check_record.py
 ~~~
 
 - 第一条逐文件比较[项目清单](../sources.sha256)。第二条扫描源码、导入图和角带文件。正则扫描只能帮助发现疏漏。
-- 第三条把编译后的导入图、声明记录、原始统计和复建日志互相核对。本版用 `--local-only` 核对本机部分。[另存的分阶段档案](first-stage/)包含第二次完整构建的比对，以及 9 个角带的附加空环境重放记录。去掉选项需要另行备齐所有批次的记录。脚本在关键文件、角带、记录或计数不一致时以非零状态退出。
+- 第三条把编译后的导入图、声明记录、原始统计和复建日志互相核对。加 `--local-only` 可跳过第二次构建及分支重放的档案。脚本在关键文件、角带、记录或计数不一致时以非零状态退出。
 - `python3 -B checkpoint/replay/test_evidence.py` 在内存中改动若干记录进行反测。它先确认原记录可通过，然后检验误写顶点数、缺少审计行、角带丢失、私有声明不一致、把普通重放误写成空环境重放等情形是否会被拦下。还检查实际叶子中的数字改动和声明名误写。另检查相位下标与两份秩分布的改动。另在公共空弧证书中改变列的臂号、权重、夹逼系数或省略等号的位置格式，并改写样例报告和一条依赖记录。还分别改动详解索引的定义行和声明名。批次反测覆盖漏项、重复、顺序错误、子日志不一致和重放方式误标。见[27 项反测](tests.log)。这些测试只检查档案核对程序。
 - 对压缩包本身，可另用 `python3 -B checkpoint/package_proof.py verify /path/to/archive.zip` 核实文件列表、CRC、内部 SHA-256 清单以及存在时的同名 `.zip.sha256` 旁证文件。清单支持版本比对。任何人都可以重新产生一份清单，它本身不证明文件来源或数学正确性。
 
@@ -217,6 +219,20 @@ cmp "$out/results.log" checkpoint/replay/rank28.log
 4. 另一次 Linux 构建从没有项目 `.lake/build` 的新目录开始。先构建 2,217 个基础子模块和当时的导入入口。再检查目录没有 `Dual*.lean` 和 `Dual*.olean`，由固化的 22 棵树再生 2,284 个模块和 22 个 JSON 清单，核对 SHA-256 后补入最终入口、`DualAll` 和新的角带模块。两段都用 `lake --no-cache --rehash --fail-fast build Hepta`，分别设置 6 与 24 个线程。这里从头构建的是项目本身，外部包采用上面的缓存。独立性仅限项目构建目录和生成产物，两次 Linux 构建使用同一主机、工具链和外部库。
 5. 由[源码导入图](local-report.log)，`Hepta.OffGoal` 连同依赖含 2,216 个项目模块，22 个角带的导入并集有 2,949 个。交集 665 个，故合计 4,500 个。另有 `Hepta.DualAll` 和仅含导入的 `Hepta.VerifiedLines`、`Hepta`。这里交集大小恰巧也为 665，与公理查询条数无关。空环境分支重放针对第一次 Linux 项目，核对拼接时还进行了 23 个参数的窄导入比较。
 
+### 重放原始记录
+
+[基础归约](linux/freshOffGoal.log)和下表中的 22 个角带分别使用 `--fresh`。点角带编号可查看单项实际模式、退出码和用时。分组仅为安排计算。每组汇总与子进程日志逐一核实，最后结束的 18 号见 C 组。
+
+|批次|角带原始日志|成功项数|
+|---|---|---:|
+|独立计时|[06](linux/fresh6.log)|1|
+|[单独核对 07](linux/branches7lake.log)|[07](linux/replay/Hepta.Dual07Join.log)|1|
+|[A](linux/branchesA.log)|[00](linux/replay/Hepta.Dual00Join.log) · [01](linux/replay/Hepta.Dual01Join.log) · [05](linux/replay/Hepta.Dual05Join.log) · [08](linux/replay/Hepta.Dual08Join.log) · [13](linux/replay/Hepta.Dual13Join.log) · [14](linux/replay/Hepta.Dual14Join.log) · [20](linux/replay/Hepta.Dual20Join.log)|7|
+|[B](linux/branchesB.log)|[02](linux/replay/Hepta.Dual02Join.log) · [03](linux/replay/Hepta.Dual03Join.log) · [04](linux/replay/Hepta.Dual04Join.log) · [10](linux/replay/Hepta.Dual10Join.log) · [11](linux/replay/Hepta.Dual11Join.log) · [12](linux/replay/Hepta.Dual12Join.log)|6|
+|[C](linux/branchesC.log)|[09](linux/replay/Hepta.Dual09Join.log) · [15](linux/replay/Hepta.Dual15Join.log) · [16](linux/replay/Hepta.Dual16Join.log) · [17](linux/replay/Hepta.Dual17Join.log) · [18](linux/replay/Hepta.Dual18Join.log) · [19](linux/replay/Hepta.Dual19Join.log)|6|
+
+[顶层批次](linux/branchesTop.log)中的 [DualAll](linux/replay/Hepta.DualAll.log) 是普通重放。另比对[两次构建的顶层](linux/goal/clean-top.log)、[抽出 23 个参数的拼接证明](linux/goal/clean-join.log)和[逐一比较各参数所在的小导入环境](linux/goal/audit-join.log)。[清单](linux/files.sha256)列出 65 项 Linux 材料。[全量核对](verified.log)末行的含义是档案彼此吻合。它不会重新运行 Lean。
+
 ### 各次运行花了多久
 
 下表是本次运行的实测时间。外部依赖已缓存，共享主机上另有并发计算。这些数据不能作为换一台机器后的时间保证。
@@ -224,11 +240,13 @@ cmp "$out/results.log" checkpoint/replay/rank28.log
 |工作|条件|实测时间|
 |---|---|---:|
 |[本机复核](review-apple.log)|已有构建，单线程，含 23 次分支声明比较|19 分 01 秒|
-|Linux 复建第一阶段|空项目构建目录，6 线程|5,531.01 秒|
-|Linux 复建第二阶段|沿用第一阶段的基础模块，24 线程|9,995.23 秒|
+|[Linux 复建第一阶段](linux/rebuildBase.log)|空项目构建目录，6 线程|5,531.01 秒|
+|[Linux 复建第二阶段](linux/rebuildFull.log)|沿用第一阶段的基础模块，24 线程|9,995.23 秒|
+|基础归约单独重放|从空内核环境开始，含公共依赖|27,804.32 秒|
 |第 6 号角带单独重放|从空内核环境开始，含公共依赖|6,137.64 秒|
+|其余角带的单项重放|按各自子进程记录，最短 07 号、最长 18 号|5,922.63 至 25,349.76 秒|
 
-前两次 Linux 编译时间分别取自构建命令的 `elapsed`，不包括另行生成源码、比对文件或重放。几个角带会并行运行，共同依赖也会多次重放。不能把各个时长相加当作实际等待时间。完整档案的核查程序还会检查各批的模式和退出码。本次随附的成功记录包括 0、1、5、6、7、8、13、14、20 号角带。顶层使用普通重放。
+前两次 Linux 编译时间分别取自构建命令的 `elapsed`，不包括另行生成源码、比对文件或重放。几个角带会并行运行，共同依赖也会多次重放。不能把各个时长相加当作实际等待时间。每个重放单独核对模式和退出码，另外将 21 个角带与顶层的各自记录逐一对回五个批次的开始、结束和成功计数。第 6 号角带与基础归约的两份记录由独立计时命令产生。
 
 ### 检查所用的 Lean 实现
 
@@ -258,3 +276,4 @@ python3 -B first/checkpoint/replay/compare_products.py first/formal second/forma
 ~~~
 
 [history.py](history.py) 另用于比对本研究早期的四份源码快照，仅在保有那些历史压缩包的原工作区使用。复核合订本保留[比对输出](history.log)，无需获取历史文件就能验证总定理。
+

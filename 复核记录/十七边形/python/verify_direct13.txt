@@ -1,0 +1,5 @@
+row 1 radius 12 sign 1 G 0 visited 316 surviving 0
+row 2 radius 13 sign 1 G 33 visited 10599 surviving 0
+row 3 radius 14 sign 1 G 36 visited 26985 surviving 0
+row 4 radius 12 sign -1 G 33 visited 2424 surviving 0
+row 5 radius 14 sign -1 G 36 visited 4551 surviving 0

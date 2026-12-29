@@ -2,7 +2,41 @@
 
 [首页](README.md) · [结果导读](RESULTS.md) · [题表比对](baseline/README.md) · [复核说明](VERIFICATION.md)
 
-## 2026 年 12 月 29 日更新
+## 2026 年 12 月 29 日续版
+
+**本轮查阅的公开材料中，未找到独立在先的正十七边形同模型全等五分完整反证或可行构造。** 这里的模型允许反射、孔洞和不连通，要求每份是同一有限闭多边形并的整体等距像。[初稿](five/十七边形.md)尚待独立复核。检索结果不能证明优先权，也不能认证论证正确。
+
+### 问题来源和已有结果
+
+- [超理论坛原帖](https://chaoli.club/index.php/12478/0)讨论这种全等分割。[dtq1997 的问题清单](https://github.com/dtq1997/polygon-dissection/blob/b4cf42126b68741fbbc8308f40350aefddc858c6/site/data/open_problems.json#L128-L134)已问到除三角形外、边数为奇数且不被 5 整除的正多边形有无五等分实例。十七边形是其中一例。[同一快照中的题表](https://github.com/dtq1997/polygon-dissection/blob/b4cf42126b68741fbbc8308f40350aefddc858c6/table/table.zh-CN.svg#L1055)将 $(17,5)$ 标为未定。题表有助于定位问题，未定标记本身并不能排除其他出处。
+- 该项目的[七、十一、十三边形记录](https://github.com/dtq1997/polygon-dissection/blob/b4cf42126b68741fbbc8308f40350aefddc858c6/site/data/impossibility.json#L41-L177)明确链接到[本项目早版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/fd1469c2ff08a2f87818a9af66350a460bdbe92e)，[旋转伙伴限制](https://github.com/dtq1997/polygon-dissection/blob/b4cf42126b68741fbbc8308f40350aefddc858c6/site/data/impossibility.json#L482-L519)也引用本项目。这些是对已有工作的引用，计一次来源。七边形此次增补的是[全部角带的复核证据](heptagon5/checkpoint/replay/README.md)，原定理和 Lean 源码没有改变。[RegThree 的署名与许可](heptagon5/formal/NOTICE)继续保留。
+- [Basit 与 Lángi](https://arxiv.org/abs/2109.14264)处理两块或三块拓扑圆盘形拼块。[MathOverflow 提问](https://mathoverflow.net/questions/397414/cutting-of-a-regular-polygon-into-congruent-pieces)增加中心严格位于某一块内部的条件。[Math.SE 讨论](https://math.stackexchange.com/questions/3629005/congruent-partitions-of-regular-polygons)关注连通分割。这些材料未给出本题所需的五个任意有限多边形并的判定。
+- 检索覆盖上述项目、论坛、arXiv 及中英俄文网页。按“正十七边形、全等、五等分”、`regular heptadecagon`、`regular 17-gon` 配合 `five congruent parts`、`dissection`、`disconnected`，以及俄文十七边形和五份等词检索。未穷尽未索引附件、付费数据库、其他语言及私人通信，也未对每一条辅助引理给出最早出处。
+
+### 哪些工作是本次新增的
+
+[旋转伙伴](five/旋转伙伴.md)、[素数情形的分类](oddsmall/prime.zh.md)、[三阶分组](five/h3/证明.md)、[六阶实位移](five/offset/证明.md)以及[十三边形的轨道方法](five/thirteen/混合型.md)在本项目前版已有。用零一占用方程、有限格点和区间细分的思路也已使用过。
+
+本次新增的是将各支落实到十七边形的[顶点集合、角域和计算记录](复核记录/十七边形/README.md)，以及针对剩余情形的[末段论证](five/seventeen/缩减.md)。值得逐条比较的步骤包括用两个端点的不同投影下界排除整个矩形、偏差比值的等号情形、同端两条投影的约束和非零微小平移链。[局部方程的 Z3 编码](audit/seventeen_smt.py)是本次复核工具，与原程序共享数学假设。其结论范围见[发布复核](VERIFICATION.md)。
+
+### 源码和文稿比对
+
+[比对程序](audit/seventeen_overlap.py)对本轮十七边形的 34 份文稿、程序和复核脚本做 SHA-256 全文件比对。另沿用[原方法](audit/compare.py)，去除空白，取连续 6 个非空行且合并后至少 150 字节的片段。输入有 2,092 种片段。以下四个固定快照共含 2,523 个非空普通文件，片段检查仅取脚本列出的文本后缀。[结果](audit/seventeen-overlap.txt)没有整文件相同或命中片段的外部配对。短片段、改写、翻译和思路复用均可能绕过这项筛查。
+
+| 固定提交 | 复算所用文件名及下载 | 非空文件 |
+|---|---|---:|
+| [dtq1997/polygon-dissection](https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6) | [dtq17.tar.gz](https://codeload.github.com/dtq1997/polygon-dissection/tar.gz/b4cf42126b68741fbbc8308f40350aefddc858c6) | 1394 |
+| [4454aa/even-sided-regular-polygons-in-eight](https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) | [4454.tar.gz](https://codeload.github.com/4454aa/even-sided-regular-polygons-in-eight/tar.gz/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) | 24 |
+| [kermanx/regular-polygon-dissections](https://github.com/kermanx/regular-polygon-dissections/tree/b5f1b1c66081ce1ae2e5576de67c051e032a8951) | [kermanx.tar.gz](https://codeload.github.com/kermanx/regular-polygon-dissections/tar.gz/b5f1b1c66081ce1ae2e5576de67c051e032a8951) | 172 |
+| [kuyanov/mathpuz-solver](https://github.com/kuyanov/mathpuz-solver/tree/af5fbe3f1d1d77409af27975aac7d7d352e063c1) | [kuyanov.tar.gz](https://codeload.github.com/kuyanov/mathpuz-solver/tar.gz/af5fbe3f1d1d77409af27975aac7d7d352e063c1) | 933 |
+
+将四个归档按上表文件名保存在同一目录，运行 `python3 -B audit/seventeen_overlap.py 归档目录`。程序核对归档中的提交标识，只读取文件内容。
+
+另对照本项目 145 份旧文件，共有 **436 对相同片段**。其中 [logic.hpp](five/seventeen/logic.hpp) 与[旧版逻辑程序](five/mixed/logic.hpp)相同，[poly.hpp](five/seventeen/poly.hpp) 与 [project.hpp](five/seventeen/project.hpp) 分别沿用十三边形的[多边形运算](five/thirteen/poly.hpp)和[投影程序](five/thirteen/project.hpp)。[等差角程序](five/seventeen/ap17.cpp)改自[十三边形版](five/thirteen/ap13.cpp)，[复算入口](five/replay17.py)直接导入[已有函数](five/replay13.py)。上述复用未列为原创贡献。
+
+## 2026 年 12 月 29 日早版
+
+以下保留[早版的检索记录](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/PRIOR-ART.md)。其中的“本次”和对外部题表的描述均指当时列出的具体快照。
 
 检索的命题要求把**同一个有限闭多边形并作为整体**作五个等距像，允许孔洞、不连通与反射，覆盖母图且各像内部两两不交。检索同时区分同题结论、适用范围、方法、程序与首次公开时间。**在本次检索范围内，未找到正十一、十三边形同模型五等分的独立在先完整反证，也未找到先于本次发布的独立同题七边形 Lean 总证明。** 这项判断有检索边界，不能确定全球优先权。十一、十三边形两稿的数学有效性也仍需独立审阅。
 

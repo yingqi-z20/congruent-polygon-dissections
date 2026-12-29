@@ -1,0 +1,5 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Recovered Hepta.not_five after unfolding Hepta.Offset.Dual.all_closed and substituting 23 arguments
+Implication depends on 18933 declarations without the argument theorems
+Axioms #[propext, Classical.choice, Quot.sound]
+Fresh kernel replay of the abstracted implication succeeded

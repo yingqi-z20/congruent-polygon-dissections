@@ -24,7 +24,9 @@ python3 -B 复核.py
 
 ## 正七边形五等分
 
-**现行 Lean 主证明。** 见[20 页图文版](../output/pdf/正七边形全等五分不可行的形式化证明.pdf)，第 3 页陈述适用范围，第 16 页给出正反数值样例，第 18 至 20 页说明依赖和复核。[84 页详解](../output/pdf/正七边形全等五分的证明详解.pdf)给出数学推导、角型表和 指向源码的引用，第 78 至 80 页逐项复算第 6 号角带的实例。单题工程内的 `Hepta.not_five : ¬ Hepta.Five 7` 只使用 `propext`、`Classical.choice` 和 `Quot.sound`。母图可以作任意相似变换。原型由非空有限族有内部的闭凸多边形组成，允许不连通、孔洞及反射。每一份作为整体移动。
+**现行 Lean 主证明。** 见[20 页图文版](../output/pdf/正七边形全等五分不可行的形式化证明.pdf)，第 3 页陈述适用范围，第 16 页给出正反数值样例，第 18 至 20 页说明依赖和复核。[84 页详解](../output/pdf/正七边形全等五分的证明详解.pdf)给出数学推导、角型表和指向源码的引用，第 78 至 80 页逐项复算第 6 号角带的实例。单题工程内的 `Hepta.not_five : ¬ Hepta.Five 7` 只使用 `propext`、`Classical.choice` 和 `Quot.sound`。母图可以作任意相似变换。原型由非空有限族有内部的闭凸多边形组成，允许不连通、孔洞及反射。每一份作为整体移动。
+
+现有[重放记录](../heptagon5/checkpoint/replay/README.md)覆盖基础归约和全部 22 个角带。顶层使用已有导入，拼接蕴含式另行检验。执行 `python3 -B checkpoint/replay/check_record.py` 可在七边形工程内对读[归档证据](../heptagon5/checkpoint/replay/verified.log)。
 
 从本仓库的 [heptagon5](../heptagon5/) 目录运行下列命令。使用固定工具链 Lean 4.37.1，已有相符缓存时可略过获取依赖的步骤。详细复核见该目录的 `核验记录.md` 及 `checkpoint/replay/README.md`。本仓库含主证明的[完整工程](../heptagon5/formal/)。
 
@@ -52,7 +54,7 @@ python3 -B oddsmall/replay.py --quick --ubsan
 python3 -B oddsmall/replay.py --only offset
 ~~~
 
-## 其余五等分题
+## 五等分的共同检验与十一、十三边形
 
 [五等分索引](../five/README.md)给出各结论的假设，完整重放入口依次为[旋转伙伴](../five/旋转伙伴.md)、[三阶分组](../five/h3/证明.md)、[六阶实位移](../five/offset/证明.md)与[十一边形的正中心混合型](../five/mixed/证明.md)。这里的三阶和六阶都是对指定放置的限制，不能当作一般反证。
 
@@ -65,6 +67,10 @@ python3 -B five/audit.py
 正十一边形的[重算记录](十一边形/README.md)覆盖前置检验、正中心的十个顶点组和末两组的 1,548 条记录。前篇在两组返回 1，表示输出尚待处理的域。原[参数域 CSV](../five/mixed/未决区域.csv)保留作中间数据。轻量检查重新生成这张表，逐行核对两份日志和[末两组核验表](../five/positive/logs/trace.tsv)，并检查 11 个整数角邻域的记录。两组经后续检验均无余域。另有[逐项复核](../five/review/严谨复核.md)、[代数复核](../five/review/代数复核.md)和[计算复核](../five/review/计算复核.md)。在项目根目录运行 <code>python3 -I -S -B five/review/replay.py</code> 可重算附加的纯 Python 检查。
 
 正十三边形的[复算记录](十三边形/README.md)对应[定理 41](../five/十三边形.md)。先用[全链入口](../five/replay13.py)从头复算，再按[复核说明](../five/thirteen/复核说明.md)分别核对角度与秩表、三种分割树和混合型的逐轮未决记录。数学归约与几何不等式仍需独立审阅。
+
+## 正十七边形五等分
+
+[初稿](../five/十七边形.md)的各支记录均无未决，题表仍保留本题。[复算记录](十七边形/README.md)给出原始运行、重放入口和[对照网格](十七边形/grid/README.md)的 382 条余项。另见[本次复算与局部方程检验](../VERIFICATION.md)。
 
 ## 其他专题
 

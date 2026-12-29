@@ -1,0 +1,11 @@
+Sources matched 2217 excluding Dual and Hepta.lean
+All listed products exist as separate files
+Module count with divergent binaries 0
+primary manifest digest 842c6660ce674b73ec74e0a8a43c7de6119abba022fef217b4bda0efc60509df files 11085 bytes 2317761472
+clean manifest digest 842c6660ce674b73ec74e0a8a43c7de6119abba022fef217b4bda0efc60509df files 11085 bytes 2317761472
+olean matched 2217 of 2217
+olean.private matched 2217 of 2217
+olean.server matched 2217 of 2217
+ir matched 2217 of 2217
+ir.sig matched 2217 of 2217
+Artifact comparison only. Check the proof using Lean.

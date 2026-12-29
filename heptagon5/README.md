@@ -14,6 +14,7 @@
 |核对定理的实际含义|[原始定义](formal/Hepta/Basic.lean) · [展开式](formal/GoalCheck.lean) · [无编号五区域的等价表述](checkpoint/replay/Regions.lean)|
 |手算一片叶子|[严格不等式与六章数表](checkpoint/replay/详解数表复核.md) · [第 6 号角带的五组端点](checkpoint/replay/角带六样例.md)|
 |重做检查|[逐步命令和预期结果](checkpoint/replay/README.md) · [一键复核](checkpoint/replay/review.py)|
+|核对重放结果|[基础归约](checkpoint/replay/linux/freshOffGoal.log) · [22 个角带及分组](checkpoint/replay/README.md) · [顶层](checkpoint/replay/linux/replay/Hepta.DualAll.log) · [拼接蕴含式](checkpoint/replay/linux/goal/clean-join.log)|
 |查看实际证明引用|[总定理](formal/Hepta/DualAll.lean) · [分支引用路径](checkpoint/replay/paths-apple.log) · [22 个角带的证明体统计](checkpoint/replay/leaf-apple.log)|
 |核对 28 阶和 42 周期的有限表|[28 阶直接消元](checkpoint/replay/rank28.cpp) · [42 周期角型与例外投影](checkpoint/replay/42周期表复核.md)|
 |手算一个末端情形|[从五对端点行到六个整数下界](checkpoint/replay/角带六样例.md) · [原脚本的内核核对](checkpoint/replay/LeafRows.lean)|
@@ -38,7 +39,7 @@ Lean 输出的公理依赖仅为 `propext`、`Classical.choice` 和 `Quot.sound`
 
 ## 复核
 
-若只阅读归档证据，在本目录执行 `python3 -B checkpoint/replay/check_record.py --local-only` 可先核对本机记录。这个命令只用 Python 3.10 或以上版本的标准库，不运行 Lean。本仓库收录了普通构建及附加空环境重放中已有的 9 个角带记录，详见[本版复核范围](../VERIFICATION.md)。若要独立重建，在一份新的仓库副本中从 `heptagon5/` 开始执行下列 Lean 命令。
+若只阅读归档证据，在本目录执行 `python3 -B checkpoint/replay/check_record.py`，可核对本机记录、分阶段重建与分支重放。见[已通过的核对结果](checkpoint/replay/verified.log)。这个命令只用 Python 3.10 或以上版本的标准库，不运行 Lean。若要独立重建，请在一份干净的仓库副本中进入本目录，或解压[复核合订本](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29)后执行下列 Lean 命令。
 
 工具链为 Lean 4.37.1。Mathlib 固定在 `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf`。保留 [lean-toolchain](formal/lean-toolchain)、[依赖锁文件](formal/lake-manifest.json)、[许可证](formal/LICENSE)和[改编说明](formal/NOTICE)。在 `heptagon5` 或主证明压缩包的解压目录运行下列命令。首次使用需要已安装 Elan 和可获取锁定依赖的网络环境。已有依赖缓存时可省去 `lake exe cache get`。
 

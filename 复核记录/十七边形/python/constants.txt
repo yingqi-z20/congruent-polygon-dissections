@@ -1,0 +1,1 @@
+17-gon angular, chord, drift and projection bounds verified

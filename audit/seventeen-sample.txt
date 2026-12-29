@@ -1,0 +1,5 @@
+Mixed seed 56 groups 62986 rows identical
+AP step 1 band 0 21 bands 522252 leaves identical
+Offset beta 0 band 0 41011 leaves identical except timing
+Offset beta 1 band 0 188040 leaves identical except timing
+Offset beta 0 band 0 unlisted kind 1 hits 44 visits 0

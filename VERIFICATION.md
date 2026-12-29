@@ -2,7 +2,106 @@
 
 [首页](README.md) · [逐题证明](证明目录.md) · [结果导读](RESULTS.md) · [原创性对照](PRIOR-ART.md) · [校验清单](SHA256SUMS)
 
-## 2026 年 12 月 29 日的核查范围
+## 2026 年 12 月 29 日续版
+
+与[同日早版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6)相比，正七边形的总定理不变，现已补齐附加重放证据。**正十七边形有反证初稿，保留在未解清单。** 本轮未发现足以否定初稿的矛盾或漏项。大规模计算仍有部分依赖存档，几何归约和区间实现还须独立审阅。十一、十三边形沿用早版核查，未重新求解。
+
+### 七边形的 22 个角带
+
+[主定理](heptagon5/formal/Hepta/DualAll.lean)仍为 `Hepta.not_five : ¬ Hepta.Five 7`。[早版记录](heptagon5/checkpoint/replay/first-stage/)中已有 9 个角带的附加空环境重放。[本版清单](heptagon5/checkpoint/replay/linux/files.sha256)列出 65 个文件，其中早版 49 个文件逐字节相同。三种核验的范围如下。
+
+1. [基础归约](heptagon5/checkpoint/replay/linux/freshOffGoal.log)和[全部 22 个角带](heptagon5/checkpoint/replay/README.md)各自从空环境重放。角带清单共有 1,639,534 个末端情形。
+2. [顶层模块](heptagon5/checkpoint/replay/linux/replay/Hepta.DualAll.log)在已有导入的环境中重放。[抽象拼接](heptagon5/checkpoint/replay/linux/goal/clean-join.log)另将基础归约与 22 个分支替换为对应类型的参数，检查由这些前提推出总目标的蕴含式。各步都依赖 Lean 的内核。没有一次运行整库 `leanchecker --fresh Hepta` 的记录。
+3. 本次发布逐项核对 4,511 项源码和配置、4,503 个模块的 22,515 项产物摘要记录以及上述各支证据。重做[证据检查](heptagon5/checkpoint/replay/check_record.py)所得输出与[存档](heptagon5/checkpoint/replay/verified.log)一致。针对错误陈述、依赖或记录的 27 个[反面测试](heptagon5/checkpoint/replay/test_evidence.py)通过。未重新编译或执行 Lean。详见[核验报告](heptagon5/核验记录.md)。
+
+[本版附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29)中的 `lean-reviewed-20261228.zip` 保留打包时的目录说明，仓库另加公开链接。包内清单共 4,769 项，CRC 与逐文件摘要均通过检查。另附 `heptadecagon-five.zip`，可单独重放十七边形计算。将附件置于同一目录可运行 `shasum -a 256 -c SUPPLEMENTS.sha256`。仓库的 `SHA256SUMS` 单独覆盖所有已跟踪文件，清单自身除外。
+
+### 十七边形的数学衔接
+
+[初稿](five/十七边形.md)要求五个像都来自同一个有限闭多边形并，可反射、可有孔、可不连通。核查以[对称伙伴归约](oddsmall/orientation.zh.md)、[定理 P](five/旋转伙伴.md)、[定理 30](oddsmall/prime.zh.md)和[定理 33](oddsmall/direct11.zh.md)为起点。检查了这些结果在十七边形的使用条件，未从头重证全部共同引理。
+
+- $\gcd(17,210)=1$ 且 $2\varphi(17)-17=15$。排除旋转伙伴后，定理 30 分成三阶、八个例外、六阶实位移和共同中心四类。六阶位移变量的初始盒含零。共同中心分支有 $q>34$，故模去 $h$ 次单位根的阶不可能整除 34。等差角才使用 $h<51$，保向与混合非等差角均另行处理。
+- 在[混合型末段](five/seventeen/缩减.md)，$6\mid h$，而 $ha/17$ 与 $hb/17$ 模 6 同余于同一个单位。因而 $a,b$ 都非整数，$b=17/2$ 也不可能。$2a-b=0$ 会使两个单位中一个等于另一个的两倍，故平移步长非零。接近 $(4,8)$ 时步长绝对值至多 $3/1024$，第一次到达 $1/5$ 的阈值时不会跳过 $1/4$。这一步允许任意小的非零平移。
+- 另核对了端点的投影组合、严格禁区和等号处理。沿用文稿的记号，$G\le 4$ 时从 $C_4 C_6>C_7$ 推出 $\pi_{\pm3}(v)>c$。较弱的 $G\le6$ 在指定矩形上用两端不同的下界。接触、完整内角和由一般点取极限得到的占用赋值各有前提，尤其需审阅[几何归约](five/seventeen/README.md)及[直线情形](five/seventeen/缩减.md)中从空隙到完整内角的推导。
+
+### 逐项记录与实际重算
+
+以[复算目录](复核记录/十七边形/README.md)中的记录为对照。下列四行可相加，其他分支的区间、角域和方向数均另计。[逐带核对](audit/seventeen_records.py)检查各带标识、重复、合计和未决标志。等差角的标识由 $h=9,12,\ldots,48$、$0<s<h/2$、$\gcd(h,s)=1$ 重新生成，仅在 $6\mid h$ 时增加反向情形，每组取 16 带。
+
+| 分支 | 已核对记录的角带 | 存档末端盒 | 本次重新求解的角带 | 重算末端盒 |
+|---|---:|---:|---:|---:|
+| [三阶](复核记录/十七边形/fixed/h3.txt) | 16 | 5,800,966 | 16 | 5,800,966 |
+| [等差角](复核记录/十七边形/ap/ap.txt) | 1,952 | 614,342,521 | 21 | 522,252 |
+| [六阶实位移](复核记录/十七边形/offset/offset.txt)保向 | 64 | 80,420,519 | 1 | 41,011 |
+| 六阶实位移反向 | 128 | 355,067,565 | 1 | 188,040 |
+| **合计** | **2,160** | **1,055,631,571** | **39** | **6,552,269** |
+
+[抽样程序](audit/seventeen_sample.py)取等差角每种阶和定向的步长 1、第 0 带，另取六阶两种定向的第 0 带，均启用未定义行为检测。[输出](audit/seventeen-sample.txt)与原记录一致，六阶比较时略去耗时。样本是确定选取的，未覆盖最大的一带 $(27,4,0,0)$，该带独占 315,644,437 个末端盒。
+
+**六阶分类小计。** 64 条保向日志的 `made` 合计比印出的各类成功次数多 1,443。[求解器](five/offset/cover.cpp)的重心检验用 `add(...,1)` 增加 `hit` 和 `ok[1]`，未增加 `visits[1]`。输出分类时只显示 `visits[i]` 非零的项。抽样程序另以同一 `Solver::run` 直接读出首带 `ok[1]=44`、`visits[1]=0`，恰为 $603-410-97-52=44$。另外 63 带的归因依据代码和日志，未重取内部计数。末端盒数和未决数由独立计数器记录，均不从分类小计推算。
+
+**其他分支。** 在 macOS 用 Python 3.12、python-flint 0.9.0、SymPy 1.14 和 Apple Clang 重算。保留[输出对照与 SHA-256](audit/seventeen-replay.txt)，`without cpu` 表示计算摘要前去掉行末的 ` cpu 数值` 并保留换行，其他项按原始字节比较。
+
+- [代数部分](复核记录/十七边形/python/)的九个脚本和十七边形常数通过。重算[旋转伙伴](复核记录/十七边形/fixed/raw/rot.txt)的六个边数共 212 组、18,576 个区间。另核对十七边形 32 组、2,535 个区间均连续覆盖规定范围。
+- [保向非等差型](复核记录/十七边形/direct/)从 6 组、16 种顶点集合重算至零。顶点集合、五轮逐组表、逐轮角域和汇总共 12 份文件逐字节相同。第 2 轮按集合将上轮 544 条展开为 1,088 条，故输出 591 条与上轮数量并不矛盾。
+- [混合型](复核记录/十七边形/mixed/)从 56 组、992 种集合重新生成 62,986 条初始记录，字节相同。第 1 至 7 轮核对分组、输入输出、方向区间和摘要，未重跑这些细分。保向分支的 132,201 次和混合型前八轮的 7,431,551 次 `over` 为超预算暂缓，不能据此排除。
+- 从[第 7 轮的输出](复核记录/十七边形/mixed/stage7.txt)接续到最后。3,272 条记录共 6,092 个方向区间。先由环、宽矩形、反射条件和直线检验处理 2,982 条，再以偏差比值处理 228 条。[余下 62 条](复核记录/十七边形/mixed/tail7.txt)中，同端投影处理 48 条，平移链处理 8 条，最后 6 条经细分排除。尾表及[完整末段日志](复核记录/十七边形/mixed/verified7.txt)与本次运行逐字节相同。
+
+### 另写一套局部方程检验
+
+[Z3 程序](audit/seventeen_smt.py)只从文稿的局部条件出发，不调用原几何程序，不读取搜索结果。令 $s=ia-kb$，在有限格点区域内对两行
+```math
+P_{s-a}+P_{s+b}+M_s=L_s=M_{s+a}+M_{s-b}+P_s
+```
+分别施加至多一项成立、两行的析取等价、原点被占用。选中的列还要求三个对应位置均可占用。外圈不强加全部方程，以放宽限制。先去掉几何禁区，以 $i-k\equiv0\pmod3$ 时 $P=M=1$、其余为零作正例。在二维格点和按 $i-7k$ 合并的格点上都可满足。
+
+把实数变量与布尔变量一起交给线性实算术求解器。[本次输出](audit/seventeen-smt.txt)中，下列 27 组检验均为不可满足。
+
+| 局部条件 | 组数 | 覆盖的方法 |
+|---|---:|---|
+| 宽矩形与 $b=7a$ | 3 | 直接保留 $a,b,t$，检验宽矩形、直线空隙和直线禁区，宽矩形还允许 $b=17/2$ |
+| 偏差比值 | 7 | 让 $\alpha,\beta,\tau$ 直接取实数，保留严格不等式与零标号等式，无需按斜率分段 |
+| 同端投影 | 2 | 每端各取 $m>0$ 使所有选中项满足 $m\le u<2m$。对有限非空集合可取最小值，等价于同端任意两项满足 $u'<2u$。在 $7a-b=17$ 上单独处理重合格点 |
+| 平移链 | 15 | 分别检验禁止方向、向两边继续平移的必要性，以及删去相应列后的矛盾 |
+
+另以[有理数程序](audit/seventeen_records.py)检查角域的相对内部和完整方向区间，逐条重分组，保留线段与边界。第 7 轮中 **974 条、2,788 个方向区间**落在这些检验的适用范围。[旧网格](复核记录/十七边形/grid/README.md)第 9 轮报错时留下的 **382 条、524 个方向区间**也都落在其中。两者来自同一批输入，不能相加。Z3 核查的对象是局部方程与列限制之间的矛盾。限制是否由几何推出、前面各轮是否覆盖全部情形以及程序是否始终向外舍入，仍是独立问题。
+
+### 如何重复本次检查
+
+从仓库根目录运行，保留 Python 断言。[对读输出](audit/five17-records.txt)对应首条命令。下面这组只需 Python 3.10 以上标准库与摘要工具。
+
+~~~sh
+python3 -B audit/records.py
+python3 -B five/seventeen/audit.py --grid
+shasum -a 256 -c SHA256SUMS
+(
+  cd heptagon5
+  python3 -B checkpoint/verify_proof.py --sources-only
+  python3 -B checkpoint/check_scope.py
+  python3 -B checkpoint/replay/check_record.py
+  python3 -B checkpoint/replay/test_evidence.py
+)
+~~~
+
+下一组需要支持有符号 128 位整数的 C++17 编译器、[代数依赖](five/thirteen/requirements.txt)和 `z3-solver`（此次用 5.5.0.0）。[从头复算全部分支](复核记录/十七边形/README.md)另有命令。下列三个 `--part` 分开运行，避免输出目录冲突。
+
+~~~sh
+work=$(mktemp -d)
+for part in python fixed direct
+do
+  python3 -B five/replay17.py --part "$part" --out "$work/$part" --jobs 5 || exit 1
+done
+python3 -B audit/seventeen_sample.py
+python3 -B five/seventeen/check_reduction.py 复核记录/十七边形/mixed/stage7.txt \
+  --jobs 3 --tail "$work/tail7.txt" > "$work/verified7.txt"
+cmp "$work/tail7.txt" 复核记录/十七边形/mixed/tail7.txt
+cmp "$work/verified7.txt" 复核记录/十七边形/mixed/verified7.txt
+python3 -B audit/seventeen_smt.py
+~~~
+
+## 2026 年 12 月 29 日早版的核查范围
+
+以下保留[早版报告](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/VERIFICATION.md)的核查范围。该节的“本次”、9 个附加角带和未重跑求解器等说法只指早版。复现早版输出时请切换到该提交。
 
 本次以[上版提交](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469)为比较起点。采用研究过程中保存的程序运行结果。本轮检查题意、关键推理、程序如何处理边界与预算、各份记录能否对应到同一输入，未重跑 Lean、几何枚举或求解器。下列命令只读取仓库内的文件。数值相符能发现抄录、漏传和对应错误，不能证明一条几何必要条件成立。
 

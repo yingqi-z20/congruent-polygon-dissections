@@ -62,7 +62,7 @@ def catalogue():
         elif pair==seven:
             status = "Lean 已证明不可分"
             note = "Lean 已证明 Hepta.not_five，允许整份翻面、不连通和孔洞。"
-            gap = "单题工程核验了全部 22 个角带。适用范围和复核方法见新版 PDF 第 3、18 至 20 页。"
+            gap = "基础归约和 22 个角带已分别通过空环境重放，顶层为普通重放。适用范围和复核方法见新版 PDF 第 3、18 至 20 页。"
             src = ["output/pdf/正七边形全等五分不可行的形式化证明.pdf","heptagon5/README.md","heptagon5/formal/Hepta/DualAll.lean","heptagon5/formal/GoalCheck.lean","heptagon5/核验记录.md","output/pdf/正七边形全等五分的证明详解.pdf"]
             command = "cd heptagon5/formal && export LEAN_NUM_THREADS=1 && lake exe cache get && lake build Hepta && lake env lean GoalCheck.lean && lake env lean Audit.lean"
         elif pair==eleven:
@@ -85,6 +85,8 @@ def catalogue():
         elif pair in partial:
             note,gap,src = partial[pair]
             status = "未解有记录"
+            if pair == (17,5):
+                command = "python3 -B five/seventeen/audit.py --grid"
         else:
             status = "未解"
             if k==6 and n%2 and n%3:
@@ -141,6 +143,8 @@ def proof_table(data):
          '正十一边形五等分见[合编本](output/pdf/正十一边形的全等五分.pdf)、[定理 40](five/十一边形.md)和[复核记录](复核记录/十一边形/README.md)。[正中心末两组](five/positive/证明.md)给出最后的投影界、轨道递推与边界点检验，附[逐行核验表](five/positive/logs/trace.tsv)和[全链复算程序](five/replay11.py)。', '',
          '正十三边形五等分见[合编本](output/pdf/正十三边形的全等五分.pdf)、[定理 41](five/十三边形.md)、[复核说明](five/thirteen/复核说明.md)和[重算记录](复核记录/十三边形/README.md)。本次补全[等差角的方向检验](five/thirteen/等差角.md)和[混合非等差型](five/thirteen/混合型.md)的全部分组，附[全链复算程序](five/replay13.py)。', '',
          '另附[12 个扇区实例](concrete/sector_examples/README.md)，可导出全部坐标。它们与上表 30 项分列。','',
+         '## 待核的初稿','',
+         '正十七边形五等分见[主稿](five/十七边形.md)、[15 页阅读版](output/pdf/正十七边形的全等五分-初稿.pdf)、[原始记录](复核记录/十七边形/README.md)和[发布复核](VERIFICATION.md)。计算无未决，几何归约与程序仍需独立审阅。本题留在未解清单。','',
          '## 复算及适用范围' ,'',
          '在项目根目录运行 <code>python3 -B 复核.py 9,21 10,14</code> 重算两例。去掉实例参数会运行全部 30 组正面证书。不要关闭 Python 断言。每个权重证书仍要结合主文和[共同引理](families/README.md)阅读。','',
          '返回[项目导读](README.md)，或查看[未解问题](未解问题.md)。',''])

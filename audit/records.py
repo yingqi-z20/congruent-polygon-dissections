@@ -64,6 +64,26 @@ def seven():
     top = (stage / 'replay/Hepta.DualAll.log').read_text().strip()
     assert 'replaying Hepta.DualAll' in top and top.endswith('exit 0') and '--fresh' not in top
     print('7  archived Linux files 49  identical product hashes 22515  extra fresh sectors', sorted(fresh))
+    full = c / 'replay/linux'
+    completed = {}
+    for line in (full/'files.sha256').read_text().splitlines():
+        h, name = line.split('  ')
+        assert name not in completed and digest(full/name) == h, name
+        completed[name] = h
+    assert len(completed) == 65
+    for record in inventory:
+        h, name = record.split('  ')
+        assert completed[name] == h, name
+    assert {str(f.relative_to(full)) for f in full.rglob('*') if f.is_file()} == set(completed) | {'files.sha256'}
+    for i in range(22):
+        name = 'fresh6.log' if i == 6 else f'replay/Hepta.Dual{i:02d}Join.log'
+        log = (full/name).read_text().strip()
+        assert f'replaying Hepta.Dual{i:02d}Join with --fresh' in log and log.endswith('exit 0')
+    log = (full/'freshOffGoal.log').read_text().strip()
+    assert 'replaying Hepta.OffGoal with --fresh' in log and log.endswith('exit 0')
+    assert (full/'replay/Hepta.DualAll.log').read_text().strip() == top
+    assert 'Fresh kernel replay of the abstracted implication succeeded' in (full/'goal/clean-join.log').read_text()
+    print('7  final Linux files 65 including all 49 earlier files, fresh base + 22 sectors, ordinary top, fresh join')
     planned = rows(c / 'dual/counts.csv')
     actual = rows(c / 'replay/leaf-apple.log')
     total = planned.pop()
@@ -182,6 +202,10 @@ def tables():
     assert [r for r in data if r['起始表'] == '未定' and r['项目状态'].startswith('未解')] == pending
     assert {r['边数 n'] for r in data if r['项目状态'] == '不可能性证明稿'} == {'11','13'}
     assert [(r['边数 n'],r['份数 k']) for r in data if r['项目状态']=='Lean 已证明不可分'] == [('7','5')]
+    case = [r for r in pending if (r['边数 n'],r['份数 k']) == ('17','5')]
+    assert len(case) == 1 and case[0]['项目状态'] == '未解有记录' and case[0]['入口'] == 'five/十七边形.md'
+    assert sum(int(r['边数 n']) in (7,11,13,17,19,23,29) and 4 < int(r['份数 k']) < int(r['边数 n'])
+               for r in pending) == 81
     html = (ROOT / '题表.html').read_text()
     in_page = json.loads(re.search('const rows = (.*);', html).group(1))
     assert [[str(x) for x in line] for line in in_page] == [list(r.values()) for r in data]
@@ -203,4 +227,6 @@ if __name__ == '__main__':
     seven()
     eleven()
     thirteen()
+    from seventeen_records import main as seventeen
+    seventeen()
     tables()

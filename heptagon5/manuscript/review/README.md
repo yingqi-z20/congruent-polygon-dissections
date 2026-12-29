@@ -29,6 +29,6 @@ pdftoppm -scale-to 1100 -png review-copy.pdf review-page
 最后三条为可选的 Poppler 检查。若要留下中间文件，可在第一条命令中加 `--work ./empty-work`，目录需为空或不存在。省略 `--output` 会重新生成本目录的中文 PDF。一般读者无需安装这些排版工具。
 
 - [数学正文](review.tex)采用固定分页。[矢量图](diagrams.py)由复数坐标绘制，示例原型只表示容许形状。
-- [生成脚本](build.py)读取实际叶子的 Lean 文件解码整数，核对所有权重和下界符号。每行统计均对照[原始树统计](../../checkpoint/dual/counts.csv)，检查叶数等式及总数。有完整重放档案时还会核对摘要标记并更新最后一页。
+- [生成脚本](build.py)读取实际叶子的 Lean 文件解码整数，核对所有权重和下界符号。每行统计均对照[原始树统计](../../checkpoint/dual/counts.csv)，检查叶数等式及总数。第 20 页载有[核验摘要](../../checkpoint/replay/verified.log)已确认的 23 份分支空环境重放、普通顶层重放和拼接检查。重新排版时若移去该摘要，该页改为提示记录未附全。
 - 脚本执行两次 XeLaTeX，再补入[中文与数学字符映射](textmaps.py)，检查页数、纸张、书签、目标页、内部跳转、缺字和越界。每次修改后还应查看渲染结果。固定排版日期有助于在相同环境重现输出字节，字体、TeX 或 Python 包版本变化可能导致字节不同。
 - 这里的检查针对排版与取数。确认数学内容须依照[复核步骤](../../checkpoint/replay/README.md)运行 Lean。

@@ -1,0 +1,15 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+2026-12-28T10:42:19+00:00 begin Hepta.Dual02Join
+2026-12-28T10:42:19+00:00 begin Hepta.Dual10Join
+2026-12-28T10:42:19+00:00 begin Hepta.Dual11Join
+2026-12-28T10:42:19+00:00 begin Hepta.Dual03Join
+2026-12-28T10:42:19+00:00 begin Hepta.Dual04Join
+2026-12-28T10:42:19+00:00 begin Hepta.Dual12Join
+2026-12-28T14:10:27+00:00 end Hepta.Dual11Join seconds 11989.23 exit 0
+2026-12-28T14:22:01+00:00 end Hepta.Dual10Join seconds 12654.43 exit 0
+2026-12-28T15:02:29+00:00 end Hepta.Dual02Join seconds 14986.89 exit 0
+2026-12-28T15:39:24+00:00 end Hepta.Dual04Join seconds 17111.92 exit 0
+2026-12-28T15:58:10+00:00 end Hepta.Dual12Join seconds 18192.82 exit 0
+2026-12-28T16:25:53+00:00 end Hepta.Dual03Join seconds 19790.03 exit 0
+2026-12-28T16:25:53+00:00 successful 6
+20614.32 elapsed, 90780.63 user, 7696428 KiB RSS, exit 0

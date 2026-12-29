@@ -1,0 +1,55 @@
+Mon Dec 28 10:58:19 UTC 2026
+Python 3.12.3
+bec7782d686666c88c3d818a55f5603243fd03890c95889671c77f27192cf34f  goal/dual-sources.sha256
+f7e9fd1d8a267027a112e59f5a8f1a269eb513ffc9bd289b6eee931aea8aeb94  goal/make_volume.py
+cff39ac647b02244c598a231cf509249bd2e2a3f6df6a3223684cc386d1e0feb  goal/write_dual.py
+f7e9fd1d8a267027a112e59f5a8f1a269eb513ffc9bd289b6eee931aea8aeb94  make_volume.py
+378521043e0d546002ca25e3a508eaceb5d168a3a4fbd91a195d5603b0f3b9fa  write_dual.py
+b7fb4ee146138e143978750bafb2a6c9ddd959f6e6a34de6a4cce87b3d5a3fd8  chosen/t0
+sector 0 total 114902 nodes 38387 scripts 390 units 57 bytes 11580067
+c5e7b0abace0d989b55e2bef516d25710e8e7bda2d3754fb59a723807b93e6ee  chosen/t1
+sector 1 total 117815 nodes 37200 scripts 347 units 58 bytes 12185317
+c89c058f506962a05e09ebe073ccbf0a01ad993fffa1b4b3b15afdd12feb7696  chosen/t2
+sector 2 total 244823 nodes 83301 scripts 548 units 115 bytes 26421498
+8c38b88b671c4fd5c609672a5ff4f6b12f9315eab5e5f934bab8b6b1c31266f6  chosen/t3
+sector 3 total 359103 nodes 143681 scripts 861 units 159 bytes 39048428
+d0bb326334e23b4801250d1ace2f1f24188056f3702f6ab44682ae845cc7092b  chosen/t4
+sector 4 total 300064 nodes 115389 scripts 809 units 135 bytes 32370273
+ad7ad7da852956b09245e1ca36b680ea9594ae1366b3d82d2b8c0bca48678223  chosen/t5
+sector 5 total 68621 nodes 20280 scripts 475 units 35 bytes 6924539
+d494c38668200bd97e2bad81ce4f530cc341076c6f7920e7e1d6d7036bda318e  chosen/t6
+sector 6 total 59544 nodes 17644 scripts 437 units 31 bytes 5944062
+bf98ecc8d6598fff9bc70dcf344d603d22d7eb5e98a75eea7c2c57dd0ef33b7f  rederived/t7
+sector 7 total 53098 nodes 13060 scripts 400 units 96 bytes 5110038
+e05d1cea578a2156594bf61bf5382d4038e80fcb88758383de2ef5dea80dd2d0  chosen/t8
+sector 8 total 69326 nodes 21001 scripts 516 units 35 bytes 7097909
+aef076cdc8aa2ddab100519669d3b39213366ba9828659d0b68365d74dc6e489  chosen/t9
+sector 9 total 329809 nodes 128387 scripts 1220 units 150 bytes 37236617
+0a26ccba66688f703335a248edd727e2426ed6dff4369b8be594eda4474679da  chosen/t10
+sector 10 total 191902 nodes 61347 scripts 778 units 90 bytes 19721455
+b44c62b4d861ce86c79d45b246e5b88c08325f124c7c33a241641710b3adcd9d  chosen/t11
+sector 11 total 159860 nodes 47895 scripts 780 units 76 bytes 16891348
+66d81bfa0ea0eadd50a09f5d2583753ed75412c107afe721ddc328daddabab84  chosen/t12
+sector 12 total 290505 nodes 95049 scripts 1032 units 133 bytes 31926450
+1f9067827a2bf5cc14c64a54681d612d0c1709be0a490a263873c5e10d3c5e42  chosen/t13
+sector 13 total 105828 nodes 28657 scripts 624 units 52 bytes 10681911
+8bf1dbe30ecfa24a6b402764bbda8e72a5021ec7a32321ace8212ab13cac4b93  chosen/t14
+sector 14 total 75922 nodes 24497 scripts 497 units 39 bytes 7215645
+2c730e8d3d8b9daac34eddac5c10e1663a9d9fb301eda6d20b2c28e41629443f  chosen/t15
+sector 15 total 428511 nodes 184012 scripts 1103 units 190 bytes 46883076
+cddca3d2acb5a752e030cf83766aeea8613b6347b29a4f9ee019db0afcf079a5  chosen/t16
+sector 16 total 332779 nodes 126685 scripts 972 units 149 bytes 33851141
+79d562f56c004cf9e6e5cfa6c01cff4c07384b5e9d29dac6a6ce63711c7969b2  chosen/t17
+sector 17 total 282938 nodes 67267 scripts 931 units 128 bytes 29096040
+52bd74a9ebf960755d3416024f33fb62280bd3527697b9ef9911b4d48fff78c4  chosen/t18
+sector 18 total 506312 nodes 149708 scripts 1219 units 224 bytes 54558826
+bc4d43baca8b7669e82cb31bf8d4c0ee450db1fd568e485aa3d2971af88e49a0  chosen/t19
+sector 19 total 413367 nodes 121992 scripts 1211 units 185 bytes 44892500
+ea2e8df1f08bfcd301a1c43489b859f9ab47bb54c24e7ae1d23d146427e4ca2d  chosen/t20
+sector 20 total 83844 nodes 21396 scripts 714 units 43 bytes 8299374
+68ac50266daf8b6385b31104e1bbb011e6285c77ff9f25d62ffb7b1e9298f13e  chosen/t21
+sector 21 total 223862 nodes 92699 scripts 900 units 104 bytes 24875890
+SHA-256 of all regenerated Lean files and manifests matched.
+2284
+22
+Mon Dec 28 10:58:55 UTC 2026

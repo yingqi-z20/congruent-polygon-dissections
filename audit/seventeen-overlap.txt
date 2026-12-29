@@ -1,0 +1,28 @@
+Input 34 files 2092 distinct windows
+dtq17 1394 files 74890 windows 0 matching window pairs
+4454 24 files 1043 windows 0 matching window pairs
+kermanx 172 files 14799 windows 0 matching window pairs
+kuyanov 933 files 510 windows 0 matching window pairs
+identical previous-project-code five/seventeen/poly.hpp five/thirteen/poly.hpp
+identical previous-project-code five/seventeen/project.hpp five/thirteen/project.hpp
+identical previous-project-code five/seventeen/logic.hpp five/mixed/logic.hpp
+previous-project-code 145 files 12894 windows 436 matching window pairs
+11 five/seventeen/angles.hpp five/mixed/angles.hpp
+22 five/seventeen/angles.hpp five/thirteen/angles.hpp
+31 five/seventeen/ap17.cpp five/thirteen/ap13.cpp
+3 five/seventeen/corner.hpp five/thirteen/corner.hpp
+3 five/seventeen/gap.hpp five/mixed/gap.hpp
+8 five/seventeen/gap.hpp five/thirteen/gap.hpp
+20 five/seventeen/local.hpp five/mixed/local.hpp
+26 five/seventeen/logic.hpp five/mixed/logic.hpp
+7 five/seventeen/orbit.hpp five/positive/edge.hpp
+73 five/seventeen/orbit.hpp five/thirteen/orbit.hpp
+14 five/seventeen/poly.hpp five/mixed/poly.hpp
+37 five/seventeen/poly.hpp five/thirteen/poly.hpp
+18 five/seventeen/project.hpp five/thirteen/project.hpp
+1 five/seventeen/replay.py five/thirteen/replay_ap.py
+85 five/seventeen/replay.py five/thirteen/replay_mixed.py
+27 five/seventeen/shape.hpp five/thirteen/shape.hpp
+38 five/seventeen/sweep.cpp five/thirteen/sweep.cpp
+2 five/seventeen/test.hpp five/mixed/test.hpp
+10 five/seventeen/test.hpp five/thirteen/test.hpp

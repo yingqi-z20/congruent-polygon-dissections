@@ -1,0 +1,30 @@
+Z3 5.5.0
+Unpruned periodic assignment: sat on both lattices
+wide radius 10 unsat
+gap radius 12 unsat
+line radius 12 unsat
+chain 0 4 8 3 8 8 1 0 unsat
+chain 0 4 8 3 8 8 0 -1 unsat
+chain 0 4 8 3 8 8 0 1 unsat
+chain 0 4 8 3 8 9 -1 0 unsat
+chain 0 4 8 3 8 9 0 -1 unsat
+chain 0 4 8 3 8 9 0 1 unsat
+chain 0 4 8 3 8 0 0 0 unsat
+chain 1 4 8 2 8 8 1 0 unsat
+chain 1 4 8 2 8 8 0 -1 unsat
+chain 1 4 8 2 8 8 0 1 unsat
+chain 1 4 8 2 8 0 0 0 unsat
+chain 1 4 8 4 8 8 1 0 unsat
+chain 1 4 8 4 8 8 0 -1 unsat
+chain 1 4 8 4 8 8 0 1 unsat
+chain 1 4 8 4 8 0 0 0 unsat
+pair 0 3 4 29 18 0 0 0 unsat
+pair 0 3 5 31 18 0 0 0 unsat
+ratio 0 3 4 29 14 0 0 0 unsat
+ratio 0 2 6 31 14 0 0 0 unsat
+ratio 0 2 6 33 14 0 0 0 unsat
+ratio 1 3 5 30 14 0 0 0 unsat
+ratio 1 3 5 32 14 0 0 0 unsat
+ratio 1 2 6 32 14 0 0 0 unsat
+ratio 1 2 6 0 14 0 0 0 unsat
+27 local contradictions verified

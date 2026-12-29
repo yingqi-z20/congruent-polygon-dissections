@@ -47,7 +47,7 @@ pdftoppm -png -scale-to 1100 details-copy.pdf check-page
 ~~~
 
 - 本次环境为 Python 3.12.16、ReportLab 4.4.10、pypdf 6.21.4、TeX Live 2026、Poppler 26.12.0。重排需 XeLaTeX、`kpsewhich`、ctex、Fandol、Libertinus、Latin Modern、mmap、Adobe GB1 映射和[样式文件](style.tex)中的宏包。两条 Python 命令均会调用 `pdffonts` 和 `pdftotext`。无需网络。
-- [排版脚本](edition.py)先核对 36 章和 174 处声明引用。它把第 10 章逐行对回 `Run42.lean` 中的 `Hepta.Q42.runs`，把第 34 章的大整数同[样例](../../checkpoint/replay/角带六样例.md)对读并重算一列相消，把第 35 章的树计数同[证明体统计](../../checkpoint/replay/leaf-apple.log)逐行对照。
+- [排版脚本](edition.py)先核对 36 章、174 处章末引用、上表与声明索引中的页码。它把第 10 章逐行对回 `Run42.lean` 中的 `Hepta.Q42.runs`，把第 34 章的大整数同[样例](../../checkpoint/replay/角带六样例.md)对读并重算一列相消，把第 35 章的树计数同[证明体统计](../../checkpoint/replay/leaf-apple.log)逐行对照。
 - [示意图](plates.py)按坐标绘制，复用短册的[绘图函数](../review/diagrams.py)。XeLaTeX 排版两遍后，[字符映射](../review/textmaps.py)为相关中文和数学字体补入 TeX Live 所带的 Unicode 映射。脚本核对 84 页、182 个书签、291 个内部跳转、目录页码、章末引用和算例数字。另用 Poppler 渲染查看分页和公式。
 - 省略 `--output` 会写回本目录的成品。`--work` 可指定空目录保存中间产物。排版时间固定。相同环境下两次独立构建逐字节一致。换字体、TeX、Python 包或版式时若页码或取数有变化，需重新检查。`--check` 核对结构及指定摘录，不能单凭它证明 PDF 全文与源码等价。
 - 复核合订本中含两册所需的排版材料。数学证据是由 Lean 检查的证明项。表格、插图、额外的整数复算和这些排版检查均不充当数学公理。

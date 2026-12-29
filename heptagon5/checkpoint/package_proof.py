@@ -78,15 +78,10 @@ def files(kind):
               checker.sha256 auditors.sha256 path-manifest.json imported.sha256.gz
               axioms-apple.log join-apple.log leaf-apple.log paths-apple.log regions-apple.log
               statement-apple.log comparison-apple.log review-apple.log verifyimports.log
-              core-only.log history.log search-only.log local-report.log""")
+              core-only.log history.log search-only.log local-report.log verified.log""")
         yield from required(audit / "primary", """lean.sha256 top-audit.log top-build.log
               top-goal.log top-similar.log top-trace.log""")
         directory = audit / "linux"
-        # The public snapshot includes the completed checks from the first stage.
-        if (directory / "files.sha256").is_file():
-            yield audit / "verified.log"
-        else:
-            directory = audit / "first-stage"
         index = directory / "files.sha256"
         yield index
         for line in index.read_text().splitlines():

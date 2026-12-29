@@ -1,0 +1,25 @@
+direct groups 6 chains 16
+level 0 tasks 6 input 0 open 8448 bands 8448 digest ok
+level 1 tasks 708 input 8448 open 544 bands 1536 digest ok
+level 2 tasks 220 input 1088 open 591 bands 1634 digest ok
+level 3 tasks 198 input 591 open 1 bands 1 digest ok
+level 4 tasks 1 input 1 open 0 bands 0 digest ok
+mixed groups 56 chains 992
+level 0 tasks 56 input 0 open 62986 bands 62986 digest ok
+level 1 tasks 5281 input 62986 open 11448 bands 28828 digest ok
+level 2 tasks 8244 input 40617 open 20498 bands 47341 digest ok
+level 3 tasks 6859 input 20498 open 23397 bands 38541 digest ok
+level 4 tasks 11713 input 23397 open 19998 bands 30079 digest ok
+level 5 tasks 19998 input 19998 open 7746 bands 12072 digest ok
+level 6 tasks 7746 input 7746 open 2808 bands 7686 digest ok
+level 7 tasks 2808 input 2808 open 3272 bands 6092 digest ok
+level 8 tasks 3272 input 3272 open 1619 bands 2360 digest ok
+level 9 tasks 1619 input 1619 open 382 bands 524 digest ok
+same final logs 44a36d05f03143133279ce7372ddfd2902e40e41e7fea12b732325b7803987f1
+schedule 8 {'base': 332, 'reduced': 2928, 'line': 12}
+schedule 9 {'full': 1619}
+grid match chain 14 rows 24 bands
+grid match pairs34 2 rows 2 bands
+grid match pairs35 68 rows 68 bands
+grid match ratio 298 rows 430 bands
+grid matched 382 rows 524 bands

@@ -6,17 +6,18 @@
 
 ## 2026 年 12 月 29 日更新
 
-[上版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469)已有七边形的反证稿。这次补齐了它的 Lean 证明，另收录十一、十三边形的两份新稿。三者采用上面的同一分割定义。
+本次[发布](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29)收录**正十七边形全等五分的反证初稿**，补齐**正七边形全部 22 个角带的分支重放记录**。十七边形的计算已无未决项，仍须核实从几何问题到有限检验的每一步，暂留在[未解清单](未解问题.md)。
 
 | 五等分 | 结论与证据 | 阅读入口 |
 |---|---|---|
-| **正七边形** | **不可分，Lean 4 已证明**。总定理 `Hepta.not_five : ¬ Hepta.Five 7` 覆盖旋转和反射两支 | [20 页图解](output/pdf/正七边形全等五分不可行的形式化证明.pdf) · [总定理](heptagon5/formal/Hepta/DualAll.lean) · [题意展开](heptagon5/formal/GoalCheck.lean) · [复核报告](heptagon5/核验记录.md) |
+| **正七边形** | **不可分，Lean 4 已证明**。总定理 `Hepta.not_five : ¬ Hepta.Five 7` 覆盖旋转和反射两支。另有[基础归约及全部 22 个角带的重放记录](heptagon5/checkpoint/replay/README.md) | [20 页图解](output/pdf/正七边形全等五分不可行的形式化证明.pdf) · [总定理](heptagon5/formal/Hepta/DualAll.lean) · [题意展开](heptagon5/formal/GoalCheck.lean) · [复核报告](heptagon5/核验记录.md) |
 | **正十一边形** | **不可分的计算机辅助证明稿**。正中心最后两组的 960 和 588 条角域记录已全部排除 | [定理 40](five/十一边形.md) · [146 页合编本](output/pdf/正十一边形的全等五分.pdf) · [校订](five/review/严谨复核.md) · [逐行表](five/positive/logs/trace.tsv) |
 | **正十三边形** | **不可分的计算机辅助证明稿**。等差角 1,120 带和混合型 30 组、188 个顶点集合已全部排除 | [定理 41](five/十三边形.md) · [108 页合编本](output/pdf/正十三边形的全等五分.pdf) · [核验范围](five/thirteen/复核说明.md) · [八轮记录](复核记录/十三边形/mixed/summary.txt) |
+| **正十七边形** | **待核初稿，未计为已解**。混合型第 7 轮的 3,272 条记录中，3,266 条直接排除，6 条经细分排除 | [主稿](five/十七边形.md) · [15 页阅读版](output/pdf/正十七边形的全等五分-初稿.pdf) · [末段判据](five/seventeen/缩减.md) · [复算记录](复核记录/十七边形/README.md) |
 
-七边形的 [84 页详解](output/pdf/正七边形全等五分的证明详解.pdf)可按[声明索引](heptagon5/manuscript/details/声明索引.md)查到 Lean 源文件。另有[按数学推理重排的 97 页版本](output/pdf/正七边形全等五分不可行的形式化证明（重写版）.pdf)。十一、十三边形的两份稿件均待独立审阅。十一边形有[局部 Lean 引理](five/positive/formal/README.md)。这两题的全部反证尚未形式化。
+七边形的 [84 页详解](output/pdf/正七边形全等五分的证明详解.pdf)可按[声明索引](heptagon5/manuscript/details/声明索引.md)查到 Lean 源文件。另有[较早的 97 页重写版](output/pdf/正七边形全等五分不可行的形式化证明（重写版）.pdf)。十一、十三边形的两份稿件均待独立审阅。十一边形有[局部 Lean 引理](five/positive/formal/README.md)。这两题的全部反证尚未形式化。
 
-本次发布核对了证明中的关键衔接、归档源码、原运行记录和逐项统计，沿用已有计算结果，未重新编译 Lean 或重跑求解器。七边形总定理与附加分支重放的区别、十一边形的两处校订、十三边形的计算范围，均见[发布复核](VERIFICATION.md)。[在先工作](PRIOR-ART.md)列出已有方法、代码复用和外部引用，不主张优先权。
+本次核对七边形的源码和重放证据，未重新编译 Lean。对十七边形，重算了代数、旋转、三阶、保向非等差型、混合型初始域和末段，抽查了等差角与六阶实位移，并用 Z3 另行检验 27 组局部矛盾。哪些步骤还依赖原始运行，见[发布复核](VERIFICATION.md)。[在先工作](PRIOR-ART.md)列出已有方法、代码复用和外部引用，不主张优先权。
 
 ## 素数边正多边形的全等分割猜想
 
@@ -42,9 +43,9 @@
 
 ## 检查归档
 
-[本次发布与附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29)提供十一、十三边形的原始分割树和七边形的另一套压缩证书。主仓库已包含七边形的完整 Lean 源码。
+[本版附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29)含十七边形复算包、七边形复核合订本和两份阅读版 PDF。[前版附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29)提供十一、十三边形的原始分割树和七边形的另一套压缩证书。主仓库已包含七边形的完整 Lean 源码。
 
-在仓库根目录运行下列命令。第一条仅用 Python 3.10 以上标准库对读源码、记录、表格和网页数据。第二条核对文件摘要。完整重建方法见[七边形](heptagon5/README.md)、[十一边形](复核记录/十一边形/README.md)与[十三边形](复核记录/十三边形/README.md)。
+在仓库根目录运行下列命令。第一条仅用 Python 3.10 以上标准库对读源码、记录、表格和网页数据。第二条核对文件摘要。完整重建方法见[七边形](heptagon5/README.md)、[十一边形](复核记录/十一边形/README.md)、[十三边形](复核记录/十三边形/README.md)与[十七边形](复核记录/十七边形/README.md)。
 
 ~~~sh
 python3 -B audit/records.py

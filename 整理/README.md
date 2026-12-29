@@ -14,4 +14,4 @@ node 整理/check.cjs
 python3 -B audit/records.py
 ~~~
 
-[八页导读的检查脚本](check_pdf.py)另需 pypdf。导读成稿时已在第五页说明七边形的 Lean 定理，网页版进一步将其与两篇计算机辅助证明稿分栏。题表中正十二边形的 15、21、27 份另有[外部更新](../baseline/README.md)。[素数边猜想](../CONJECTURE.md)只作研究问题列出。
+[八页导读的检查脚本](check_pdf.py)另需 pypdf。导读成稿时已在第五页说明七边形的 Lean 定理，网页版进一步将其与两篇计算机辅助证明稿分栏。题表中正十二边形的 15、21、27 份另有[外部更新](../baseline/README.md)。[素数边猜想](../CONJECTURE.md)只作研究问题列出。[十七边形五分初稿](../five/十七边形.md)待核，仍归入“未解有记录”，未计入两篇计算机辅助证明稿。

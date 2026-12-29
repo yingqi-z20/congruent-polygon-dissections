@@ -1,0 +1,12 @@
+running 0 scale seed tasks 6 rows 0
+result 0 seed 6 0 21539 0 0 0 0 8448 8448 0.3 s
+running 1 scale 16 tasks 708 rows 8448
+progress 1 500 / 708 42 s
+result 1 16 708 8448 14263 279897 1321765 7717072 57700 544 1536 43.32 s
+running 2 scale 32 tasks 220 rows 1088
+result 2 32 220 1088 3352 104667 1334654 38997685 63980 591 1634 203.21 s
+running 3 scale 64 tasks 198 rows 591
+result 3 64 198 591 2109 14176 198697 6450235 10521 1 1 240.11 s
+running 4 scale 128 tasks 1 rows 1
+result 4 128 1 1 1 0 0 0 0 0 0 240.12 s
+verified groups 6 chains 16 totals 41264 398740 2855116 53164992 132201 open 0

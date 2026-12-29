@@ -1,0 +1,49 @@
+Part python (11 text outputs)
+identical    b576e5be7318bac9c7aeb06066b89ae16b5ba57000b2f673c678c253e1563d1b  certificate.txt
+identical    ba5560fe056af74194c96540662f2a1cc6617c6af7f486848340f92e6dbec0e2  characters.txt
+identical    4eb0a88a0a26e8dad66b224729e761e2e302d42490c535aab032e2b25c8f36e0  check_identities.txt
+identical    66084aac01030d8bbcf217fa32e2131369cd088a5d006de8c91c64d7b8d251a8  constants.txt
+identical    448e4fed20f4b37b605e4535ef853493f1bfae85b20786d5537b002388165ae8  reflection_certificate.txt
+identical    20f4fc1782195fbe1a5f7242f6660af5cc16686c6bc426b2a950d947e6d1018a  reflection_small.txt
+identical    94c50262c09d733f09f464702cbe97e63505f1364d46b7bb422c94f288728cf8  summary.txt
+identical    e8e5203437d13d86effd0d1d0eef2cb826c53615f79f6802b6895e9430b99da7  verify_direct11.txt
+identical    7e46f44372701739157a04de9dfc84b99b3716cb2e5c8a068e6d5aaabe0dad40  verify_direct13.txt
+identical    8604a5600021d8aefc52533e7565de8bbc07393d1a8cdd41866b9ca4e718cc5a  verify_gap.txt
+identical    2e942971da92a108117c116e351c675ddad065acbdbb19a15cf165ed7fa82398  verify_span.txt
+Part fixed (19 text outputs)
+without cpu  83db08d29a1d581478b68f723640285b251197aacee7c4952a5995fbc1d83433  h3.txt
+without cpu  d05c9b9055b9479796a9805c1f68092ce2e62a76bf4e27eb46cb342124774b82  raw/h3_0.txt
+without cpu  4f7240d99aeeb01bcf7a0532e7362337f61af3069253f3bf08a00f2fe7cdd0db  raw/h3_1.txt
+without cpu  ab4946d59d4362657ace0f0a84aefe29f3fe52ef65aff903dcf151925cd8f390  raw/h3_10.txt
+without cpu  be804f939cc06194e52a563c2114a67760783118c611512efef6510a3fe406f5  raw/h3_11.txt
+without cpu  257cb0c9b35101f813a0064481c43cba2bdc153da385832632ba14ef38bd32a8  raw/h3_12.txt
+without cpu  4196e472f338e6710eaadc158ceff6d15bc0536f18bfda5f76611c6574f96f64  raw/h3_13.txt
+without cpu  976d7e646556ec28e5fa76ab74f5ebb9772dc99e04d55760d71539ae5f770c35  raw/h3_14.txt
+without cpu  8a81e1fd6cad5908ee9d025983daf5d9a561c254de4210a871af4df10c574dbb  raw/h3_15.txt
+without cpu  407622d64d5c42e544258946367e818aa7fa63479a8cb828fb9f8d12d76c168d  raw/h3_2.txt
+without cpu  6d75c2c6520b6ac242bbde9ba0c7ba8a950e3659d1139e9bc7188c4a6c1a6df0  raw/h3_3.txt
+without cpu  ff3e542a69eb3e15831fa98013792dd6080f142d0e939bd98aa07664db990573  raw/h3_4.txt
+without cpu  d5880c01436c5cb80346e568dd55e074c6219a295748aa7855d58180d2e3fdb2  raw/h3_5.txt
+without cpu  eb72978bc2bd03c086513208f4c3f931388a9602d7afa405f606eb556f09f91a  raw/h3_6.txt
+without cpu  765630fceae080d597fe47b454456f1cc9a6e4ca600c9dc26e578b2f1e6b54df  raw/h3_7.txt
+without cpu  f173184f7d99a517f61a16c3b6c902e9e40fd7566a7bf850468af1569e47415c  raw/h3_8.txt
+without cpu  f1fe11cdf35ebf03b94a8c0d088e087d9de8a936a4dd6a3d92569a0c630d1242  raw/h3_9.txt
+identical    e50c8b3c4ff92be20e2f580300ae0dfd74ff88df383fc7d8f7a5ff8f06220147  raw/rot.txt
+identical    7360d5a2ffca96784f99c449cd5d1ebcaf18f9b0df7c112ce99044c2ce1e0f59  summary.txt
+Part direct (12 text outputs)
+identical    60edc2664a6c4fb41cd4a03ce282a1573dafe110b8b879d6b466011f8853cbd9  forms.txt
+identical    96de180a336d54a4595d62b144e3cfdd2f4f5b3d805e9b3b4df0667e116c804c  group0.txt
+identical    0ab203561a4913f78e18ceb62bfa663e9fa036bd738e67f923a3aa20d5d22d1f  group1.txt
+identical    21dc6444710e6922f138e32611b512f76b5d235c72634547bb7d2143604f0bdf  group2.txt
+identical    6293d05fc3f1d5d65702b857cc508cabced165a9ba05a89549e536e3f6453c44  group3.txt
+identical    489ef12e232939e36adcbfb1cd08b2ba111fc8882869b9779cc603a357859b31  group4.txt
+identical    abc28c2e11884560511089a340af5aab4906be3328384cb452efdbce1037a758  stage0.txt
+identical    5cca7981e875ef9323428c06aef1e9dd28cff2d7c1213f802a03497e2586cad6  stage1.txt
+identical    efc0cd3f2953d6887bde518306745c917e991751f9fe386469848b2554dcf73d  stage2.txt
+identical    d1d05fbd94d19336809ce18d129bc887a9cf41b653e48b3fc6966e52e1727bac  stage3.txt
+identical    e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  stage4.txt
+identical    6c97d0e09f657f6201f552ab5b6097826497a0f7991be01bc4d7f9e8680bd7de  summary.txt
+identical    44a36d05f03143133279ce7372ddfd2902e40e41e7fea12b732325b7803987f1  mixed/verified7.txt
+identical    e2387e8580e3d3cedce5378929437876d877cd656f53987cd2364264fb8cea56  mixed/tail7.txt
+identical    a209484eeee0c7171a5e041f87c82907e068cfcb4a69fd12359fec7a33c07011  audit.txt
+identical    6611afb8bda3bd740add941da5156f1046a8fdce8fd04d51048f6703a601f157  grid/audit.txt

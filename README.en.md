@@ -8,13 +8,14 @@ Can a regular $n$-gon be tiled by $k$ congruent copies of one set? A tile is a f
 
 | Polygon | Evidence | Files |
 |---|---|---|
-| Regular heptagon | **Impossible, proved in Lean 4.** The [previous snapshot](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469) included a manuscript and a partial formalization. The proof now ends in `Hepta.not_five : ¬ Hepta.Five 7`. | [Expanded statement](heptagon5/formal/GoalCheck.lean) · [Final proof](heptagon5/formal/Hepta/DualAll.lean) · [Axiom report](heptagon5/checkpoint/final-goal.log) · [Illustrated proof](output/pdf/正七边形全等五分不可行的形式化证明.pdf) |
+| Regular heptagon | **Impossible, proved in Lean 4.** The theorem `Hepta.not_five : ¬ Hepta.Five 7` now comes with [additional replay records](heptagon5/checkpoint/replay/README.md) for all 22 sectors. | [Expanded statement](heptagon5/formal/GoalCheck.lean) · [Final proof](heptagon5/formal/Hepta/DualAll.lean) · [Axiom report](heptagon5/checkpoint/final-goal.log) · [Illustrated proof](output/pdf/正七边形全等五分不可行的形式化证明.pdf) |
 | Regular undecagon | **Computer-assisted impossibility manuscript.** The final two positive-centre groups account for 960 and 588 parameter records. Each now has an exclusion record. | [Theorem 40](five/十一边形.md) · [PDF](output/pdf/正十一边形的全等五分.pdf) · [Trace](five/positive/logs/trace.tsv) |
 | Regular tridecagon | **Computer-assisted impossibility manuscript.** The argument covers 1,120 angular bands for progressions and 188 vertex sets for the remaining mixed case. | [Theorem 41](five/十三边形.md) · [PDF](output/pdf/正十三边形的全等五分.pdf) · [Eight stages](复核记录/十三边形/mixed/summary.txt) |
+| Regular heptadecagon | **Preliminary impossibility draft, still on the open list.** Of 3,272 mixed-case records at stage 7, the final tests exclude 3,266 directly and six by further subdivision. | [Draft](five/十七边形.md) · [15-page PDF](output/pdf/正十七边形的全等五分-初稿.pdf) · [Final tests](five/seventeen/缩减.md) · [Run records](复核记录/十七边形/README.md) |
 
-The heptagon proof uses only `propext`, `Classical.choice` and `Quot.sound`. Its 22 terminal sectors are part of the kernel proof. Additional fresh-environment replay is documented separately. The [undecagon orbit lemmas](five/positive/formal/README.md) cover a discrete step. Both new manuscripts require review of the mathematical reductions, coverage and numerical bounds. Neither has a full formal proof here.
+The heptagon proof uses only `propext`, `Classical.choice` and `Quot.sound`. Its 22 terminal sectors are part of the kernel proof. The base reduction and all 22 sectors were separately replayed from fresh environments. The top module was replayed with its imports. This release checked the evidence without rebuilding Lean. The [undecagon orbit lemmas](five/positive/formal/README.md) cover a discrete step. The undecagon, tridecagon and heptadecagon manuscripts still require independent review of the mathematical reductions, coverage and numerical bounds. None of the three has a full formal proof here.
 
-For this release we inspected the arguments and compared archived sources, outputs and per-case records. We relied on the previous runs without rerunning Lean or the solvers. Run `python3 -B audit/records.py` with Python 3.10 or later for the record checks. Rebuild instructions are in the [heptagon](heptagon5/README.md), [undecagon](复核记录/十一边形/README.md) and [tridecagon](复核记录/十三边形/README.md) directories. Most prose is in Chinese.
+For the heptadecagon we reran the algebra, rotations, order-three branch, direct non-progression branch, mixed initial domains and final stage. We sampled the two other band searches and independently encoded [27 local contradictions in Z3](audit/seventeen_smt.py). The [audit](VERIFICATION.md) identifies the large intermediate computations still relying on archived runs. Run `python3 -B audit/records.py` with Python 3.10 or later for the record checks. Rebuild instructions are in the [heptagon](heptagon5/README.md), [undecagon](复核记录/十一边形/README.md), [tridecagon](复核记录/十三边形/README.md) and [heptadecagon](复核记录/十七边形/README.md) directories. Most prose is in Chinese.
 
 ## Prime-sided polygons
 
@@ -22,7 +23,7 @@ For this release we inspected the arguments and compared archived sources, outpu
 
 The original five-part conjecture is the case $k=5$. The smallest new case asks whether a regular heptagon can be divided into six congruent parts. It remains open. The [conjecture page](CONJECTURE.md) relates both statements to earlier public questions.
 
-[Download the supplementary archives](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29) for the undecagon and tridecagon subdivision trees and an alternative compact heptagon certificate. All Lean sources for the main heptagon proof are in the repository.
+[This release](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29) includes a heptadecagon replay bundle, a reviewed heptagon proof archive and two PDFs. [Download the previous supplements](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-2026-12-29) for the undecagon and tridecagon subdivision trees and an alternative compact heptagon certificate. All Lean sources for the main heptagon proof are in the repository.
 
 ## Constructions and case counts
 

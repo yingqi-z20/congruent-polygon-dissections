@@ -1,0 +1,3 @@
+2026-12-28T09:29:43+00:00 leanchecker -v --fresh Hepta.Dual14Join
+replaying Hepta.Dual14Join with --fresh
+2026-12-28T11:22:38+00:00 end Hepta.Dual14Join seconds 6503.74 exit 0

@@ -1,0 +1,24 @@
+7  archived Linux files 49  identical product hashes 22515  extra fresh sectors [0, 1, 5, 6, 7, 8, 13, 14, 20]
+7  final Linux files 65 including all 49 earlier files, fresh base + 22 sectors, ordinary top, fresh join
+7  sources 4511  axiom queries 665  sector inventories 22  terminal cases 1639534
+11 group 04 rows 588 direction intervals 1097 budget deferrals 9209 open 0
+11 group 13 rows 960 direction intervals 1733 budget deferrals 7714 open 0
+13 arithmetic progressions 70  bands 1120  leaves 259760564  directional cuts 49781
+13 AP, H3 and two offset branches [259760564, 2252087, 20609308, 128922141] total leaves 411544100
+13  macOS mixed summary matches Linux. Tree comparison logged.
+13 stage 0 inputs 0 deferred tests 0 remaining 17225
+13 stage 1 inputs 17225 deferred tests 315797 remaining 2788
+13 stage 2 inputs 7070 deferred tests 187005 remaining 2371
+13 stage 3 inputs 2371 deferred tests 73923 remaining 1424
+13 stage 4 inputs 1424 deferred tests 30665 remaining 683
+13 stage 5 inputs 683 deferred tests 16416 remaining 44
+13 stage 6 inputs 44 deferred tests 1048 remaining 35
+13 stage 7 inputs 35 deferred tests 0 remaining 0
+17 rotation: 32 groups, 2535 contiguous intervals
+17 AP: 1952 bands, 614342521 leaves. Largest (27, 4, 0, 0) 315644437
+17 H3: 16 bands, 5800966 leaves
+17 offset: 64 + 128 bands, 80420519 355067565 leaves, unlisted kind 1 hits 1443
+17 AP + H3 + offset: 2160 bands, 1055631571 leaves
+17 mixed 7 rows 3272 bands 6092 in SMT test domains 974 2788
+17 grid 9 rows 382 bands 524 in SMT test domains 382 524
+Tables match. 840 baseline cells + 3 extras. 511 pending. 12 separate illustrations.

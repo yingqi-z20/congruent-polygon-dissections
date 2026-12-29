@@ -1,0 +1,5 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'Hepta.Offset.Dual.ReviewLeaf.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewLeaf.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewLeaf.rejects_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hepta.Offset.Dual.ReviewLeaf.original_closes' depends on axioms: [propext, Classical.choice, Quot.sound]

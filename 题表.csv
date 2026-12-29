@@ -124,7 +124,7 @@
 7,2,已有构造,沿用起始表,,,,baseline/README.md,,
 7,3,已有反证,沿用起始表,,,,baseline/README.md,,
 7,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-7,5,未定,Lean 已证明不可分,,Lean 已证明 Hepta.not_five，允许整份翻面、不连通和孔洞。,单题工程核验了全部 22 个角带。适用范围和复核方法见新版 PDF 第 3、18 至 20 页。,output/pdf/正七边形全等五分不可行的形式化证明.pdf,heptagon5/README.md | heptagon5/formal/Hepta/DualAll.lean | heptagon5/formal/GoalCheck.lean | heptagon5/核验记录.md | output/pdf/正七边形全等五分的证明详解.pdf,cd heptagon5/formal && export LEAN_NUM_THREADS=1 && lake exe cache get && lake build Hepta && lake env lean GoalCheck.lean && lake env lean Audit.lean
+7,5,未定,Lean 已证明不可分,,Lean 已证明 Hepta.not_five，允许整份翻面、不连通和孔洞。,基础归约和 22 个角带已分别通过空环境重放，顶层为普通重放。适用范围和复核方法见新版 PDF 第 3、18 至 20 页。,output/pdf/正七边形全等五分不可行的形式化证明.pdf,heptagon5/README.md | heptagon5/formal/Hepta/DualAll.lean | heptagon5/formal/GoalCheck.lean | heptagon5/核验记录.md | output/pdf/正七边形全等五分的证明详解.pdf,cd heptagon5/formal && export LEAN_NUM_THREADS=1 && lake exe cache get && lake build Hepta && lake env lean GoalCheck.lean && lake env lean Audit.lean
 7,6,未定,未解有记录,,已排除一批共心角度，必须缩短直径且混用定向。,一般角度和平移。,pent6/七边形共心角度.md,pent6/README.md,
 7,7,已有构造,沿用起始表,,,,baseline/README.md,,
 7,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
@@ -425,7 +425,7 @@
 17,2,已有构造,沿用起始表,,,,baseline/README.md,,
 17,3,已有反证,沿用起始表,,,,baseline/README.md,,
 17,4,已有特别构造,沿用起始表,,,,baseline/README.md,,
-17,5,未定,未解有记录,,已排除母图旋转伙伴和三份绕同一点相差 120 度的指定分组。,反射伙伴的其他分支。,five/README.md,oddsmall/prime.zh.md,
+17,5,未定,未解有记录,,"已有计算机辅助反证初稿。混合型第 7 轮留下 3,272 条记录，6 条需继续细分，主计算最终无未决项。",已复算部分分支并另验 27 组局部条件。几何归约、边界和全链程序仍待独立审阅。,five/十七边形.md,five/seventeen/README.md | five/seventeen/缩减.md | 复核记录/十七边形/README.md | output/pdf/正十七边形的全等五分-初稿.pdf | VERIFICATION.md | audit/seventeen_smt.py,python3 -B five/seventeen/audit.py --grid
 17,6,未定,未解,,一般必要条件要求缩短直径且混用两种定向。,本次没有该格的一般解答。,pent6/README.md,,
 17,7,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,
 17,8,未定,未解,,一般必要条件要求每份直径小于母图直径。,本次没有该格的一般解答。,pent6/直径.md,,

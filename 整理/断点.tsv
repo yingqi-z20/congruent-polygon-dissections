@@ -17,7 +17,7 @@ n	k	当前进展	尚缺	入口
 14	30	已有连通性、整数流和步长排除区间。	第 5 节的实权不等式。	even6/flow/README.md
 15	16	一个候选的面积、整数关系和全域下降路径已有论证。	仍缺严格正实流。最后一次近似求解有 1123 个负权。	hexagon/待解候选.md
 16	12	两组抽样候选通过有限球筛查。	整数关系、连通性与严格实流都未完成。	even6/README.md even6/c16b/候选.txt
-17	5	已排除母图旋转伙伴和三份绕同一点相差 120 度的指定分组。	反射伙伴的其他分支。	five/README.md oddsmall/prime.zh.md
+17	5	已有计算机辅助反证初稿。混合型第 7 轮留下 3,272 条记录，6 条需继续细分，主计算最终无未决项。	已复算部分分支并另验 27 组局部条件。几何归约、边界和全链程序仍待独立审阅。	five/十七边形.md five/seventeen/README.md five/seventeen/缩减.md 复核记录/十七边形/README.md output/pdf/正十七边形的全等五分-初稿.pdf VERIFICATION.md audit/seventeen_smt.py
 18	16	仅有探索性计算。	没有可核验的正解或一般反证。	odd8/README.md
 19	5	已排除母图旋转伙伴和三份绕同一点相差 120 度的指定分组。	反射伙伴的其他分支。	five/README.md oddsmall/prime.zh.md five/h3/证明.md
 19	6	已排除部分母图角度的共心放置。	一般旋角、非共心和平移参数。	pent6/奇数边形共心角界.md pent6/README.md
