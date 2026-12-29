@@ -1,0 +1,106 @@
+version: v0.4
+
+project:
+  name: "A regular heptagon admits no dissection into five congruent polygonal tiles"
+  description: >-
+    No five isometric copies of a single polygonal set can cover a regular
+    heptagon exactly with pairwise disjoint interiors. The tile may be any
+    nonempty finite union of closed convex polygons with nonempty interiors.
+    It may have holes or disconnected components. Each copy is obtained by
+    applying one plane isometry to the entire tile, and reflections are allowed.
+  authors: ["Yingqi Zhang"]
+  responsible_maintainers: ["Yingqi Zhang"]
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.MG]
+  msc2020: [52C20, 52B45]
+
+sources:
+  - title: "正七边形能否分成五个全等部分 (Can a regular heptagon be divided into five congruent parts?)"
+    type: other
+    id: "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/heptagon5/README.md"
+    location: "heptagon5/manuscript/theorem.md and the two branches indexed in heptagon5/README.md"
+    relationship: formalizes
+    note: >-
+      This project's earlier computer-assisted manuscript stated the impossibility
+      result and included a partial Lean development. The completed proof
+      establishes the same claim with new formal reductions and certificates.
+  - title: "Regular polygon dissection table"
+    type: other
+    authors: ["dtq1997"]
+    id: "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/table/table.zh-CN.svg"
+    location: "The cell for seven sides and five pieces"
+    relationship: background
+    note: "The table motivated the question. Its entries are not assumptions of the proof."
+  - title: "Discussion of congruent dissections of regular polygons on Chaoli"
+    type: web discussion
+    id: "https://chaoli.club/index.php/12478/0"
+    relationship: background
+    note: "Context for the family of dissection questions."
+
+related_formalizations:
+  - id: "https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree"
+    relationship: adapts
+    note: >-
+      RegThree concerns three pieces. We reuse and adapt geometric definitions,
+      support and endpoint arguments, and parts of the Lean code under Apache-2.0.
+      See NOTICE and the module headers. The five-piece conclusion is from the
+      present project.
+  - id: "https://github.com/yingqi-z20/congruent-polygon-dissections/tree/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal"
+    relationship: builds-on
+    note: >-
+      The same project's first complete proof has the identical definitions
+      and final theorem. This snapshot contains the full compact variant with
+      projective reduction at order 28, a sharper translation bound and packed
+      integer certificates. It also includes the expanded Comparator statement.
+
+status:
+  scope: >-
+    The closed regular heptagon with vertices on the unit circle at angles
+    2 pi i / 7 for i from 0 through 6. Boundaries may be shared. No bound on
+    the finite number of polygons in a tile is assumed. Arbitrary sets and
+    independent motions of components are outside the claim.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: Hepta.no_five_congruent_polygonal_tiles
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: >-
+        Multiple agents contributed to mathematical exploration, Lean proofs,
+        generation and checking of certificates, documentation and review.
+        Codex prepared the Challenge and Solution for this submission.
+    - method: other
+      tool_setup: >-
+        Search programs produced finite certificates. Lean proves the
+        checkers sound and evaluates the certificates by kernel reduction.
+        No external solver output is taken as a hypothesis.
+  notes: >-
+    Yingqi Zhang is the responsible author and maintainer. AI contributed
+    substantially to both the mathematics and its formalization.
+
+fidelity:
+  divergences: >-
+    The target uses a fixed unit circumcircle and a specified orientation.
+    The statement in Solution.lean unfolds the geometry of Hepta.not_five
+    by definitional equality. The proof uses a different certificate encoding
+    from the earlier manuscript. No general classification is asserted.
+
+review:
+  status: agent-reviewed
+  reviewers: ["OpenAI Codex"]
+  notes: >-
+    Internal checks covered the expanded statement, Lean builds, axiom
+    dependencies and selected module replays. The compact variant has no
+    claimed single fresh replay of its entire dependency graph. No independent
+    human peer review or verification of every proof step by a human is claimed.

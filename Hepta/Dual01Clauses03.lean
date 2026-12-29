@@ -1,0 +1,33 @@
+module
+public import Hepta.PackedProof
+
+@[expose] public section
+
+namespace Hepta.Offset.Dual.S1
+set_option Elab.async false
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+set_option linter.style.longLine false
+def a978 : Clause 1 := clause 1 (script 3 32 0 319803029030634772305204084574061174597570801188) (by decide +kernel)
+def a983 : Clause 1 := clause 1 (script 1 32 0 14912714236823780494098628895652583051473206087780271523238) (by decide +kernel)
+def a984 : Clause 1 := clause 1 (script 2 32 13 3656999609671192564789927020391581202) (by decide +kernel)
+def a985 : Clause 1 := clause 1 (script 1 32 0 70423301880589601705126762039071432311858734072251780702473663994135065550396433) (by decide +kernel)
+def a988 : Clause 1 := clause 1 (script 0 0 0 331277572392881101967537645968143704106219094043) (by decide +kernel)
+def a989 : Clause 1 := clause 1 (script 0 0 0 4820723150520368682482514704117022747) (by decide +kernel)
+def a991 : Clause 1 := clause 1 (script 0 32 0 8840513231433331031882581163620499936975719340403555049025301) (by decide +kernel)
+def a993 : Clause 1 := clause 1 (script 1 0 0 4652947049596457095416837110730083341) (by decide +kernel)
+def a995 : Clause 1 := clause 1 (script 0 0 0 74846422408726616244325739461608055299211382803046572) (by decide +kernel)
+def a998 : Clause 1 := clause 1 (script 0 8 0 180967544949625463044357914971090913037550190222535758778843625570225112483853) (by decide +kernel)
+def a999 : Clause 1 := clause 1 (script 0 0 0 74846422408726616244325739461608055299211380387118252) (by decide +kernel)
+def a1002 : Clause 1 := clause 1 (script 0 48 0 395828958798825583323993620108254618524032950377032463304656656299079642902) (by decide +kernel)
+def a1008 : Clause 1 := clause 1 (script 0 32 0 854528321710728965056657841271850038489676487535769024851544833890034764092367059520063337620832782) (by decide +kernel)
+def a1010 : Clause 1 := clause 1 (script 2 0 0 8441919172380574243666843669902357) (by decide +kernel)
+def a1012 : Clause 1 := clause 1 (script 0 32 0 4652947053310277213272977729269016589) (by decide +kernel)
+def a1013 : Clause 1 := clause 1 (script 3 0 0 1219951740381754960313286710505060611403303) (by decide +kernel)
+def a1014 : Clause 1 := clause 1 (script 2 0 0 26013666137135873277677547047) (by decide +kernel)
+def a1017 : Clause 1 := clause 1 (script 0 16 0 65866956348965548216421801430055760033462096057740972) (by decide +kernel)
+def a1021 : Clause 1 := clause 1 (script 0 32 0 4652947053310277240943093839833353229) (by decide +kernel)
+def a1022 : Clause 1 := clause 1 (script 3 0 0 28489546224930005863927918119) (by decide +kernel)
+def a1026 : Clause 1 := clause 1 (script 3 0 0 26013665980338548650743705127) (by decide +kernel)
+
+end Hepta.Offset.Dual.S1

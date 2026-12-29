@@ -1,0 +1,15 @@
+The modules marked "Adapted from" are derived from RegThree in
+dtq1997/polygon-dissection, revision cca097a75c1275f8a2d561c9a6cfe4070d8b05ca
+https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree
+Apache License, Version 2.0 (see LICENSE).
+
+All adapted modules use the Hepta namespace. Basic, Layout, Marks, Owners,
+Missing, Bend, Intercept, Transfer now use five placements. The three-tile
+structures and results in Jump, Motion and Layout, and the exclusion of
+partners specific to three pieces in Transfer, have been removed.
+Bend uses additivity over a finite indexed family, proved in Additive.
+The mathematical conclusion for five pieces is not attributed to that project.
+Mass and Endpoint keep the geometry and common-divisor lemmas. Their
+three-term kernel argument is generalized to five terms in Kernel.
+Exterior, Moments and Views (from Partner) retain the outer endpoint
+formula, moment and view lemmas used here, with the count changed to five.

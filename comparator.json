@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["Hepta.no_five_congruent_polygonal_tiles"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
