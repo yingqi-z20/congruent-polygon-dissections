@@ -1,0 +1,53 @@
+name: Prepare the pinned Lean toolchain
+description: Install Lean 4.37.1 and optionally the project's Mathlib imports
+inputs:
+  build:
+    description: Prepare source dependencies and disk space for a build
+    default: "false"
+    required: false
+runs:
+  using: composite
+  steps:
+    - name: Free space on the disposable Ubuntu runner
+      if: inputs.build == 'true'
+      uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be # v1.3.1
+      with:
+        tool-cache: false
+        android: true
+        dotnet: true
+        haskell: true
+        large-packages: false
+        docker-images: true
+        swap-storage: false
+    - name: Install the release and verify its SHA-256
+      shell: bash
+      run: |
+        cd "$RUNNER_TEMP" || exit 1
+        curl --fail --location --silent --show-error --retry 5 --retry-all-errors \
+          -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.37.1/lean-4.37.1-linux.tar.zst
+        echo 'dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1  lean.tar.zst' | sha256sum -c -
+        tar --zstd -xf lean.tar.zst
+        echo "$RUNNER_TEMP/lean-4.37.1-linux/bin" >> "$GITHUB_PATH"
+        echo "LEAN_SYSROOT=$RUNNER_TEMP/lean-4.37.1-linux" >> "$GITHUB_ENV"
+        df -h .
+        nproc
+        free -h
+    - name: Restore pinned dependencies from the common build
+      if: inputs.build == 'true'
+      id: deps
+      uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5
+      with:
+        path: .lake/packages
+        key: deps-${{ github.run_id }}-${{ github.sha }}
+    - name: Fetch only dependencies imported by the two targets
+      if: inputs.build == 'true' && steps.deps.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        lean --version
+        lake exe cache get Challenge Solution
+    - name: Share dependency downloads within this run
+      if: github.job == 'core' && steps.deps.outputs.cache-hit != 'true'
+      uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5
+      with:
+        path: .lake/packages
+        key: deps-${{ github.run_id }}-${{ github.sha }}

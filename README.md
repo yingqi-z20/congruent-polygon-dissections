@@ -58,6 +58,31 @@ The permitted axioms are `propext`, `Classical.choice` and `Quot.sound`.
 For an independent comparison on Linux with Bubblewrap installed, run
 `lake comparator --config comparator.json` in a separate clean checkout.
 
+### Parallel verification on GitHub
+
+The [branch workflow](.github/workflows/palomar.yml) builds the common imports
+once, distributes the remaining branches across 17 Ubuntu jobs and lets Lake
+rehash and build the complete Solution. Each job has its own six-hour limit.
+The [partition plan](.github/ci/plan.py) groups the 22 sectors and six
+geometric results by estimated cost. Five large branches split again for replay.
+
+The [comparison](.github/ci/Check.lean) runs Lake's statement and axiom checks
+on the complete Challenge and Solution exports. It compares the declarations
+in the branch exports with the full Solution. For each of 18 joining theorems,
+it abstracts previously proved inputs as typed arguments. Substituting those
+inputs back into the exported implication must recover the original theorem
+type and proof term. Every declaration in the full export must be covered.
+
+Each of the 22 branch exports and the additional export of joining implications
+must pass both `leanchecker --from-export` and `con-ron --verified`. The final
+job matches their SHA-256 digests to the comparison report. Build archives
+and exports are retained for two days to support rerunning failed jobs.
+
+This is a repository check. It relies on the partition and comparison code,
+uses separate kernel runs and does not reproduce Palomar's isolation or
+official registry decision. A push with `[palomar-preflight]` in the head
+commit message selects the original pinned Palomar preflight instead.
+
 ## Credit and scope of review
 
 The [earlier manuscript](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469/heptagon5)

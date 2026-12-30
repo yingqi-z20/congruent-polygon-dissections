@@ -1,4 +1,4 @@
-name: Palomar mechanical preflight
+name: Heptagon proof verification
 
 on:
   push:
@@ -7,8 +7,14 @@ on:
 permissions:
   contents: read
 
+env:
+  LEAN_NUM_THREADS: "4"
+  LEAN_ABORT_ON_PANIC: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+
 jobs:
   palomar-preflight:
+    if: contains(github.event.head_commit.message, '[palomar-preflight]')
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}
@@ -18,3 +24,160 @@ jobs:
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  core:
+    if: "!contains(github.event.head_commit.message, '[palomar-preflight]')"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    outputs:
+      build: ${{ steps.plan.outputs.build }}
+      replay: ${{ steps.plan.outputs.replay }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: plan
+        run: python3 .github/ci/plan.py >> "$GITHUB_OUTPUT"
+      - uses: ./.github/ci
+        with:
+          build: "true"
+      - name: Build the independent statement and common imports
+        run: python3 .github/ci/verify.py build core
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: part-core
+          path: share/core.tar.zst
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 2
+
+  branches:
+    needs: core
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        group: ${{ fromJSON(needs.core.outputs.build) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.github/ci
+        with:
+          build: "true"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: part-core
+          path: share
+      - name: Build and export closed proof branches
+        env:
+          GROUP: ${{ matrix.group }}
+        run: python3 .github/ci/verify.py build "$GROUP"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: part-${{ matrix.group }}
+          path: share/${{ matrix.group }}*.zst
+          if-no-files-found: error
+          compression-level: 0
+          overwrite: true
+          retention-days: 2
+
+  compare:
+    needs: branches
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.github/ci
+        with:
+          build: "true"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: part-*
+          merge-multiple: true
+          path: share
+      - name: Build Solution and compare the complete proof with every export
+        run: |
+          ulimit -s 131072
+          python3 .github/ci/verify.py compare
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: proof-joins
+          path: share/joins.ndjson.zst
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 2
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: report-comparison
+          path: reports/comparison.json
+          if-no-files-found: error
+          overwrite: true
+
+  replay:
+    needs: [core, compare]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.core.outputs.replay) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/ci/
+            /comparator.json
+            /lean-toolchain
+            /Hepta/Dual*Join.lean
+      - uses: ./.github/ci
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: ${{ matrix.group == 'joins' && 'proof-joins' || format('part-{0}', matrix.group) }}
+          path: share
+      - name: Replay with Lean and con-ron
+        env:
+          LEAF: ${{ matrix.leaf }}
+          LEAN_STACK_SIZE_KB: "1048576"
+        run: |
+          ulimit -s 131072
+          python3 .github/ci/verify.py replay "$LEAF"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: report-${{ matrix.leaf }}
+          path: reports/${{ matrix.leaf }}.json
+          if-no-files-found: error
+          overwrite: true
+
+  verdict:
+    needs: [core, branches, compare, replay]
+    if: always() && needs.core.result != 'skipped'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Require all stages to succeed
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: jq -e 'all(.[]; .result == "success")' <<< "$RESULTS"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/ci/
+            /Hepta/Dual*Join.lean
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: report-*
+          path: reports
+          merge-multiple: true
+      - name: Match all kernel reports to the compared exports
+        run: python3 .github/ci/verify.py verdict
