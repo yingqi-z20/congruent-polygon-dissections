@@ -5,6 +5,16 @@ static_assert(11<=Sides&&Sides<=31&&Sides%2);
 struct Tangents:Cover{
   using Cover::Cover;
   I tested=0,byCorner=0;
+#ifdef AP_HARMONIC
+  I byIntegral=0,tries=0;
+  // See projection.py. The polynomial covers the entire last angular band.
+  bool integral(const Box& b){
+      ++tries;
+      I c=b.m[0],r=b.d[0],x=c+b.m[1],s=r+b.d[1],y=b.m[2],t=b.d[2];
+      return y>t&&100*(c-r)>=-10*(y-t)&&100*(c+r)<=7*(y-t)
+             &&100*(x-s)>=-18*(y-t)&&100*(x+s)<=-15*(y+t);
+  }
+#endif
   struct Mark {
       I lo,hi; // Support axis in steps, denominator (2*h*H).
       int e;
@@ -171,6 +181,9 @@ struct Tangents:Cover{
   }
   void visit2(Box b,int dep){
        if(b.d[0]-b.m[0]<low){++leaves;return;}
+#ifdef AP_HARMONIC
+       if(integral(b)){++byIntegral;++leaves;return;}
+#endif
        int r=0;
        for(int i=1;i<4;i++)if(b.d[i]*(1+3*(i==3))>b.d[r]*(1+3*(r==3)))r=i;
        I w=b.d[r]*(1+3*(r==3));
@@ -198,6 +211,25 @@ struct Tangents:Cover{
 };
 
 int main(int argc,char**argv){
+#ifdef AP_TANGENT_SUBBAND
+   must(argc==6);
+   int h=atoi(argv[1]),step=atoi(argv[2]),beta=atoi(argv[3]),k=atoi(argv[4]),m=atoi(argv[5]);
+   must(0<=k&&k<m&&m<=H/2&&H%(2*m)==0);
+   must(Sides==29&&beta==0&&((h==75&&step==31)||(h==18&&step==5)));
+#ifdef AP_HARMONIC
+   must(h==18&&step==5&&256*k>=141*m&&256*(k+1)<=142*m);
+#endif
+   Tangents z(Sides,h,step,beta);
+   z.visit2({{0,0,0,(2*k+1)*H/(2*m)},{H,2*H,H,H/(2*m)}},0);
+   I total=z.made+z.byCorner;
+#ifdef AP_HARMONIC
+   total+=z.byIntegral;
+#endif
+   printf("n=%d h=%d step=%d beta=%d v=%d/%d boxes=%lld certificates=%lld",Sides,h,step,beta,k,m,(long long)z.leaves,(long long)total);
+#else
+#ifdef AP_HARMONIC
+#error AP_HARMONIC requires AP_TANGENT_SUBBAND
+#endif
    must(argc==5);
    int h=atoi(argv[1]),step=atoi(argv[2]),beta=atoi(argv[3]),k=atoi(argv[4]);
    must(0<=k&&k<16&&h<3*Sides);
@@ -208,7 +240,11 @@ int main(int argc,char**argv){
    }
    z.visit2({{0,0,0,(2*k+1)*H/32},{H,2*H,H,H/32}},0);
    printf("n=%d h=%d step=%d beta=%d v=%d/16 boxes=%lld certificates=%lld",Sides,h,step,beta,k,(long long)z.leaves,(long long)(z.made+z.byCorner));
+#endif
    for(int j=0;j<10;j++)if(z.attempt[j])printf(" %d:%lld/%lld",j,(long long)z.hits[j],(long long)z.attempt[j]);
    printf(" 10:%lld/%lld",(long long)z.byCorner,(long long)z.tested);
+#ifdef AP_HARMONIC
+   printf(" 11:%lld/%lld",(long long)z.byIntegral,(long long)z.tries);
+#endif
    puts("");
 }

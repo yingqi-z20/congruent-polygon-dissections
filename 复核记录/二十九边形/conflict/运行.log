@@ -1,0 +1,43 @@
+checking labels, gap 0
+moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508
+checking labels, gap 1
+moves 378 intervals 5278 full 38 edges 32725366 cyclic components 2739
+running 12 scale 8192 tasks 686 rows 686
+subtasks 12 686
+progress 12 20 / 686 0 s
+progress 12 25 / 686 0 s
+progress 12 50 / 686 0 s
+progress 12 75 / 686 1 s
+progress 12 100 / 686 1 s
+progress 12 125 / 686 1 s
+progress 12 150 / 686 1 s
+progress 12 175 / 686 1 s
+progress 12 200 / 686 1 s
+progress 12 225 / 686 2 s
+progress 12 250 / 686 2 s
+progress 12 275 / 686 2 s
+progress 12 300 / 686 2 s
+progress 12 325 / 686 2 s
+progress 12 350 / 686 2 s
+progress 12 375 / 686 3 s
+progress 12 400 / 686 3 s
+progress 12 425 / 686 3 s
+progress 12 450 / 686 3 s
+progress 12 475 / 686 9 s
+progress 12 500 / 686 14 s
+progress 12 525 / 686 54 s
+progress 12 550 / 686 82 s
+progress 12 575 / 686 99 s
+progress 12 600 / 686 111 s
+progress 12 625 / 686 123 s
+progress 12 650 / 686 130 s
+progress 12 675 / 686 136 s
+result 12 8192 686 686 1074 7195 134162 3737397 5 231 302 139.24 s
+Traceback (most recent call last):
+  File "<work>/cross29/five/twentynine/advance.py", line 125, in <module>
+    main()
+  File "<work>/cross29/five/twentynine/advance.py", line 114, in main
+    replay.cover(
+  File "<work>/cross29/src/p29/replay.py", line 249, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

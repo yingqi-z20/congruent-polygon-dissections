@@ -1,0 +1,25 @@
+checking labels, gap 0
+moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508
+checking labels, gap 1
+moves 378 intervals 5278 full 38 edges 32725366 cyclic components 2739
+running 5 scale 64 tasks 2828 rows 8421
+progress 5 20 / 2828 6 s
+progress 5 100 / 2828 29 s
+progress 5 500 / 2828 129 s
+progress 5 1000 / 2828 351 s
+progress 5 1500 / 2828 362 s
+progress 5 2000 / 2828 370 s
+progress 5 2500 / 2828 376 s
+result 5 64 2828 8421 8421 78297 3653048 50466784 7590 832 1477 413.04 s
+running 6 scale 128 tasks 422 rows 832
+progress 6 20 / 422 416 s
+progress 6 100 / 422 428 s
+result 6 128 422 832 2253 26691 1016837 20417724 1693 423 736 725.48 s
+Traceback (most recent call last):
+  File "<work>/paths29/five/twentynine/advance.py", line 116, in <module>
+    main()
+  File "<work>/paths29/five/twentynine/advance.py", line 105, in main
+    replay.cover(
+  File "<work>/paths29/src/p29/replay.py", line 218, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

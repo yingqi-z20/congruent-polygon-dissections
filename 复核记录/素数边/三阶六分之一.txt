@@ -1,0 +1,18 @@
+slow 0 ratio 1/6 band 0/8 target 4096 cap 5 leaves 191358 domain 5652 made 1576 trials 645680 maxdepth 5 open 0 time 4.723
+slow 0 ratio 1/6 band 1/8 target 4096 cap 5 leaves 219993 domain 7447 made 1780 trials 511179 maxdepth 5 open 0 time 3.619
+slow 0 ratio 1/6 band 2/8 target 4096 cap 5 leaves 262464 domain 9218 made 1528 trials 435841 maxdepth 5 open 0 time 3.949
+slow 0 ratio 1/6 band 3/8 target 4096 cap 5 leaves 146099 domain 10433 made 714 trials 199458 maxdepth 5 open 0 time 1.835
+slow 0 ratio 1/6 band 4/8 target 4096 cap 5 leaves 97070 domain 6470 made 385 trials 70044 maxdepth 5 open 0 time 1.008
+slow 0 ratio 1/6 band 5/8 target 4096 cap 5 leaves 43661 domain 2292 made 302 trials 43637 maxdepth 4 open 0 time 0.392
+slow 0 ratio 1/6 band 6/8 target 4096 cap 5 leaves 61300 domain 2307 made 435 trials 78795 maxdepth 4 open 0 time 0.659
+slow 0 ratio 1/6 band 7/8 target 4096 cap 5 leaves 77705 domain 3033 made 745 trials 279473 maxdepth 5 open 0 time 2.109
+slow 1 ratio 1/6 band 0/8 target 4096 cap 5 leaves 1044141 domain 25887 made 3572 trials 3566038 maxdepth 5 open 0 time 34.341
+slow 1 ratio 1/6 band 1/8 target 4096 cap 5 leaves 835427 domain 38446 made 4622 trials 2622339 maxdepth 5 open 0 time 17.780
+slow 1 ratio 1/6 band 2/8 target 4096 cap 5 leaves 827709 domain 51574 made 4697 trials 3183469 maxdepth 5 open 0 time 22.053
+slow 1 ratio 1/6 band 3/8 target 4096 cap 5 leaves 216709 domain 21326 made 1094 trials 434636 maxdepth 5 open 0 time 2.850
+slow 1 ratio 1/6 band 4/8 target 4096 cap 5 leaves 154640 domain 16735 made 851 trials 344232 maxdepth 5 open 0 time 2.044
+slow 1 ratio 1/6 band 5/8 target 4096 cap 5 leaves 164326 domain 15072 made 888 trials 254671 maxdepth 4 open 0 time 1.635
+slow 1 ratio 1/6 band 6/8 target 4096 cap 5 leaves 200322 domain 10279 made 924 trials 295911 maxdepth 4 open 0 time 2.018
+slow 1 ratio 1/6 band 7/8 target 4096 cap 5 leaves 508657 domain 25966 made 2310 trials 1739696 maxdepth 5 open 0 time 14.297
+regime 0 bands 8 leaves 1099650 domain 46852 made 7465 trials 2264107 maxdepth 5 open 0
+regime 1 bands 8 leaves 3951931 domain 205285 made 18958 trials 12440992 maxdepth 5 open 0

@@ -1,0 +1,1 @@
+recipes 33 boxes 1584 corners 12672 inequalities 1303296

@@ -1,0 +1,15 @@
+严格实流已核验 10522 个源胞腔 121703 个正系数
+剩余端点 {(1, (0, 0, 0, 0, -18, 0)): -24576, (1, (0, 0, 0, 0, 0, -18)): 24576, (1, (0, 0, 0, 0, 0, 36)): -24576, (1, (0, 0, 0, 0, 36, 0)): 24576}
+中心换层和小位移已核验
+全部 30 个下降区域已核验
+chambers 10522
+target records 838684
+source records 72478
+ok
+zero certificates: case A 17836 case B 49857
+target chunks 205 final 1731528110297698637701702806
+source chunks 18 final 1717024538780109163964654720
+292 files regenerated, 9892658 bytes, all identical.
+existence f6acdbcfc8cfc643273d8d8774c3a5e45e105a51010a20dea919620c3d893a4a
+existence/Existence/Nine/Data d337b595dca51795a8c684099fb065a505ed66800bf469a5ff7f78fdf9380310
+. d597a8bb56e09fc94bbb09a9b2aceb285fbeb981a3ba29c5dee85e239c4e843a

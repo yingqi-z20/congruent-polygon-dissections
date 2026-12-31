@@ -1,0 +1,38 @@
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Checking TrianglePieces/Angles.lean
+Checking TrianglePieces/Balance.lean
+Checking TrianglePieces/Frame.lean
+Checking TrianglePieces/Diagram.lean
+Checking TrianglePieces/Centers.lean
+Checking TrianglePieces/Zero.lean
+Checking TrianglePieces/Lens.lean
+Checking TrianglePieces/Two.lean
+Checking TrianglePieces/Sides.lean
+Checking TrianglePieces/One.lean
+Checking TrianglePieces/VertexFan.lean
+Checking TrianglePieces/Bisect.lean
+Checking TrianglePieces/Construction.lean
+Checking TrianglePieces/Statement.lean
+Checking TrianglePieces.lean
+'Poly.Pieces.triangle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Pieces.triangle_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Pieces.triangle_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Pieces.triangle_budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TrianglePieces 15 modules, 425 declarations, 340 theorems (170 public, non-internal names)
+Poly 93 modules, 1966 declarations, 1531 theorems (892 public, non-internal names)
+Hepta 20 modules, 569 declarations, 434 theorems (284 public, non-internal names)
+replaying TrianglePieces.Two
+replaying TrianglePieces.Angles
+replaying TrianglePieces.Construction
+replaying TrianglePieces.VertexFan
+replaying TrianglePieces.Zero
+replaying TrianglePieces.Balance
+replaying TrianglePieces.Sides
+replaying TrianglePieces.Bisect
+replaying TrianglePieces.Diagram
+replaying TrianglePieces.Frame
+replaying TrianglePieces.One
+replaying TrianglePieces.Statement
+replaying TrianglePieces.Lens
+replaying TrianglePieces.Centers
+replaying TrianglePieces

@@ -3,6 +3,9 @@
 #include <unordered_map>
 #include "mesh.hpp"
 #define ISMESH
+#ifdef OFFSET_BANK
+#include "bank.hpp"
+#endif
 struct Solver{
  int n,beta;
  Gate g;
@@ -12,6 +15,9 @@ struct Solver{
  I leaves=0,open=0,hit=0,first=0,dual=0;
  I limit=H/24000;
  I visits[12]{},ok[12]{};
+#ifdef OFFSET_BANK
+ Bank bank;
+#endif
  deque<pair<Seed,int>> good;
  Solver(int n,int beta):n(n),beta(beta),g(n,beta),tree(g){}
  const Tab& table(I a){
@@ -34,7 +40,14 @@ struct Solver{
       if(abs(j)>5*(1-real(g.v))){
          Cert z;z.a=b.m[4];
          z.q.emplace_back(table(z.a),j>0?1:-1);
+#ifdef OFFSET_LOCAL
+         // Keep the analytic inequality separate from depth-one mesh tests.
+         static_assert(DEG<10);
+         visits[10]++;
+         int r=add(std::move(z),b,probe,10);
+#else
          int r=add(std::move(z),b,probe,1);
+#endif
          if(r)return r;
       }
    }
@@ -110,6 +123,9 @@ struct Solver{
    }
    return 0;
  }
+#ifdef OFFSET_BOOST
+#include "boost.hpp"
+#endif
     bool divide(Box const& b){
         Few cand[6];int m=0;
         for(int j=0;j<min(12,int(recent.size()));j++)if(recent[j].residual(b,cand[m])){
@@ -137,7 +153,25 @@ struct Solver{
    I w=b.r[h]*(h==4?4:1);
    if(leaves-first>=500000)show(b,w),first=leaves;
    if(recentFits(b)){leaves++;return;}
+#ifdef OFFSET_BANK
+   if(w<=H/160
+#ifdef OFFSET_LOCAL
+      &&abs(b.m[2])<H/30
+#endif
+#ifdef OFFSET_FOCUS
+      // A proposal filter only. Failure skips the bank, never the box.
+      &&abs(b.m[0])<H/25&&abs(b.m[3])<H/25
+      &&abs(b.m[0]+2*b.m[1])<H/80&&abs(7*b.m[0]-8*b.m[2])<H/20
+#endif
+   ){
+      ++visits[11];
+      if(bank.covers(b)){++ok[11];++hit;++leaves;return;}
+   }
+#endif
    if(w<=H/8&&divide(b)){leaves++;dual++;return;}
+#ifdef OFFSET_BOOST
+   if(w<H/1200 && leaves>=boostAt && goDeeper(b,w,false)){leaves++;return;}
+#endif
    Box probe=b;
    if(w>limit)for(I&r:probe.r)r/=w>=H/90?6:4;
    if(!recentFits(probe)){
@@ -153,6 +187,9 @@ struct Solver{
       }
    }
    if(w<=limit||b.r[h]%2){
+#ifdef OFFSET_BOOST
+      if(goDeeper(b,w,true)){leaves++;return;}
+#endif
       if(open<4||open%50000==0)show(b,w);
       open++;leaves++;return;
    }
@@ -169,11 +206,18 @@ struct Solver{
  }
 };
 int main(int argc,char**argv){
+#ifdef OFFSET_BANK
+ ck(argc==8);
+#else
  ck(argc==6||argc==7);
+#endif
  int n=atoi(argv[1]),b=atoi(argv[2]),m=atoi(argv[3]),k=atoi(argv[4]),t=atoi(argv[5]);
  bool pass=true;ck(k>=0&&t<=m&&t>k);
  for(int j=k;j<t;j++){
     Solver s(n,b);if(argc>6){int d=atoi(argv[6]);ck(d>0);s.limit=H/d;}
+#ifdef OFFSET_BANK
+    s.bank.read(argv[7],n,b,s.tree,j,m);
+#endif
     s.run(j,m);if(s.open)pass=false;
  }
  return pass?0:1;

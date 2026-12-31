@@ -2,7 +2,109 @@
 
 [首页](README.md) · [逐题证明](证明目录.md) · [结果导读](RESULTS.md) · [原创性对照](PRIOR-ART.md) · [校验清单](SHA256SUMS)
 
-## 2026 年 12 月 30 日发布复核
+## 2026 年 12 月 31 日发布复核
+
+本次以上次发布 [ac8c6c5](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf) 为基准，收录北京时间 13:55 选定的研究进展，另补入 14:43 取得的双端半圈小角稿及其后完成的全链日志、15:05 取得的九边形 24 等分与保向族复核包。下表按证据种类列出结论。后文带日期的旧记录保留当时状态。
+
+| 内容 | 本次实际检查 | 仍需审阅 |
+|---|---|---|
+| [正九边形 24 等分与保向族](existence/README.md) | 对照命题与构建摘要，重建全部 292 份证书数据，另外检查端点编号和选定模块。完整的 Linux 重编和逐模块重放来自工程归档 | 证明存在性，未给出九边形原型的全部顶点，也未判定能否免去反射 |
+| [整数化引理 E](integerization/README.md)与[精确配平](integerization/证明说明.md) | Lean 编译、命题和公理检查、主库全依赖重放、兼容层检查 | 各具体题目的输入、强制边处理和可测流转有限分片等应用论证 |
+| [正多边形几何](formal/README.md)、[原型片数](formal/TrianglePieces/README.md) | 重建形式化库，复核声明和证书，两组十四等分又用原坐标程序复算 | 受限模型的结论只在表列条件下适用 |
+| [正二十三](five/二十三边形.md)、[正二十九](five/二十九边形.md)边形五分 | 重建接触集合，核对各轮记录并从倒数第二轮的结果复算末轮，两题均无遗留方向带 | 均为初稿。共同归约、程序实现和中间轮次尚未全部独立重证，仍与十九边形一起列为待解 |
+| [无穷族勘误](families/勘误.md) | 发现两阶费用少计和四处保向缺口，补证、重算、形式核对区间衔接 | 四条几何输入和等阶论证仍为研究稿 |
+| [素数边](five/prime/README.md)、[三角形七分](triangle7/general/README.md) | 分支检验及抽查，详见下文 | 均未解决一般问题 |
+
+### Lean 核验和边界
+
+在 Lean 4.37.1、Mathlib `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf` 下，从独立的源码目录构建。Lake 的本地包配置指向锁定的依赖检出，复用通用依赖的构建缓存。构建输入与公开源码逐字节核对。下列声明数包含内部声明。公理审计只允许 `propext`、`Classical.choice`、`Quot.sound`。全依赖重放用 `leanchecker --fresh` 在全新的内核环境核验导入闭包。单模块重放使用其已有导入。
+
+* **[Rounding](audit/31/rounding.log)** 核对 243 个文件和 9 个依赖版本，构建 216 个模块，以警告作错误逐一重编主库和 18 个兼容依赖。主库 3,145 项声明，其中 2,161 项定理。`Audit.lean`、`GoalCheck.lean`、`GridCheck.lean` 与 `compat/Poly.lean` 均通过。`Rounding` 完整重放通过，兼容层另行编译。[lemma_E_local](integerization/Rounding/Observation.lean)在一致的几何、流和标号等假设下给出有限规则的存在性。[exact_parent](integerization/Rounding/Parent.lean)需要给出两层数据和实际拼合。从该一般定理本身得不到特定题目的顶点坐标。
+* **[Existence](existence/README.md)** 按[欧氏平面定义](heptagon5/formal/Hepta/Basic.lean)检查 [Audit](existence/Audit.lean) 的展开式。九边形定理没有外加假设。[主文件](existence/Existence/Nine.lean)把已验证的权表、路径和配对一起传入 `assemble`，得出 `Poly.Admits 9 24`。[保向整除定理](existence/Existence/Direct.lean)对 $n\ge3,k>0$，若 $k\mid n$，或者 $n$ 为偶数且 $n\mid 2k$，则可全程保向。归档内的 [Linux 日志](existence/verification/linux.log)给出 664 个模块的干净构建、7,745 个声明的审计及逐模块内核重放。核对了公开版、归档和解压后 671 个输入的同一清单摘要。该工程的逐模块重放使用已有导入。在 macOS 上另行[抽取 71 个模块](audit/subset31.py)重编，复用本轮的依赖构建，包括保向族、组装、配对、下降与路径、权重推理和三种数据各首尾两块。[附加检查](audit/31/nine-lean.log)含保向定理的展开式与所导入声明的公理审计。这次抽查没有重编其余分块或九边形最终定理，完整证明的构建及重放以 Linux 日志为据。
+* **[九边形证书](audit/31/nine-data.log)** 用[原始程序](odd8/nine24/verify.py)复算 10,522 个胞腔及 121,703 个正权，复核换层、平移和 30 个下降区域。重新生成 292 个文件，共 9,892,658 字节，逐字节相同。[另写的检查程序](audit/nonagon31.py)复用原稿的切室和分圆整数运算，不调用新生成器。它解码两张 Lean 表核对各胞腔顶点、边方向和权重，检验全部 67,693 个零项的几何证书，读回 223 个分块中的 23 位编号。源侧 72,478 条、目标侧 838,684 条，按胞腔、边、位移和端点逐个核对，无重复或遗漏。[结果](audit/31/nonagon31.txt)仅说明记录清单齐全，消去和存在性由 Lean 证明。其余 30 项表内和两项表外的配平应用仍待逐题验证。
+* **[Poly](audit/31/poly.log)** 核对 644 个文件，从头构建 596 个 Poly 和 35 个 Hepta 模块，分别有 13,770 和 759 项声明。`Audit.lean`、`GoalCheck.lean` 和 23 段文稿示例通过。含平移类下界增补的 `Poly` 及全部导入已通过本轮空环境重放。 核对两组棋盘与 188 项拼图数据，重建 27 份坐标模块、26 组双线性证书和两张八边形整数表。十、十二边形各十四等分的 Lean 构造每份分别使用 1,039 和 1,020 个三角形。[原始多边形表示](audit/31/coords.log)的有向边端点计数亦全部抵消。旧版 Linux 记录及[外部工程对照](formal/核验记录.md)单独保留，本次没有复跑外部工程。
+* **[TrianglePieces](audit/31/pieces.log)** 另编译 15 个证明模块，运行 [Check.lean](formal/TrianglePieces/Check.lean)并逐模块重放。公理检查覆盖其导入的 93 个 Poly 和 20 个 Hepta 模块。该入口未做全依赖空环境重放。[定理](formal/TrianglePieces/Statement.lean)对一般情形给下界，最小值公式以 $k\mid2n$ 为前提。所数的是一份原型内的非退化闭三角形个数。
+* [Direct](audit/31/Direct.log) 和 [Skel](audit/31/Skel.log) 在两库的联合搜索路径下单独编译。前者处理保向谓词，后者保留证书、周期覆盖、有界路径和母图几何等假设。[衔接说明](families/形式化评估/README.md)区分已证的通用部分与实例输入。
+* **七边形五分**只核查原有文件、声明和重放记录。上述 35 个 Hepta 模块只提供通用依赖。[Palomar 工作流](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/52539934382)已结束，比较步骤超时，未取得平台认证。七边形 Lean 主定理见[原有核验记录](heptagon5/核验记录.md)。
+
+在完整仓库的根目录运行下列命令。首次构建的依赖准备见 [Poly](formal/核验记录.md) 与 [Rounding](integerization/核验记录.md)。`--fresh` 可能占用较多时间和内存。只核对文件及生成器可分别改用 `--data-only` 和 `--sources-only --poly`。
+
+~~~sh
+python3 -B formal/tools/verify.py --examples --fresh
+(cd formal && bash TrianglePieces/verify.sh)
+python3 -B integerization/tools/verify.py --strict --poly --fresh -j 3
+(cd formal && lake env lean -j1 -DwarningAsError=true ../audit/Intervals.lean)
+python3 -B 复核.py 10,14 12,14 9,24
+python3 -B audit/nonagon31.py
+(cd existence && lake exe cache get)
+(cd existence && lake env python3 -B ../audit/subset31.py)
+(cd existence && lake env python3 -B tools/verify.py -j 1 --replay)
+~~~
+
+[打包程序](audit/pack31.py)调用三个工程各自的打包工具，另附许可、来源说明和片数模块。新发布的 `poly-lean.zip` 共 748 项，`integerization-lean.zip` 共 256 项，`existence-lean.zip` 共 731 项，解压后重查清单、导入集合及几何证书均通过。下载后在附件目录运行 `shasum -a 256 -c SHA256SUMS`，另可对照[仓库内的附件摘要](audit/release31.sha256)。仓库根目录的同名文件校验整个源码树。旧工程中的 ZIP 摘要只对应当时的原始归档。
+
+### 费用错误和保向补证
+
+第 4 轮有 112 个边位，旧稿按 48 个计费。把尾项括号内的首项系数从 4 改为 8，原有参数在 32768 下不再全部满足严格小于 $99/100$ 的充分条件。保留原区间、参数和权重，改为 42500 后，[核验程序](families/扩展/任意两阶/check.py)与[有理递推](audit/tail_check.py)均通过。后者独立计算尾项，几何常量及其余费用仍用原实现。
+
+| 核验 | 32768 下失败 | 42500 下失败 | 新最大费用比约值 |
+|---|---:|---:|---:|
+| 联合表 | 16 / 59 | 0 / 59 | 0.982064493 |
+| 正向圆盘表 | 13 / 55 | 0 / 55 | 0.984991078 |
+
+[尾项对照](audit/tail31.txt) · [长、短区间复算](audit/fees31.txt) · [三倍与六倍、多层圆环](audit/31/families.log) · [Lean 衔接审计](audit/31/interval.log)
+
+[Intervals.lean](audit/Intervals.lean)的 `route` 无条件证明满足新端点的参数落入四组范围之一，`assemble` 将四项相应的几何命题列作前提。没有证明门槛最优。旧稿的另一问题是中心半扇区按奇数个合并时，两种朝向可能互为镜像。[等阶补证](families/勘误.md)对四处需要保向的应用分别列出参数，使用已有有号关系的等阶特例。仍须审阅实流、局部改片和读出，不把这部分标作 Lean 证明。
+
+~~~sh
+python3 -B audit/tail_check.py
+python3 -B families/扩展/任意两阶/check.py --old
+python3 -B families/扩展/任意两阶/long_check.py
+python3 -B families/扩展/三倍与六倍/check.py
+python3 -B families/扩展/多层圆环/check.py
+~~~
+
+### 两个五分初稿怎样复查
+
+[独立核对程序](audit/prime31.py)不导入原搜索程序。用有理端点检查三阶、六阶和等差角带，按相对阶的既约剩余类模正负重建参数组。按手稿的端点与可选接触条件重新枚举顶点集，再比对原始分组、记录摘要、角域坐标、方向带及每轮输入输出。以下是[核对结果](audit/prime31.txt)，记录数量不能证明所用必要条件完整。
+
+| 正多边形 | 三阶 | 六阶实位移 | 等差角 | 混合型顶点集与分组 | 末轮输入 |
+|---|---|---:|---|---|---|
+| [二十三](复核记录/二十三边形/README.md) | 16 带 | 797 带 | 228 组、3,648 段 | 10,816 种、110 组 | 第 16 轮，300 条、402 段 |
+| [二十九](复核记录/二十九边形/README.md) | 46 带和 61 带两套覆盖 | 768 带 | 369 组、5,933 个计算段和 1 个解析段 | 85,952 种，归并为 993 族、157 组 | 第 18 轮，110 条、154 段 |
+
+* 两套二十九边形三阶记录均含原缺的末段。它们覆盖同一区间，不能把两者相加。等差角的解析段对应 $(h,s,\beta)=(75,31,0)$、$v\in[123/256,124/256]$。[分项检查](audit/31/proofs.log)还包括内点清单、两题常数、二十九边形的补充样例和积分段 $[141/256,142/256]$ 复算。样例原方法有一个未决，逐份加强检验完成该例。
+* [二十三边形末轮](audit/31/end23.log)与[二十九边形末轮](audit/31/end29.log)均重新生成源码，启用 C++ 未定义行为检查，从提交的前一轮输出开始复算。各自末轮与存档相符，未决均为零。未从零重做此前的全部几何扫描。前序达到预算上限的项保留到后续细分。中断的日志和早期二十三边形有误的五维包含剪枝不作为通过依据。
+* [角盒对照](audit/charts31.py)分别核对 19 组、37 个子情形和 36 组、72 个子情形，按初始角域的有理顶点和方向端点独立检查[整段包含](audit/31/charts.txt)。二十九边形 154 段都在小平移角盒内，仍须原坐标检验处理较大的平移。二十三边形有 347 段满足全范围角盒条件，54 段只满足小平移条件。余下 1 段位于 $b-a=23/2$，方向范围为 $[698253,715759]/2^{20}$。禁用查表并略去切分时，这一段仍未决。按稿中 $24a=23$ 将其精确拆成两个相对开线段和点 $(23/24,299/24)$，保留整个方向范围，分别送入[不含角盒查表的原坐标程序](audit/fallback23.py)，[三次均零未决](audit/31/split.log)。这一步仍共享基础几何代码。
+
+在根目录用 Python 3.10 以上版本，保留断言。两个末轮的命令使用 Bash 或 Zsh，需要 C++17 编译器和未占用的输出目录。`--fresh` 在这两份 Python 程序中表示对照刚重算的输出，与 Lean 的同名参数无关。
+
+~~~sh
+python3 -B audit/prime31.py
+python3 -B audit/charts31.py
+python3 -B audit/fallback23.py
+python3 -B five/twentythree/derive.py tmp/src23
+python3 -B five/twentythree/advance.py tmp/src23 --resume 复核记录/二十三边形/integrated/stage15.txt --out tmp/end23 --jobs 2
+python3 -B five/twentythree/audit.py --fresh tmp/end23
+python3 -B five/twentynine/derive.py tmp/src29
+python3 -B five/twentynine/advance.py tmp/src29 --resume 复核记录/二十九边形/quarter/stage17.txt --out tmp/end29 --jobs 2
+python3 -B five/twentynine/audit.py --complete --advance 复核记录/二十九边形/{mixed,filter,strong,joint,front,depth,images,angle,wind,span,conflict,ratio,fine,transfer,weight,quarter,charts} --fresh tmp/end29
+~~~
+
+### 一般分支与三角形七分
+
+* [三阶和六阶](audit/31/limit.log)重算三阶六分之一界两种尺度各 8 带，六阶两域各 64 带及强化版各 128 带，均无未决。在相应分支和充分大素数的前提下，稿件分别给出 $|c|/|t|\le1/6-\delta$ 和 $\max(|e|,|t|)\ge(\sqrt2+\epsilon)|c|$，没有给出通用显式正差。[混合型固定边数下界](five/prime/mixed/固定边数下界.md)只对每个固定的 $p\ge31$ 给出依赖于 $p$ 的正下界。
+* [分项核验](audit/31/general.log)包括 37,347 个窗口的整数与 Arb 复验、角差、六重根、迹和模二计算。合并到 $h=3198$ 的五组既有记录，用留下的 1,082 组参数重算 3,924 种模式及反射轴检验。未重跑生成这些输入的全部大规模搜索。
+* [双端半圈](five/prime/mixed/半圈传播.md)额外要求两端都存在特定接触。[中区](audit/31/half-check.log)三层重算剩余 379、23、0 盒。[大角](audit/31/half-high.log)重建 8,504 个区域，保留 48 个达到预算的区域一并处理。792 行权重全部通过，末层零未决。中区和大角重算启动后，网格程序增加了小角所用的父盒过滤选项。用最终程序在不启用此选项时另核对[各层网格](audit/31/grids.log)。 [小角核验](audit/31/half-low.log)重新检查 16,201 行常规权重和 361 行高阶权重。对高阶表给出的 361 个盒，再按 $I=0,e=-1,\ h\le65536$ 重做相位检验，共 59,565 个节点，零预算中止。[全链日志](复核记录/素数边/半圈相位/小角.txt)的六层候选数与手稿相符，各层使用的权重组数与本次复算相符。本次发布检查没有从头重建小角各层的中间候选，完整命令见[分支记录](复核记录/素数边/README.md)。
+* [正三角形七分](triangle7/general/README.md)的 3+2+2 必要条件适用于相对旋转群无限且不含半转时。位置定理还要求 $u/v$ 不是单位根且 $u,v,uv$ 均不是三次单位根。[复算](audit/31/triangle.log)运行七个检查程序，位置测试含 28,108 个指定频率样例。以 `T7_CHECK=1` 和未定义行为检查重新枚举 $m=3,9,15,21$ 的三种轴型，12 份分类与存档逐字节相符。未重跑全部更高阶普查。浮点恒等式测试、有限分类和实际可分性各有不同的证明范围。
+
+### 题表和可重复性
+
+[题表对照](baseline/README.md)说明 97 条外部待核可分记录及 1 条指回本项目的待核反证。固定基线及项目待解总数不变。[出处与代码对照](PRIOR-ART.md)记录检索版本和明确的源文件改编。复核日志中本地绝对路径以 `<work>`、`<examples>` 等代替。原始数学输入及分轮摘要不作这种替换。旧版的补充数据仍由[12 月 30 日附件](https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/progress-2026-12-30)提供。
+
+以下记录仅对应 12 月 30 日发布时的状态。关于连续区间下端的旧推导已由[勘误](families/勘误.md)替代。
+
+## 2026 年 12 月 30 日发布复核（历史记录）
 
 本轮以[上版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/20c253e6f6d43e15033f322436378116d00da147)为起点，素数边进展按[北京时间 00:38 的记录](five/prime/阶段记录.md)截取。以下区分本次实际重算、此前项目内审查与仍依赖的证明。两套程序使用共同的数学归约时，输出相符可以发现部分实现错误，不能确立归约的正确性。各项均未经外部同行评审。
 
@@ -95,7 +197,7 @@ python3 -B audit/nineteen_smt.py
 * **二十九边形。** [三阶档案](复核记录/二十九边形/README.md)的 13 个大段、32 个细分段和 15 个末端小段合计覆盖前 255 个 $1/256$ 段。[核对程序](audit/progress.py)排除了编号重复并检查分项求和。重验局部证书，又用两种编译器开启未定义行为检查重算第 240 至 254 段。[GCC](audit/progress-29-gcc.txt)去掉计时后逐行匹配。[Clang](audit/progress-29-clang.txt)在 240、242 段的计数不同，两次均完成整个区间。检验器用浮点数提议候选，[整盒判定](five/prime/third_lattice.hpp)须通过整数条件，较小的试探盒成功不能直接结束父盒。两份汇总未记录每个候选，无法定位首次分歧。仍缺 $[255/256,1]$，也未从零复算早期所有大段。
 * **九边形。** `python3 -B five/nine/replay.py logs basic core angles colors algebra transfer search` 的[八组结果](audit/progress-nine.txt)均通过。详见[环境与未重放部分](five/nine/复核.md)。密度趋于一留下有限性与精确覆盖问题。
 * **其他具体题号。** 复算[三角形七分](triangle7/next/README.md)局部方程、[五边形六分](pent6/next/README.md)及[七边形六分](heptagon6/复核.md)的秩和角度检查，以及[八边形十分](octagon/ten/README.md)的若干附加结构。两列模型 117 种规范排列中 109 种有完整树，合计 27,749,948 个节点。其余 8 棵树有 8,053,656 个节点，仍有 2,741 个未定叶。[完整树](复核记录/续研/两列完整.log)与[未完成树](复核记录/续研/两列未定.log)分开核算。本次分组重放了全部 117 棵树，[逐树输出与原始计数核对](audit/progress-octagon.txt)一致。未定树只检查已完成部分。
-* **无穷族。** 重跑[九个脚本](families/扩展/README.md)，[输出](audit/progress-families.txt)中三倍与六倍的最大费用比上界为 0.976914100。连续份数的接合使用 $\lceil\sqrt n\rceil\le32768$ 对 $n\le2^{30}$ 成立，且 $n\ge98304$ 时 $n+\lfloor n^2/700\rfloor\ge22n$，足以接上外部高段。后续三次项只在[两轨道模型](families/扩展/立方第三项/README.md)下给出上界。数值积分等诊断与有理数检验的用途不同，通用几何证明和[外部依赖](PRIOR-ART.md)未完整重证。
+* **无穷族（旧费用估计已撤回）。** 重跑[九个脚本](families/扩展/README.md)，[输出](audit/progress-families.txt)中三倍与六倍的最大费用比上界为 0.976914100。连续份数的接合使用 $\lceil\sqrt n\rceil\le32768$ 对 $n\le2^{30}$ 成立，且 $n\ge98304$ 时 $n+\lfloor n^2/700\rfloor\ge22n$，足以接上外部高段。后续三次项只在[两轨道模型](families/扩展/立方第三项/README.md)下给出上界。数值积分等诊断与有理数检验的用途不同，通用几何证明和[外部依赖](PRIOR-ART.md)未完整重证。
 
 ### 七边形和题表
 

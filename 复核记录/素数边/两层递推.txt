@@ -1,0 +1,2 @@
+A=pi/5, coefficients (angle, depth1, depth2) {(2, 2, 0): 1, (9, 2, 0): 2} sum -3
+optional exact sign and recursion tests 401 m <= 50

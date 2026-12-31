@@ -1,0 +1,4 @@
+1 open x-intervals 980 last radii 0 360 375 70 44 33 44 27 27
+y-intervals 229320 limits 0
+2 open x-intervals 490 last radii 0 326 153 11 0 0 0 0 0
+y-intervals 114660 limits 0

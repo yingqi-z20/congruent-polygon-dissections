@@ -17,3 +17,7 @@ five/** whitespace=-blank-at-eof
 hexagon/packedflow.py whitespace=-blank-at-eof
 hexagon/sector30.py whitespace=-blank-at-eof
 octagon/ten/twocol/pending.py whitespace=-blank-at-eof
+
+# Retain the source files used in the Lean verification archives.
+formal/tools/coordinate_certificate.py whitespace=-blank-at-eof
+integerization/lakefile.toml whitespace=-blank-at-eof

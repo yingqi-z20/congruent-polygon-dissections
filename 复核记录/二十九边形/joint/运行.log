@@ -1,0 +1,39 @@
+running 4 scale 64 tasks 13537 rows 40324
+progress 4 20 / 13537 46 s
+progress 4 100 / 13537 261 s
+progress 4 500 / 13537 1141 s
+progress 4 1000 / 13537 1700 s
+progress 4 1500 / 13537 1777 s
+progress 4 2000 / 13537 1817 s
+progress 4 2500 / 13537 1827 s
+progress 4 3000 / 13537 1832 s
+progress 4 3500 / 13537 1842 s
+progress 4 4000 / 13537 1846 s
+progress 4 4500 / 13537 1851 s
+progress 4 5000 / 13537 1857 s
+progress 4 5500 / 13537 1861 s
+progress 4 6000 / 13537 1866 s
+progress 4 6500 / 13537 1870 s
+progress 4 7000 / 13537 1875 s
+progress 4 7500 / 13537 1879 s
+progress 4 8000 / 13537 1882 s
+progress 4 8500 / 13537 1886 s
+progress 4 9000 / 13537 1891 s
+progress 4 9500 / 13537 1896 s
+progress 4 10000 / 13537 1899 s
+progress 4 10500 / 13537 1903 s
+progress 4 11000 / 13537 1906 s
+progress 4 11500 / 13537 1909 s
+progress 4 12000 / 13537 1912 s
+progress 4 12500 / 13537 1916 s
+progress 4 13000 / 13537 1919 s
+progress 4 13500 / 13537 1921 s
+result 4 64 13537 40324 64339 645470 11201386 112031545 123512 8421 14530 2020.39 s
+Traceback (most recent call last):
+  File "<work>/joint29/five/twentynine/advance.py", line 95, in <module>
+    main()
+  File "<work>/joint29/five/twentynine/advance.py", line 84, in main
+    replay.cover(
+  File "<work>/joint29/src/p29/replay.py", line 218, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

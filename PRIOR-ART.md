@@ -2,7 +2,58 @@
 
 [首页](README.md) · [结果导读](RESULTS.md) · [题表比对](baseline/README.md) · [复核说明](VERIFICATION.md)
 
-## 2026 年 12 月 30 日核查
+## 2026 年 12 月 31 日核查
+
+**本次公开的增量包括已有论证的 Lean 实现、进一步的条件性结论和两篇反证初稿。** 检索到的来源没有给出与本稿同模型的正二十三、二十九边形五分的独立在先解答。两稿本身尚待复核。本文不主张数学优先权，也不按代码命中率判断数学原创性。
+
+### 题目、结论和依赖
+
+| 主题 | 来源和本次增量 |
+|---|---|
+| 正二十三、二十九边形五分 | [上游公开题表](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/table/table.zh-CN.svg)两格均为未定。本项目[上版](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf)已有分类和部分分支。[二十三](five/twentythree/derive.py)、[二十九](five/twentynine/derive.py)边形均由十九边形程序派生，新增角域处理、位移估计、局部检验及各支汇合。共同程序会传递共同错误 |
+| 正三角形七分 | [论坛问题](https://chaoli.club/index.php/12478)和本项目先前的[有限朝向研究](triangle7/README.md)在前。[一般朝向](triangle7/general/README.md)进一步限制不含半转的无限群并作有限普查。仅允许三角形、凸原型、连通性或定向受限的分割与本模型须分开核对 |
+| 正面构造和一般几何 | [坐标证明](formal/构造与坐标.md)、[反射必要性](formal/反射必要性.md)、[平移类下界](formal/平移类下界.md)和[片数](formal/TrianglePieces/README.md)均链接到已有研究稿。本次加入形式化与部分新的证明步骤。两组十四份坐标早已公开。三角形、六边形构造与外部已有定理有交集，见[逐条对照](formal/外部结论.md)，不把所有可行题号列为新发现 |
+| 九边形 24 等分 | [首版手稿和权表](https://github.com/yingqi-z20/congruent-polygon-dissections/tree/3aafb5bdf28d62e597892eff96509c83c35f427c/odd8/nine24)已经公开，[论坛](https://chaoli.club/index.php/12478)也提到此例。[本次 Lean 定理](existence/Existence/Nine.lean)完成从这些数据到闭多边形分割的证明。生成器重用[原稿的精确算术](odd8/nine24/verify.py)。不作为新解题号 |
+| 保向整除族 | [上游综述](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/README.zh-CN.md#L17)已列正 $2m$ 边形的 $km$ 等分及中心扇区合并。这里的[保向证明](existence/Existence/Direct.lean)使用折带配对，逐一证明放置的线性部分是单位复数乘法。[保向整数化接口](existence/Existence/DirectParent.lean)由[同项目草稿](families/形式化评估/草稿/Direct.lean)发展而来。无意主张一般存在性或保向构造的首创 |
+| 整数化和配平 | [本项目早先的引理 E](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/families/整数化.md)已有手稿。[dtq1997 的证明说明](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/proofs/scale.md#L59-L61)区分正实权、有号整数权与零一匹配，明确回引该稿。此次加入的是[局部零一流定理](integerization/Rounding/Observation.lean)、[通用几何接口](integerization/Rounding/Parent.lean)等 Lean 实现。上游引用不构成独立认证 |
+| 无穷族勘误 | [修订](families/勘误.md)纠正本项目计数错误并给出等阶特例。高段和大边数下端仍使用 [dtq1997 的定理 1、3](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/proofs/explicit.md)。[本次 Lean 核对](audit/Intervals.lean)只证参数衔接，各项几何构造是显式假设。修订的是本项目短区间中较小旋转阶的门槛，不涉及上游定理 1 的公因数门槛 |
+
+[题表差异](baseline/README.md)可用 [table31.py](audit/table31.py)复核。505 个项目待解格中，97 项有上游待核可分标记。其中三项此前已有相应标记。涉及公因数条件的记录另有项目内审读，本次重查的两个辅助 Lean 引理各自带有数值假设，尚未验证该条件的全部几何构造。正十九边形五分的上游待核反证及五个正例、十七边形五分的相关条目均回引本项目。只引用公开表格，未收录其他作者待核的底稿，也不把题表标记当作数学复核。
+
+截至发布前复查，[上游随后一次更新](https://github.com/dtq1997/polygon-dissection/commit/8851d8a9a2c11e8a9de63c62baaac30c62582506)改动了网站的来源和结果说明，没有改变本次比对的 SVG。由其引用进一步核对了两项原文。
+
+* [Nazarov 问题集 N230](https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L90-L95)将正三角形 $3m$ 份的两篇手稿归于本项目，并报告曾独立编程核验偶数倍构造的有限证书。它还列出 dtq1997 基于另一组排列的 Lean 证明。这是对旧文的外部复核记录，不能当作本批 Lean 代码的认证。[该条目摘要](https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L42-L49)仍将一般七分列为未解。
+* [nwsteg 的定向计数同余](https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/balance.md#L13-L51)在 $n\ge5,k\ge3$、同向相对转角落在素数幂 $p^e$ 的共同网格且 $p\nmid k$ 时，限制两种定向的份数模 $p$ 相等。[本项目六分定理](formal/反射必要性.md)要求边数为奇数且非三的倍数，不预设这样的共同角网格。在交集内应同时注明已有同余限制。
+
+### 文献检索范围
+
+检索中文及英文题名、题号和近义表述，包括“正二十三边形、正二十九边形、全等五分、不连通”、`regular 23-gon`、`regular 29-gon`、`regular nonagon 24 congruent parts`、正九边形 24 等分、`five congruent parts`、`monohedral tiling`、`equilateral triangle seven congruent pieces`、`translates` 和 `rounding Borel flows`。重点对读公开题表、可定位的原文、MathOverflow、Math Stack Exchange 和 arXiv 记录。需要区分以下几种模型。
+
+* Basit 与 Lángi 的[正多边形单形铺砌分类](https://arxiv.org/abs/2109.14264)处理 $n\ge5$ 且至多三块拓扑圆盘。这里的五分允许每份不连通、有孔。
+* Marks 与 Unger 的 [Borel 化圆为方](https://annals.math.princeton.edu/2017/186-2/p04)和 Bowen、Kun、Sabok 的 [Borel 流取整](https://arxiv.org/abs/2212.03785)是相关工作。取整、轨道和匹配方法已有先例。这里需要在指定图上保散度、选零一值，并在几何应用中用有限仿射测试读回多边形。仅有 Borel 正则性不蕴含最后一步。
+
+检索不能覆盖未公开结果、未被索引的网页、全部语种及各篇附录中的同义命题。形式化确认的是具体命题的推导。它本身不能确定思想来源或证明首创。
+
+### 源码、署名与回引
+
+[清单](audit/review31-inputs.txt)选取本次在 `formal`、`integerization`、`existence`、`families`、`five`、`triangle7` 和 `audit` 下新增的 1,450 份非空文稿及程序，含自动生成的 Lean 证书，不包括日志和只改动旧稿的文件。[脚本](audit/review31_overlap.py)对照文件 SHA-256，并按[旧规则](audit/compare.py)去空白、取连续六个非空行且至少 150 字节的窗口。本批有 90,670 种不同窗口。[逐对输出](audit/review31-overlap.txt)中，四份外部归档共 2,736 个非空普通文件，无完整文件相同。dtq1997 对应 13 对文件、610 对窗口。其余三库在两项检查中均未命中。
+
+1. [CommonPartner](formal/Poly/CommonPartner.lean)、[CommonPartnerMarks](formal/Poly/CommonPartnerMarks.lean)、[CommonPartnerOwners](formal/Poly/CommonPartnerOwners.lean)和[DirectSixKernelStep](formal/Poly/DirectSixKernelStep.lean)经 Hepta 或直接改编自 [RegThree](https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree)。上游 EvenAngles 也有同源片段。保留文件头、[本批改编说明](formal/NOTICE)、[Hepta 署名](heptagon5/formal/NOTICE)和[许可证](heptagon5/formal/LICENSE)。
+2. [LineBalance](formal/Poly/LineBalance.lean)扩展本项目旧版 [Hepta/Balance](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/Balance.lean)。与之重合的 [Parallel29](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/EvenAngles/Parallel29.lean#L1-L4) 和 [TipTotal29](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/EvenAngles/TipTotal29.lean#L1-L4) 文件头均注明由同一旧稿改编。沿平行线取常值权重的想法已见于上游，这里推广到加法交换群取值。
+3. 对照本项目上一版选取的 5,924 份材料，另有 23 对文件、503 对窗口相合，主要为 Hepta 及历次五等分的程序。不同窗口会共享代码行。生成程序运行后才复制的旧代码、短段、翻译和改写都可能漏检。
+
+在有上版提交的 Git 工作区运行 `python3 -B audit/review31_overlap.py ./archives`。把以下各提交的源码归档放在 `archives` 中，使用第二列的文件名。脚本核对提交号，直接读取压缩包。
+
+| 公开版本 | 归档名 |
+|---|---|
+| [dtq1997/polygon-dissection](https://github.com/dtq1997/polygon-dissection/tree/7d051b8f42f3624cbc310ce7bf584a1732cc9031) | [dtq.tar.gz](https://codeload.github.com/dtq1997/polygon-dissection/tar.gz/7d051b8f42f3624cbc310ce7bf584a1732cc9031) |
+| [4454aa/even-sided-regular-polygons-in-eight](https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) | [4454.tar.gz](https://codeload.github.com/4454aa/even-sided-regular-polygons-in-eight/tar.gz/58164fb0e1e9445e7ec496ec8349800b1ea84c4a) |
+| [kermanx/regular-polygon-dissections](https://github.com/kermanx/regular-polygon-dissections/tree/b5f1b1c66081ce1ae2e5576de67c051e032a8951) | [kermanx.tar.gz](https://codeload.github.com/kermanx/regular-polygon-dissections/tar.gz/b5f1b1c66081ce1ae2e5576de67c051e032a8951) |
+| [kuyanov/mathpuz-solver](https://github.com/kuyanov/mathpuz-solver/tree/af5fbe3f1d1d77409af27975aac7d7d352e063c1) | [kuyanov.tar.gz](https://codeload.github.com/kuyanov/mathpuz-solver/tar.gz/af5fbe3f1d1d77409af27975aac7d7d352e063c1) |
+
+下文保留各次发布时的记录，时态和上游标记均以当次快照为准。12 月 30 日连续区间原下端已撤回，以[修订表](families/扩展/README.md)为准。
+
+## 2026 年 12 月 30 日核查（旧快照）
 
 **在查到的材料中，未找到五个新增正例或正十九边形五分反证在相同模型下的独立在先解答。** 这里只报告检索结果，不主张优先权。五个正例有可复算的存在性证明稿，十九边形仍是待核初稿。问题来源、论证来源、计算复现和文本重合分别核对。
 
@@ -19,7 +70,7 @@
 | 项目 | 已有结果与本版的关系 |
 |---|---|
 | $A(3),A(6)$ | [dtq1997 定理 2](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L121-L129)给出两个上界 11,000。[本版](families/扩展/三倍与六倍/README.md)给出 3,800 的充分界，沿用分层、初权、斜格平移与高位逼近，改动角向求积、归一化权重的合并顺序和边上费用估计。没有证明 3,800 最优。 |
-| 连续区间 | [本项目低段稿](families/扩展/任意两阶/README.md)覆盖从 $n+\max(32768,\lceil\sqrt n\rceil)$ 到 $n+\lfloor n^2/700\rfloor$ 的区间。$n\ge98304$ 时接上[外部定理 1](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L21-L23)的高段，$n\ge2^{30}$ 时已有[外部定理 3](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L157)。不把整段或既有上端归作本版新结果。 |
+| 连续区间（旧下端已撤回） | [本项目低段稿](families/扩展/任意两阶/README.md)覆盖从 $n+\max(32768,\lceil\sqrt n\rceil)$ 到 $n+\lfloor n^2/700\rfloor$ 的区间。$n\ge98304$ 时接上[外部定理 1](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L21-L23)的高段，$n\ge2^{30}$ 时已有[外部定理 3](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/proofs/explicit.md#L157)。不把整段或既有上端归作本版新结果。 |
 | 渐近结果 | [两轨道模型](families/扩展/README.md)的高阶项有额外放置限制。一般分割中的可行构造仍然可用，但上界不能直接外推。 |
 
 [研究时引用的外部版本](https://github.com/dtq1997/polygon-dissection/blob/5580f2385526b3a9e7533049b0f52cfb69ac5e63/proofs/explicit.md)和本轮检查的版本都保留。双方稿件有共同依赖和交叉引用。这里核对了陈述、参数及区间接合，没有独立重证所引全部附录。

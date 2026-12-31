@@ -1,0 +1,13 @@
+100000 4212 48
+nodes 160274 leaves 8504 limits 48
+53
+174
+700
+3382
+19396
+records 792 valid 792 invalid 0
+128 cubes 53 tested 106 by weight 9 open 97
+256 cubes 174 tested 329 by weight 192 open 137
+512 cubes 700 tested 510 by weight 467 open 43
+1024 cubes 3382 tested 125 by weight 124 open 1
+2048 cubes 19396 tested 0 by weight 0 open 0

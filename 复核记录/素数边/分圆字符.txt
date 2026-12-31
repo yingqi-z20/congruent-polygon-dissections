@@ -1,0 +1,4 @@
+primes 92 U(484) <= 11091633003077 / 10^12
+e 11 mixed/direct non-symmetric,symmetric 50 15 50 15
+e 13 mixed/direct non-symmetric,symmetric 72 18 72 18
+e 121 mixed/direct non-symmetric,symmetric 7150 165 7150 165

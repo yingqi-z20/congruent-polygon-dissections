@@ -1,0 +1,5 @@
+odd denominators and odd numerators 315
+floor of 100000 times minimum lower bound 700
+large denominators [22, 294, 476, 572, 591, 545, 447, 313, 157]
+5/8 1/16 -93/64 57/32 87/256 273/65536 {3: 1, 7: 1, 13: 1}
+7/8 -1/48 187/64 -101/32 -41/256 -7885/196608 {5: 1, 19: 1, 83: 1}

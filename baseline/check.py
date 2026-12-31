@@ -38,7 +38,10 @@ if len(case) != len(table) or case.keys() != cells.keys() | pairs | {(6,37)}:
     raise ValueError('index keys')
 for row in proofs:
     key = int(row['n']),int(row['k'])
-    if case[key] != {'coordinates':'精确坐标','existence':'存在性证明稿'}[row['kind']]:
+    expected = {'coordinates':'精确坐标','existence':'存在性证明稿'}[row['kind']]
+    if key == (9,24) and row['kind'] == 'existence':
+        expected = 'Lean 已证明可分'
+    if case[key] != expected:
         raise ValueError(('index status',key))
 for key, flag in cells.items():
     if key in pairs:

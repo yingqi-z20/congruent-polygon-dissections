@@ -1,0 +1,5 @@
+coarse [0, 1, 2, 8]
+near zero 15 lines 13 abscissae 736 tests
+sector 1 lines 11 cuts 10 points 444 masks tested 318 surviving points 42
+sector 4 lines 11 cuts 10 points 444 masks tested 204 surviving points 0
+rational bounds verified, 3 |X| + |Y| <= h/100000 excluded

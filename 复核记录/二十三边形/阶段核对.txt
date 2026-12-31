@@ -11,5 +11,10 @@ groups 110 forms 10816
 9 edge input 6019 rows 5813 bands 17448 width numerator 898996489
 10 reach input 5813 rows 1170 bands 2444 width numerator 45219318
 11 fine input 1170 rows 669 bands 1140 width numerator 20102394
+12 narrow input 669 rows 1366 bands 2601 width numerator 5052576
+13 priced input 1366 rows 1327 bands 1467 width numerator 1022629
+14 sheared input 1327 rows 874 bands 1008 width numerator 444346
+15 integrated input 874 rows 300 bands 402 width numerator 177695
+16 finale input 300 rows 0 bands 0 width numerator 0
 matched stages 1
-remaining bands 1140
+remaining bands 0

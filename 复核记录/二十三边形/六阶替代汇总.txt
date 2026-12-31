@@ -1,0 +1,3 @@
+n 23 beta 0 bands=271 base=255 fine=16 leaves=230175904 made=1511141 reused=0
+n 23 beta 1 bands=526 base=510 fine=16 leaves=1016769187 made=9066890 reused=0
+gaps 0

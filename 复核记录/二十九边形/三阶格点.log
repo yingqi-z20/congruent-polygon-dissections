@@ -1,0 +1,30 @@
+passed 7 14822237 25728
+passed 6 22271679 39292
+failed 2 -6 w384 made 41168 thin 13939705 at 0.0057678 -0.0410614 -0.0948181 0.1287689 s 15742.48
+14019453 depth 79 w8 made 41204 thin 13959062 at 0.0054903 -0.0403454 -0.0953379 0.1250005 s 15897.33
+terminate called after throwing an instance of 'std::logic_error'
+  what():  unresolved box
+
+passed 8 15166169 26625
+passed 0 355533821 79957
+passed 12 2561034 2388
+passed 13 2991670 2278
+passed 14 1235170 1648
+passed 11 4227957 4002
+passed 10 10827297 15066
+passed 9 14716955 25952
+failed 1 -6 2048 made 60661 thin 26094164 at 0.0057373 -0.0411987 -0.0974121 0.1243896 s 28802.90
+26223454 depth 79 w8 made 60690 thin 26117375 at 0.0054903 -0.0401008 -0.0943766 0.1239762 s 29336.41
+terminate called after throwing an instance of 'std::logic_error'
+  what():  unresolved box
+
+passed 3 35126823 76889
+passed 5 38195110 68222
+passed 4 38100743 72600
+passed 15 1616371 3987
+Traceback (most recent call last):
+  File "<work>/vlatall/five/prime/third.py", line 61, in <module>
+    main()
+  File "<work>/vlatall/five/prime/third.py", line 54, in main
+    raise RuntimeError('unverified bands',missing)
+RuntimeError: ('unverified bands', [1, 2])

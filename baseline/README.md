@@ -11,7 +11,7 @@
 | 有效范围 | 边数 3 至 30，份数 1 至 30，共 840 格 |
 | 标记计数 | `yes` 225，`special` 56，`no` 17，`unknown` 542 |
 | `unknown` 中本项目给出完整坐标 | (10,14)、(12,14) |
-| `unknown` 中本项目给出存在性论证 | 31 项，其中本版新增 5 项，见[证明目录](../证明目录.md) |
+| `unknown` 中本项目给出存在性论证 | 31 项，含本次完成 [Lean 证明的九边形 24 等分](../existence/README.md)和 30 项研究稿，见[证明目录](../证明目录.md) |
 | `unknown` 中本项目给出 Lean 反证 | [(7,5)](../heptagon5/README.md) |
 | `unknown` 中本项目给出计算机辅助反证稿 | [(11,5)](../five/十一边形.md)、[(13,5)](../five/十三边形.md)、[(17,5)](../five/十七边形.md)，仍待审阅 |
 | `unknown` 中本项目暂列待解 | 505 项，其中 27 项有专项记录 |
@@ -21,7 +21,15 @@
 
 这里的“未定”只说明该版本的格子标记。上游的[项目许可](https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/LICENSE)适用于上游文件。
 
-## 后续版本与项目题表的差别
+## 2026 年 12 月 31 日对照
+
+逐格核对 [dtq1997 公开 SVG](https://github.com/dtq1997/polygon-dissection/blob/7d051b8f42f3624cbc310ce7bf584a1732cc9031/table/table.zh-CN.svg)，Git blob 为 `96ddad37180075f2db1ea8dacfc6ecaba7aea1e0`。在本项目的 505 格待解题中，407 格在该快照仍未定，97 格带待核可分标记，另 1 格 $(19,5)$ 带待核不可分标记，引用本项目上一版。$(23,5),(29,5),(3,7)$ 均在前 407 格内。
+
+97 格中有 96 格满足 $\gcd(n,k)>1$，另 1 格为 $(5,6)$。这只是对本次交集的描述。它包含下文三格，不能重复相加。在[题表](../题表.csv)中只标出候选，保留原来的项目状态和专项进展。没有将外部候选列为本项目成果。上游回引本项目的记录也不能算作独立证明。
+
+可下载[固定版本](https://raw.githubusercontent.com/dtq1997/polygon-dissection/7d051b8f42f3624cbc310ce7bf584a1732cc9031/table/table.zh-CN.svg)并在仓库根目录执行 `python3 -B audit/table31.py table.zh-CN.svg`。该[程序](../audit/table31.py)核对摘要、全部 900 个单元格的坐标、待解标记集合及几条回引。起始表只取 $3\le n\le30$。
+
+## 12 月 30 日发布时的对照（旧快照）
 
 [上游新版 SVG](https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/table/table.zh-CN.svg) 的 Git blob 为 `73016568dca0075764be05296611c002c91f7551`。上游已引用本项目七、十一、十三、十七边形五分的工作。五个新增正例与 $(19,5)$ 仍为未定。为让各次发布可比，保留本页起始表的 542 个题号。分项计数为 $2+31+1+3+505=542$。
 

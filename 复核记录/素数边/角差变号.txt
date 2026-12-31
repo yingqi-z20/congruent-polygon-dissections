@@ -1,0 +1,7 @@
+outside 14157
+origin 1
+near 16
+closed boxes by denominator [(64, 4246), (128, 237), (256, 159), (512, 130), (1024, 19), (2048, 4)]
+maximum band index 56
+full rectangle area units 75497472
+normalized boundary intervals 256

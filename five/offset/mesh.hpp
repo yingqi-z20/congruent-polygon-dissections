@@ -11,6 +11,9 @@ struct Mesh{
    };
    vector<vector<Step>> layer;
    vector<Cell> cells;
+#ifdef OFFSET_MEMO
+#include "memo.hpp"
+#endif
    int tested=0,level=0,num=0;
    Mesh(Tree& t):t(t){}
    C pos(int id)const{
@@ -63,6 +66,9 @@ struct Mesh{
          for(int j=0;j<3;j++)c.p[j]=t.where(z,j);
          for(int j=0;j<15;j++)c.child[j]=nearest(t.next(z,j));
       }
+#ifdef OFFSET_MEMO
+      cache.assign(1<<14,Memo{});
+#endif
       tested=0;layer.clear();layer.resize(maxlevel+1);
       for(int d=0;d<=maxlevel;d++){
          level=d;
@@ -70,8 +76,12 @@ struct Mesh{
          a.resize(size);
          for(auto& x:a[0].out)x=1;
          for(int i=1;i<size;i++){
+#ifdef OFFSET_MEMO
+            if(!lookup(i,d,a[i])){
+#else
             Mask v=base(i,-1,d);
             if(!t.local(v)){
+#endif
                for(int j=0;j<15;j++)a[i].out[j]=Tree::full(j);
                if(tested>=limit)continue;
                tested++;
@@ -83,12 +93,14 @@ struct Mesh{
                if(callback(h,d))return true;
                continue;
             }
+#ifndef OFFSET_MEMO
             for(int j=0;j<15;j++){
                int back=Tree::flip(j);
                int x=v.a[back];v.a[back]=Tree::full(back);
                a[i].out[j]=t.infer(v,back);
                v.a[back]=x;
             }
+#endif
          }
          if(tested>=limit)break;
       }

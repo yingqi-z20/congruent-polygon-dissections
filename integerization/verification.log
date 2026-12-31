@@ -1,0 +1,273 @@
+Verified 243 SHA-256 checksums.
+Import closure: 216 Rounding modules, 18 compatibility modules.
++ lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
++ lake build +Rounding:olean
+✔ [5134/5578] Built Rounding.Basic (589ms)
+✔ [5327/5578] Built Rounding.MatchingLift (632ms)
+✔ [5328/5578] Built Rounding.LiftGrid (781ms)
+✔ [5329/5578] Built Rounding.ScheduleDegrees (836ms)
+✔ [5330/5578] Built Rounding.FeasibleRoute (659ms)
+✔ [5331/5578] Built Rounding.Growth (1.5s)
+✔ [5332/5578] Built Rounding.AverageBand (826ms)
+✔ [5333/5578] Built Rounding.DistanceGrowth (882ms)
+✔ [5334/5582] Built Rounding.CutBasic (567ms)
+✔ [5352/5588] Built Rounding.Walk (556ms)
+✔ [5353/5588] Built Rounding.CoverBasic (575ms)
+✔ [5354/5588] Built Rounding.Transit (584ms)
+✔ [5367/5588] Built Rounding.FeasibleCycles (642ms)
+✔ [5368/5588] Built Rounding.AverageShift (633ms)
+✔ [5369/5588] Built Rounding.CutPath (696ms)
+✔ [5371/5588] Built Rounding.DistanceCut (695ms)
+✔ [5372/5590] Built Rounding.EnergyBasic (638ms)
+✔ [5373/5590] Built Rounding.EnergyPath (807ms)
+✔ [5374/5590] Built Rounding.CoverGeometry (732ms)
+✔ [5375/5590] Built Rounding.Lift (810ms)
+✔ [5381/5590] Built Rounding.CutoffWeight (864ms)
+✔ [5386/5590] Built Rounding.MomentBand (889ms)
+✔ [5393/5590] Built Rounding.Packet (855ms)
+✔ [5394/5590] Built Rounding.Link (924ms)
+✔ [5395/5590] Built Rounding.CutCount (814ms)
+✔ [5396/5590] Built Rounding.FeasibleCost (846ms)
+✔ [5397/5590] Built Rounding.ShiftLoop (1.0s)
+✔ [5398/5590] Built Rounding.DistanceReach (931ms)
+✔ [5399/5590] Built Rounding.AverageMoment (871ms)
+✔ [5400/5590] Built Rounding.EnergyPotential (890ms)
+✔ [5401/5590] Built Rounding.PrepareBasic (666ms)
+✔ [5402/5590] Built Rounding.EnergyMove (731ms)
+✔ [5403/5590] Built Rounding.MeasureBasic (630ms)
+✔ [5404/5590] Built Rounding.ChooseBasic (644ms)
+✔ [5411/5594] Built Rounding.CoverCount (674ms)
+✔ [5423/5594] Built Rounding.CutoffLayer (666ms)
+✔ [5424/5594] Built Rounding.CutoffError (704ms)
+✔ [5425/5594] Built Rounding.Moment (659ms)
+✔ [5426/5594] Built Rounding.LiftLinks (618ms)
+✔ [5427/5594] Built Rounding.Atlas (590ms)
+✔ [5428/5594] Built Rounding.Cut (588ms)
+✔ [5430/5594] Built Rounding.FeasibleLevel (666ms)
+✔ [5431/5594] Built Rounding.FeasibleInteger (590ms)
+✔ [5432/5594] Built Rounding.ShiftStep (624ms)
+✔ [5433/5594] Built Rounding.Distance (580ms)
+✔ [5434/5594] Built Rounding.AverageRegroup (648ms)
+✔ [5447/5594] Built Rounding.EnergyEstimate (634ms)
+✔ [5450/5594] Built Rounding.ChooseLabels (605ms)
+✔ [5451/5594] Built Rounding.MeasureBounds (657ms)
+✔ [5452/5594] Built Rounding.CoverGreedy (614ms)
+✔ [5453/5594] Built Rounding.Cutoff (660ms)
+✔ [5455/5594] Built Rounding.Local (607ms)
+✔ [5456/5596] Built Rounding.MetricBasic (666ms)
+✔ [5457/5596] Built Rounding.CutChain (657ms)
+✔ [5464/5598] Built Rounding.FeasibleRepair (692ms)
+✔ [5469/5598] Built Rounding.Shift (691ms)
+✔ [5470/5598] Built Rounding.Average (777ms)
+✔ [5471/5598] Built Rounding.Energy (780ms)
+✔ [5472/5598] Built Rounding.ChooseTransport (647ms)
+✔ [5473/5598] Built Rounding.MomentTotal (663ms)
+✔ [5474/5598] Built Rounding.MeasureEstimate (769ms)
+✔ [5475/5598] Built Rounding.Cover (793ms)
+✔ [5477/5606] Built Rounding.PasteFinite (698ms)
+✔ [5486/5606] Built Rounding.CircuitBasic (866ms)
+✔ [5490/5606] Built Rounding.MetricLink (614ms)
+✔ [5491/5606] Built Rounding.Window (632ms)
+✔ [5492/5606] Built Rounding.Feasible (548ms)
+✔ [5493/5606] Built Rounding.Scale (576ms)
+✔ [5494/5606] Built Rounding.Smooth (596ms)
+✔ [5496/5608] Built Rounding.Choose (579ms)
+✔ [5504/5608] Built Rounding.Measure (713ms)
+✔ [5505/5608] Built Rounding.CircuitSeries (726ms)
+✔ [5506/5608] Built Rounding.Paste (624ms)
+✔ [5507/5608] Built Rounding.OrbitBasic (661ms)
+✔ [5508/5616] Built Rounding.MetricAtlas (610ms)
+✔ [5518/5616] Built Rounding.PrepareWindow (692ms)
+✔ [5519/5616] Built Rounding.ScheduleGrowth (725ms)
+✔ [5520/5620] Built Rounding.Rule (592ms)
+✔ [5528/5620] Built Rounding.Budget (696ms)
+✔ [5530/5620] Built Rounding.Circuit (725ms)
+✔ [5531/5620] Built Rounding.Metric (637ms)
+✔ [5532/5620] Built Rounding.Prepare (677ms)
+✔ [5537/5628] Built Rounding.ScheduleWindow (739ms)
+✔ [5545/5628] Built Rounding.ViewBasic (669ms)
+✔ [5546/5628] Built Rounding.SchedulePrice (769ms)
+✔ [5547/5628] Built Rounding.Separation (652ms)
+✔ [5550/5634] Built Rounding.Trip (793ms)
+✔ [5559/5634] Built Rounding.ExchangeBasic (729ms)
+✔ [5560/5634] Built Rounding.Period (653ms)
+✔ [5561/5634] Built Rounding.LatticeBasic (963ms)
+✔ [5565/5638] Built Rounding.ViewMatch (651ms)
+✔ [5567/5638] Built Rounding.ViewBall (658ms)
+✔ [5575/5642] Built Rounding.ScheduleBatch (749ms)
+✔ [5576/5642] Built Rounding.OneWindow (735ms)
+✔ [5577/5642] Built Rounding.Mixture (721ms)
+✔ [5578/5642] Built Rounding.RegroupFlux (775ms)
+✔ [5581/5658] Built Rounding.ExchangeSeries (814ms)
+✔ [5588/5658] Built Rounding.ViewLocal (716ms)
+✔ [5589/5658] Built Rounding.Lattice (935ms)
+✔ [5590/5658] Built Rounding.ViewDecode (670ms)
+✔ [5592/5668] Built Rounding.Schedule (788ms)
+✔ [5598/5668] Built Rounding.Conservation (805ms)
+✔ [5608/5730] Built Rounding.Exchange (772ms)
+✔ [5610/5730] Built Rounding.Regroup (840ms)
+✔ [5746/5792] Built Rounding.ViewIso (818ms)
+✔ [5755/5792] Built Rounding.Batch (776ms)
+✔ [5760/5870] Built Rounding.Balance (806ms)
+✔ [5818/5980] Built Rounding.View (684ms)
+✔ [6529/6578] Built Rounding.Induction (676ms)
+✔ [6531/6578] Built Rounding.PeriodizeBasic (1.5s)
+✔ [6535/6578] Built Rounding.HaarEnvelope (896ms)
+✔ [6537/6578] Built Rounding.Fold (846ms)
+✔ [6540/6578] Built Rounding.HaarWeights (942ms)
+✔ [6543/6578] Built Rounding.SaturationQuotient (1.3s)
+✔ [6546/6578] Built Rounding.Integerize (666ms)
+✔ [6548/6578] Built Rounding.PeriodizeMeasure (910ms)
+✔ [6549/6612] Built Rounding.LemmaE (760ms)
+✔ [6552/6612] Built Rounding.Haar (982ms)
+✔ [6556/6612] Built Rounding.Saturation (1.0s)
+✔ [6561/6614] Built Rounding.MatchingStar (745ms)
+✔ [6564/6614] Built Rounding.RuleIso (638ms)
+✔ [6566/6620] Built Rounding.WallBasic (870ms)
+✔ [6570/6626] Built Rounding.CompactLatticeBasis (1.1s)
+✔ [6572/6626] Built Rounding.ChamberHull (904ms)
+✔ [6574/6634] Built Rounding.Matching (797ms)
+✔ [6576/6634] Built Rounding.NeutralIntegral (934ms)
+✔ [6578/6634] Built Rounding.WallNull (855ms)
+✔ [6580/6634] Built Rounding.CompactLattice (965ms)
+✔ [6582/6638] Built Rounding.ChamberCells (813ms)
+✔ [6584/6638] Built Rounding.WallExtension (767ms)
+✔ [6585/6638] Built Rounding.Pattern (719ms)
+✔ [6587/6638] Built Rounding.BalanceRule (802ms)
+✔ [6590/6638] Built Rounding.NeutralSlack (860ms)
+✔ [6592/6638] Built Rounding.WallOrbit (858ms)
+✔ [6594/6638] Built Rounding.Periodize (929ms)
+✔ [6595/6638] Built Rounding.WallAnalysis (914ms)
+✔ [6596/6638] Built Rounding.Chamber (803ms)
+✔ [6600/6644] Built Rounding.PatternTilesBasic (817ms)
+✔ [6602/6648] Built Rounding.PatternLabels (988ms)
+✔ [6604/6648] Built Rounding.PatternStar (1.1s)
+✔ [6605/6648] Built Rounding.LayerAction (1.5s)
+✔ [6606/6648] Built Rounding.NeutralAverage (1.3s)
+✔ [6610/6654] Built Rounding.Wall (1.3s)
+✔ [6612/6654] Built Rounding.PatternPathBasic (1.1s)
+✔ [6615/6654] Built Rounding.MotionOne (1.5s)
+✔ [6618/6654] Built Rounding.Physical (2.0s)
+✔ [6620/6658] Built Rounding.PatternNeutralMean (1.8s)
+✔ [6621/6658] Built Rounding.PatternPathLink (865ms)
+✔ [6623/6668] Built Rounding.PatternIso (1.9s)
+✔ [6626/6668] Built Rounding.Motion (785ms)
+✔ [6628/6668] Built Rounding.PatternPath (765ms)
+✔ [6630/6668] Built Rounding.GeneralPosition (845ms)
+✔ [6632/6668] Built Rounding.PatternNeutral (949ms)
+✔ [6634/6674] Built Rounding.PatternGlue (922ms)
+✔ [6636/6678] Built Rounding.FrameNorm (863ms)
+✔ [6638/6678] Built Rounding.TilingClosure (816ms)
+✔ [6640/6680] Built Rounding.PatternReadBasic (812ms)
+✔ [6642/6686] Built Rounding.PatternTilesDomain (895ms)
+✔ [6644/6686] Built Rounding.RouteData (718ms)
+✔ [6646/6686] Built Rounding.TilingLayers (861ms)
+✔ [6647/6686] Built Rounding.FrameMotion (812ms)
+✔ [6649/6686] Built Rounding.PatternReadIso (776ms)
+✔ [6652/6686] Built Rounding.RouteSum (798ms)
+✔ [6653/6694] Built Rounding.Pairing (751ms)
+✔ [6655/6694] Built Rounding.RouteLocal (830ms)
+✔ [6658/6694] Built Rounding.Tiling (766ms)
+✔ [6660/6694] Built Rounding.Frame (864ms)
+✔ [6661/6694] Built Rounding.OrbitTrip (685ms)
+✔ [6662/6694] Built Rounding.PatternRead (819ms)
+✔ [6665/6694] Built Rounding.PairExpand (968ms)
+✔ [6668/6694] Built Rounding.RouteTests (850ms)
+✔ [6669/6694] Built Rounding.OrbitStar (630ms)
+✔ [6671/6694] Built Rounding.Representatives (981ms)
+✔ [6674/6834] Built Rounding.PatternTiles (968ms)
+✔ [6926/7142] Built Rounding.PatternColour (1.0s)
+✔ [6928/7142] Built Rounding.OrbitComponent (747ms)
+✔ [7099/7148] Built Rounding.LayerFrame (1.1s)
+✔ [7105/7148] Built Rounding.Orbit (795ms)
+✔ [7110/7154] Built Rounding.PatternPhysicalTiles (963ms)
+✔ [7111/7154] Built Rounding.Assembly (851ms)
+✔ [7115/7158] Built Rounding.PolygonTestsProjection (1.0s)
+✔ [7118/7158] Built Rounding.Normalize (881ms)
+✔ [7120/7158] Built Rounding.GenerateRoutes (804ms)
+✔ [7122/7158] Built Rounding.PatternGeometry (1.2s)
+✔ [7124/7158] Built Rounding.NeutralPlane (970ms)
+✔ [7126/7158] Built Rounding.PolygonTestsHull (883ms)
+✔ [7128/7158] Built Rounding.GenerateDomain (799ms)
+✔ [7130/7174] Built Rounding.PatternRealization (1.1s)
+✔ [7132/7174] Built Rounding.Cyclotomic (1.2s)
+✔ [7134/7176] Built Rounding.PolygonTests (777ms)
+✔ [7136/7176] Built Rounding.Neutral (901ms)
+✔ [7138/7182] Built Rounding.OrbitCyclotomic (813ms)
+✔ [7140/7182] Built Rounding.Generate (859ms)
+✔ [7142/7184] Built Rounding.RestrictCircuit (797ms)
+✔ [7145/7187] Built Rounding.ExactBalance (1.1s)
+✔ [7147/7187] Built Rounding.CyclotomicDense (1.2s)
+✔ [7149/7187] Built Rounding.LargeNet (1.1s)
+✔ [7151/7187] Built Rounding.ThickBoxTrip (718ms)
+✔ [7153/7187] Built Rounding.Components (703ms)
+✔ [7155/7187] Built Rounding.ThickBox (744ms)
+✔ [7157/7187] Built Rounding.PairCertificate (1.0s)
+✔ [7159/7187] Built Rounding.PathData (1.2s)
+✔ [7161/7187] Built Rounding.InitialLabels (829ms)
+✔ [7163/7187] Built Rounding.Rectangle (1.2s)
+✔ [7165/7187] Built Rounding.WholeGraph (1.1s)
+✔ [7167/7187] Built Rounding.GenericDomain (1.6s)
+✔ [7169/7187] Built Rounding.Raw (996ms)
+✔ [7171/7187] Built Rounding.GridBound (931ms)
+✔ [7173/7187] Built Rounding.Hypotheses (1.3s)
+✔ [7175/7187] Built Rounding.RawRead (816ms)
+✔ [7177/7187] Built Rounding.WholeMatching (1.5s)
+✔ [7179/7187] Built Rounding.Criterion (1.0s)
+✔ [7181/7187] Built Rounding.Observation (729ms)
+✔ [7183/7187] Built Rounding.Application (1.1s)
+✔ [7185/7187] Built Rounding.Parent (983ms)
+✔ [7187/7187] Built Rounding (722ms)
+Build completed successfully (7187 jobs).
+Checked 9 dependency directories and 9 Git revisions.
+Recompiling 216 modules from source with warnings as errors.
+  25/216 compiled
+  50/216 compiled
+  75/216 compiled
+  100/216 compiled
+  125/216 compiled
+  150/216 compiled
+  175/216 compiled
+  200/216 compiled
+  216/216 compiled
++ lean -j1 -DwarningAsError=true Audit.lean
+Rounding 216 modules, 3145 declarations, 2161 theorems (1425 public, non-internal names)
++ lean -j1 -DwarningAsError=true GoalCheck.lean
+'GoalCheck.integerize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoalCheck.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoalCheck.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.schedule_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.lemma_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.lemma_E_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.lemma_E_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Coordinates.input_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Coordinates.output_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.lattice_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Lattice.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Charts.thick_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Charts.thick_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Atlas.large_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.Geometry.pathData_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.Geometry.pathData_piecewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Generate.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.OffLines.displacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Haar.finite_average_metrizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Graph.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.Representatives.signed_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.exact_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.exact_dissection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.exact_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Pattern.Symmetry.exact_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j1 -DwarningAsError=true GridCheck.lean
+'GridCheck.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCheck.binary_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recompiling 18 modules from source with warnings as errors.
+  18/18 compiled
++ lean -j1 -DwarningAsError=true compat/Poly.lean
+'Rounding.Tiling.polygons_iff_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rounding.Tiling.dissects_iff_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
++ leanchecker --fresh --verbose Rounding
+replaying Rounding with --fresh
+Verified 243 SHA-256 checksums.
+All requested checks passed in 407.8 seconds.

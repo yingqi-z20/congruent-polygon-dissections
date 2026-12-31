@@ -1,0 +1,52 @@
+Verified 637 checksums and the import closure of 624 modules.
+Matched the 24 + 21 board entries and the 188 order-48 entries.
++ python3 -B tools/coordinate_certificate.py --check
+10 prototype 1039 motions 14 matched 43668
+12 prototype 1020 motions 14 matched 42876
++ python3 -B tools/sixty_certificate.py --check
+All 26 witnesses match the checked-in certificate.
++ python3 -B tools/octagon_certificate.py --check
+OctRankBasic: reproduced
+OctRankData: reproduced
++ lean --version
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
++ lake build +Poly:olean
+Build completed successfully (8109 jobs).
++ lean -DwarningAsError=true Audit.lean
+Poly 589 modules, 13664 declarations, 10699 theorems (5272 public, non-internal names)
+Hepta 35 modules, 759 declarations, 568 theorems (390 public, non-internal names)
++ lean -DwarningAsError=true GoalCheck.lean
+'Poly.polygon_strip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Rotation.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Dissection.six_both_placements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.retains_iff_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Signed.signed_flow_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Lift.model_iff_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.triangle_chambers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.decagon_fourteen_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.dodecagon_fourteen_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.hexagon_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
++ lean -j1 -DwarningAsError=true <tmp>/README_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/三角形七等分的居中分支_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/三角形轴向限制_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/公共点与顶点_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/六十阶双线性证书_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/六等分的秩估计_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/反射必要性_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/固定六格拼块_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/外框对称像_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/外框对称像_2.lean
++ lean -j1 -DwarningAsError=true <tmp>/小三角形等分_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/平行四边形_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/扇区与半幅_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/扇区与半幅_2.lean
++ lean -j1 -DwarningAsError=true <tmp>/扇区与半幅_3.lean
++ lean -j1 -DwarningAsError=true <tmp>/扇区平移模型有限核验_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/构造与坐标_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/棋盘与有符号分割_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/直径必要性_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/直径必要性_2.lean
++ lean -j1 -DwarningAsError=true <tmp>/等宽折带_1.lean
++ lean -j1 -DwarningAsError=true <tmp>/面积整性_1.lean
+Verified 22 Lean examples from the notes.
+All requested checks passed in 41.3 s.

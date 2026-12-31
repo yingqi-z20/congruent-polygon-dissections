@@ -1,0 +1,22 @@
+groups 157 families 993
+level 0 tasks 157 input 0 rows 475094 bands 475094 digest OK
+level 1 tasks 11394 input 475094 rows 64388 bands 165726 digest OK
+level 2 tasks 7375 input 247181 rows 35083 bands 52784 digest OK
+level 3 tasks 4162 input 35083 rows 40324 bands 47983 digest OK
+level 4 tasks 13537 input 40324 rows 8421 bands 14530 digest OK
+level 5 tasks 2828 input 8421 rows 832 bands 1477 digest OK
+level 6 tasks 422 input 832 rows 423 bands 736 digest OK
+level 7 tasks 423 input 423 rows 421 bands 750 digest OK
+level 8 tasks 421 input 421 rows 309 bands 554 digest OK
+level 9 tasks 309 input 309 rows 294 bands 533 digest OK
+level 10 tasks 294 input 294 rows 471 bands 540 digest OK
+level 11 tasks 471 input 471 rows 686 bands 753 digest OK
+level 12 tasks 686 input 686 rows 231 bands 302 digest OK
+level 13 tasks 231 input 231 rows 157 bands 216 digest OK
+level 14 tasks 157 input 157 rows 279 bands 375 digest OK
+level 15 tasks 279 input 279 rows 137 bands 201 digest OK
+level 16 tasks 137 input 137 rows 123 bands 173 digest OK
+level 17 tasks 123 input 123 rows 110 bands 154 digest OK
+level 18 tasks 110 input 110 rows 0 bands 0 digest OK
+matched stages 1
+remaining rows 0 bands 0

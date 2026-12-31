@@ -104,7 +104,7 @@ class Profile:
         self.b2=self.m*self.b1
         self.v=v
         self.total=hi(self.b2+v/(1-rho))
-        self.tail=hi(16*v*rho*(4/(1-2*rho)-1/(1-rho)))
+        self.tail=hi(16*v*rho*(8/(1-2*rho)-1/(1-rho)))
 
     def grid_strips(self):
         H,B,*_=self.par

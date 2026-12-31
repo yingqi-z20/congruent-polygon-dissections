@@ -1,0 +1,13 @@
+running 12 scale 1024 tasks 669 rows 669
+progress 12 20 / 669 14 s
+progress 12 100 / 669 133 s
+progress 12 500 / 669 897 s
+result 12 1024 669 669 4953 91953 12259768 74425144 53161 1366 2601 4393.59 s
+Traceback (most recent call last):
+  File "<work>/five/twentythree/advance.py", line 82, in <module>
+    main()
+  File "<work>/five/twentythree/advance.py", line 78, in main
+    replay.cover(executables, args.out, args.jobs, False, args.last, args.resume)
+  File "<work>/v23/src/p23/replay.py", line 244, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

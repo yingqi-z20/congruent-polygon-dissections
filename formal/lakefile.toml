@@ -1,0 +1,10 @@
+name = "polygon"
+version = "0.1.0"
+defaultTargets = ["Poly"]
+
+[[require]]
+name = "heptagon5"
+path = "../heptagon5/formal"
+
+[[lean_lib]]
+name = "Poly"

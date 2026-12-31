@@ -1,0 +1,2 @@
+checked rectangle [('near', 4), ('outside', 858), ('sign', 607), ('zero', 1)] area units 301989888
+direct interval check of rescaled directions 512

@@ -1,0 +1,9 @@
+polynomials 3259 highest harmonic 22 grid points 4845312 minimum scaled gap (1/2^48) 48496030
+polynomials 1199 highest harmonic 22 grid points 1615616 minimum scaled gap (1/2^48) 126978117
+input 2 9 1 open 1 10485760 1005007 13063631 1048576 1004635 13063259 1048576 T 698253 715759
+checking open 1 10485760 1005007 13063631 1048576 23 299 24 T 698253 715759
+scan 2 9 idx 1 forms 1 jobs 1 domains 1 trials 1 nodes 13 probes 26 over 0 open 0 cpu 0.026248
+checking open 0 10485760 23 299 24 T 698253 715759
+scan 2 9 idx 1 forms 1 jobs 1 domains 1 trials 1 nodes 69 probes 341 over 0 open 0 cpu 0.035268
+checking open 1 10485760 23 299 24 1004635 13063259 1048576 T 698253 715759
+scan 2 9 idx 1 forms 1 jobs 1 domains 1 trials 1 nodes 13 probes 26 over 0 open 0 cpu 0.021184

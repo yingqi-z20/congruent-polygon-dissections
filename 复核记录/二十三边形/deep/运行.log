@@ -10,10 +10,10 @@ progress 7 3000 / 3658 150 s
 progress 7 3500 / 3658 152 s
 result 7 128 3658 10916 10916 287223 17439144 38736990 141239 6397 11312 166.45 s
 Traceback (most recent call last):
-  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 77, in <module>
+  File "<work>/five/twentythree/advance.py", line 77, in <module>
     main()
-  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 73, in main
+  File "<work>/five/twentythree/advance.py", line 73, in main
     replay.cover(executables, args.out, args.jobs, False, args.last, args.resume)
-  File "/tmp/five-prime.dJU5BE8x/v23/src/p23/replay.py", line 244, in cover
+  File "<work>/v23/src/p23/replay.py", line 244, in cover
     raise RuntimeError('unresolved regions in last stage')
 RuntimeError: unresolved regions in last stage

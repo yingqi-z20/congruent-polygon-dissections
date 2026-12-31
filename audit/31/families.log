@@ -1,0 +1,88 @@
+三倍与六倍/check.py
+C in [0.135567341371,0.135567341393] [0.135629825748,0.135629825769] integral bounds [0.281662677673,0.281662677787] [0.178765555483,0.178765555512]
+a |P-C| <= [1.35572684311,1.35572684311] constant in a |Q-C| <= [0.0915471007821,0.0915471007821]
+a |column error| < [17.15,17.15] B/Q > 6.18
+valid for a >= 3800, 44 profiles, 1408 support intervals, 2337 breakpoints
+largest certified charge/capacity <= 0.976914100 at projected distance 0.677820073
+The small modification terms are handled by the limiting estimate in the proof.
+多层圆环/check.py
+u =  3   a >=  4800   26 rows   charge <= 0.958648519
+u =  4   a >=  4800   32 rows   charge <= 0.912549325
+u =  5   a >=  5400   31 rows   charge <= 0.702523510
+u =  6   a >=  5400   33 rows   charge <= 0.722634326
+u =  7   a >=  5400   28 rows   charge <= 0.747840034
+u =  8   a >=  5400   37 rows   charge <= 0.855675265
+u =  9   a >=  6152   47 rows   charge <= 0.660580265
+u = 10   a >=  6280   39 rows   charge <= 0.671905335
+u = 11   a >=  6408   40 rows   charge <= 0.690548579
+u = 12   a >=  6536   46 rows   charge <= 0.686192302
+u = 13   a >=  6664   42 rows   charge <= 0.733859190
+u = 14   a >=  6792   51 rows   charge <= 0.735790707
+u = 15   a >=  6920   55 rows   charge <= 0.716950331
+u = 16   a >=  7048   48 rows   charge <= 0.700585542
+u = 17   a >=  7176   48 rows   charge <= 0.704247396
+u = 18   a >=  7304   46 rows   charge <= 0.723977294
+u = 19   a >=  7432   39 rows   charge <= 0.737651731
+u = 20   a >=  7560   33 rows   charge <= 0.792411878
+u = 21   a >=  7688   46 rows   charge <= 0.773898893
+u = 22   a >=  7816   36 rows   charge <= 0.779175064
+u = 23   a >=  7944   45 rows   charge <= 0.839977456
+u = 24   a >=  8072   43 rows   charge <= 0.844809416
+u = 25   a >=  8200   65 rows   charge <= 0.896350700
+u = 26   a >=  8328   45 rows   charge <= 0.931577099
+u = 27   a >=  8456   45 rows   charge <= 0.939557886
+u = 28   a >=  8584   67 rows   charge <= 0.933261451
+u = 29   a >=  8712   70 rows   charge <= 0.926410582
+u = 30   a >=  8840   87 rows   charge <= 0.940317309
+u = 31   a >=  8968  107 rows   charge <= 0.956450383
+u = 32   a >=  9096   87 rows   charge <= 0.949025092
+u = 33   a >=  9224   86 rows   charge <= 0.958512367
+u = 34   a >=  9352   92 rows   charge <= 0.968822318
+u = 35   a >=  9480   59 rows   charge <= 0.957787755
+u = 36   a >=  9608   64 rows   charge <= 0.964585274
+u = 37   a >=  9736   66 rows   charge <= 0.908234799
+u = 38   a >=  9864   71 rows   charge <= 0.912432377
+u = 39   a >=  9992   72 rows   charge <= 0.944713393
+u = 40   a >= 10120   78 rows   charge <= 0.881059795
+u = 41   a >= 10248   97 rows   charge <= 0.940442271
+u = 42   a >= 10376   96 rows   charge <= 0.948343366
+u = 43   a >= 10504  114 rows   charge <= 0.948297780
+u = 44   a >= 10632  112 rows   charge <= 0.953954099
+u = 45   a >= 10760   90 rows   charge <= 0.956839873
+u = 46   a >= 10888  105 rows   charge <= 0.947802979
+u = 47   a >= 11016  121 rows   charge <= 0.969963413
+u = 48   a >= 11144  142 rows   charge <= 0.967728580
+u = 49   a >= 11272  179 rows   charge <= 0.939514260
+u = 50   a >= 11400  159 rows   charge <= 0.978088761
+u = 51   a >= 11528   72 rows   charge <= 0.939621725
+u = 52   a >= 11656  155 rows   charge <= 0.976337299
+u = 53   a >= 11784   73 rows   charge <= 0.831192084
+u = 54   a >= 11912   76 rows   charge <= 0.842813371
+u = 55   a >= 12040   76 rows   charge <= 0.858111258
+u = 56   a >= 12168   71 rows   charge <= 0.861953503
+u = 57   a >= 12296   64 rows   charge <= 0.861346236
+u = 58   a >= 12424   66 rows   charge <= 0.872286490
+u = 59   a >= 12552   67 rows   charge <= 0.948421890
+u = 60   a >= 12680   63 rows   charge <= 0.898213629
+u = 61   a >= 12808   77 rows   charge <= 0.962593318
+u = 62   a >= 12936   59 rows   charge <= 0.958955987
+u = 63   a >= 13064   66 rows   charge <= 0.934184309
+u = 64   a >= 13192  111 rows   charge <= 0.885121783
+u = 65   a >= 13320  102 rows   charge <= 0.974244559
+u = 66   a >= 13448   91 rows   charge <= 0.976860296
+u = 67   a >= 13576   90 rows   charge <= 0.971803621
+u = 68   a >= 13704   78 rows   charge <= 0.973619863
+u = 69   a >= 13832   74 rows   charge <= 0.976939975
+u = 70   a >= 13960   73 rows   charge <= 0.978992864
+u = 71   a >= 14088   67 rows   charge <= 0.944193012
+u = 72   a >= 14216   66 rows   charge <= 0.929760931
+u = 73   a >= 14344   52 rows   charge <= 0.935745387
+u = 74   a >= 14472   53 rows   charge <= 0.942820536
+u = 75   a >= 14600   52 rows   charge <= 0.957122240
+u = 76   a >= 14728   57 rows   charge <= 0.956197517
+u = 77   a >= 14856   46 rows   charge <= 0.959334508
+u = 78   a >= 14984   49 rows   charge <= 0.954947602
+u = 79   a >= 15112   46 rows   charge <= 0.963229864
+u >= 80   a >= 14400 (at 80), then 180u   82 rows   charge <= 0.930805123
+total rows, intervals, breakpoints: 5441 195210 245821
+worst certified charge <= 0.978992864

@@ -1,0 +1,20 @@
+running 3 scale 32 tasks 4162 rows 35083
+progress 3 20 / 4162 1 s
+progress 3 100 / 4162 186 s
+progress 3 500 / 4162 832 s
+progress 3 1000 / 4162 1216 s
+progress 3 1500 / 4162 1360 s
+progress 3 2000 / 4162 1509 s
+progress 3 2500 / 4162 1650 s
+progress 3 3000 / 4162 1761 s
+progress 3 3500 / 4162 1848 s
+progress 3 4000 / 4162 1926 s
+result 3 32 4162 35083 148604 1004356 10604325 292023558 241254 40324 47983 1945.63 s
+Traceback (most recent call last):
+  File "<work>/pass29/five/twentynine/advance.py", line 94, in <module>
+    main()
+  File "<work>/pass29/five/twentynine/advance.py", line 83, in main
+    replay.cover(
+  File "<work>/pass29/src/p29/replay.py", line 218, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

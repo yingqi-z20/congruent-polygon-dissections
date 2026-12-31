@@ -1,0 +1,47 @@
+23 order 3 16 bands 116371963 leaves
+23 AP 228 groups 3648 bands 961643137 leaves 0 analytic
+23 offset 0 271 bands 230175904 leaves
+23 offset 1 526 bands 1016732200 leaves
+23 contacts 10816 sets 10816 records 110 groups
+23 stage 0 in 0 budget hits 0 out 209154 209154
+23 stage 1 in 209154 budget hits 3684852 out 27266 61713
+23 stage 2 in 295981 budget hits 4057870 out 46540 99260
+23 stage 3 in 46540 budget hits 2952016 out 38861 68165
+23 stage 4 in 38861 budget hits 2932017 out 48705 91302
+23 stage 5 in 48705 budget hits 0 out 42912 55497
+23 stage 6 in 42912 budget hits 368366 out 10916 18696
+23 stage 7 in 10916 budget hits 141239 out 6397 11312
+23 stage 8 in 6397 budget hits 870366 out 6019 17659
+23 stage 9 in 6019 budget hits 7766 out 5813 17448
+23 stage 10 in 5813 budget hits 44874 out 1170 2444
+23 stage 11 in 1170 budget hits 4358 out 669 1140
+23 stage 12 in 669 budget hits 53161 out 1366 2601
+23 stage 13 in 1366 budget hits 15967 out 1327 1467
+23 stage 14 in 1327 budget hits 33 out 874 1008
+23 stage 15 in 874 budget hits 1 out 300 402
+23 stage 16 in 300 budget hits 0 out 0 0
+29 order 3 46 bands 783760547 leaves
+29 order 3 61 bands 810863804 leaves
+29 AP 369 groups 5934 bands 2140735739 leaves 1 analytic
+29 offset 0 256 bands 431748486 leaves
+29 offset 1 512 bands 1895739081 leaves
+29 contacts 85952 sets 993 records 157 groups
+29 stage 0 in 0 budget hits 0 out 475094 475094
+29 stage 1 in 475094 budget hits 8911535 out 64388 165726
+29 stage 2 in 247181 budget hits 0 out 35083 52784
+29 stage 3 in 35083 budget hits 241254 out 40324 47983
+29 stage 4 in 40324 budget hits 123512 out 8421 14530
+29 stage 5 in 8421 budget hits 7590 out 832 1477
+29 stage 6 in 832 budget hits 1693 out 423 736
+29 stage 7 in 423 budget hits 24 out 421 750
+29 stage 8 in 421 budget hits 3 out 309 554
+29 stage 9 in 309 budget hits 4 out 294 533
+29 stage 10 in 294 budget hits 0 out 471 540
+29 stage 11 in 471 budget hits 10 out 686 753
+29 stage 12 in 686 budget hits 5 out 231 302
+29 stage 13 in 231 budget hits 0 out 157 216
+29 stage 14 in 157 budget hits 3 out 279 375
+29 stage 15 in 279 budget hits 0 out 137 201
+29 stage 16 in 137 budget hits 0 out 123 173
+29 stage 17 in 123 budget hits 0 out 110 154
+29 stage 18 in 110 budget hits 0 out 0 0

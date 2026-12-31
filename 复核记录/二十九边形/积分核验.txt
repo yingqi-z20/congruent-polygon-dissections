@@ -1,0 +1,3 @@
+vertex certificates 502 columns 14558 minimum gap (1/2^48) 3691664234
+polynomials 2 highest harmonic 16 grid points 4608 minimum scaled gap (1/2^48) 36850895
+verified boxes 504

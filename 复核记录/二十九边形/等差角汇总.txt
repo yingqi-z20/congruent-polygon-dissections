@@ -1,0 +1,5 @@
+p=29 h=18 step=5 beta=0 v=[141/256,142/256] y>0
+q=c/y in [-10/100,7/100], d=(c+x)/y in [-18/100,-15/100]
+grid 4096 9 min 101341351160816820 scale 100000000000000000000 lower bound 1/2000
+groups 369 bands=5933 boxes=2140735739 certificates=84210919 three=1
+gaps 0

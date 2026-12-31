@@ -1,0 +1,26 @@
+Attribution for the adapted Lean material
+=========================================
+
+Poly imports a subset of the existing heptagon5/formal/Hepta development.
+The corresponding NOTICE and LICENSE are preserved in heptagon5/formal.
+The included LICENSE is the Apache License 2.0 text for the material
+identified as Apache-2.0. This notice does not change the terms of
+unrelated research manuscripts, data or code.
+
+The Hepta modules identified in that notice adapt RegThree from
+https://github.com/dtq1997/polygon-dissection/tree/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/RegThree
+(Apache License 2.0). Source headers in Poly/CommonPartner*.lean and
+Poly/DirectSix*.lean identify additional adaptations. Here the number
+of placements is generalized, or specialized to the six-placement
+reflection obstruction. The accompanying rank bounds and finite
+certificates concern the new statements documented in this project.
+Poly/TranslationBoundary.lean adapts the endpoint and supporting-line
+arguments of Hepta/Regular.lean and Hepta/Exterior.lean to all n >= 3.
+
+The optional interface compat/Reference.lean checks results of
+https://github.com/dtq1997/polygon-dissection/tree/51e37d4f95f75b447ff54b240c59d65d2dcc4f17
+using that development separately. No external theorem is declared
+as an axiom. The reference project is not a build dependency of Poly.
+
+References for the redrawn triangular and hexagonal constructions are
+listed in the corresponding Chinese notes and the Lean source headers.

@@ -1,0 +1,4 @@
+1 open x-intervals 980 last radii [0, 539, 196, 70, 44, 38, 39, 27, 27]
+tests [815, 712, 565, 576, 399, 309, 254, 145, 31] timeouts 0
+2 open x-intervals 490 last radii [245, 81, 153, 11, 0, 0, 0, 0, 0]
+tests [335, 186, 117, 2, 0, 0, 0, 0, 0] timeouts 0

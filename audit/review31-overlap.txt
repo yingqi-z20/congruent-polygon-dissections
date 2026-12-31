@@ -1,0 +1,42 @@
+Input 1450 files 90670 distinct windows
+dtq 1607 files 0 exact pairs 84363 windows 610 matching window pairs across 13 file pairs
+87 formal/Poly/CommonPartnerOwners.lean EvenAngles/Owners.lean
+87 formal/Poly/CommonPartnerOwners.lean RegThree/Owners.lean
+69 formal/Poly/LineBalance.lean EvenAngles/Parallel29.lean
+68 formal/Poly/CommonPartnerMarks.lean EvenAngles/Marks.lean
+68 formal/Poly/CommonPartnerMarks.lean RegThree/Marks.lean
+63 formal/Poly/LineBalance.lean EvenAngles/TipTotal29.lean
+57 formal/Poly/CommonPartner.lean EvenAngles/Force.lean
+57 formal/Poly/CommonPartner.lean RegThree/Intercept.lean
+23 formal/Poly/CommonPartnerOwners.lean EvenAngles/Missing.lean
+23 formal/Poly/CommonPartnerOwners.lean RegThree/Missing.lean
+4 formal/Poly/DirectSixKernelStep.lean RegThree/Mass.lean
+2 formal/Poly/CommonPartner.lean EvenAngles/Bend.lean
+2 formal/Poly/CommonPartner.lean RegThree/Bend.lean
+4454 24 files 0 exact pairs 1043 windows 0 matching window pairs across 0 file pairs
+kermanx 172 files 0 exact pairs 14799 windows 0 matching window pairs across 0 file pairs
+kuyanov 933 files 0 exact pairs 510 windows 0 matching window pairs across 0 file pairs
+previous-project-files 5924 files 0 exact pairs 3744462 windows 503 matching window pairs across 23 file pairs
+87 formal/Poly/CommonPartnerOwners.lean heptagon5/formal/Hepta/Owners.lean
+68 formal/Poly/CommonPartnerMarks.lean heptagon5/formal/Hepta/Marks.lean
+63 formal/Poly/CommonPartner.lean heptagon5/formal/Hepta/Intercept.lean
+63 formal/Poly/LineBalance.lean heptagon5/formal/Hepta/Balance.lean
+39 formal/Poly/DirectSixKernelStep.lean heptagon5/formal/Hepta/Kernel.lean
+35 formal/Poly/DirectSixRank.lean heptagon5/formal/Hepta/RankSpecialize.lean
+30 audit/review31_overlap.py audit/progress_overlap.py
+23 formal/Poly/CommonPartnerOwners.lean heptagon5/formal/Hepta/Missing.lean
+21 formal/Poly/DirectSixHeight.lean heptagon5/formal/Hepta/VertexHeight.lean
+18 five/twentythree/labels.hpp five/nineteen/labels.hpp
+16 formal/Poly/CommonPartner.lean heptagon5/formal/Hepta/Bend.lean
+12 formal/Poly/DirectSixHeight.lean heptagon5/formal/Hepta/SevenRank.lean
+7 formal/Poly/CommonBasic.lean heptagon5/formal/Hepta/DistanceEnds.lean
+6 five/twentynine/filter.cpp five/twentythree/endpoints.cpp
+3 five/twentynine/focus.py five/twentythree/focus.py
+2 formal/Poly/CommonPartner.lean heptagon5/formal/Hepta/Additive.lean
+2 formal/Poly/DirectSixDirections.lean heptagon5/formal/Hepta/Directions.lean
+2 formal/Poly/DirectSixKernelMoments.lean heptagon5/formal/Hepta/BoundaryMoments.lean
+2 formal/Poly/SectorLiftArea.lean heptagon5/formal/Hepta/Centroid.lean
+1 five/twentynine/tangent.cpp five/nineteen/tangent.cpp
+1 five/twentythree/tangent.cpp five/nineteen/tangent.cpp
+1 formal/Poly/DirectSixNarrow.lean heptagon5/formal/Hepta/RotationOrder.lean
+1 formal/Poly/DirectSixRank.lean heptagon5/formal/Hepta/PolynomialHeight.lean

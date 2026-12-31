@@ -1,0 +1,24 @@
+vertex certificates 502 columns 14558 minimum gap (1/2^48) 3691664234
+polynomials 2 highest harmonic 16 grid points 4608 minimum scaled gap (1/2^48) 36850895
+verified boxes 504
+checking labels, gap 0
+moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508
+checking labels, gap 1
+moves 378 intervals 5278 full 38 edges 32725366 cyclic components 2739
+running 16 scale 16384 tasks 137 rows 137
+subtasks 16 137
+progress 16 20 / 137 8 s
+progress 16 25 / 137 9 s
+progress 16 50 / 137 12 s
+progress 16 75 / 137 14 s
+progress 16 100 / 137 16 s
+progress 16 125 / 137 17 s
+result 16 16384 137 137 137 715 6585 154191 0 123 173 17.9 s
+Traceback (most recent call last):
+  File "<work>/mass29/five/twentynine/advance.py", line 135, in <module>
+    main()
+  File "<work>/mass29/five/twentynine/advance.py", line 124, in main
+    replay.cover(
+  File "<work>/mass29/src/p29/replay.py", line 249, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

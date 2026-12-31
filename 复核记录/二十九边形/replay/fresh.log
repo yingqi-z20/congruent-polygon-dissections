@@ -1,0 +1,283 @@
+checking labels, gap 0
+moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508
+checking labels, gap 1
+moves 378 intervals 5278 full 38 edges 32725366 cyclic components 2739
+running 0 scale seed tasks 157 rows 0
+progress 0 20 / 157 4 s
+progress 0 100 / 157 6 s
+result 0 seed 157 0 975133 0 0 0 0 475094 475094 31.59 s
+running 1 scale 16 tasks 11394 rows 475094
+progress 1 20 / 11394 40 s
+progress 1 100 / 11394 70 s
+progress 1 500 / 11394 300 s
+progress 1 1000 / 11394 435 s
+progress 1 1500 / 11394 527 s
+progress 1 2000 / 11394 624 s
+progress 1 2500 / 11394 762 s
+progress 1 3000 / 11394 990 s
+progress 1 3500 / 11394 1176 s
+progress 1 4000 / 11394 1210 s
+progress 1 4500 / 11394 1230 s
+progress 1 5000 / 11394 1295 s
+progress 1 5500 / 11394 1366 s
+progress 1 6000 / 11394 1400 s
+progress 1 6500 / 11394 1506 s
+progress 1 7000 / 11394 1559 s
+progress 1 7500 / 11394 1605 s
+progress 1 8000 / 11394 1751 s
+progress 1 8500 / 11394 1860 s
+progress 1 9000 / 11394 2179 s
+progress 1 9500 / 11394 2573 s
+progress 1 10000 / 11394 2990 s
+progress 1 10500 / 11394 3291 s
+progress 1 11000 / 11394 3403 s
+result 1 16 11394 475094 848228 27582033 174924864 1473288103 8911535 64388 165726 3450.63 s
+running 2 scale 32 tasks 7375 rows 247181
+progress 2 20 / 7375 3451 s
+progress 2 100 / 7375 3456 s
+progress 2 500 / 7375 3474 s
+progress 2 1000 / 7375 3484 s
+progress 2 1500 / 7375 3489 s
+progress 2 2000 / 7375 3490 s
+progress 2 2500 / 7375 3491 s
+progress 2 3000 / 7375 3491 s
+progress 2 3500 / 7375 3492 s
+progress 2 4000 / 7375 3492 s
+progress 2 4500 / 7375 3492 s
+progress 2 5000 / 7375 3492 s
+progress 2 5500 / 7375 3492 s
+progress 2 6000 / 7375 3492 s
+progress 2 6500 / 7375 3493 s
+progress 2 7000 / 7375 3493 s
+result 2 32 7375 247181 247181 1266133 0 0 0 35083 52784 3493.58 s
+running 3 scale 32 tasks 4162 rows 35083
+progress 3 20 / 4162 3494 s
+progress 3 100 / 4162 3537 s
+progress 3 500 / 4162 3711 s
+progress 3 1000 / 4162 3825 s
+progress 3 1500 / 4162 3869 s
+progress 3 2000 / 4162 3914 s
+progress 3 2500 / 4162 3953 s
+progress 3 3000 / 4162 3984 s
+progress 3 3500 / 4162 4008 s
+progress 3 4000 / 4162 4029 s
+result 3 32 4162 35083 148604 1004356 10604325 292023558 241254 40324 47983 4034.23 s
+running 4 scale 64 tasks 13537 rows 40324
+progress 4 20 / 13537 4046 s
+progress 4 100 / 13537 4135 s
+progress 4 500 / 13537 4475 s
+progress 4 1000 / 13537 4714 s
+progress 4 1500 / 13537 4756 s
+progress 4 2000 / 13537 4777 s
+progress 4 2500 / 13537 4781 s
+progress 4 3000 / 13537 4783 s
+progress 4 3500 / 13537 4788 s
+progress 4 4000 / 13537 4790 s
+progress 4 4500 / 13537 4792 s
+progress 4 5000 / 13537 4794 s
+progress 4 5500 / 13537 4796 s
+progress 4 6000 / 13537 4798 s
+progress 4 6500 / 13537 4800 s
+progress 4 7000 / 13537 4802 s
+progress 4 7500 / 13537 4804 s
+progress 4 8000 / 13537 4805 s
+progress 4 8500 / 13537 4807 s
+progress 4 9000 / 13537 4809 s
+progress 4 9500 / 13537 4811 s
+progress 4 10000 / 13537 4813 s
+progress 4 10500 / 13537 4814 s
+progress 4 11000 / 13537 4815 s
+progress 4 11500 / 13537 4817 s
+progress 4 12000 / 13537 4818 s
+progress 4 12500 / 13537 4820 s
+progress 4 13000 / 13537 4821 s
+progress 4 13500 / 13537 4822 s
+result 4 64 13537 40324 64339 645470 11201386 112031545 123512 8421 14530 4982.72 s
+running 5 scale 64 tasks 2828 rows 8421
+progress 5 20 / 2828 4987 s
+progress 5 100 / 2828 5002 s
+progress 5 500 / 2828 5068 s
+progress 5 1000 / 2828 5239 s
+progress 5 1500 / 2828 5246 s
+progress 5 2000 / 2828 5251 s
+progress 5 2500 / 2828 5255 s
+result 5 64 2828 8421 8421 78297 3653048 50466784 7590 832 1477 5283.36 s
+running 6 scale 128 tasks 422 rows 832
+progress 6 20 / 422 5285 s
+progress 6 25 / 422 5286 s
+progress 6 50 / 422 5290 s
+progress 6 75 / 422 5292 s
+progress 6 100 / 422 5295 s
+progress 6 125 / 422 5298 s
+progress 6 150 / 422 5303 s
+progress 6 175 / 422 5320 s
+progress 6 200 / 422 5341 s
+progress 6 225 / 422 5349 s
+progress 6 250 / 422 5355 s
+progress 6 275 / 422 5365 s
+progress 6 300 / 422 5372 s
+progress 6 325 / 422 5388 s
+progress 6 350 / 422 5402 s
+progress 6 375 / 422 5411 s
+progress 6 400 / 422 5419 s
+result 6 128 422 832 2253 26691 1016837 20417724 1693 423 736 5570.34 s
+running 7 scale 256 tasks 423 rows 423
+progress 7 20 / 423 5642 s
+progress 7 25 / 423 5645 s
+progress 7 50 / 423 5672 s
+progress 7 75 / 423 5676 s
+progress 7 100 / 423 5694 s
+progress 7 125 / 423 5700 s
+progress 7 150 / 423 5704 s
+progress 7 175 / 423 5708 s
+progress 7 200 / 423 5711 s
+progress 7 225 / 423 5713 s
+progress 7 250 / 423 5717 s
+progress 7 275 / 423 5719 s
+progress 7 300 / 423 5721 s
+progress 7 325 / 423 5723 s
+progress 7 350 / 423 5725 s
+progress 7 375 / 423 5727 s
+progress 7 400 / 423 5728 s
+result 7 256 423 423 1435 25667 520323 13984651 24 421 750 5774.73 s
+running 8 scale 512 tasks 421 rows 421
+progress 8 20 / 421 5782 s
+progress 8 25 / 421 5786 s
+progress 8 50 / 421 5797 s
+progress 8 75 / 421 5814 s
+progress 8 100 / 421 5833 s
+progress 8 125 / 421 5847 s
+progress 8 150 / 421 5863 s
+progress 8 175 / 421 5872 s
+progress 8 200 / 421 5883 s
+progress 8 225 / 421 5891 s
+progress 8 250 / 421 5897 s
+progress 8 275 / 421 5902 s
+progress 8 300 / 421 5905 s
+progress 8 325 / 421 5908 s
+progress 8 350 / 421 5910 s
+progress 8 375 / 421 5912 s
+progress 8 400 / 421 5913 s
+result 8 512 421 421 1075 28080 677692 15297862 3 309 554 6196.74 s
+running 9 scale 1024 tasks 309 rows 309
+progress 9 20 / 309 6803 s
+progress 9 25 / 309 6833 s
+progress 9 50 / 309 6880 s
+progress 9 75 / 309 6908 s
+progress 9 100 / 309 6941 s
+progress 9 125 / 309 6962 s
+progress 9 150 / 309 6985 s
+progress 9 175 / 309 7005 s
+progress 9 200 / 309 7018 s
+progress 9 225 / 309 7031 s
+progress 9 250 / 309 7038 s
+progress 9 275 / 309 7043 s
+progress 9 300 / 309 7083 s
+result 9 1024 309 309 959 67190 1304808 31157451 4 294 533 7291.96 s
+running 10 scale 2048 tasks 294 rows 294
+subtasks 10 487
+progress 10 20 / 487 7292 s
+progress 10 25 / 487 7292 s
+progress 10 50 / 487 7295 s
+progress 10 75 / 487 7297 s
+progress 10 100 / 487 7299 s
+progress 10 125 / 487 7301 s
+progress 10 150 / 487 7304 s
+progress 10 175 / 487 7307 s
+progress 10 200 / 487 7309 s
+progress 10 225 / 487 7311 s
+progress 10 250 / 487 7312 s
+progress 10 275 / 487 7313 s
+progress 10 300 / 487 7319 s
+progress 10 325 / 487 7327 s
+progress 10 350 / 487 7331 s
+progress 10 375 / 487 7333 s
+progress 10 400 / 487 7338 s
+progress 10 425 / 487 7341 s
+progress 10 450 / 487 7344 s
+progress 10 475 / 487 7348 s
+result 10 2048 294 294 1135 13840 230783 7695244 0 471 540 7349.23 s
+running 11 scale 4096 tasks 471 rows 471
+subtasks 11 471
+progress 11 20 / 471 7357 s
+progress 11 25 / 471 7360 s
+progress 11 50 / 471 7366 s
+progress 11 75 / 471 7371 s
+progress 11 100 / 471 7374 s
+progress 11 125 / 471 7376 s
+progress 11 150 / 471 7379 s
+progress 11 175 / 471 7381 s
+progress 11 200 / 471 7383 s
+progress 11 225 / 471 7385 s
+progress 11 250 / 471 7389 s
+progress 11 275 / 471 7390 s
+progress 11 300 / 471 7392 s
+progress 11 325 / 471 7401 s
+progress 11 350 / 471 7412 s
+progress 11 375 / 471 7421 s
+progress 11 400 / 471 7426 s
+progress 11 425 / 471 7435 s
+progress 11 450 / 471 7440 s
+result 11 4096 471 471 1468 38795 629703 21812636 10 686 753 7460.16 s
+running 12 scale 8192 tasks 686 rows 686
+subtasks 12 686
+progress 12 20 / 686 7460 s
+progress 12 25 / 686 7460 s
+progress 12 50 / 686 7460 s
+progress 12 75 / 686 7460 s
+progress 12 100 / 686 7461 s
+progress 12 125 / 686 7461 s
+progress 12 150 / 686 7461 s
+progress 12 175 / 686 7461 s
+progress 12 200 / 686 7461 s
+progress 12 225 / 686 7461 s
+progress 12 250 / 686 7461 s
+progress 12 275 / 686 7461 s
+progress 12 300 / 686 7461 s
+progress 12 325 / 686 7461 s
+progress 12 350 / 686 7461 s
+progress 12 375 / 686 7462 s
+progress 12 400 / 686 7462 s
+progress 12 425 / 686 7462 s
+progress 12 450 / 686 7462 s
+progress 12 475 / 686 7465 s
+progress 12 500 / 686 7468 s
+progress 12 525 / 686 7489 s
+progress 12 550 / 686 7505 s
+progress 12 575 / 686 7516 s
+progress 12 600 / 686 7522 s
+progress 12 625 / 686 7527 s
+progress 12 650 / 686 7532 s
+progress 12 675 / 686 7536 s
+result 12 8192 686 686 1074 7195 134162 3737397 5 231 302 7544.51 s
+running 13 scale 16384 tasks 231 rows 231
+subtasks 13 231
+progress 13 20 / 231 7545 s
+progress 13 25 / 231 7545 s
+progress 13 50 / 231 7548 s
+progress 13 75 / 231 7551 s
+progress 13 100 / 231 7599 s
+progress 13 125 / 231 7619 s
+progress 13 150 / 231 7629 s
+progress 13 175 / 231 7631 s
+progress 13 200 / 231 7642 s
+progress 13 225 / 231 7659 s
+result 13 16384 231 231 467 4784 88587 2340053 0 157 216 7878.98 s
+running 14 scale 32768 tasks 157 rows 157
+subtasks 14 157
+progress 14 20 / 157 7968 s
+progress 14 25 / 157 7978 s
+progress 14 50 / 157 8002 s
+progress 14 75 / 157 8020 s
+progress 14 100 / 157 8047 s
+progress 14 125 / 157 8069 s
+progress 14 150 / 157 8131 s
+result 14 32768 157 157 465 11154 207791 5441480 3 279 375 8294.04 s
+Traceback (most recent call last):
+  File "<work>/rebuild29/five/twentynine/advance.py", line 128, in <module>
+    main()
+  File "<work>/rebuild29/five/twentynine/advance.py", line 117, in main
+    replay.cover(
+  File "<work>/rebuild29/src/p29/replay.py", line 249, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

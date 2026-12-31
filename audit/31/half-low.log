@@ -1,0 +1,5 @@
+小角权重 records 16201 valid 16201 invalid 0
+interval groups [(256, 1236), (512, 4599), (1024, 3448), (2048, 3918), (4096, 1446), (8192, 418)]
+小角高阶 records 361 valid 361 invalid 0
+interval groups [(8192, 361)]
+h<=65536 I=0 e=-1 361 checks 59565 nodes 0 limits

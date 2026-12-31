@@ -1,0 +1,1 @@
+moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508

@@ -1,0 +1,19 @@
+671 files, manifest SHA-256 c5c4ea6e58a9aaa109b24acc839de802f9bf2690d64443932594fb4cc9009f5c
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Selected imports: DirectParent Nine.Assemble Nine.Center Nine.Descent Nine.Pair Nine.Path Nine.Weights Nine.RecordInventory Nine.CoverSum Nine.RecordSums Nine.Data.Chunks.src0 Nine.Data.Chunks.src17 Nine.Data.Chunks.tgt0 Nine.Data.Chunks.tgt204 Nine.Data.Cells.cell0 Nine.Data.Cells.cell41
+Local modules:  71
+Recompiling 71 modules from source with warnings as errors.
+  25/71 compiled
+  50/71 compiled
+  71/71 compiled
+Compiled; verifying the orientation-preserving theorem and assembly interface.
++ lean -j1 -s 65536 -DwarningAsError=true Subset.lean
+'Existence.admitsDirect_of_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Existence.even_half_multiple_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Existence.exact_parent_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Existence.Nine.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hepta 32 modules, 684 declarations, 526 theorems (354 public, non-internal names)
+Poly 78 modules, 1698 declarations, 1246 theorems (691 public, non-internal names)
+Rounding 216 modules, 3145 declarations, 2161 theorems (1425 public, non-internal names)
+Existence 71 modules, 1455 declarations, 1103 theorems (614 public, non-internal names)
+All selected checks passed in 1207.9 seconds.

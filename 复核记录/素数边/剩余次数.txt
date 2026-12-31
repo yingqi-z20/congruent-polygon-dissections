@@ -1,0 +1,6 @@
+small primes 1229 phi/m > 3/50
+even f < 36 minimum bound at 30 floor times 10000 1931
+even f < 188 minimum bound at 180 floor times 10000 1549
+Z power 9 [2, 0, 1, 1, 4, 4]
+Z power 21 [0, 2, 2, 3, 0, 2]
+Z power 63 [1, 0, 0, 0, 0, 0]

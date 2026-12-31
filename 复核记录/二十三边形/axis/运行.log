@@ -46,12 +46,12 @@ progress 6 21000 / 21539 575 s
 progress 6 21500 / 21539 598 s
 result 6 256 21539 42912 141237 652861 23604625 781047574 368366 10916 18696 601.33 s
 Traceback (most recent call last):
-  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 72, in <module>
+  File "<work>/five/twentythree/advance.py", line 72, in <module>
     args.out.mkdir(parents=True, exist_ok=False)
 ^^^^^^
-  File "/tmp/five-prime.dJU5BE8x/five/twentythree/advance.py", line 68, in main
+  File "<work>/five/twentythree/advance.py", line 68, in main
     bins[name] = exe
 ^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/five-prime.dJU5BE8x/v23/src/p23/replay.py", line 244, in cover
+  File "<work>/v23/src/p23/replay.py", line 244, in cover
     raise RuntimeError('unresolved regions in last stage')
 RuntimeError: unresolved regions in last stage

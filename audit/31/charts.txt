@@ -1,0 +1,5 @@
+23 charts 19 sign branches 37
+23 unsplit angle containment [('full', 347), ('other', 1), ('small', 54)]
+29 charts 36 sign branches 72
+29 unsplit angle containment [('small', 154)]
+29 cycle pairs [(3, 2), (6, 4), (9, 6), (16, 1), (19, 3), (22, 5)]

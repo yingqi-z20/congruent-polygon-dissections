@@ -1,0 +1,4 @@
+# == m=5 type=med raw=6 classes=1 closed=True delta=2 need_s7=4 undecided=0 rejected=0 | exact failures=0 | s7 range 5..5 | tally -:1
+# representative (rot[..]: rotations xi^k, refl[..]: reflections xi^k conj), orbit size among raw survivors,
+# s7 = corank mod 7, valuation or D(1)=0, number of singular frequencies, structure label
+rot[0 0 1 2 3 4] refl[0]             size=6      s7=5   D(1)=0 #sing=4 [-]

@@ -1,0 +1,2 @@
+groups 173 patterns 632 by gap [(2, 168), (3, 55), (4, 405), (5, 4)]
+no nearest contact 0 axis cases 554 signs 1108 open 0

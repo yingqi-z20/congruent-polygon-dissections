@@ -1,0 +1,7 @@
+coarse [0, 1, 2, 8]
+near zero 15 lines 13 abscissae 736 tests
+Y 1 0 allowed 58 excluded
+Y 1 1 allowed 56 excluded
+Y 4 0 allowed 38 excluded
+Y 4 1 allowed 48 excluded
+in the original table through 600 0

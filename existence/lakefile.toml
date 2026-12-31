@@ -1,0 +1,14 @@
+name = "existence"
+version = "0.1.0"
+defaultTargets = ["Existence"]
+
+[[require]]
+name = "integerization"
+path = "../integerization"
+
+[[require]]
+name = "polygon"
+path = "../formal"
+
+[[lean_lib]]
+name = "Existence"

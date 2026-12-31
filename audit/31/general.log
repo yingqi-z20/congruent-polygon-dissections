@@ -1,0 +1,39 @@
+mixed/clean_roots vs 变号单位根
+mixed/check_clean_roots vs 变号单位根复核
+check_residue vs 剩余次数
+mixed/check_sixfold vs 六重根
+integer
+rescaled directions 2048 large frequency intervals 128
+central denominators [(32, 9861), (64, 17381), (128, 4376), (256, 1689), (512, 985), (1024, 457), (2048, 301), (4096, 115), (8192, 6)]
+leaves [('corner', 41), ('origin', 1), ('outside', 581803), ('sign', 35171)] total witnesses 37347
+Arb
+rescaled directions 2048 large frequency intervals 128
+central denominators [(32, 9861), (64, 17381), (128, 4376), (256, 1689), (512, 985), (1024, 457), (2048, 301), (4096, 115), (8192, 6)]
+leaves [('corner', 41), ('origin', 1), ('outside', 581803), ('sign', 35171)] total witnesses 37347
+mixed/check_strip vs 半圈短步
+mixed/check_near_half vs 半圈近六分之一
+mixed/check_six_sectors vs 六段周期
+mixed/check_layers vs 两层递推
+mixed/check_band vs 半圈中段
+primes 92 U(484) <= 11091633003077 / 10^12
+e 11 mixed/direct non-symmetric,symmetric 50 15 50 15
+e 13 mixed/direct non-symmetric,symmetric 72 18 72 18
+e 121 mixed/direct non-symmetric,symmetric 7150 165 7150 165
+check_even vs 偶阶分母
+mixed/trace_moments vs 奇数阶
+mixed/check_trace vs 奇数阶交叉
+mixed/angle_jets vs 角差直线
+mixed/check_angle_jets vs 角差直线交叉
+mixed/angle_sign vs 角差变号
+mixed/check_angle_sign vs 角差变号交叉
+ranges [(18, 2100), (2106, 2520), (2526, 2802), (2808, 3018), (3024, 3198)]
+h 3198 pass 2 total 1082 open 0 groups 24878028 cases 59754293478 calls 12637980164 visits 25282914804 limits 0
+orders 531 groups 24878028 cases 59754293478 survivors 1082
+z [(1, 1082)]
+b-h/2 [(-2, 532), (1, 265), (2, 285)]
+groups 1082 patterns 3924 by gap [(2, 1022), (3, 285), (4, 2574), (5, 43)]
+no nearest contact 0 axis cases 1463 signs 2926 open 0
+groups 1082 dimension 6 binary vectors 69248
+groups by pattern count [(2, 60), (3, 653), (5, 369)]
+matching patterns 3924
+PASS

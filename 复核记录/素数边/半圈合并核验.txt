@@ -1,0 +1,10 @@
+ranges [(18, 2100), (2106, 2520), (2526, 2802), (2808, 3018), (3024, 3198)]
+h 3198 pass 2 total 1082 open 0 groups 24878028 cases 59754293478 calls 12637980164 visits 25282914804 limits 0
+orders 531 groups 24878028 cases 59754293478 survivors 1082
+z [(1, 1082)]
+b-h/2 [(-2, 532), (1, 265), (2, 285)]
+groups 1082 patterns 3924 by gap [(2, 1022), (3, 285), (4, 2574), (5, 43)]
+no nearest contact 0 axis cases 1463 signs 2926 open 0
+groups 1082 dimension 6 binary vectors 69248
+groups by pattern count [(2, 60), (3, 653), (5, 369)]
+matching patterns 3924

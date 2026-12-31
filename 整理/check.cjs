@@ -57,6 +57,7 @@ const stop=data.filter(x=>x[2]==="未定"&&x[3]==="未解有记录").map(x=>x[0]
 assert.equal(stop.length,27);
 assert.deepEqual(data.filter(r=>r[3]==="不可能性证明稿").map(r=>r.slice(0,2)),[[11,5],[13,5],[17,5]]);
 assert.deepEqual(data.filter(r=>r[3]==="Lean 已证明不可分").map(r=>r.slice(0,2)),[[7,5]]);
+assert.deepEqual(data.filter(r=>r[3]==="Lean 已证明可分").map(r=>r.slice(0,2)),[[9,24]]);
 location.hash=stop[0];events.hashchange();
 for(const field of ["next","prev"]){
   for(let i=0;i<stop.length;i++){

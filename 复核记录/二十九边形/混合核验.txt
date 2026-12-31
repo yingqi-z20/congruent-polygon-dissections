@@ -1,0 +1,5 @@
+groups 157 families 993
+level 0 tasks 157 input 0 rows 475094 bands 475094 digest OK
+level 1 tasks 11394 input 475094 rows 64388 bands 165726 digest OK
+level 2 tasks 7375 input 247181 rows 35083 bands 52784 digest OK
+remaining rows 35083 bands 52784

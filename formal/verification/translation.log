@@ -1,0 +1,35 @@
+Wed Dec 30 14:35:50 UTC 2026
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+185b371a72a2bc2256ca22e6386fa6c8f9b1f7ee851a7a28fcf3378d5aa6af50  SOURCE.sha256
+lake --packages=.lake/override.json --no-cache build +Poly:olean
+Build completed successfully (8123 jobs).
+lean -j2 -DwarningAsError=true Audit.lean
+Poly 596 modules, 13770 declarations, 10795 theorems (5303 public, non-internal names)
+Hepta 35 modules, 759 declarations, 568 theorems (390 public, non-internal names)
+lean -j2 -DwarningAsError=true GoalCheck.lean
+'Poly.polygon_strip_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Rotation.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Dissection.six_both_placements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.retains_iff_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Signed.signed_flow_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Lift.model_iff_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.triangle_chambers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.decagon_fourteen_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.dodecagon_fourteen_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.hexagon_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Translation.euclidean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Translation.count_and_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Translation.cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Translation.pure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Poly.Translation.pentagon_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=2 leanchecker --verbose Poly.TranslationRank Poly.TranslationHeight Poly.TranslationBoundary Poly.TranslationTiling Poly.TranslationClasses Poly.TranslationGroups Poly.Translation
+replaying Poly.Translation
+replaying Poly.TranslationGroups
+replaying Poly.TranslationClasses
+replaying Poly.TranslationTiling
+replaying Poly.TranslationBoundary
+replaying Poly.TranslationHeight
+replaying Poly.TranslationRank
+leanchecker status 0
+185b371a72a2bc2256ca22e6386fa6c8f9b1f7ee851a7a28fcf3378d5aa6af50  SOURCE.sha256
+Wed Dec 30 14:36:53 UTC 2026

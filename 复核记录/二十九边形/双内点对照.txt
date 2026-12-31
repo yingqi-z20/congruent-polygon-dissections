@@ -1,0 +1,1 @@
+built 24000 valid 14597 corners 90440 inequalities 5969040

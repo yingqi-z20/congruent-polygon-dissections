@@ -1,0 +1,6 @@
+direction 25 173 phase 1 observations 6 degree 9
+direction 36 172 phase 1 observations 20 degree 13
+direction 67455 -42621 phase 0 observations 46 degree 15
+direction 203 128 phase 1 observations 50 degree 15
+direction 207 126 phase 0 observations 44 degree 15
+h in (0,1/20], L in [0,1], subintervals 7 maximum depth 5

@@ -1,0 +1,17 @@
+# == m=33 type=tilt raw=41085 classes=14 closed=True delta=33 need_s7=20 undecided=0 rejected=0 | exact failures=0 | s7 range 23..23 | tally 3+2+2:14
+# representative (rot[..]: rotations xi^k, refl[..]: reflections xi^k conj), orbit size among raw survivors,
+# s7 = corank mod 7, valuation or D(1)=0, number of singular frequencies, structure label
+rot[0 0 1 11 22] refl[0 1]           size=3960   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 0 1 12 23] refl[0 0]           size=1650   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 0 3 11 22] refl[0 3]           size=1980   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 2 11 22] refl[0 1]           size=4620   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 2 12 23] refl[0 2]           size=2310   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 3 11 22] refl[0 2]           size=4620   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 3 12 23] refl[0 3]           size=2310   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 3 14 25] refl[0 1]           size=4620   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 4 11 22] refl[0 3]           size=2310   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 4 15 26] refl[0 1]           size=4620   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 6 12 23] refl[0 6]           size=2310   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 7 11 22] refl[0 6]           size=2310   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 10 11 22] refl[0 9]          size=1155   s7=23  D(1)=0 #sing=22 [3+2+2]
+rot[0 1 11 12 22] refl[0 11]         size=2310   s7=23  D(1)=0 #sing=22 [3+2+2]

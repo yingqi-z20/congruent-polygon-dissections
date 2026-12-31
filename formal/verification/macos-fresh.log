@@ -1,0 +1,6 @@
+Wed Dec 30 13:56:13 UTC 2026
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+replaying Poly with --fresh
+LEAN_NUM_THREADS=3 leanchecker --fresh --verbose Poly  1008.90s user 46.92s system 93% cpu 18:49.33 total
+Wed Dec 30 14:15:02 UTC 2026
+leanchecker status 0

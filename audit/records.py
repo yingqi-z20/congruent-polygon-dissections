@@ -202,6 +202,7 @@ def tables():
     assert [r for r in data if r['起始表'] == '未定' and r['项目状态'].startswith('未解')] == pending
     assert {r['边数 n'] for r in data if r['项目状态'] == '不可能性证明稿'} == {'11','13','17'}
     assert [(r['边数 n'],r['份数 k']) for r in data if r['项目状态']=='Lean 已证明不可分'] == [('7','5')]
+    assert [(r['边数 n'],r['份数 k']) for r in data if r['项目状态']=='Lean 已证明可分'] == [('9','24')]
     case = [r for r in pending if (r['边数 n'],r['份数 k']) == ('19','5')]
     assert len(case) == 1 and case[0]['项目状态'] == '未解有记录' and case[0]['入口'] == 'five/十九边形.md'
     assert sum(int(r['边数 n']) in (7,11,13,17,19,23,29) and 4 < int(r['份数 k']) < int(r['边数 n'])
@@ -219,7 +220,7 @@ def tables():
     assert len(cases) == 12 and {(x['n'],x['k']) for x in cases} == expected
     assert all(len(x['G']) == x['k'] and len(x['Q']) == (4 if x['R']==3 else 270) for x in cases)
     assert not expected & {(int(r['边数 n']),int(r['份数 k'])) for r in data
-                           if r['项目状态'] in ('精确坐标','存在性证明稿')}
+                           if r['项目状态'] in ('精确坐标','Lean 已证明可分','存在性证明稿')}
     print('Tables match. 840 baseline cells + 3 extras. 505 pending. 12 separate illustrations.')
 
 

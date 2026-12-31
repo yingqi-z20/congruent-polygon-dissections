@@ -1,0 +1,5 @@
+trace grid 220 moments 880
+first elimination 5 values 16
+first elimination 7 values 22
+first elimination 9 values 28
+second elimination gcd = 3^184

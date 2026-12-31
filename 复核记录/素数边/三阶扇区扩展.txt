@@ -1,0 +1,5 @@
+left boxes 2414 max depth 14
+minus boxes 5608 max depth 22
+plus boxes 555 max depth 14
+high minus boxes 82 max depth 8
+high plus boxes 19 max depth 6

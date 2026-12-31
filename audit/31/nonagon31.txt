@@ -1,0 +1,4 @@
+10522 chambers; 121703 positive; 17836 outer and 49857 inner zero certificates
+src 72478 unique endpoints in 18 chunks
+tgt 838684 unique endpoints in 205 chunks
+Certificate inventory verified.

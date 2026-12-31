@@ -1,0 +1,43 @@
+671 files, manifest SHA-256 c5c4ea6e58a9aaa109b24acc839de802f9bf2690d64443932594fb4cc9009f5c
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Clean build, 32 workers
+Recompiling 664 modules from source with warnings as errors.
+  25/664 compiled
+  50/664 compiled
+  75/664 compiled
+  100/664 compiled
+  125/664 compiled
+  150/664 compiled
+  175/664 compiled
+  200/664 compiled
+  225/664 compiled
+  250/664 compiled
+  275/664 compiled
+  300/664 compiled
+  325/664 compiled
+  350/664 compiled
+  375/664 compiled
+  400/664 compiled
+  425/664 compiled
+  450/664 compiled
+  475/664 compiled
+  500/664 compiled
+  525/664 compiled
+  550/664 compiled
+  575/664 compiled
+  600/664 compiled
+  625/664 compiled
+  650/664 compiled
+  664/664 compiled
++ lean -j1 -s 65536 -DwarningAsError=true Audit.lean
+'Poly.nonagon_twentyfour_admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Existence.admitsDirect_of_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Existence.even_half_multiple_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Existence.exact_parent_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hepta 32 modules, 684 declarations, 526 theorems (354 public, non-internal names)
+Poly 78 modules, 1698 declarations, 1246 theorems (691 public, non-internal names)
+Rounding 216 modules, 3145 declarations, 2161 theorems (1425 public, non-internal names)
+Existence 338 modules, 2218 declarations, 1644 theorems (889 public, non-internal names)
+Replaying the local modules against their imports
++ leanchecker Rounding Poly Hepta Existence
+All requested checks passed in 471.5 seconds.

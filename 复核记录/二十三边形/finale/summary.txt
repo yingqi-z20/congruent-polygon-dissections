@@ -1,0 +1,3 @@
+level scale tasks input domains trials nodes probes over open bands sha256
+16 2048 300 300 303 404 3585 4695 0 0 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+from stage 15 remaining groups 110 chains 10816 totals 303 404 3585 4695 0 open 0

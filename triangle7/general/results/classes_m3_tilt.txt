@@ -1,0 +1,5 @@
+# == m=3 type=tilt raw=27 classes=2 closed=True delta=3 need_s7=2 undecided=0 rejected=0 | exact failures=0 | s7 range 3..3 | tally 3+2+2:2
+# representative (rot[..]: rotations xi^k, refl[..]: reflections xi^k conj), orbit size among raw survivors,
+# s7 = corank mod 7, valuation or D(1)=0, number of singular frequencies, structure label
+rot[0 0 0 1 2] refl[0 0]             size=12     s7=3   D(1)=0 #sing=2 [3+2+2]
+rot[0 0 1 1 2] refl[0 1]             size=15     s7=3   D(1)=0 #sing=2 [3+2+2]

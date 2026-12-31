@@ -1,0 +1,206 @@
++ moment_check.py
+transformation rules, max error 2.3514870276085997e-14
+triangle values, max error 7.119291619286993e-15
+additivity (kites), max error 1.246617817651181e-14
++ graded_check.py
+1. graded transformation rules (direct/indirect, L_s, N_s, N'_s): max error 4.06e-13
+2. N'_s(T)=0, N_s(T)=2|T| nu^(s-1) (s=1 mod 6), L_s(T)=3a nu^s, N_s(T)=3a nu^s conj(o) (3|s): max error 4.86e-14
+3. raw seven-piece expansions of N'_s, N_s (s=1,7,13) and N_s (s=3,9,15): max error 1.38e-12
+4. Lemma-7.1-type pieces: L_s^*=-L_s, L_s=a nu^s, E_{s+1}(N'_s+N'_s^*)+C_s L_s, starred sign, N_s form (s=1,7,13), (7.2) form: max error 6.77e-13
+5. g5^-1 g3, u(t3-t5)=u^2 conj c1, (gamma_0, t1+t2) <-> (g1,g2)=(r,r^2), reflection axis, lin(Theta), rotation composite: max error 1.99e-15
++ expansion_check.py
+1 T displayed                      max error 9.18e-14
+1 T values                         max error 1.24e-13
+2 (7.2) form                       max error 3.04e-13
+2 L*=-L                            max error 6.06e-14
+2 L=a nu^s                         max error 3.56e-14
+2 N'_s form (s=1 mod 6)            max error 3.33e-13
+2 N_s form (s=1 mod 6)             max error 4.24e-13
+2 elimination (CE*+C*E)L           max error 1.82e-14
+2 elimination 3YX                  max error 7.94e-15
+2 raw L_s                          max error 3.57e-13
+2 raw N'_s                         max error 2.73e-12
+2 raw N_s                          max error 2.82e-12
+2 starred sign                     max error 1.72e-13
+configurations: 17
+failures: 0
++ position_check.py
+1. hypothesis cases tested: 28108, with s = 3, 9 and s = 1, 7 only; failures: 0
+   smallest accepted pivot 2.20e-02, largest rejected 4.66e-14, largest non-constant coefficient of S 0.00e+00
+   excluded cases, real dimension of the solution space:
+      u in mu_3 [3]
+      u/v root of unity [2, 3]
+      uv in mu_3 [2]
+      v in mu_3 [3]
+2. (dimension, equals the expected line) for several choices of s:
+   q=0, v order 5    s=3;1: (3, False)  s=3,9;1: (1, True)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+   q=0, v order 9    s=3;1: (3, False)  s=3,9;1: (1, True)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+   p=0, u order 7    s=3;1: (3, False)  s=3,9;1: (1, True)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+   q=-p, uv order 5  s=3;1: (2, False)  s=3,9;1: (2, False)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+   q=-p, uv order 9  s=3;1: (2, False)  s=3,9;1: (2, False)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+   q=2p              s=3;1: (1, True)  s=3,9;1: (1, True)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+   generic           s=3;1: (1, True)  s=3,9;1: (1, True)  s=3;1,7: (1, True)  s=3,9;1,7: (1, True)
+3. excluded cases, s = 3 mod 6 and s = 1 mod 6 up to 67 (residuals on a basis of the solution space):
+   p=q, u=v             dim 3 ; gamma_0=0: 0e+00 ; m=0: 0e+00 ; Re(c_u+c_v)=0: 0e+00 ; [fails, as expected] c_v=-conj(c_u): 1e+00
+   p=q, v/u order 3     dim 2 ; gamma_0=0: 0e+00 ; m=0: 0e+00 ; c_v=-conj(c_u): 3e-16 ; [fails, as expected] c_u=c_v: 2e+00 ; [fails, as expected] Re c_u=0: 1e+00
+   p=q, v/u order 5     dim 2 ; gamma_0=0: 0e+00 ; m=0: 0e+00 ; c_v=-conj(c_u): 7e-16 ; [fails, as expected] c_u=c_v: 2e+00 ; [fails, as expected] Re c_u=0: 1e+00
+   p=q, v/u order 9     dim 2 ; gamma_0=0: 0e+00 ; m=0: 0e+00 ; c_v=-conj(c_u): 5e-15 ; [fails, as expected] c_u=c_v: 2e+00 ; [fails, as expected] Re c_u=0: 1e+00
+   q=0, v=omega^0       dim 3 ; Re c_u=0: 0e+00 ; (c_v-c_u)v^2=m: 0e+00 ; gamma_0=-v^2 conj(c_v-c_u): 0e+00 ; [fails, as expected] c_u=c_v: 1e+00
+   q=0, v=omega^1       dim 3 ; Re c_u=0: 0e+00 ; (c_v-c_u)v^2=m: 1e-14 ; gamma_0=-v^2 conj(c_v-c_u): 1e-14 ; [fails, as expected] c_u=c_v: 1e+00
+   q=0, v=omega^2       dim 3 ; Re c_u=0: 0e+00 ; (c_v-c_u)v^2=m: 2e-14 ; gamma_0=-v^2 conj(c_v-c_u): 3e-14 ; [fails, as expected] c_u=c_v: 1e+00
+   p=0, u=omega^0       dim 3 ; Re c_v=0: 0e+00 ; (c_u-c_v)u^2=m: 0e+00 ; gamma_0=-u^2 conj(c_u-c_v): 0e+00 ; [fails, as expected] c_u=c_v: 1e+00
+   p=0, u=omega^1       dim 3 ; Re c_v=0: 0e+00 ; (c_u-c_v)u^2=m: 1e-14 ; gamma_0=-u^2 conj(c_u-c_v): 1e-14 ; [fails, as expected] c_u=c_v: 1e+00
+   q=-p, uv=omega^0     dim 2 ; c_u=c_v: 0e+00 ; Re c_u=0: 0e+00 ; m=0: 0e+00 ; gamma_0=-conj(gamma_0)(uv)^2: 2e-14 ; [fails, as expected] gamma_0=0: 1e+00
+   q=-p, uv=omega^1     dim 2 ; c_u=c_v: 0e+00 ; Re c_u=0: 0e+00 ; m=0: 0e+00 ; gamma_0=-conj(gamma_0)(uv)^2: 9e-15 ; [fails, as expected] gamma_0=0: 1e+00
+   q=-p, uv=omega^2     dim 2 ; c_u=c_v: 0e+00 ; Re c_u=0: 0e+00 ; m=0: 0e+00 ; gamma_0=-conj(gamma_0)(uv)^2: 1e-14 ; [fails, as expected] gamma_0=0: 1e+00
+4. hypothesis cases with S supported in |e| <= 6 on a line, or in [-3,3]^2:
+   rank 1, q=0, v order 5    expected line: True ; largest non-constant coefficient of S 0.0e+00
+   rank 1, q=-p, uv order 7  expected line: True ; largest non-constant coefficient of S 0.0e+00
+   rank 1, q=2p              expected line: True ; largest non-constant coefficient of S 0.0e+00
+   rank 1, q=-2p             expected line: True ; largest non-constant coefficient of S 0.0e+00
+   rank 1, q=3p              expected line: True ; largest non-constant coefficient of S 0.0e+00
+   rank 2 generic            expected line: True ; largest non-constant coefficient of S 0.0e+00
+   rank 2, q=0, v order 9    expected line: True ; largest non-constant coefficient of S 0.0e+00
+failures: 0
++ quadratic_check.py
+(a) N'_s(D) self-adjoint               max error 2.20e-13
+(a) N_s(D) self-adjoint                max error 4.80e-13
+(a) V'_s(D)                            max error 7.03e-13
+(a) V_s(D)                             max error 1.56e-12
+(b) V'_s(W)                            max error 1.92e-12
+(b) V_s(W)                             max error 2.19e-12
+(c) delta = 0 on the axis              max error 4.44e-16
+(c) delta = c - 2i Im(g3^-1 o)         max error 0.00e+00
+(c) first bracket                      max error 1.40e-15
+(c) second bracket                     max error 9.93e-16
+(c) t4 = (v/u) t3 - v delta            max error 9.16e-16
+(c) v conj(t4) = u conj(t3) + delta    max error 9.49e-16
+(d) V'_s(W)                            max error 1.33e-12
+(d) V_s(W)                             max error 1.54e-12
+(e) J_s(W)                             max error 1.16e-11
+(e) first bracket                      max error 1.35e-15
+(e) second bracket                     max error 7.16e-15
+(f) unit 1                             max error 4.58e-16
+(f) unit 2                             max error 4.58e-16
+(f) unit 3                             max error 4.97e-16
+(f) unit 4                             max error 4.97e-16
+L_s(D) = 0                             max error 6.75e-14
+g4 = Theta g3 tau                      max error 1.59e-14
+failures: 0
++ centres_check.py
+1 Delta = S(A) - S(B)                                      max error 2.80e-14
+1 A - B, A - wB, A - w^2 B                                 max error 4.05e-15
+1 Delta = 0 when two centres coincide                      max error 0.00e+00
+1 distinct centres: smallest max|Delta| over 200 triples   1.511
+2 four centres: signed points cancel                       max error 0.00e+00
+2 each m_k invariant about o_k                             max error 0.00e+00
+2 each m_k consists of 6 points of weight +-1               yes
+3 three centres on Z[w], 187 points, 12 triples: sum direct   yes
+3 four centres on Z[w]: dims [63, 49, 49, 39], rank 181, relations 19 (counting alone forces 13; information only)
+  without centre 0: direct yes
+  without centre 1: direct yes
+  without centre 2: direct yes
+  without centre 3: direct yes
+4 C_0 - R C_1 + R^2 C_2 - R^3 C_3 = 0                      max error 1.58e-13
+4 C_k invariant under r                                    max error 1.44e-13
+4 Theta C_k = C_{3-k}                                      max error 2.75e-13
+4 B symmetric in g3(l)                                     max error 2.11e-13
+4 signed edge lengths of B                                 max error 6.66e-15
+4 B + R B = C_0 + C_1 + C_2 + C_3                          max error 1.55e-13
+4 B + R B invariant under r                                max error 1.93e-13
+4 B + R B invariant under Theta                            max error 2.57e-13
+4 first moment of the example, every normal                max error 4.69e-14
+4 N_1 of the example, by level                             max error 7.57e-14
+4 example nonzero (smallest size 0.820), orbits met: [4], normals outside the chain: 0
+failures: 0
++ edge_check.py
+ok   additivity [annulus = two C-shapes (hole)]: oracle boundary == sum over pieces (2 polygons, 16 boundary pieces; disjoint interiors: True)
+ok      [annulus = two C-shapes (hole)] dX(n) != 0 for every actual outer normal n of X
+ok   additivity [annulus + plug (hole filled)]: oracle boundary == sum over pieces (3 polygons, 12 boundary pieces; disjoint interiors: True)
+ok      [annulus + plug (hole filled)] dX(n) != 0 for every actual outer normal n of X
+ok   additivity [two squares touching at a vertex]: oracle boundary == sum over pieces (2 polygons, 8 boundary pieces; disjoint interiors: True)
+ok      [two squares touching at a vertex] dX(n) != 0 for every actual outer normal n of X
+ok   additivity [T-junction, partial shared edge]: oracle boundary == sum over pieces (2 polygons, 10 boundary pieces; disjoint interiors: True)
+ok      [T-junction, partial shared edge] dX(n) != 0 for every actual outer normal n of X
+ok   additivity [side by side squares, collinear edges]: oracle boundary == sum over pieces (3 polygons, 10 boundary pieces; disjoint interiors: True)
+ok      [side by side squares, collinear edges] dX(n) != 0 for every actual outer normal n of X
+ok   additivity [hole touching outer boundary at a vertex]: oracle boundary == sum over pieces (2 polygons, 11 boundary pieces; disjoint interiors: True)
+ok      [hole touching outer boundary at a vertex] dX(n) != 0 for every actual outer normal n of X
+ok   control: overlapping squares violate additivity
+ok   additivity [twisted sector: W = D1 u RD1]: oracle boundary == sum over pieces (2 polygons, 14 boundary pieces; disjoint interiors: True)
+ok      [twisted sector: W = D1 u RD1] dX(n) != 0 for every actual outer normal n of X
+ok      [twisted sector] d(RX)(eps n) = R_* dX(n)
+ok      [twisted sector] (i) dW(n) = dD1(n) + R_* dD1(conj(eps) n), 12 directions
+ok      [twisted sector] control: (i) with eps instead of conj(eps) fails
+ok      [twisted sector] (ii) (7.5) on every maximal run of I_1(n) (6 runs, lengths [1, 2])
+ok      [twisted sector] control: (7.5) without (-1)^k fails for some run (2 of 6)
+ok      [twisted sector] (iii) min I = min I_1, max I = max I_1 + 1, end orbits from D1 / D2 only
+        (I_1, I) pairs: ['([-1, 0], [-1, 1])', '([-1], [-1, 0])', '([-2, -1], [-2, 0])', '([0, 1], [0, 2])', '([0], [0, 1])']
+ok      [twisted sector] (iv) no sampled circle about z lies in W
+ok   additivity [zigzag sector + island, general z: W = D1 u RD1]: oracle boundary == sum over pieces (4 polygons, 37 boundary pieces; disjoint interiors: True)
+ok      [zigzag sector + island, general z: W = D1 u RD1] dX(n) != 0 for every actual outer normal n of X
+ok      [zigzag sector + island, general z] d(RX)(eps n) = R_* dX(n)
+ok      [zigzag sector + island, general z] (i) dW(n) = dD1(n) + R_* dD1(conj(eps) n), 28 directions
+ok      [zigzag sector + island, general z] control: (i) with eps instead of conj(eps) fails
+ok      [zigzag sector + island, general z] (ii) (7.5) on every maximal run of I_1(n) (14 runs, lengths [1, 2])
+ok      [zigzag sector + island, general z] control: (7.5) without (-1)^k fails for some run (6 of 14)
+ok      [zigzag sector + island, general z] (iii) min I = min I_1, max I = max I_1 + 1, end orbits from D1 / D2 only
+        (I_1, I) pairs: ['([-1, 0], [-1, 1])', '([-1], [-1, 0])', '([-2, -1], [-2, 0])', '([0, 1], [0, 2])', '([0], [0, 1])']
+ok      [zigzag sector + island, general z] (iv) no sampled circle about z lies in W
+ok   additivity [zigzag sector + far ring with hole: W = D1 u RD1]: oracle boundary == sum over pieces (6 polygons, 82 boundary pieces; disjoint interiors: True)
+ok      [zigzag sector + far ring with hole: W = D1 u RD1] dX(n) != 0 for every actual outer normal n of X
+ok      [zigzag sector + far ring with hole] d(RX)(eps n) = R_* dX(n)
+ok      [zigzag sector + far ring with hole] (i) dW(n) = dD1(n) + R_* dD1(conj(eps) n), 30 directions
+ok      [zigzag sector + far ring with hole] control: (i) with eps instead of conj(eps) fails
+ok      [zigzag sector + far ring with hole] (ii) (7.5) on every maximal run of I_1(n) (15 runs, lengths [1, 2])
+ok      [zigzag sector + far ring with hole] control: (7.5) without (-1)^k fails for some run (7 of 15)
+ok      [zigzag sector + far ring with hole] (iii) min I = min I_1, max I = max I_1 + 1, end orbits from D1 / D2 only
+        (I_1, I) pairs: ['([-1, 0], [-1, 1])', '([-1], [-1, 0])', '([-2, -1], [-2, 0])', '([0, 1], [0, 2])', '([0], [0, 1])']
+ok      [zigzag sector + far ring with hole] (iv) no sampled circle about z lies in W
+ok   additivity [parallelogram, I_1 with a gap: W = D1 u RD1]: oracle boundary == sum over pieces (2 polygons, 8 boundary pieces; disjoint interiors: True)
+ok      [parallelogram, I_1 with a gap: W = D1 u RD1] dX(n) != 0 for every actual outer normal n of X
+ok      [parallelogram, I_1 with a gap] d(RX)(eps n) = R_* dX(n)
+ok      [parallelogram, I_1 with a gap] (i) dW(n) = dD1(n) + R_* dD1(conj(eps) n), 8 directions
+ok      [parallelogram, I_1 with a gap] control: (i) with eps instead of conj(eps) fails
+ok      [parallelogram, I_1 with a gap] (ii) (7.5) on every maximal run of I_1(n) (8 runs, lengths [1])
+ok      [parallelogram, I_1 with a gap] control: (7.5) without (-1)^k fails for some run (8 of 8)
+ok      [parallelogram, I_1 with a gap] (iii) min I = min I_1, max I = max I_1 + 1, end orbits from D1 / D2 only
+        (I_1, I) pairs: ['([-1, 1], [-1, 0, 1, 2])', '([-2, 0], [-2, -1, 0, 1])', '([-3, -1], [-3, -2, -1, 0])', '([0, 2], [0, 1, 2, 3])']
+ok      [parallelogram, I_1 with a gap] (iv) no sampled circle about z lies in W
+ok   contact example: A and the rectangle under it share the segment [13/2, 15/2] x {0}
+ok   additivity [contact along part of an edge and at a vertex, I_1 with a gap: W = D1 u RD1]: oracle boundary == sum over pieces (8 polygons, 51 boundary pieces; disjoint interiors: True)
+ok      [contact along part of an edge and at a vertex, I_1 with a gap: W = D1 u RD1] dX(n) != 0 for every actual outer normal n of X
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] d(RX)(eps n) = R_* dX(n)
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] (i) dW(n) = dD1(n) + R_* dD1(conj(eps) n), 24 directions
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] control: (i) with eps instead of conj(eps) fails
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] (ii) (7.5) on every maximal run of I_1(n) (26 runs, lengths [1, 2])
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] control: (7.5) without (-1)^k fails for some run (26 of 26)
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] (iii) min I = min I_1, max I = max I_1 + 1, end orbits from D1 / D2 only
+        (I_1, I) pairs: ['([-1, 0, 2], [-1, 0, 1, 2, 3])', '([-1, 0], [-1, 0, 1])', '([-2, -1, 1], [-2, -1, 0, 1, 2])', '([-2, -1], [-2, -1, 0])', '([-3, -2, 0], [-3, -2, -1, 0, 1])', '([-4, -3, -1], [-4, -3, -2, -1, 0])', '([0, 1, 3], [0, 1, 2, 3, 4])', '([0, 1], [0, 1, 2])']
+ok      [contact along part of an edge and at a vertex, I_1 with a gap] (iv) no sampled circle about z lies in W
+failures: 0
+m=3 type=tilt part=0/1 total=462 singular=27 nonsingular=0 big=0 dropGen=0 dropPartner=0 dropRank=0 tinyNonzero=0
+== m=3 type=tilt raw=27 classes=2 closed=True delta=3 need_s7=2 undecided=0 rejected=0 | exact failures=0 | s7 range 3..3 | tally 3+2+2:2
+m=3 type=med part=0/1 total=462 singular=27 nonsingular=0 big=0 dropGen=0 dropPartner=0 dropRank=0 tinyNonzero=0
+== m=3 type=med raw=27 classes=2 closed=True delta=1 need_s7=2 undecided=0 rejected=0 | exact failures=0 | s7 range 3..3 | tally 3+2+2:2
+m=3 type=edge part=0/1 total=462 singular=27 nonsingular=10 big=0 dropGen=18 dropPartner=0 dropRank=0 tinyNonzero=0
+== m=3 type=edge raw=37 classes=3 closed=True delta=3 need_s7=1 undecided=0 rejected=0 | exact failures=0 | s7 range 3..3 | tally 3+2+2:2 3+4same:1
+m=9 type=tilt part=0/1 total=100947 singular=729 nonsingular=0 big=0 dropGen=81 dropPartner=0 dropRank=0 tinyNonzero=0
+== m=9 type=tilt raw=729 classes=4 closed=True delta=9 need_s7=6 undecided=0 rejected=0 | exact failures=0 | s7 range 7..7 | tally 3+2+2:4
+m=9 type=med part=0/1 total=100947 singular=729 nonsingular=0 big=0 dropGen=81 dropPartner=0 dropRank=2898 tinyNonzero=0
+== m=9 type=med raw=729 classes=11 closed=True delta=4 need_s7=6 undecided=0 rejected=0 | exact failures=0 | s7 range 7..7 | tally 3+2+2:11
+m=9 type=edge part=0/1 total=100947 singular=729 nonsingular=0 big=0 dropGen=165 dropPartner=0 dropRank=0 tinyNonzero=0
+== m=9 type=edge raw=729 classes=11 closed=True delta=9 need_s7=3 undecided=0 rejected=0 | exact failures=0 | s7 range 7..7 | tally 3+2+2:11
+m=15 type=tilt part=0/1 total=1623160 singular=3900 nonsingular=0 big=0 dropGen=135 dropPartner=24600 dropRank=124200 tinyNonzero=0
+== m=15 type=tilt raw=3900 classes=9 closed=True delta=15 need_s7=8 undecided=0 rejected=0 | exact failures=0 | s7 range 9..11 | tally 3+2+2:8 other:1
+m=15 type=med part=0/1 total=1623160 singular=3942 nonsingular=0 big=0 dropGen=153 dropPartner=1188 dropRank=150711 tinyNonzero=0
+== m=15 type=med raw=3942 classes=40 closed=True delta=7 need_s7=8 undecided=0 rejected=0 | exact failures=0 | s7 range 9..13 | tally 3+2+2:36 other:4
+m=15 type=edge part=0/1 total=1623160 singular=3900 nonsingular=0 big=0 dropGen=275 dropPartner=24600 dropRank=124200 tinyNonzero=0
+== m=15 type=edge raw=3900 classes=39 closed=True delta=15 need_s7=4 undecided=0 rejected=0 | exact failures=0 | s7 range 9..11 | tally 3+2+2:36 other:3
+m=21 type=tilt part=0/1 total=10737573 singular=12159 nonsingular=0 big=0 dropGen=189 dropPartner=256410 dropRank=739242 tinyNonzero=0
+== m=21 type=tilt raw=12159 classes=11 closed=True delta=21 need_s7=12 undecided=0 rejected=0 | exact failures=0 | s7 range 14..16 | tally 3+2+2:10 other:1
+m=21 type=med part=0/1 total=10737573 singular=12159 nonsingular=0 big=0 dropGen=189 dropPartner=36000 dropRank=959652 tinyNonzero=0
+== m=21 type=med raw=12159 classes=71 closed=True delta=10 need_s7=12 undecided=0 rejected=0 | exact failures=0 | s7 range 14..16 | tally 3+2+2:64 other:7
+m=21 type=edge part=0/1 total=10737573 singular=192969 nonsingular=0 big=0 dropGen=1330 dropPartner=302148 dropRank=558432 tinyNonzero=0
+== m=21 type=edge raw=192969 classes=1051 closed=True delta=21 need_s7=6 undecided=0 rejected=0 | exact failures=0 | s7 range 6..16 | tally 3+2+2:64 other:987
+PASS

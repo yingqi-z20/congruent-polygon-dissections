@@ -1,0 +1,8 @@
+integer
+rescaled directions 2048 large frequency intervals 128
+central denominators [(32, 9861), (64, 17381), (128, 4376), (256, 1689), (512, 985), (1024, 457), (2048, 301), (4096, 115), (8192, 6)]
+leaves [('corner', 41), ('origin', 1), ('outside', 581803), ('sign', 35171)] total witnesses 37347
+Arb
+rescaled directions 2048 large frequency intervals 128
+central denominators [(32, 9861), (64, 17381), (128, 4376), (256, 1689), (512, 985), (1024, 457), (2048, 301), (4096, 115), (8192, 6)]
+leaves [('corner', 41), ('origin', 1), ('outside', 581803), ('sign', 35171)] total witnesses 37347

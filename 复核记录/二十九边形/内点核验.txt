@@ -1,0 +1,3 @@
+local patterns 82
+29 0 deepest=9 observations=20827 rows=607 vertices=21452
+29 1 deepest=9 observations=44936 rows=1191 vertices=42586

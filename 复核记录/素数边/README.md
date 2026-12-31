@@ -2,6 +2,8 @@
 
 [研究索引](../../five/prime/README.md) · [旋转伙伴的独立复算](../旋转伙伴/README.md) · [保向非等差](../../five/prime/direct/README.md)
 
+按边数汇总的反证稿另有[十九边形](../十九边形/README.md)、[二十三边形](../二十三边形/README.md)与[二十九边形](../二十九边形/README.md)的复核记录。
+
 本目录的结果只用于各自的引理。所有文件都是由程序输出的计数，阅读证明时还须核实从几何条件到程序输入的归约。
 
 ## 1. 两个编译环境的对照
@@ -238,3 +240,279 @@ python3 -B five/prime/mixed/check_sector.py 复核记录/素数边/单角远位�
 | [中段权重](单角远位移中段.txt) | 5dfe0b81aff3464589858e65cb3951ed9c97f48a87972aecf58408c9b7c87581 |
 | [角域](单角远位移角域.txt) | 49e7ae3f4813b58047f59800eddf0fead2e2c348d94683136a884633fa722962 |
 | [子句](单角远位移子句.txt) | 6280cd5a3d430b1ad90d83e468a9342d0d3545294934076ffaf7e709cccc2d40 |
+ 
+## 三阶分组的四分之一界
+
+[证明与核验入口](../../five/prime/third/README.md) · [八带](三阶四分之一.txt) · [三十二带](三阶四分之一复算.txt)
+
+两个尺度在两种分带下均通过。记录中的比为共同中心到母图中心的距离，除以第一个外侧放置相对共同中心的平移长度。这些极限计算得到充分大边数的必要条件，不构成三阶分组的完整排除。
+
+## 三阶分组的五分之一界
+
+[证明和命令](../../five/prime/third/五分之一.md) · [公共扇区](三阶扇区.txt) · [双等号](三阶双等号.txt) · [八带](三阶五分之一.txt) · [三十二带](三阶五分之一复算.txt)
+
+两种分带和两个尺度均通过。双等号处另用五张有限树和有理多项式核对，包含角度趋于零的一侧。
+
+## 三阶分组的六分之一界
+
+[证明和命令](../../five/prime/third/六分之一.md) · [扩大扇区](三阶扇区扩展.txt) · [双等号](三阶双等号.txt) · [八带](三阶六分之一.txt) · [三十二带](三阶六分之一复算.txt)
+
+两种分带和两个尺度均通过，未预设外侧旋转方向。比例较小的情形仍须研究。
+
+## 混合非等差角的双端半圈条件
+
+[条件和证明](../../five/prime/mixed/半圈.md) · [接触数推论](../../five/prime/mixed/半圈接触.md) · [分阶计数](混合半圈.txt) · [两端解](混合半圈清单.txt) · [见证核验](混合半圈核验.txt) · [位集合重算](混合半圈复算.txt)
+
+两套程序以不同的方法枚举全部 $18\le h\le600$，就每个 $(h,a,b,d)$ 是否存在两端赋值得到相同的清单。共 73,941,210 组，173 组有解，零未决。日志中 limits 记子问题达到预算次数，粗段遇到预算需继续细分，单点也可能由另一端的矛盾排除。第一套启用未定义行为检查。程序重算的是角度方程的必要条件，几何可实现性不在这项检查内。
+
+~~~sh
+c++ -O3 -std=c++17 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all \
+  five/prime/mixed/half.cpp -o tmp/half
+tmp/half 18 600 >tmp/half.lst 2>tmp/half.log
+python3 -B five/prime/mixed/check_half.py tmp/half.lst tmp/half.log
+python3 -B five/prime/mixed/half_bits.py 18 600 tmp/half.lst
+~~~
+
+[反射轴论证](../../five/prime/mixed/反射轴.md)进一步排除这 173 组的几何实现。对公共窗口中的全部轨道，一次用多项式基生成，另一次用模二消元后代回整数等式，逐组逐项结果相同。632 种轨道的循环空隙至多为五。由半径界和内切圆上的两条反射轴，检查 1,108 次闭区间覆盖，零未决。仅在双端半圈假设下推出 $h>600$。
+
+~~~sh
+python3 -B five/prime/mixed/check_axes.py > tmp/axes.txt &&
+  cmp tmp/axes.txt 复核记录/素数边/混合半圈反射轴.txt
+python3 -B five/prime/mixed/axes_mod2.py > tmp/axes2.txt &&
+  cmp tmp/axes2.txt 复核记录/素数边/混合半圈模二.txt
+~~~
+
+### 分段扩展至 3198 阶
+
+[模二递推和正确性论证](../../five/prime/mixed/模二递推.md) · [分段日志与见证](半圈递推/) · [合并核验](半圈合并核验.txt)
+
+上述 600 阶原记录保留，现用第三套程序从 18 阶重新起算，分五段覆盖 531 种阶数。以两种方法另算参数总数，并逐组代回两端原整数方程。共 24,878,028 组三元组，59,754,293,478 组四元组，1,082 组通过。通过者的 $z$ 均为一。分别用轨道生成和模二行消元核对 3,924 种轨道，再作 2,926 次反射轴覆盖检查，无未决。于是满足双端假设的反例必须有 $h\ge3204,\ p>3h\ge9612$。没有对其余放置给出同样的阶数界。
+
+从原始输出复核如下。合并程序要求分段连续、不重叠，日志与见证数量吻合。
+
+~~~sh
+set -e
+m=five/prime/mixed
+r=tmp/half-all
+mkdir -p tmp
+python3 -B "$m/join_basis.py" --max-h 3198 --out "$r" 复核记录/素数边/半圈递推/*.log
+python3 -B "$m/check_half.py" --max-h 3198 "$r.lst" "$r.log"
+python3 -B "$m/check_axes.py" --table "$r.lst"
+python3 -B "$m/axes_mod2.py" --table "$r.lst"
+~~~
+
+从头重算五段可用下面的命令。原计算在另一环境中启用 GCC 未定义行为检查。各段之间不传递中间状态。
+
+~~~sh
+set -e
+mkdir -p tmp/basis
+c++ -std=c++17 -O3 -fsanitize=undefined -fno-sanitize-recover=all five/prime/mixed/half_basis.cpp -o tmp/basis/run
+lo=18
+for hi in 2100 2520 2802 3018 3198
+do
+  tmp/basis/run "$lo" "$hi" >tmp/basis/h"$hi".lst 2>tmp/basis/h"$hi".log
+  cmp tmp/basis/h"$hi".lst 复核记录/素数边/半圈递推/h"$hi".lst
+  cmp tmp/basis/h"$hi".log 复核记录/素数边/半圈递推/h"$hi".log
+  lo=$((hi+6))
+done
+~~~
+
+### 无阶数上限的推论
+
+[角标比的中区](../../five/prime/mixed/半圈中区.md)用两端角度方程、最近顶点的相位和[射线下界](../../five/prime/mixed/半圈强制.md)，排除 $1/32\le a/h\le7/16$。它先对一块子区合并同角标格点，再在全域进行九层角度检验。后者保留全部 853 个预算未决区。投影到网格后三层检验的未决角度盒依次为 379、23、0。[计数](半圈相位/中区.txt)由下列命令生成，分区的每个子区域都用平面三元组求交核对顶点，布尔无解均由第二套列传播再核。
+
+~~~sh
+sh five/prime/mixed/halfphase/check.sh tmp/halfphase > tmp/halfphase.log 2>&1
+cmp tmp/halfphase.log 复核记录/素数边/半圈相位/中区.txt
+~~~
+
+[大角排除](../../five/prime/mixed/半圈大角.md)把结论加强到 $a/h<1/32$。半径 21 的分区保留 8,504 个区域（含 48 个未决区），再用 [792 组整数积分权重](半圈相位/大角权重.txt)与逐级角度投影，五层分别余 97、137、43、1、0 组盒与方向。[计数](半圈相位/大角.txt)可仅用 C++17 和标准库 Python 复算。
+
+~~~sh
+sh five/prime/mixed/halfphase/high.sh tmp/halfphasehi >tmp/halfphasehi.log 2>&1
+cmp tmp/halfphasehi.log 复核记录/素数边/半圈相位/大角.txt
+~~~
+
+[小角标排除稿](../../five/prime/mixed/半圈传播.md)以 $0<a/h<1/32$ 为范围。发布核验的 [half31.py](../../audit/half31.py) 检查 16,201 条常规权重、361 条高阶权重、每组的闭区间覆盖，并把高阶表里的 361 个盒按文中的 $I=0,e=-1$ 输入 $h\le65536$ 的相位检验。见[复算输出](../../audit/31/half-low.log)。这些步骤从给定权表出发，没有逐轮证明剩下的盒恰为这 361 个。项目的[小角全链记录](半圈相位/小角.txt)给出了六层计数，和手稿逐行相符。分区和中间检验触及预算的候选继续保留。全链复算命令如下，需要更多计算时间。
+
+~~~sh
+python3 -B audit/half31.py
+JOBS=3 sh five/prime/mixed/halfphase/low.sh tmp/half-low
+~~~
+
+[角标差为半圈](../../five/prime/mixed/半圈对径.md)用对径位置的和、差归入短步族。[角标差的阶为三](../../five/prime/mixed/半圈三分差.md)将所有阶数归入 1,470 个横轴区间，[主核验](半圈三分差.txt)与[复算](半圈三分差复算.txt)分别使用掩码和行传播，均无未决。由此双端半圈下可直接使用差的阶大于三的各项界。
+
+~~~sh
+python3 -B five/prime/mixed/check_diff3.py > tmp/diff3.txt
+cmp tmp/diff3.txt 复核记录/素数边/半圈三分差.txt
+clang++ -std=c++17 -O3 -fsanitize=undefined -fno-sanitize-recover=all five/prime/mixed/check_diff3.cpp -o tmp/diff3
+tmp/diff3 > tmp/diff3alt.txt
+cmp tmp/diff3alt.txt 复核记录/素数边/半圈三分差复算.txt
+~~~
+
+[三族短步](../../five/prime/mixed/半圈短步.md)利用两半中部的六项周期，由三个起点推出三族任意阶数的结论。[起点结果](半圈短步.txt)独立按模二行消元及原整数方程核对，不需要读取原有见证。
+
+[六十度附近](../../five/prime/mixed/半圈近六分之一.md)排除了三个角标差同时小于等于 $\sqrt h/2$ 的情形。先检验两个端点的 12 类方向以及零附近的 736 组符号参数，再检查四种最近顶点的格点约束。两个布尔求解器都对外层不完整的行保留互斥，只在内层要求左右两行相等。[结果](半圈近六分之一.txt)另比较了 600 阶以内的旧表。12 月 31 日更正 $Y'=-1$ 时交点横坐标也应反号的问题，原先的 746 组样本改为覆盖全部分段的 736 组，重跑后结论不变。
+
+~~~sh
+python3 -B five/prime/mixed/check_strip.py > tmp/short.txt &&
+  cmp tmp/short.txt 复核记录/素数边/半圈短步.txt
+python3 -B five/prime/mixed/check_near_half.py > tmp/near.txt &&
+  cmp tmp/near.txt 复核记录/素数边/半圈近六分之一.txt
+~~~
+
+[六段周期](../../five/prime/mixed/六段周期.md)在同一假设下排除 $3|a-h/6|+|b-h/2|\le h/100000$。复用上面的粗分和零附近检验，另对两个中心各检验 444 组精确参数，得到方向选择、两个角度误差的符号及[有理常数界](六段周期.txt)。短弧相位引理、六段递推和两端交界的推导仍需独立数学复核。
+
+~~~sh
+python3 -B five/prime/mixed/check_six_sectors.py > tmp/prime/tan31/sixsector.log &&
+  cmp tmp/prime/tan31/sixsector.log 复核记录/素数边/六段周期.txt
+~~~
+
+[两层递推](../../five/prime/mixed/两层递推.md)的最后一个覆盖式线性组合有[整数核验](两层递推.txt)，合并后只剩两个非负项，右边为 $-3$。另用有理角对照符号和递推的 401 组输入仅作回归，任意长度的论证在正文。
+
+~~~sh
+python3 -B five/prime/mixed/check_layers.py > tmp/layers.txt &&
+  cmp tmp/layers.txt 复核记录/素数边/两层递推.txt
+~~~
+
+[六十度到直角之间的排除](../../five/prime/mixed/半圈中段.md)使用最近顶点的两参数分区。两块矩形上共检验 1,214 个有理代表点，合并后有 102 种不同的许可列集合。[两套布尔搜索](半圈中段.txt)均证明必须有一个相距 $2|b-h/2|$ 步的占用位置。
+
+~~~sh
+python3 -B five/prime/mixed/check_band.py > tmp/band.txt &&
+  cmp tmp/band.txt 复核记录/素数边/半圈中段.txt
+~~~
+
+## 共同中心的整性
+
+[证明稿](../../five/prime/共同中心整性.md)与[分圆字符引理](../../five/prime/分圆字符.md)的证明对所有 $p\ge11$ 同时进行。[常数检验](分圆字符.txt)仅核对初值、乘积估计及几个辅助阶下稀疏多项式的分类。有限检验不替代一般代数推导。
+
+~~~sh
+python3 -B five/prime/check_character.py
+~~~
+
+## 偶数相对阶的位移分母
+
+[证明稿](../../five/prime/偶阶分母.md) · [整数核算](../../five/prime/check_even.py) · [输出](偶阶分母.txt)
+
+~~~sh
+python3 -B five/prime/check_even.py > /tmp/p-even.txt &&
+  cmp /tmp/p-even.txt 复核记录/素数边/偶阶分母.txt
+~~~
+
+在周期 1 至 200 直接代入有理递推，核对最小公分母。整数程序另对 32,600 个本原字符与阶为 $h$ 的字符的乘积作检查，核对了按真因数求和时出现的 38,584 个零和。最后直接用整数递推计算 $5F_{6545}$ 与平方根的向上取整。一般整除式用到的端点和字符论证须另行检查。
+
+## 近对称极限的奇数阶检验
+
+[奇数阶证明](../../five/prime/mixed/分母的奇数阶.md)中的运算对所有素数 $p\ge11$ 使用同一组恒等式。先用 [python-flint 程序](../../five/prime/mixed/trace_moments.py)得到[有理多项式和结式](奇数阶.txt)，再用[标准库程序](../../five/prime/mixed/check_trace.py)从这些系数出发，改用平移作用在幂函数上的算法。已核对 220 个插值点各四个值、三次消元共 66 个值以及两个最终结式的精确有理值。见[交叉核对](奇数阶交叉.txt)。两套程序分别使用 Python 3.12.16 配合 python-flint 0.9.0 和 Python 3.14.7 标准库，未复用矩阵计算代码。需要审查的共同前提包括反射迹公式、插值的次数及[平移有限性](../../five/prime/mixed/有限极限平移.md)中的几何归约。
+
+~~~sh
+python3 -B five/prime/mixed/trace_moments.py > /tmp/five-trace.txt &&
+  cmp /tmp/five-trace.txt 复核记录/素数边/奇数阶.txt
+python3 -B five/prime/mixed/check_trace.py > /tmp/five-trace-check.txt &&
+  cmp /tmp/five-trace-check.txt 复核记录/素数边/奇数阶交叉.txt
+~~~
+
+第二步直接读取本目录中的记录，不使用第一步的临时输出。第一步用不同版本的多项式库时，即使运算结果相同，也可能需要核对输出格式。
+
+## 角差直线的整数消元
+
+[三个截面](../../five/prime/mixed/角差系数.md)与[整数消元](../../five/prime/mixed/角差消元.md)给出 204 组参数，其中 $k$ 的大小不受限。用于[角差直线定理](../../five/prime/mixed/角差直线.md)。
+
+* [标准库实现](../../five/prime/mixed/angle_jets.py)用稀疏 Laurent 多项式及整数行变换，输出[全部 204 行](角差直线.txt)。前四列为 $i,j,b,e$，后三列为最高求导阶数、整数行变换的总次数界以及所得目标的非零整数倍数。
+* [另一套实现](../../five/prime/mixed/check_angle_jets.py)用 SymPy 作二阶展开、余式和导数计算，用 python-flint 求系数矩阵的整数 Hermite 标准形。读取上一步输出中的角标和截断阶数，重新检验枚举范围及目标，不需要其中给出的倍数。[交叉结果](角差直线交叉.txt)还核对 $w=1$ 的多项式余式。两套计算都通过 190 个零阶检验和 14 个最高二阶检验。
+
+~~~sh
+python3 -B five/prime/mixed/angle_jets.py > /tmp/five-angle-jets.txt &&
+  cmp /tmp/five-angle-jets.txt 复核记录/素数边/角差直线.txt
+python3 -B five/prime/mixed/check_angle_jets.py > /tmp/five-angle-cross.txt &&
+  cmp /tmp/five-angle-cross.txt 复核记录/素数边/角差直线交叉.txt
+~~~
+
+第一步用 Python 3.14.7，第二步用 Python 3.12.16、SymPy 1.14.0、python-flint 0.9.0。两套程序都使用相同的切向求导及约化原理，仍需独立审查这些数学步骤及余下三种模式的结式界。
+
+## 角差的一元变号
+
+[实参数引理](../../five/prime/mixed/角差变号.md)用于[一元根与其余频率的比较](../../five/prime/mixed/角差碰撞.md)。它不需要指定 $p$。在核对误差时，第二个特殊点附近整数程序的比较门槛由一改为 $6/5$，覆盖角度取整和方向小区间的合计误差 $14\pi/50+8\pi/128<6/5$。以下均为调整后的记录。
+
+* [整数程序](../../five/prime/mixed/angle_sign.py)检查了 4,795 个严格异号的方块，第二个特殊点附近另检查 256 个归一化区间，见[第一份输出](角差变号.txt)。
+* [Arb 复核](../../five/prime/mixed/check_angle_sign.py)使用 python-flint 0.9.0，直接对三角函数的参数区间算界。采用不同的方块划分与取点步长，607 个方块及 512 个归一化区间均通过，见[第二份输出](角差变号交叉.txt)。
+
+~~~sh
+python3 -B five/prime/mixed/angle_sign.py > /tmp/angle-sign.txt &&
+  cmp /tmp/angle-sign.txt 复核记录/素数边/角差变号.txt
+python3 -B five/prime/mixed/check_angle_sign.py > /tmp/angle-sign-arb.txt &&
+  cmp /tmp/angle-sign-arb.txt 复核记录/素数边/角差变号交叉.txt
+~~~
+
+两种检验共用相同的参数变换，参数矩形以外的论证和两个特殊点的归约仍需数学审查。
+
+## 避开三对特殊相位
+
+[加强的变号引理](../../five/prime/mixed/变号窗口.md)比上一节多检查三对相位都不落在负一或本原三次根上。结合[重数比较](../../five/prime/mixed/碰撞重数.md)给出 $p\ge59$ 的必要条件。[全表](变号窗口.txt)共有 37,347 条。[核验记录](窗口核验.txt)为整数与 128 位 Arb 两条路径的合并输出。
+
+~~~sh
+python3 -B five/prime/mixed/check_windows.py 复核记录/素数边/变号窗口.txt
+python3 -B five/prime/mixed/check_windows.py 复核记录/素数边/变号窗口.txt --arb
+~~~
+
+第二条需 python-flint，实测 0.9.0。两条路径共用同一组区间、同一角度避让与覆盖检查。用下列方式可另提议一张表，允许浮点提议不同。复核只使用核验通过的表。
+
+~~~sh
+c++ -std=c++17 -O3 -fsanitize=undefined -fno-sanitize-recover=all \
+  five/prime/mixed/angle_windows.cpp -o /tmp/angle-windows
+/tmp/angle-windows > /tmp/angle-windows.txt
+python3 -B five/prime/mixed/check_windows.py /tmp/angle-windows.txt
+~~~
+
+## 固定边数的混合分支平移下界
+
+[定理和证明路线](../../five/prime/mixed/固定边数下界.md)使用上一节的变号窗口和下节的单位根检验。走[有理化路线](../../five/prime/mixed/角差有理化.md)时无需另验角差秩的消元。[伙伴角差](../../five/prime/mixed/伙伴角差.md)的九个有理不等式可用下列命令复核。预期输出为 22、294、476、572、591、545、447、313、157。
+
+~~~sh
+python3 -B - <<'PY'
+from fractions import Fraction as Q
+for n in range(1, 10):
+    b = 2 - Q(22*n, 413)**2
+    h = 1 - Q(22*(26-n), 700)**2 / 2
+    assert b > Q(7, 4) and h > 0
+    print(1000 * (b**4 - 6*b**2 - 3 + 8*b*h) // 1)
+PY
+~~~
+
+## 变号单位根
+
+[两种角差定理](../../five/prime/mixed/两种角差.md)的最后一步要核对单位根的阶与二阶必要条件。首个检验只需 Python 标准库，第二个检验使用 SymPy（实测 1.14.0）。分别对照[第一张表](变号单位根.txt)和[第二张表](变号单位根复核.txt)。
+
+~~~sh
+python3 -B five/prime/mixed/clean_roots.py | cmp - 复核记录/素数边/变号单位根.txt
+python3 -B five/prime/mixed/check_clean_roots.py | cmp - 复核记录/素数边/变号单位根复核.txt
+~~~
+
+* 第一条按 $s/\gcd(s,210)\le8$ 枚举 68 个阶。对模 $s$ 的第一个下标 $i$，可选同乘一个单位使之等于 $\gcd(i,s)\bmod s$。这是在 $s/\gcd(i,s)$ 下取逆再用中国剩余定理避开其余素因子。用一个含本原 $s$ 次根的素域作必要条件筛选，每个保留项仍须在整数多项式环模 $\Phi_s$ 满足零和。直接计算式 (5)，结式用分次后的 Sylvester 行列式。
+* 第二条取 $210,420,\ldots,1680$ 全部因子的并。遍历 $0\le i\le j<s$，对每个基幂乘上本原根的各次幂后求迹，以二的幂加权再模 $2^{89}-1$ 作为筛选。最后对每个保留项核实其所有共轭的模方和严格为零。另从原始的两项 Schur 乘积直接计算余式，使用符号变量保留三个频率权重的公共平移及分圆域单位的一阶项。二者均消去。结式用 SymPy 检查。
+
+两种检验得到相同的 14 组本原下标及相同的 14 个整数，所有素因子属于 $\{2,5,19\}$。两条路径共用阶数界、分组等价关系和极限方程，不能替代对这些步骤的独立审查。
+
+## 端点的有限投影
+
+[有限投影引理](../../five/prime/有限投影.md)和[三阶与六阶的应用](../../five/prime/单个位移.md)可直接按证明核对。[共同中心保向型](../../five/prime/保向单个位移.md)使用以下小规模整数比较，见[程序](../../five/prime/check_residue.py)和[输出](剩余次数.txt)。
+
+~~~sh
+python3 -B five/prime/check_residue.py | cmp - 复核记录/素数边/剩余次数.txt
+~~~
+
+程序按试除法生成一万以内的全部素数，在有理数中比较乘积。对 $5^f-1$ 只完全去掉一千以内的素因子，用余数和一千的幂比较，限制剩下的因子个数。末尾的多项式计算在模五的六次商环中进行，还有两次多项式辗转相除。整数检验不涉及具体母图边数。
+
+## 六重根和判别式
+
+[九项多项式的六重根](../../five/prime/mixed/六重根.md)中多项式长除法、三次乘积、两个二次分解和末表均可用 SymPy 再核。[伙伴角差](../../five/prime/mixed/伙伴角差.md)使用的余弦下界部分仅用有理运算。前半检查所有 $31\le P<59$ 的奇数分母和相应奇数分子，后半的九项覆盖所有 $P\ge59$。没有调用任何具体边数的几何程序。
+
+~~~sh
+python3 -B five/prime/mixed/check_sixfold.py | cmp - 复核记录/素数边/六重根.txt
+~~~
+
+## 六阶实位移的中心上界
+
+[几何证明](../../five/prime/sixth/README.md)与[运行说明](../../five/prime/sixth/区间.md)给出两域的归一化、二十种局部状态和整数核验。编译时均启用未定义行为检查。Clang 用 64 带核对[相位域](六阶中心/相位.txt)和[圆盘域](六阶中心/圆盘.txt)，GCC 用 256 带复算[相位域](六阶中心/相位复算.txt)和[圆盘域](六阶中心/圆盘复算.txt)。四项未决数均为零。搜索提出的清单要用另一种布尔枚举核验，两次运行使用同一份几何核验源码。早期缺少转角与位移交叉误差的探索性数据不参与证明。
+
+[欧氏长度加强版](../../five/prime/sixth/二倍平方.md)改用平方和条件。512 带的[相位域](六阶中心/二倍平方相位.txt)、[圆盘域](六阶中心/二倍平方圆盘.txt)和 128 带的[相位复算](六阶中心/二倍平方相位复算.txt)、[圆盘复算](六阶中心/二倍平方圆盘复算.txt)均已清零。四次使用同一 GCC 构建。

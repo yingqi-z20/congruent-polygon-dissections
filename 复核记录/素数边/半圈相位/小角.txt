@@ -1,0 +1,29 @@
+100000 27238 4820
+200000 55193 8499
+300000 74664 9175
+400000 99114 12168
+nodes 420813 leaves 102075 limits 12220
+records 16201 valid 16201 invalid 0
+256 start 4544 18176
+256 forced 3183 12714 propagated 2614 5930 nodes 995361 limits 0
+256 weights 1236 open 2493 4015
+512 start 15695 25418
+512 forced 15386 24952 propagated 5518 8474 nodes 7222733 limits 0
+512 weights 4599 open 1985 2493
+1024 start 12467 15651
+1024 forced 12166 15350 propagated 4926 5640 nodes 7524024 limits 0
+1024 weights 3448 open 1799 1950
+2048 start 10688 11502
+2048 forced 9883 10697 propagated 5081 5367 nodes 8210826 limits 84
+2048 weights 3918 open 1215 1221
+4096 start 8514 8527
+4096 forced 8498 8511 propagated 4527 4538 nodes 1058412 limits 38
+4096 weights 1446 open 3081 3081
+4096 second grid 2959 2959 local 114 114
+8192 start 795 795
+8192 forced 781 781 propagated 779 779 nodes 52560 limits 0
+8192 weights 418 open 361 361
+h<=65536 361 checks 59565 nodes 0 limits
+records 361 valid 361 invalid 0
+h>=65536 weights 361
+uncovered 0 unused 0

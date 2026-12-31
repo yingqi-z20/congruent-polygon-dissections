@@ -1,0 +1,24 @@
+vertex certificates 502 columns 14558 minimum gap (1/2^48) 3691664234
+polynomials 2 highest harmonic 16 grid points 4608 minimum scaled gap (1/2^48) 36850895
+verified boxes 504
+quarter-step records 3 columns 174 minimum gap (1/2^48) 17627364761
+checking labels, gap 0
+moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508
+checking labels, gap 1
+moves 378 intervals 5278 full 38 edges 32725366 cyclic components 2739
+running 17 scale 16384 tasks 123 rows 123
+subtasks 17 123
+progress 17 20 / 123 9 s
+progress 17 25 / 123 10 s
+progress 17 50 / 123 13 s
+progress 17 75 / 123 15 s
+progress 17 100 / 123 16 s
+result 17 16384 123 123 123 567 4264 119132 0 110 154 17.49 s
+Traceback (most recent call last):
+  File "<work>/qturn29/five/twentynine/advance.py", line 140, in <module>
+    main()
+  File "<work>/qturn29/five/twentynine/advance.py", line 129, in main
+    replay.cover(
+  File "<work>/qturn29/src/p29/replay.py", line 249, in cover
+    raise RuntimeError('unresolved regions in last stage')
+RuntimeError: unresolved regions in last stage

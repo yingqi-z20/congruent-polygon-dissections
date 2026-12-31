@@ -1,0 +1,118 @@
++ five/prime/third29.py
+crop 16 31 120522651 371160
+crop 32 47 105844860 313565
+crop 240 255 28719628 13641
+last lattice bands 46 boxes 783760547 certificates 1129359 covered 256 / 256
+last crop bands 61 boxes 810863804 certificates 1139013 covered 256 / 256
++ oddsmall/prime_ap_log.py 复核记录/二十三边形/等差角.txt 23
+h beta bands boxes certificates
+9 0 48 7591482 1709940
+12 0 32 6214834 1691097
+12 1 32 6694232 1685365
+15 0 64 10445892 3110548
+18 0 48 10718680 3861203
+18 1 48 10869133 3835409
+21 0 96 19802418 6852463
+24 0 64 14623955 73002
+24 1 64 14910418 68318
+27 0 144 19723139 7546890
+30 0 64 14459143 7949136
+30 1 64 14712369 7680104
+33 0 160 41671171 201399
+36 0 96 14716041 5261357
+36 1 96 14367316 4854855
+39 0 192 50880632 236287
+42 0 96 22046559 122621
+42 1 96 21170704 109132
+45 0 192 49427811 255136
+48 0 128 39590378 156554
+48 1 128 37241099 130840
+51 0 256 54890361 300014
+54 0 144 45663726 198342
+54 1 144 87015527 153984
+57 0 288 68592219 373030
+60 0 128 26176203 151830
+60 1 128 60765465 120689
+63 0 288 99116583 379468
+66 0 160 41227153 200620
+66 1 160 36318494 162295
+all 3648 961643137 59431928
++ five/prime/ap/partition.py 复核记录/二十九边形/等差角.txt
+p=29 h=18 step=5 beta=0 v=[141/256,142/256] y>0
+q=c/y in [-10/100,7/100], d=(c+x)/y in [-18/100,-15/100]
+grid 4096 9 min 101341351160816820 scale 100000000000000000000 lower bound 1/2000
+groups 369 bands=5933 boxes=2140735739 certificates=84210919 three=1
+gaps 0
++ five/prime/ap/check_three.py
+p=29 h=75 s=31 beta=0 v=[123/256,124/256] 0 (18, 12, 28) excluded
+p=29 h=75 s=31 beta=0 v=[123/256,124/256] 1 (19, 13, 29) excluded
+hand comparisons passed
++ five/prime/ap/projection.py
+p=29 h=18 step=5 beta=0 v=[141/256,142/256] y>0
+q=c/y in [-10/100,7/100], d=(c+x)/y in [-18/100,-15/100]
+grid 4096 9 min 101341351160816820 scale 100000000000000000000 lower bound 1/2000
++ five/prime/offset_table.py 23
+n 23 beta 0 bands=271 base=255 fine=16 leaves=230175904 made=1511141 reused=0
+n 23 beta 1 bands=526 base=510 fine=14 focus=2 leaves=1016732200 made=9069608 reused=2867
+gaps 0
++ five/prime/offset_table.py 23 --no-bank23
+n 23 beta 0 bands=271 base=255 fine=16 leaves=230175904 made=1511141 reused=0
+n 23 beta 1 bands=526 base=510 fine=16 leaves=1016769187 made=9066890 reused=0
+gaps 0
++ five/prime/offset_table.py 29 --compare 复核记录/二十九边形/replay/offset.txt
+n 29 beta 0 bands=256 base=248 boost=8 leaves=431748486 made=2943738 reused=116076
+n 29 beta 1 bands=512 base=502 boost=7 leaves=1895739081 local=3 made=15011738 reused=79663
+gaps 0
+matched records excluding cpu 768 of 768
++ five/prime/offset_table.py 29 --subset 复核记录/二十九边形/六阶无缓存重算.txt
+n 29 beta 0 bands=256 base=248 boost=8 leaves=431748486 made=2943738 reused=116076
+n 29 beta 1 bands=512 base=502 boost=7 leaves=1895739081 local=3 made=15011738 reused=79663
+gaps 0
+matched records excluding cpu 16 of 768
++ five/offset/check_bank.py 23 复核记录/二十三边形/内点清单.txt
+local patterns 82
+23 0 deepest=9 observations=9740 rows=317 vertices=8806
+23 1 deepest=9 observations=11572 rows=336 vertices=10695
++ five/offset/check_bank.py 29 复核记录/二十九边形/内点清单.txt
+local patterns 82
+29 0 deepest=9 observations=20827 rows=607 vertices=21452
+29 1 deepest=9 observations=44936 rows=1191 vertices=42586
++ five/twentythree/constants.py
+23-gon angular, chord, drift and projection bounds verified
++ five/twentynine/constants.py
+29-gon angular, chord, center and drift bounds verified
++ five/twentythree/check_sides.py
+0 2
+1 18
+2 10
+4 390
+5 17
+6 867
+7 141
+8 424
+9 878
+10 388
+11 462
+12 3
+total 11312 excluded 3600
++ five/twentynine/groups.py
+groups 157 families 993 subsets 85952
++ five/twentynine/quarter.py
+quarter-step records 3 columns 174 minimum gap (1/2^48) 17627364761
++ five/twentynine/check_extra.py --rebuild
+外沿核验 moves 378 intervals 5278 full 14 edges 30351229 cyclic components 4508
+外沿奇标核验 moves 378 intervals 5278 full 38 edges 32725366 cyclic components 2739
+法向备选 families 993 subsets 85952 angular tests 71496 individual 6188544 pass 29742 extra exclusions 2200
+射线对照 cases 4800 active 2307 additional 8034 vertex tests 93069 failures 0
+双点对照 cases 2400 active 578 additional 1846 vertex tests 7272 failures 0
+逐份射线 cases 5800 active 4949 additional 13145 vertex tests 162846 failures 0
+双内点对照 built 24000 valid 14597 corners 90440 inequalities 5969040
+内点传递对照 recipes 33 boxes 1584 corners 12672 inequalities 1303296
+外沿样例 scan 0 13 idx 1 forms 1 jobs 1 domains 1 trials 58 nodes 6268 probes 73720 over 5 open 0 cpu 7.16912
+斜率样例 原检验 scan 0 13 idx 1 forms 1 jobs 1 domains 1 trials 63 nodes 1240 probes 49555 over 0 open 1 cpu 9.24375
+斜率样例 逐份检验 scan 0 13 idx 1 forms 1 jobs 1 domains 1 trials 5 nodes 99 probes 2904 over 0 open 0 cpu 0.418414
++ five/prime/ap/replay29.py --out <work>/ap29 --only integral
+p=29 h=18 step=5 beta=0 v=[141/256,142/256] y>0
+q=c/y in [-10/100,7/100], d=(c+x)/y in [-18/100,-15/100]
+grid 4096 9 min 101341351160816820 scale 100000000000000000000 lower bound 1/2000
+1 / 1 26.9 s
